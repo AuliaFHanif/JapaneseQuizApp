@@ -147,6 +147,24 @@
             font-weight: 500;
         }
 
+        .rename-input {
+            font-size: 1.15rem;
+            font-weight: 500;
+            font-family: var(--font-system);
+            color: var(--text-sepia);
+            background: transparent;
+            border: 1px solid var(--border-sepia);
+            border-radius: 6px;
+            padding: 4px 8px;
+            outline: none;
+            width: 100%;
+            max-width: 320px;
+        }
+
+        .rename-input:focus {
+            border-color: var(--text-sepia);
+        }
+
         .set-count {
             color: var(--text-light);
             font-size: 0.85rem;
@@ -230,6 +248,15 @@
             flex: 1;
             color: var(--text-light);
             font-size: 0.9rem;
+            padding: 0 10px;
+        }
+
+        .word-row .word-reading {
+            font-family: var(--font-jp);
+            font-size: 0.95rem;
+            color: var(--text-light);
+            min-width: 70px;
+            text-align: right;
             padding: 0 10px;
         }
 
@@ -321,6 +348,9 @@
             sets.forEach(set => {
                 const card = document.createElement('div');
                 card.className = 'set-card';
+                card.setAttribute('data-set-id', set.id);
+                const canPractice = set.words.length > 0;
+                const practiceDisabledAttr = canPractice ? '' : 'style="opacity:0.45;pointer-events:none;" aria-disabled="true" title="Add words to this set first"';
                 card.innerHTML = `
                     <div class="set-card-top">
                         <div>
@@ -328,8 +358,9 @@
                             <div class="set-count">${set.words.length} word${set.words.length === 1 ? '' : 's'}</div>
                         </div>
                         <div class="set-actions">
-                            <a class="btn small primary" href="quiz.html?customSet=${encodeURIComponent(set.id)}">Practice Readings</a>
-                            <a class="btn small primary" href="quiz-meaning.html?customSet=${encodeURIComponent(set.id)}">Practice Readings + Meaning</a>
+                            <a class="btn small primary" ${practiceDisabledAttr} href="quiz.html?customSet=${encodeURIComponent(set.id)}">Practice Readings</a>
+                            <a class="btn small primary" ${practiceDisabledAttr} href="quiz-meaning.html?customSet=${encodeURIComponent(set.id)}">Practice Readings + Meaning</a>
+                            <button class="btn small" data-rename="${set.id}">Rename</button>
                             <button class="btn small" data-manage="${set.id}">Manage</button>
                             <button class="btn small danger" data-delete="${set.id}">Delete</button>
                         </div>
@@ -338,6 +369,9 @@
                 setListEl.appendChild(card);
             });
 
+            setListEl.querySelectorAll('[data-rename]').forEach(btn => {
+                btn.addEventListener('click', () => startRename(btn.getAttribute('data-rename')));
+            });
             setListEl.querySelectorAll('[data-manage]').forEach(btn => {
                 btn.addEventListener('click', () => openManage(btn.getAttribute('data-manage')));
             });
@@ -358,6 +392,47 @@
             const div = document.createElement('div');
             div.textContent = str;
             return div.innerHTML;
+        }
+
+        function startRename(id) {
+            const set = customSetManager.getSet(id);
+            if (!set) return;
+            const card = setListEl.querySelector(`.set-card[data-set-id="${id}"]`);
+            if (!card) return;
+
+            const nameBox = card.querySelector('.set-name');
+            const input = document.createElement('input');
+            input.type = 'text';
+            input.className = 'rename-input';
+            input.value = set.name;
+            input.maxLength = 100;
+            input.autocomplete = 'off';
+            nameBox.replaceWith(input);
+            input.focus();
+            input.select();
+
+            let finished = false;
+            function commit() {
+                if (finished) return;
+                finished = true;
+                const val = input.value.trim();
+                if (val && val !== set.name) {
+                    customSetManager.renameSet(id, val);
+                    if (activeSetId === id) manageSetTitle.textContent = val;
+                }
+                renderSetList();
+            }
+            function cancel() {
+                if (finished) return;
+                finished = true;
+                renderSetList();
+            }
+
+            input.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter') commit();
+                else if (e.key === 'Escape') cancel();
+            });
+            input.addEventListener('blur', commit);
         }
 
         function openManage(id) {
@@ -393,6 +468,7 @@
                 row.innerHTML = `
                     <span class="word-kanji">${escapeHtml(word)}</span>
                     <span class="word-meaning">${info ? escapeHtml(info.meaning) : ''}</span>
+                    <span class="word-reading">${info ? escapeHtml(info.reading) : ''}</span>
                     <button class="btn small danger" data-remove="${escapeHtml(word)}">Remove</button>
                 `;
                 setWordsBox.appendChild(row);
@@ -432,6 +508,7 @@
                 row.innerHTML = `
                     <span class="word-kanji">${escapeHtml(w.word)}</span>
                     <span class="word-meaning">${escapeHtml(w.meaning)}</span>
+                    <span class="word-reading">${escapeHtml(w.reading)}</span>
                     <button class="btn small ${alreadyIn ? '' : 'primary'}" ${alreadyIn ? 'disabled style="opacity:0.5;cursor:not-allowed;"' : ''} data-add="${escapeHtml(w.word)}">${alreadyIn ? 'Added' : 'Add'}</button>
                 `;
                 addResultsBox.appendChild(row);
