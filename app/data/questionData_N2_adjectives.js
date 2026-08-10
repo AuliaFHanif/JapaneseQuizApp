@@ -1,17 +1,13 @@
 window.questionData_N2_adjectives = [
   {
     "word": "軟らかい",
-    "meaning": "soft, tender, limp",
+    "meaning": "soft; tender; limp",
     "level": "N2",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "軟",
-        "reading": "やわ"
-      },
-      {
-        "kanji": "らかい",
-        "reading": "らかい"
+        "kanji": "軟らかい",
+        "reading": "やわらかい"
       }
     ],
     "difficulty": "hard",
@@ -19,25 +15,17 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "蒸し暑い",
-    "meaning": "humid, sultry",
+    "meaning": "humid; sultry",
     "level": "N2",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "蒸",
-        "reading": "む"
+        "kanji": "蒸し",
+        "reading": "むし"
       },
       {
-        "kanji": "し",
-        "reading": "し"
-      },
-      {
-        "kanji": "暑",
-        "reading": "あつ"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "暑い",
+        "reading": "あつい"
       }
     ],
     "difficulty": "hard",
@@ -45,17 +33,13 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "危うい",
-    "meaning": "dangerous, critical, grave",
+    "meaning": "dangerous; critical; grave",
     "level": "N2",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "危",
-        "reading": "あや"
-      },
-      {
-        "kanji": "うい",
-        "reading": "うい"
+        "kanji": "危うい",
+        "reading": "あやうい"
       }
     ],
     "difficulty": "medium",
@@ -68,12 +52,8 @@ window.questionData_N2_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "広",
-        "reading": "ひろ"
-      },
-      {
-        "kanji": "さ",
-        "reading": "さ"
+        "kanji": "広さ",
+        "reading": "ひろさ"
       }
     ],
     "difficulty": "hard",
@@ -81,17 +61,13 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "堅い",
-    "meaning": "hard (esp. wood), steadfast, honorable, stuffy writing",
+    "meaning": "hard (esp. wood); steadfast; honorable; stuffy writing",
     "level": "N2",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "堅",
-        "reading": "かた"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "堅い",
+        "reading": "かたい"
       }
     ],
     "difficulty": "medium",
@@ -99,17 +75,13 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "憎らしい",
-    "meaning": "odious, hateful",
+    "meaning": "odious; hateful",
     "level": "N2",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "憎",
-        "reading": "にく"
-      },
-      {
-        "kanji": "らしい",
-        "reading": "らしい"
+        "kanji": "憎らしい",
+        "reading": "にくらしい"
       }
     ],
     "difficulty": "hard",
@@ -117,17 +89,13 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "清い",
-    "meaning": "clear, pure, noble",
+    "meaning": "clear; pure; noble",
     "level": "N2",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "清",
-        "reading": "きよ"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "清い",
+        "reading": "きよい"
       }
     ],
     "difficulty": "hard",
@@ -135,21 +103,13 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "青白い",
-    "meaning": "pale, pallid",
+    "meaning": "pale; pallid",
     "level": "N2",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "青",
-        "reading": "あお"
-      },
-      {
-        "kanji": "白",
-        "reading": "じろ"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "青白い",
+        "reading": "あおじろい"
       }
     ],
     "difficulty": "hard",
@@ -162,12 +122,8 @@ window.questionData_N2_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "醜",
-        "reading": "みにく"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "醜い",
+        "reading": "みにくい"
       }
     ],
     "difficulty": "medium",
@@ -175,17 +131,13 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "頼もしい",
-    "meaning": "reliable, trustworthy, hopeful, promising",
+    "meaning": "reliable; trustworthy; hopeful; promising",
     "level": "N2",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "頼",
-        "reading": "たの"
-      },
-      {
-        "kanji": "もしい",
-        "reading": "もしい"
+        "kanji": "頼もしい",
+        "reading": "たのもしい"
       }
     ],
     "difficulty": "medium",
@@ -193,17 +145,13 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "緩い",
-    "meaning": "loose, lenient, slow",
+    "meaning": "loose; lenient; slow",
     "level": "N2",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "緩",
-        "reading": "ゆる"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "緩い",
+        "reading": "ゆるい"
       }
     ],
     "difficulty": "medium",
@@ -211,17 +159,13 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "甚だしい",
-    "meaning": "extreme, excessive, terrible",
+    "meaning": "extreme; excessive; terrible",
     "level": "N2",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "甚",
-        "reading": "はなは"
-      },
-      {
-        "kanji": "だしい",
-        "reading": "だしい"
+        "kanji": "甚だしい",
+        "reading": "はなはだしい"
       }
     ],
     "difficulty": "hard",
@@ -229,17 +173,13 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "怪しい",
-    "meaning": "suspicious, dubious, doubtful",
+    "meaning": "suspicious; dubious; doubtful",
     "level": "N2",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "怪",
-        "reading": "あや"
-      },
-      {
-        "kanji": "しい",
-        "reading": "しい"
+        "kanji": "怪しい",
+        "reading": "あやしい"
       }
     ],
     "difficulty": "easy",
@@ -252,12 +192,8 @@ window.questionData_N2_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "煙",
-        "reading": "けむ"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "煙い",
+        "reading": "けむい"
       }
     ],
     "difficulty": "hard",
@@ -265,17 +201,13 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "狡い",
-    "meaning": "sly, cunning",
+    "meaning": "sly; cunning",
     "level": "N2",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "狡",
-        "reading": "ずる"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "狡い",
+        "reading": "ずるい"
       }
     ],
     "difficulty": "hard",
@@ -283,17 +215,13 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "険しい",
-    "meaning": "inaccessible place, sharp eyes",
+    "meaning": "inaccessible place; sharp eyes",
     "level": "N2",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "険",
-        "reading": "けわ"
-      },
-      {
-        "kanji": "しい",
-        "reading": "しい"
+        "kanji": "険しい",
+        "reading": "けわしい"
       }
     ],
     "difficulty": "medium",
@@ -301,7 +229,7 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "物凄い",
-    "meaning": "earth-shattering, staggering, to a very great extent",
+    "meaning": "earth-shattering; staggering; to a very great extent",
     "level": "N2",
     "category": "adjective",
     "parts": [
@@ -319,7 +247,7 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "有難い",
-    "meaning": "grateful, thankful, welcome, appreciated, evoking gratitude",
+    "meaning": "grateful; thankful; welcome; appreciated; evoking gratitude",
     "level": "N2",
     "category": "adjective",
     "parts": [
@@ -355,17 +283,13 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "恋しい",
-    "meaning": "(1) dear, beloved, darling, (2) yearned for",
+    "meaning": "dear; beloved; darling; yearned for",
     "level": "N2",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "恋",
-        "reading": "こい"
-      },
-      {
-        "kanji": "しい",
-        "reading": "しい"
+        "kanji": "恋しい",
+        "reading": "こいしい"
       }
     ],
     "difficulty": "medium",
@@ -373,7 +297,7 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "力強い",
-    "meaning": "reassuring, emboldened",
+    "meaning": "reassuring; emboldened",
     "level": "N2",
     "category": "adjective",
     "parts": [
@@ -391,17 +315,13 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "重たい",
-    "meaning": "heavy, massive, serious",
+    "meaning": "heavy; massive; serious",
     "level": "N2",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "重",
-        "reading": "おも"
-      },
-      {
-        "kanji": "たい",
-        "reading": "たい"
+        "kanji": "重たい",
+        "reading": "おもたい"
       }
     ],
     "difficulty": "medium",
@@ -409,17 +329,13 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "明き",
-    "meaning": "room, time to spare, emptiness",
+    "meaning": "room; time to spare; emptiness",
     "level": "N2",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "明",
-        "reading": "あか"
-      },
-      {
-        "kanji": "き",
-        "reading": "き"
+        "kanji": "明き",
+        "reading": "あかき"
       }
     ],
     "difficulty": "hard",
@@ -427,17 +343,13 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "厚かましい",
-    "meaning": "impudent, shameless, brazen",
+    "meaning": "impudent; shameless; brazen",
     "level": "N2",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "厚",
-        "reading": "あつ"
-      },
-      {
-        "kanji": "かましい",
-        "reading": "かましい"
+        "kanji": "厚かましい",
+        "reading": "あつかましい"
       }
     ],
     "difficulty": "hard",
@@ -445,17 +357,13 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "粗い",
-    "meaning": "coarse, rough",
+    "meaning": "coarse; rough",
     "level": "N2",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "粗",
-        "reading": "あら"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "粗い",
+        "reading": "あらい"
       }
     ],
     "difficulty": "hard",
@@ -463,17 +371,13 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "羨ましい",
-    "meaning": "envious, enviable",
+    "meaning": "envious; enviable",
     "level": "N2",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "羨",
-        "reading": "うらや"
-      },
-      {
-        "kanji": "ましい",
-        "reading": "ましい"
+        "kanji": "羨ましい",
+        "reading": "うらやましい"
       }
     ],
     "difficulty": "easy",
@@ -486,12 +390,8 @@ window.questionData_N2_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "騒",
-        "reading": "さわ"
-      },
-      {
-        "kanji": "がしい",
-        "reading": "がしい"
+        "kanji": "騒がしい",
+        "reading": "さわがしい"
       }
     ],
     "difficulty": "hard",
@@ -499,17 +399,13 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "憎い",
-    "meaning": "hateful, abominable, poor-looking, detestable",
+    "meaning": "hateful; abominable; poor-looking; detestable",
     "level": "N2",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "憎",
-        "reading": "にく"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "憎い",
+        "reading": "にくい"
       }
     ],
     "difficulty": "medium",
@@ -517,17 +413,13 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "懐かしい",
-    "meaning": "dear, desired, missed",
+    "meaning": "dear; desired; missed",
     "level": "N2",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "懐",
-        "reading": "なつ"
-      },
-      {
-        "kanji": "かしい",
-        "reading": "かしい"
+        "kanji": "懐かしい",
+        "reading": "なつかしい"
       }
     ],
     "difficulty": "easy",
@@ -535,17 +427,13 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "惜しい",
-    "meaning": "regrettable, disappointing, precious",
+    "meaning": "regrettable; disappointing; precious",
     "level": "N2",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "惜",
-        "reading": "お"
-      },
-      {
-        "kanji": "しい",
-        "reading": "しい"
+        "kanji": "惜しい",
+        "reading": "おしい"
       }
     ],
     "difficulty": "medium",
@@ -553,7 +441,7 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "面倒臭い",
-    "meaning": "bother to do, tiresome",
+    "meaning": "bother to do; tiresome",
     "level": "N2",
     "category": "adjective",
     "parts": [
@@ -571,17 +459,13 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "偉い",
-    "meaning": "great, celebrated, eminent, terrible, awful, famous, remarkable, excellent",
+    "meaning": "great; celebrated; eminent; terrible; awful; famous; remarkable; excellent",
     "level": "N2",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "偉",
-        "reading": "えら"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "偉い",
+        "reading": "えらい"
       }
     ],
     "difficulty": "easy",
@@ -589,7 +473,7 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "若々しい",
-    "meaning": "youthful, young",
+    "meaning": "youthful; young",
     "level": "N2",
     "category": "adjective",
     "parts": [
@@ -603,17 +487,13 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "荒い",
-    "meaning": "rough, rude, wild",
+    "meaning": "rough; rude; wild",
     "level": "N2",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "荒",
-        "reading": "あら"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "荒い",
+        "reading": "あらい"
       }
     ],
     "difficulty": "medium",
@@ -621,17 +501,13 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "円い",
-    "meaning": "round, circular, spherical",
+    "meaning": "round; circular; spherical",
     "level": "N2",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "円",
-        "reading": "まる"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "円い",
+        "reading": "まるい"
       }
     ],
     "difficulty": "hard",
@@ -644,16 +520,8 @@ window.questionData_N2_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "四",
-        "reading": "し"
-      },
-      {
-        "kanji": "角",
-        "reading": "かく"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "四角い",
+        "reading": "しかくい"
       }
     ],
     "difficulty": "medium",
@@ -661,7 +529,7 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "薄暗い",
-    "meaning": "dim, gloomy",
+    "meaning": "dim; gloomy",
     "level": "N2",
     "category": "adjective",
     "parts": [
@@ -684,16 +552,8 @@ window.questionData_N2_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "茶",
-        "reading": "ちゃ"
-      },
-      {
-        "kanji": "色",
-        "reading": "いろ"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "茶色い",
+        "reading": "ちゃいろい"
       }
     ],
     "difficulty": "hard",
@@ -701,17 +561,13 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "固い",
-    "meaning": "stubborn, firm (not viscous or easily moved)",
+    "meaning": "stubborn; firm (not viscous or easily moved)",
     "level": "N2",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "固",
-        "reading": "かた"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "固い",
+        "reading": "かたい"
       }
     ],
     "difficulty": "medium",
@@ -719,17 +575,13 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "悔しい",
-    "meaning": "regrettable, mortifying, vexing",
+    "meaning": "regrettable; mortifying; vexing",
     "level": "N2",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "悔",
-        "reading": "くや"
-      },
-      {
-        "kanji": "しい",
-        "reading": "しい"
+        "kanji": "悔しい",
+        "reading": "くやしい"
       }
     ],
     "difficulty": "easy",
@@ -737,17 +589,13 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "勇ましい",
-    "meaning": "brave, valiant, gallant, courageous",
+    "meaning": "brave; valiant; gallant; courageous",
     "level": "N2",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "勇",
-        "reading": "いさ"
-      },
-      {
-        "kanji": "ましい",
-        "reading": "ましい"
+        "kanji": "勇ましい",
+        "reading": "いさましい"
       }
     ],
     "difficulty": "hard",
@@ -755,17 +603,13 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "永い",
-    "meaning": "long, lengthy",
+    "meaning": "long; lengthy",
     "level": "N2",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "永",
-        "reading": "なが"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "永い",
+        "reading": "ながい"
       }
     ],
     "difficulty": "hard",
@@ -773,7 +617,7 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "騒々しい",
-    "meaning": "noisy, boisterous",
+    "meaning": "noisy; boisterous",
     "level": "N2",
     "category": "adjective",
     "parts": [
@@ -787,17 +631,13 @@ window.questionData_N2_adjectives = [
   },
   {
     "word": "鈍い",
-    "meaning": "dull (e.g. a knife), thickheaded, slow (opposite of fast), stupid",
+    "meaning": "dull (e.g. a knife); thickheaded; slow (opposite of fast); stupid",
     "level": "N2",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "鈍",
-        "reading": "にぶ"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "鈍い",
+        "reading": "にぶい"
       }
     ],
     "difficulty": "medium",

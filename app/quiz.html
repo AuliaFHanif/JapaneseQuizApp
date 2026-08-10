@@ -460,30 +460,26 @@
                     if (quizDeck.length === 0) quizDeck = questionData;
                 }
 
-                // Calculate weights for the SRS adaptive algorithm
+                // Calculate weights for the SRS adaptive algorithm.
+                // Keyed by the full word — matches how recordAttempt stores kanji_srs_data.
                 let weightedDeck = quizDeck.map(wordObj => {
                     let weight = 1; // base weight
-                    wordObj.parts.forEach(part => {
-                        if (!/[\u4e00-\u9faf]/.test(part.kanji)) return; // Skip pure kana parts
+                    let wordSrsData = tracker.data[wordObj.word];
+                    let correctCount = wordSrsData ? (wordSrsData.correctCount || 0) : 0;
+                    let wrongCount = wordSrsData ? (wordSrsData.wrongCount || 0) : 0;
+                    let total = correctCount + wrongCount;
 
-                        let kanjiData = tracker.data[part.kanji];
-                        let correctCount = kanjiData ? (kanjiData.correctCount || 0) : 0;
-                        let wrongCount = kanjiData ? (kanjiData.wrongCount || 0) : 0;
-                        let total = correctCount + wrongCount;
-
-                        if (total >= 10 && (correctCount / total) >= 0.8) {
-                            // Remembered, add 0 weight
-                            weight += 0;
-                        } else {
-                            // Prioritize kanji with fewer attempts (to reach the 10-attempt calibration).
-                            let missingAttempts = Math.max(0, 10 - total);
-                            weight += missingAttempts;
-                            // Give a slight bump to kanji that have low accuracy but enough attempts
-                            if (total >= 10 && (correctCount / total) < 0.8) {
-                                weight += 2;
-                            }
+                    if (total >= 10 && (correctCount / total) >= 0.8) {
+                        // Remembered, keep base weight only
+                    } else {
+                        // Prioritize words with fewer attempts (to reach the 10-attempt calibration).
+                        let missingAttempts = Math.max(0, 10 - total);
+                        weight += missingAttempts;
+                        // Give a slight bump to words that have low accuracy but enough attempts
+                        if (total >= 10 && (correctCount / total) < 0.8) {
+                            weight += 2;
                         }
-                    });
+                    }
                     return { wordObj, weight: weight };
                 });
 

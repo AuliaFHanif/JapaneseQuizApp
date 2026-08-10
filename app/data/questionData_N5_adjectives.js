@@ -6,12 +6,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "暑",
-        "reading": "あつ"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "暑い",
+        "reading": "あつい"
       }
     ],
     "difficulty": "medium",
@@ -24,12 +20,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "寒",
-        "reading": "さむ"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "寒い",
+        "reading": "さむい"
       }
     ],
     "difficulty": "medium",
@@ -42,12 +34,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "狭",
-        "reading": "せま"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "狭い",
+        "reading": "せまい"
       }
     ],
     "difficulty": "hard",
@@ -60,12 +48,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "危",
-        "reading": "あぶ"
-      },
-      {
-        "kanji": "ない",
-        "reading": "ない"
+        "kanji": "危ない",
+        "reading": "あぶない"
       }
     ],
     "difficulty": "medium",
@@ -73,17 +57,13 @@ window.questionData_N5_adjectives = [
   },
   {
     "word": "厚い",
-    "meaning": "kind, deep, thick",
+    "meaning": "kind; deep; thick",
     "level": "N5",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "厚",
-        "reading": "あつ"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "厚い",
+        "reading": "あつい"
       }
     ],
     "difficulty": "hard",
@@ -96,12 +76,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "黒",
-        "reading": "くろ"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "黒い",
+        "reading": "くろい"
       }
     ],
     "difficulty": "medium",
@@ -114,12 +90,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "汚",
-        "reading": "きたな"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "汚い",
+        "reading": "きたない"
       }
     ],
     "difficulty": "medium",
@@ -132,12 +104,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "速",
-        "reading": "はや"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "速い",
+        "reading": "はやい"
       }
     ],
     "difficulty": "hard",
@@ -150,12 +118,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "新",
-        "reading": "あたら"
-      },
-      {
-        "kanji": "しい",
-        "reading": "しい"
+        "kanji": "新しい",
+        "reading": "あたらしい"
       }
     ],
     "difficulty": "easy",
@@ -168,12 +132,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "安",
-        "reading": "やす"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "安い",
+        "reading": "やすい"
       }
     ],
     "difficulty": "medium",
@@ -186,12 +146,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "赤",
-        "reading": "あか"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "赤い",
+        "reading": "あかい"
       }
     ],
     "difficulty": "medium",
@@ -204,12 +160,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "甘",
-        "reading": "あま"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "甘い",
+        "reading": "あまい"
       }
     ],
     "difficulty": "medium",
@@ -217,17 +169,13 @@ window.questionData_N5_adjectives = [
   },
   {
     "word": "薄い",
-    "meaning": "thin, weak",
+    "meaning": "thin; weak",
     "level": "N5",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "薄",
-        "reading": "うす"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "薄い",
+        "reading": "うすい"
       }
     ],
     "difficulty": "medium",
@@ -235,17 +183,13 @@ window.questionData_N5_adjectives = [
   },
   {
     "word": "高い",
-    "meaning": "tall, expensive",
+    "meaning": "tall; expensive",
     "level": "N5",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "高",
-        "reading": "たか"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "高い",
+        "reading": "たかい"
       }
     ],
     "difficulty": "easy",
@@ -253,17 +197,13 @@ window.questionData_N5_adjectives = [
   },
   {
     "word": "低い",
-    "meaning": "short, low",
+    "meaning": "short; low",
     "level": "N5",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "低",
-        "reading": "ひく"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "低い",
+        "reading": "ひくい"
       }
     ],
     "difficulty": "medium",
@@ -276,12 +216,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "暖",
-        "reading": "あたた"
-      },
-      {
-        "kanji": "かい",
-        "reading": "かい"
+        "kanji": "暖かい",
+        "reading": "あたたかい"
       }
     ],
     "difficulty": "hard",
@@ -294,12 +230,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "温",
-        "reading": "ぬく"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "温い",
+        "reading": "ぬくい"
       }
     ],
     "difficulty": "hard",
@@ -312,12 +244,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "難",
-        "reading": "むずか"
-      },
-      {
-        "kanji": "しい",
-        "reading": "しい"
+        "kanji": "難しい",
+        "reading": "むずかしい"
       }
     ],
     "difficulty": "easy",
@@ -330,12 +258,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "長",
-        "reading": "なが"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "長い",
+        "reading": "ながい"
       }
     ],
     "difficulty": "easy",
@@ -348,12 +272,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "悪",
-        "reading": "わる"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "悪い",
+        "reading": "わるい"
       }
     ],
     "difficulty": "easy",
@@ -366,12 +286,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "青",
-        "reading": "あお"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "青い",
+        "reading": "あおい"
       }
     ],
     "difficulty": "medium",
@@ -384,12 +300,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "欲",
-        "reading": "ほ"
-      },
-      {
-        "kanji": "しい",
-        "reading": "しい"
+        "kanji": "欲しい",
+        "reading": "ほしい"
       }
     ],
     "difficulty": "easy",
@@ -402,12 +314,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "多",
-        "reading": "おお"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "多い",
+        "reading": "おおい"
       }
     ],
     "difficulty": "easy",
@@ -420,12 +328,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "近",
-        "reading": "ちか"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "近い",
+        "reading": "ちかい"
       }
     ],
     "difficulty": "easy",
@@ -433,17 +337,13 @@ window.questionData_N5_adjectives = [
   },
   {
     "word": "易しい",
-    "meaning": "easy, simple",
+    "meaning": "easy; simple",
     "level": "N5",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "易",
-        "reading": "やさ"
-      },
-      {
-        "kanji": "しい",
-        "reading": "しい"
+        "kanji": "易しい",
+        "reading": "やさしい"
       }
     ],
     "difficulty": "hard",
@@ -456,12 +356,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "小",
-        "reading": "ちい"
-      },
-      {
-        "kanji": "さい",
-        "reading": "さい"
+        "kanji": "小さい",
+        "reading": "ちいさい"
       }
     ],
     "difficulty": "medium",
@@ -469,17 +365,13 @@ window.questionData_N5_adjectives = [
   },
   {
     "word": "広い",
-    "meaning": "spacious, wide",
+    "meaning": "spacious; wide",
     "level": "N5",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "広",
-        "reading": "ひろ"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "広い",
+        "reading": "ひろい"
       }
     ],
     "difficulty": "medium",
@@ -492,12 +384,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "軽",
-        "reading": "かる"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "軽い",
+        "reading": "かるい"
       }
     ],
     "difficulty": "medium",
@@ -510,12 +398,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "遠",
-        "reading": "とお"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "遠い",
+        "reading": "とおい"
       }
     ],
     "difficulty": "medium",
@@ -528,12 +412,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "冷",
-        "reading": "つめ"
-      },
-      {
-        "kanji": "たい",
-        "reading": "たい"
+        "kanji": "冷たい",
+        "reading": "つめたい"
       }
     ],
     "difficulty": "hard",
@@ -546,12 +426,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "重",
-        "reading": "おも"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "重い",
+        "reading": "おもい"
       }
     ],
     "difficulty": "medium",
@@ -564,12 +440,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "痛",
-        "reading": "いた"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "痛い",
+        "reading": "いたい"
       }
     ],
     "difficulty": "medium",
@@ -577,17 +449,13 @@ window.questionData_N5_adjectives = [
   },
   {
     "word": "遅い",
-    "meaning": "late, slow",
+    "meaning": "late; slow",
     "level": "N5",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "遅",
-        "reading": "おそ"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "遅い",
+        "reading": "おそい"
       }
     ],
     "difficulty": "medium",
@@ -600,12 +468,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "短",
-        "reading": "みじか"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "短い",
+        "reading": "みじかい"
       }
     ],
     "difficulty": "medium",
@@ -613,17 +477,13 @@ window.questionData_N5_adjectives = [
   },
   {
     "word": "忙しい",
-    "meaning": "busy, irritated",
+    "meaning": "busy; irritated",
     "level": "N5",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "忙",
-        "reading": "いそが"
-      },
-      {
-        "kanji": "しい",
-        "reading": "しい"
+        "kanji": "忙しい",
+        "reading": "いそがしい"
       }
     ],
     "difficulty": "medium",
@@ -636,12 +496,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "太",
-        "reading": "ふと"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "太い",
+        "reading": "ふとい"
       }
     ],
     "difficulty": "hard",
@@ -654,12 +510,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "大",
-        "reading": "おお"
-      },
-      {
-        "kanji": "きい",
-        "reading": "きい"
+        "kanji": "大きい",
+        "reading": "おおきい"
       }
     ],
     "difficulty": "easy",
@@ -672,12 +524,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "楽",
-        "reading": "たの"
-      },
-      {
-        "kanji": "しい",
-        "reading": "しい"
+        "kanji": "楽しい",
+        "reading": "たのしい"
       }
     ],
     "difficulty": "easy",
@@ -690,12 +538,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "早",
-        "reading": "はや"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "早い",
+        "reading": "はやい"
       }
     ],
     "difficulty": "medium",
@@ -708,12 +552,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "弱",
-        "reading": "よわ"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "弱い",
+        "reading": "よわい"
       }
     ],
     "difficulty": "medium",
@@ -721,17 +561,13 @@ window.questionData_N5_adjectives = [
   },
   {
     "word": "煩い",
-    "meaning": "noisy, annoying",
+    "meaning": "noisy; annoying",
     "level": "N5",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "煩",
-        "reading": "うるさ"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "煩い",
+        "reading": "うるさい"
       }
     ],
     "difficulty": "hard",
@@ -744,12 +580,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "辛",
-        "reading": "つら"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "辛い",
+        "reading": "つらい"
       }
     ],
     "difficulty": "medium",
@@ -762,12 +594,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "若",
-        "reading": "わか"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "若い",
+        "reading": "わかい"
       }
     ],
     "difficulty": "easy",
@@ -780,12 +608,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "少",
-        "reading": "すく"
-      },
-      {
-        "kanji": "ない",
-        "reading": "ない"
+        "kanji": "少ない",
+        "reading": "すくない"
       }
     ],
     "difficulty": "easy",
@@ -798,12 +622,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "白",
-        "reading": "しろ"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "白い",
+        "reading": "しろい"
       }
     ],
     "difficulty": "medium",
@@ -816,12 +636,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "強",
-        "reading": "つよ"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "強い",
+        "reading": "つよい"
       }
     ],
     "difficulty": "easy",
@@ -834,12 +650,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "暗",
-        "reading": "くら"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "暗い",
+        "reading": "くらい"
       }
     ],
     "difficulty": "hard",
@@ -852,12 +664,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "明",
-        "reading": "あか"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "明い",
+        "reading": "あかい"
       }
     ],
     "difficulty": "hard",
@@ -870,12 +678,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "古",
-        "reading": "ふる"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "古い",
+        "reading": "ふるい"
       }
     ],
     "difficulty": "medium",
@@ -888,16 +692,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "黄",
-        "reading": "き"
-      },
-      {
-        "kanji": "色",
-        "reading": "いろ"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "黄色い",
+        "reading": "きいろい"
       }
     ],
     "difficulty": "hard",
@@ -910,12 +706,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "熱",
-        "reading": "あつ"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "熱い",
+        "reading": "あつい"
       }
     ],
     "difficulty": "medium",
@@ -928,12 +720,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "細",
-        "reading": "ほそ"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "細い",
+        "reading": "ほそい"
       }
     ],
     "difficulty": "hard",
@@ -946,12 +734,8 @@ window.questionData_N5_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "涼",
-        "reading": "すず"
-      },
-      {
-        "kanji": "しい",
-        "reading": "しい"
+        "kanji": "涼しい",
+        "reading": "すずしい"
       }
     ],
     "difficulty": "hard",

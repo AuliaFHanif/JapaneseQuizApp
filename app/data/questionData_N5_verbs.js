@@ -6,12 +6,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "引",
-        "reading": "ひ"
-      },
-      {
-        "kanji": "く",
-        "reading": "く"
+        "kanji": "引く",
+        "reading": "ひく"
       }
     ],
     "difficulty": "medium",
@@ -19,17 +15,13 @@ window.questionData_N5_verbs = [
   },
   {
     "word": "磨く",
-    "meaning": "to brush teeth, to polish",
+    "meaning": "to brush teeth; to polish",
     "level": "N5",
     "category": "verb",
     "parts": [
       {
-        "kanji": "磨",
-        "reading": "みが"
-      },
-      {
-        "kanji": "く",
-        "reading": "く"
+        "kanji": "磨く",
+        "reading": "みがく"
       }
     ],
     "difficulty": "hard",
@@ -37,17 +29,13 @@ window.questionData_N5_verbs = [
   },
   {
     "word": "押す",
-    "meaning": "to push, to stamp something",
+    "meaning": "to push; to stamp something",
     "level": "N5",
     "category": "verb",
     "parts": [
       {
-        "kanji": "押",
-        "reading": "お"
-      },
-      {
-        "kanji": "す",
-        "reading": "す"
+        "kanji": "押す",
+        "reading": "おす"
       }
     ],
     "difficulty": "hard",
@@ -60,12 +48,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "売",
-        "reading": "う"
-      },
-      {
-        "kanji": "る",
-        "reading": "る"
+        "kanji": "売る",
+        "reading": "うる"
       }
     ],
     "difficulty": "medium",
@@ -73,17 +57,13 @@ window.questionData_N5_verbs = [
   },
   {
     "word": "並ぶ",
-    "meaning": "to line up, to stand in a line",
+    "meaning": "to line up; to stand in a line",
     "level": "N5",
     "category": "verb",
     "parts": [
       {
-        "kanji": "並",
-        "reading": "なら"
-      },
-      {
-        "kanji": "ぶ",
-        "reading": "ぶ"
+        "kanji": "並ぶ",
+        "reading": "ならぶ"
       }
     ],
     "difficulty": "hard",
@@ -91,17 +71,13 @@ window.questionData_N5_verbs = [
   },
   {
     "word": "遊ぶ",
-    "meaning": "to play, to make a visit",
+    "meaning": "to play; to make a visit",
     "level": "N5",
     "category": "verb",
     "parts": [
       {
-        "kanji": "遊",
-        "reading": "あそ"
-      },
-      {
-        "kanji": "ぶ",
-        "reading": "ぶ"
+        "kanji": "遊ぶ",
+        "reading": "あそぶ"
       }
     ],
     "difficulty": "medium",
@@ -114,12 +90,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "取",
-        "reading": "と"
-      },
-      {
-        "kanji": "る",
-        "reading": "る"
+        "kanji": "取る",
+        "reading": "とる"
       }
     ],
     "difficulty": "medium",
@@ -132,12 +104,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "閉",
-        "reading": "し"
-      },
-      {
-        "kanji": "める",
-        "reading": "める"
+        "kanji": "閉める",
+        "reading": "しめる"
       }
     ],
     "difficulty": "hard",
@@ -145,17 +113,13 @@ window.questionData_N5_verbs = [
   },
   {
     "word": "消す",
-    "meaning": "to erase, to turn off power",
+    "meaning": "to erase; to turn off power",
     "level": "N5",
     "category": "verb",
     "parts": [
       {
-        "kanji": "消",
-        "reading": "け"
-      },
-      {
-        "kanji": "す",
-        "reading": "す"
+        "kanji": "消す",
+        "reading": "けす"
       }
     ],
     "difficulty": "medium",
@@ -168,12 +132,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "座",
-        "reading": "すわ"
-      },
-      {
-        "kanji": "る",
-        "reading": "る"
+        "kanji": "座る",
+        "reading": "すわる"
       }
     ],
     "difficulty": "hard",
@@ -186,12 +146,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "違",
-        "reading": "ちが"
-      },
-      {
-        "kanji": "う",
-        "reading": "う"
+        "kanji": "違う",
+        "reading": "ちがう"
       }
     ],
     "difficulty": "easy",
@@ -204,12 +160,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "分",
-        "reading": "わ"
-      },
-      {
-        "kanji": "かる",
-        "reading": "かる"
+        "kanji": "分かる",
+        "reading": "わかる"
       }
     ],
     "difficulty": "easy",
@@ -222,12 +174,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "言",
-        "reading": "い"
-      },
-      {
-        "kanji": "う",
-        "reading": "う"
+        "kanji": "言う",
+        "reading": "いう"
       }
     ],
     "difficulty": "easy",
@@ -240,12 +188,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "飲",
-        "reading": "の"
-      },
-      {
-        "kanji": "む",
-        "reading": "む"
+        "kanji": "飲む",
+        "reading": "のむ"
       }
     ],
     "difficulty": "medium",
@@ -253,17 +197,13 @@ window.questionData_N5_verbs = [
   },
   {
     "word": "閉まる",
-    "meaning": "to close, to be closed",
+    "meaning": "to close; to be closed",
     "level": "N5",
     "category": "verb",
     "parts": [
       {
-        "kanji": "閉",
-        "reading": "し"
-      },
-      {
-        "kanji": "まる",
-        "reading": "まる"
+        "kanji": "閉まる",
+        "reading": "しまる"
       }
     ],
     "difficulty": "hard",
@@ -276,12 +216,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "脱",
-        "reading": "ぬ"
-      },
-      {
-        "kanji": "ぐ",
-        "reading": "ぐ"
+        "kanji": "脱ぐ",
+        "reading": "ぬぐ"
       }
     ],
     "difficulty": "hard",
@@ -294,12 +230,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "登",
-        "reading": "のぼ"
-      },
-      {
-        "kanji": "る",
-        "reading": "る"
+        "kanji": "登る",
+        "reading": "のぼる"
       }
     ],
     "difficulty": "hard",
@@ -312,12 +244,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "要",
-        "reading": "い"
-      },
-      {
-        "kanji": "る",
-        "reading": "る"
+        "kanji": "要る",
+        "reading": "いる"
       }
     ],
     "difficulty": "hard",
@@ -330,12 +258,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "勤",
-        "reading": "つと"
-      },
-      {
-        "kanji": "める",
-        "reading": "める"
+        "kanji": "勤める",
+        "reading": "つとめる"
       }
     ],
     "difficulty": "hard",
@@ -343,17 +267,13 @@ window.questionData_N5_verbs = [
   },
   {
     "word": "差す",
-    "meaning": "to stretch out hands, to raise an umbrella",
+    "meaning": "to stretch out hands; to raise an umbrella",
     "level": "N5",
     "category": "verb",
     "parts": [
       {
-        "kanji": "差",
-        "reading": "さ"
-      },
-      {
-        "kanji": "す",
-        "reading": "す"
+        "kanji": "差す",
+        "reading": "さす"
       }
     ],
     "difficulty": "hard",
@@ -366,12 +286,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "作",
-        "reading": "つく"
-      },
-      {
-        "kanji": "る",
-        "reading": "る"
+        "kanji": "作る",
+        "reading": "つくる"
       }
     ],
     "difficulty": "easy",
@@ -384,12 +300,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "無",
-        "reading": "な"
-      },
-      {
-        "kanji": "くす",
-        "reading": "くす"
+        "kanji": "無くす",
+        "reading": "なくす"
       }
     ],
     "difficulty": "hard",
@@ -397,17 +309,13 @@ window.questionData_N5_verbs = [
   },
   {
     "word": "曇る",
-    "meaning": "to become cloudy, to become dim",
+    "meaning": "to become cloudy; to become dim",
     "level": "N5",
     "category": "verb",
     "parts": [
       {
-        "kanji": "曇",
-        "reading": "くも"
-      },
-      {
-        "kanji": "る",
-        "reading": "る"
+        "kanji": "曇る",
+        "reading": "くもる"
       }
     ],
     "difficulty": "hard",
@@ -420,12 +328,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "撮",
-        "reading": "と"
-      },
-      {
-        "kanji": "る",
-        "reading": "る"
+        "kanji": "撮る",
+        "reading": "とる"
       }
     ],
     "difficulty": "hard",
@@ -438,12 +342,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "覚",
-        "reading": "おぼ"
-      },
-      {
-        "kanji": "える",
-        "reading": "える"
+        "kanji": "覚える",
+        "reading": "おぼえる"
       }
     ],
     "difficulty": "hard",
@@ -456,12 +356,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "始",
-        "reading": "はじ"
-      },
-      {
-        "kanji": "まる",
-        "reading": "まる"
+        "kanji": "始まる",
+        "reading": "はじまる"
       }
     ],
     "difficulty": "medium",
@@ -474,12 +370,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "困",
-        "reading": "こま"
-      },
-      {
-        "kanji": "る",
-        "reading": "る"
+        "kanji": "困る",
+        "reading": "こまる"
       }
     ],
     "difficulty": "medium",
@@ -492,12 +384,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "疲",
-        "reading": "つか"
-      },
-      {
-        "kanji": "れる",
-        "reading": "れる"
+        "kanji": "疲れる",
+        "reading": "つかれる"
       }
     ],
     "difficulty": "hard",
@@ -510,12 +398,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "知",
-        "reading": "し"
-      },
-      {
-        "kanji": "る",
-        "reading": "る"
+        "kanji": "知る",
+        "reading": "しる"
       }
     ],
     "difficulty": "medium",
@@ -523,17 +407,13 @@ window.questionData_N5_verbs = [
   },
   {
     "word": "教える",
-    "meaning": "to teach, to tell",
+    "meaning": "to teach; to tell",
     "level": "N5",
     "category": "verb",
     "parts": [
       {
-        "kanji": "教",
-        "reading": "おし"
-      },
-      {
-        "kanji": "える",
-        "reading": "える"
+        "kanji": "教える",
+        "reading": "おしえる"
       }
     ],
     "difficulty": "medium",
@@ -541,17 +421,13 @@ window.questionData_N5_verbs = [
   },
   {
     "word": "飛ぶ",
-    "meaning": "to fly, to hop",
+    "meaning": "to fly; to hop",
     "level": "N5",
     "category": "verb",
     "parts": [
       {
-        "kanji": "飛",
-        "reading": "と"
-      },
-      {
-        "kanji": "ぶ",
-        "reading": "ぶ"
+        "kanji": "飛ぶ",
+        "reading": "とぶ"
       }
     ],
     "difficulty": "hard",
@@ -564,12 +440,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "帰",
-        "reading": "かえ"
-      },
-      {
-        "kanji": "る",
-        "reading": "る"
+        "kanji": "帰る",
+        "reading": "かえる"
       }
     ],
     "difficulty": "medium",
@@ -582,12 +454,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "上",
-        "reading": "あ"
-      },
-      {
-        "kanji": "げる",
-        "reading": "げる"
+        "kanji": "上げる",
+        "reading": "あげる"
       }
     ],
     "difficulty": "medium",
@@ -600,12 +468,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "出",
-        "reading": "だ"
-      },
-      {
-        "kanji": "す",
-        "reading": "す"
+        "kanji": "出す",
+        "reading": "だす"
       }
     ],
     "difficulty": "easy",
@@ -618,12 +482,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "咲",
-        "reading": "さ"
-      },
-      {
-        "kanji": "く",
-        "reading": "く"
+        "kanji": "咲く",
+        "reading": "さく"
       }
     ],
     "difficulty": "hard",
@@ -631,17 +491,13 @@ window.questionData_N5_verbs = [
   },
   {
     "word": "入る",
-    "meaning": "to enter, to contain",
+    "meaning": "to enter; to contain",
     "level": "N5",
     "category": "verb",
     "parts": [
       {
-        "kanji": "入",
-        "reading": "はい"
-      },
-      {
-        "kanji": "る",
-        "reading": "る"
+        "kanji": "入る",
+        "reading": "はいる"
       }
     ],
     "difficulty": "easy",
@@ -654,12 +510,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "曇",
-        "reading": "くも"
-      },
-      {
-        "kanji": "り",
-        "reading": "り"
+        "kanji": "曇り",
+        "reading": "くもり"
       }
     ],
     "difficulty": "hard",
@@ -672,12 +524,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "生",
-        "reading": "う"
-      },
-      {
-        "kanji": "まれる",
-        "reading": "まれる"
+        "kanji": "生まれる",
+        "reading": "うまれる"
       }
     ],
     "difficulty": "medium",
@@ -690,12 +538,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "晴",
-        "reading": "は"
-      },
-      {
-        "kanji": "れる",
-        "reading": "れる"
+        "kanji": "晴れる",
+        "reading": "はれる"
       }
     ],
     "difficulty": "hard",
@@ -708,12 +552,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "立",
-        "reading": "た"
-      },
-      {
-        "kanji": "つ",
-        "reading": "つ"
+        "kanji": "立つ",
+        "reading": "たつ"
       }
     ],
     "difficulty": "medium",
@@ -726,12 +566,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "借",
-        "reading": "か"
-      },
-      {
-        "kanji": "りる",
-        "reading": "りる"
+        "kanji": "借りる",
+        "reading": "かりる"
       }
     ],
     "difficulty": "hard",
@@ -744,12 +580,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "持",
-        "reading": "も"
-      },
-      {
-        "kanji": "つ",
-        "reading": "つ"
+        "kanji": "持つ",
+        "reading": "もつ"
       }
     ],
     "difficulty": "easy",
@@ -762,12 +594,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "住",
-        "reading": "す"
-      },
-      {
-        "kanji": "む",
-        "reading": "む"
+        "kanji": "住む",
+        "reading": "すむ"
       }
     ],
     "difficulty": "medium",
@@ -780,12 +608,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "忘",
-        "reading": "わす"
-      },
-      {
-        "kanji": "れる",
-        "reading": "れる"
+        "kanji": "忘れる",
+        "reading": "わすれる"
       }
     ],
     "difficulty": "medium",
@@ -798,12 +622,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "会",
-        "reading": "あ"
-      },
-      {
-        "kanji": "う",
-        "reading": "う"
+        "kanji": "会う",
+        "reading": "あう"
       }
     ],
     "difficulty": "medium",
@@ -816,12 +636,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "着",
-        "reading": "き"
-      },
-      {
-        "kanji": "る",
-        "reading": "る"
+        "kanji": "着る",
+        "reading": "きる"
       }
     ],
     "difficulty": "hard",
@@ -834,12 +650,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "終",
-        "reading": "おわ"
-      },
-      {
-        "kanji": "る",
-        "reading": "る"
+        "kanji": "終る",
+        "reading": "おわる"
       }
     ],
     "difficulty": "hard",
@@ -852,12 +664,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "読",
-        "reading": "よ"
-      },
-      {
-        "kanji": "む",
-        "reading": "む"
+        "kanji": "読む",
+        "reading": "よむ"
       }
     ],
     "difficulty": "easy",
@@ -870,12 +678,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "止",
-        "reading": "と"
-      },
-      {
-        "kanji": "まる",
-        "reading": "まる"
+        "kanji": "止まる",
+        "reading": "とまる"
       }
     ],
     "difficulty": "hard",
@@ -888,12 +692,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "着",
-        "reading": "つ"
-      },
-      {
-        "kanji": "く",
-        "reading": "く"
+        "kanji": "着く",
+        "reading": "つく"
       }
     ],
     "difficulty": "hard",
@@ -901,17 +701,13 @@ window.questionData_N5_verbs = [
   },
   {
     "word": "呼ぶ",
-    "meaning": "to call out, to invite",
+    "meaning": "to call out; to invite",
     "level": "N5",
     "category": "verb",
     "parts": [
       {
-        "kanji": "呼",
-        "reading": "よ"
-      },
-      {
-        "kanji": "ぶ",
-        "reading": "ぶ"
+        "kanji": "呼ぶ",
+        "reading": "よぶ"
       }
     ],
     "difficulty": "medium",
@@ -924,12 +720,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "吹",
-        "reading": "ふ"
-      },
-      {
-        "kanji": "く",
-        "reading": "く"
+        "kanji": "吹く",
+        "reading": "ふく"
       }
     ],
     "difficulty": "hard",
@@ -937,17 +729,13 @@ window.questionData_N5_verbs = [
   },
   {
     "word": "降る",
-    "meaning": "to fall, e.g. rain or snow",
+    "meaning": "to fall; e.g. rain or snow",
     "level": "N5",
     "category": "verb",
     "parts": [
       {
-        "kanji": "降",
-        "reading": "ふ"
-      },
-      {
-        "kanji": "る",
-        "reading": "る"
+        "kanji": "降る",
+        "reading": "ふる"
       }
     ],
     "difficulty": "hard",
@@ -955,17 +743,13 @@ window.questionData_N5_verbs = [
   },
   {
     "word": "吸う",
-    "meaning": "to smoke, to suck",
+    "meaning": "to smoke; to suck",
     "level": "N5",
     "category": "verb",
     "parts": [
       {
-        "kanji": "吸",
-        "reading": "す"
-      },
-      {
-        "kanji": "う",
-        "reading": "う"
+        "kanji": "吸う",
+        "reading": "すう"
       }
     ],
     "difficulty": "hard",
@@ -973,17 +757,13 @@ window.questionData_N5_verbs = [
   },
   {
     "word": "乗る",
-    "meaning": "to get on, to ride",
+    "meaning": "to get on; to ride",
     "level": "N5",
     "category": "verb",
     "parts": [
       {
-        "kanji": "乗",
-        "reading": "の"
-      },
-      {
-        "kanji": "る",
-        "reading": "る"
+        "kanji": "乗る",
+        "reading": "のる"
       }
     ],
     "difficulty": "medium",
@@ -996,12 +776,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "とり",
-        "reading": "とり"
-      },
-      {
-        "kanji": "肉",
-        "reading": "にく"
+        "kanji": "とり肉",
+        "reading": "とりにく"
       }
     ],
     "difficulty": "hard",
@@ -1014,12 +790,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "入",
-        "reading": "い"
-      },
-      {
-        "kanji": "れる",
-        "reading": "れる"
+        "kanji": "入れる",
+        "reading": "いれる"
       }
     ],
     "difficulty": "easy",
@@ -1027,17 +799,13 @@ window.questionData_N5_verbs = [
   },
   {
     "word": "鳴く",
-    "meaning": "animal noise. to chirp, roar or croak etc.",
+    "meaning": "animal noise. to chirp; roar or croak etc.",
     "level": "N5",
     "category": "verb",
     "parts": [
       {
-        "kanji": "鳴",
-        "reading": "な"
-      },
-      {
-        "kanji": "く",
-        "reading": "く"
+        "kanji": "鳴く",
+        "reading": "なく"
       }
     ],
     "difficulty": "hard",
@@ -1050,12 +818,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "泳",
-        "reading": "およ"
-      },
-      {
-        "kanji": "ぐ",
-        "reading": "ぐ"
+        "kanji": "泳ぐ",
+        "reading": "およぐ"
       }
     ],
     "difficulty": "hard",
@@ -1068,12 +832,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "書",
-        "reading": "か"
-      },
-      {
-        "kanji": "く",
-        "reading": "く"
+        "kanji": "書く",
+        "reading": "かく"
       }
     ],
     "difficulty": "medium",
@@ -1081,17 +841,13 @@ window.questionData_N5_verbs = [
   },
   {
     "word": "降りる",
-    "meaning": "to get off, to descend",
+    "meaning": "to get off; to descend",
     "level": "N5",
     "category": "verb",
     "parts": [
       {
-        "kanji": "降",
-        "reading": "お"
-      },
-      {
-        "kanji": "りる",
-        "reading": "りる"
+        "kanji": "降りる",
+        "reading": "おりる"
       }
     ],
     "difficulty": "hard",
@@ -1104,12 +860,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "話",
-        "reading": "はな"
-      },
-      {
-        "kanji": "す",
-        "reading": "す"
+        "kanji": "話す",
+        "reading": "はなす"
       }
     ],
     "difficulty": "medium",
@@ -1122,12 +874,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "死",
-        "reading": "し"
-      },
-      {
-        "kanji": "ぬ",
-        "reading": "ぬ"
+        "kanji": "死ぬ",
+        "reading": "しぬ"
       }
     ],
     "difficulty": "easy",
@@ -1140,12 +888,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "買",
-        "reading": "か"
-      },
-      {
-        "kanji": "う",
-        "reading": "う"
+        "kanji": "買う",
+        "reading": "かう"
       }
     ],
     "difficulty": "easy",
@@ -1153,17 +897,13 @@ window.questionData_N5_verbs = [
   },
   {
     "word": "開く",
-    "meaning": "to open, to become open",
+    "meaning": "to open; to become open",
     "level": "N5",
     "category": "verb",
     "parts": [
       {
-        "kanji": "開",
-        "reading": "ひら"
-      },
-      {
-        "kanji": "く",
-        "reading": "く"
+        "kanji": "開く",
+        "reading": "ひらく"
       }
     ],
     "difficulty": "medium",
@@ -1176,12 +916,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "開",
-        "reading": "あ"
-      },
-      {
-        "kanji": "ける",
-        "reading": "ける"
+        "kanji": "開ける",
+        "reading": "あける"
       }
     ],
     "difficulty": "hard",
@@ -1194,12 +930,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "消",
-        "reading": "き"
-      },
-      {
-        "kanji": "える",
-        "reading": "える"
+        "kanji": "消える",
+        "reading": "きえる"
       }
     ],
     "difficulty": "medium",
@@ -1212,12 +944,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "切",
-        "reading": "き"
-      },
-      {
-        "kanji": "る",
-        "reading": "る"
+        "kanji": "切る",
+        "reading": "きる"
       }
     ],
     "difficulty": "medium",
@@ -1230,12 +958,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "洗",
-        "reading": "あら"
-      },
-      {
-        "kanji": "う",
-        "reading": "う"
+        "kanji": "洗う",
+        "reading": "あらう"
       }
     ],
     "difficulty": "hard",
@@ -1248,12 +972,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "習",
-        "reading": "なら"
-      },
-      {
-        "kanji": "う",
-        "reading": "う"
+        "kanji": "習う",
+        "reading": "ならう"
       }
     ],
     "difficulty": "hard",
@@ -1261,17 +981,13 @@ window.questionData_N5_verbs = [
   },
   {
     "word": "並べる",
-    "meaning": "to line up, to set up",
+    "meaning": "to line up; to set up",
     "level": "N5",
     "category": "verb",
     "parts": [
       {
-        "kanji": "並",
-        "reading": "なら"
-      },
-      {
-        "kanji": "べる",
-        "reading": "べる"
+        "kanji": "並べる",
+        "reading": "ならべる"
       }
     ],
     "difficulty": "hard",
@@ -1284,12 +1000,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "歩",
-        "reading": "ある"
-      },
-      {
-        "kanji": "く",
-        "reading": "く"
+        "kanji": "歩く",
+        "reading": "あるく"
       }
     ],
     "difficulty": "medium",
@@ -1302,12 +1014,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "頼",
-        "reading": "たの"
-      },
-      {
-        "kanji": "む",
-        "reading": "む"
+        "kanji": "頼む",
+        "reading": "たのむ"
       }
     ],
     "difficulty": "medium",
@@ -1315,17 +1023,13 @@ window.questionData_N5_verbs = [
   },
   {
     "word": "居る",
-    "meaning": "to be, to have (used for people and animals)",
+    "meaning": "to be; to have (used for people and animals)",
     "level": "N5",
     "category": "verb",
     "parts": [
       {
-        "kanji": "居",
-        "reading": "お"
-      },
-      {
-        "kanji": "る",
-        "reading": "る"
+        "kanji": "居る",
+        "reading": "おる"
       }
     ],
     "difficulty": "medium",
@@ -1338,12 +1042,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "渡",
-        "reading": "わた"
-      },
-      {
-        "kanji": "す",
-        "reading": "す"
+        "kanji": "渡す",
+        "reading": "わたす"
       }
     ],
     "difficulty": "hard",
@@ -1356,12 +1056,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "来",
-        "reading": "く"
-      },
-      {
-        "kanji": "る",
-        "reading": "る"
+        "kanji": "来る",
+        "reading": "くる"
       }
     ],
     "difficulty": "easy",
@@ -1374,12 +1070,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "貸",
-        "reading": "か"
-      },
-      {
-        "kanji": "す",
-        "reading": "す"
+        "kanji": "貸す",
+        "reading": "かす"
       }
     ],
     "difficulty": "hard",
@@ -1387,17 +1079,13 @@ window.questionData_N5_verbs = [
   },
   {
     "word": "弾く",
-    "meaning": "to play an instrument with strings, including piano",
+    "meaning": "to play an instrument with strings; including piano",
     "level": "N5",
     "category": "verb",
     "parts": [
       {
-        "kanji": "弾",
-        "reading": "ひ"
-      },
-      {
-        "kanji": "く",
-        "reading": "く"
+        "kanji": "弾く",
+        "reading": "ひく"
       }
     ],
     "difficulty": "hard",
@@ -1410,12 +1098,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "見",
-        "reading": "み"
-      },
-      {
-        "kanji": "せる",
-        "reading": "せる"
+        "kanji": "見せる",
+        "reading": "みせる"
       }
     ],
     "difficulty": "medium",
@@ -1428,12 +1112,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "嫌",
-        "reading": "きら"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "嫌い",
+        "reading": "きらい"
       }
     ],
     "difficulty": "easy",
@@ -1446,12 +1126,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "答",
-        "reading": "こた"
-      },
-      {
-        "kanji": "える",
-        "reading": "える"
+        "kanji": "答える",
+        "reading": "こたえる"
       }
     ],
     "difficulty": "hard",
@@ -1464,12 +1140,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "働",
-        "reading": "はたら"
-      },
-      {
-        "kanji": "く",
-        "reading": "く"
+        "kanji": "働く",
+        "reading": "はたらく"
       }
     ],
     "difficulty": "medium",
@@ -1477,25 +1149,13 @@ window.questionData_N5_verbs = [
   },
   {
     "word": "見る  観る",
-    "meaning": "to see, to watch",
+    "meaning": "to see; to watch",
     "level": "N5",
     "category": "verb",
     "parts": [
       {
-        "kanji": "見",
-        "reading": "み"
-      },
-      {
-        "kanji": "る  ",
-        "reading": "る  "
-      },
-      {
-        "kanji": "観",
-        "reading": "み"
-      },
-      {
-        "kanji": "る",
-        "reading": "る"
+        "kanji": "見る  観る",
+        "reading": "みる  みる"
       }
     ],
     "difficulty": "hard",
@@ -1508,12 +1168,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "食",
-        "reading": "た"
-      },
-      {
-        "kanji": "べる",
-        "reading": "べる"
+        "kanji": "食べる",
+        "reading": "たべる"
       }
     ],
     "difficulty": "easy",
@@ -1526,12 +1182,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "待",
-        "reading": "ま"
-      },
-      {
-        "kanji": "つ",
-        "reading": "つ"
+        "kanji": "待つ",
+        "reading": "まつ"
       }
     ],
     "difficulty": "medium",
@@ -1544,12 +1196,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "行",
-        "reading": "い"
-      },
-      {
-        "kanji": "く",
-        "reading": "く"
+        "kanji": "行く",
+        "reading": "いく"
       }
     ],
     "difficulty": "easy",
@@ -1557,17 +1205,13 @@ window.questionData_N5_verbs = [
   },
   {
     "word": "聞く",
-    "meaning": "to hear, to listen to, to ask",
+    "meaning": "to hear; to listen to; to ask",
     "level": "N5",
     "category": "verb",
     "parts": [
       {
-        "kanji": "聞",
-        "reading": "き"
-      },
-      {
-        "kanji": "く",
-        "reading": "く"
+        "kanji": "聞く",
+        "reading": "きく"
       }
     ],
     "difficulty": "easy",
@@ -1580,12 +1224,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "走",
-        "reading": "はし"
-      },
-      {
-        "kanji": "る",
-        "reading": "る"
+        "kanji": "走る",
+        "reading": "はしる"
       }
     ],
     "difficulty": "medium",
@@ -1593,17 +1233,13 @@ window.questionData_N5_verbs = [
   },
   {
     "word": "出る",
-    "meaning": "to appear, to leave",
+    "meaning": "to appear; to leave",
     "level": "N5",
     "category": "verb",
     "parts": [
       {
-        "kanji": "出",
-        "reading": "で"
-      },
-      {
-        "kanji": "る",
-        "reading": "る"
+        "kanji": "出る",
+        "reading": "でる"
       }
     ],
     "difficulty": "easy",
@@ -1611,17 +1247,13 @@ window.questionData_N5_verbs = [
   },
   {
     "word": "曲る",
-    "meaning": "to turn, to bend",
+    "meaning": "to turn; to bend",
     "level": "N5",
     "category": "verb",
     "parts": [
       {
-        "kanji": "曲",
-        "reading": "まが"
-      },
-      {
-        "kanji": "る",
-        "reading": "る"
+        "kanji": "曲る",
+        "reading": "まがる"
       }
     ],
     "difficulty": "hard",
@@ -1634,12 +1266,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "置",
-        "reading": "お"
-      },
-      {
-        "kanji": "く",
-        "reading": "く"
+        "kanji": "置く",
+        "reading": "おく"
       }
     ],
     "difficulty": "medium",
@@ -1652,12 +1280,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "渡",
-        "reading": "わた"
-      },
-      {
-        "kanji": "る",
-        "reading": "る"
+        "kanji": "渡る",
+        "reading": "わたる"
       }
     ],
     "difficulty": "hard",
@@ -1670,12 +1294,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "返",
-        "reading": "かえ"
-      },
-      {
-        "kanji": "す",
-        "reading": "す"
+        "kanji": "返す",
+        "reading": "かえす"
       }
     ],
     "difficulty": "hard",
@@ -1688,12 +1308,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "起",
-        "reading": "お"
-      },
-      {
-        "kanji": "きる",
-        "reading": "きる"
+        "kanji": "起きる",
+        "reading": "おきる"
       }
     ],
     "difficulty": "medium",
@@ -1706,12 +1322,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "歌",
-        "reading": "うた"
-      },
-      {
-        "kanji": "う",
-        "reading": "う"
+        "kanji": "歌う",
+        "reading": "うたう"
       }
     ],
     "difficulty": "medium",
@@ -1719,17 +1331,13 @@ window.questionData_N5_verbs = [
   },
   {
     "word": "寝る",
-    "meaning": "to go to bed, to sleep",
+    "meaning": "to go to bed; to sleep",
     "level": "N5",
     "category": "verb",
     "parts": [
       {
-        "kanji": "寝",
-        "reading": "ね"
-      },
-      {
-        "kanji": "る",
-        "reading": "る"
+        "kanji": "寝る",
+        "reading": "ねる"
       }
     ],
     "difficulty": "medium",
@@ -1742,12 +1350,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "出",
-        "reading": "で"
-      },
-      {
-        "kanji": "かける",
-        "reading": "かける"
+        "kanji": "出かける",
+        "reading": "でかける"
       }
     ],
     "difficulty": "hard",
@@ -1760,12 +1364,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "締",
-        "reading": "し"
-      },
-      {
-        "kanji": "める",
-        "reading": "める"
+        "kanji": "締める",
+        "reading": "しめる"
       }
     ],
     "difficulty": "hard",
@@ -1778,12 +1378,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "使",
-        "reading": "つか"
-      },
-      {
-        "kanji": "う",
-        "reading": "う"
+        "kanji": "使う",
+        "reading": "つかう"
       }
     ],
     "difficulty": "easy",
@@ -1796,12 +1392,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "休",
-        "reading": "やす"
-      },
-      {
-        "kanji": "む",
-        "reading": "む"
+        "kanji": "休む",
+        "reading": "やすむ"
       }
     ],
     "difficulty": "hard",
@@ -1814,12 +1406,8 @@ window.questionData_N5_verbs = [
     "category": "verb",
     "parts": [
       {
-        "kanji": "貼",
-        "reading": "は"
-      },
-      {
-        "kanji": "る",
-        "reading": "る"
+        "kanji": "貼る",
+        "reading": "はる"
       }
     ],
     "difficulty": "hard",

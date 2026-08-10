@@ -1,17 +1,13 @@
 window.questionData_N3_nouns = [
   {
     "word": "合図",
-    "meaning": "sign, signal",
+    "meaning": "sign; signal",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "合",
-        "reading": "あい"
-      },
-      {
-        "kanji": "図",
-        "reading": "ず"
+        "kanji": "合図",
+        "reading": "あいず"
       }
     ],
     "difficulty": "hard",
@@ -24,12 +20,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "清",
-        "reading": "せい"
-      },
-      {
-        "kanji": "潔",
-        "reading": "けつ"
+        "kanji": "清潔",
+        "reading": "せいけつ"
       }
     ],
     "difficulty": "hard",
@@ -37,7 +29,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "幕",
-    "meaning": "curtain, bunting, act (in play)",
+    "meaning": "curtain; bunting; act (in play)",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -51,7 +43,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "馬",
-    "meaning": "(1) horse, (2) promoted bishop (shogi)",
+    "meaning": "horse; promoted bishop (shogi)",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -65,17 +57,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "香り",
-    "meaning": "aroma, fragrance, scent, smell",
+    "meaning": "aroma; fragrance; scent; smell",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "香",
-        "reading": "かお"
-      },
-      {
-        "kanji": "り",
-        "reading": "り"
+        "kanji": "香り",
+        "reading": "かおり"
       }
     ],
     "difficulty": "medium",
@@ -83,17 +71,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "歩道",
-    "meaning": "footpath, walkway, sidewalk",
+    "meaning": "footpath; walkway; sidewalk",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "歩",
-        "reading": "ほ"
-      },
-      {
-        "kanji": "道",
-        "reading": "どう"
+        "kanji": "歩道",
+        "reading": "ほどう"
       }
     ],
     "difficulty": "hard",
@@ -101,17 +85,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "想像",
-    "meaning": "imagination, guess",
+    "meaning": "imagination; guess",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "想",
-        "reading": "そう"
-      },
-      {
-        "kanji": "像",
-        "reading": "ぞう"
+        "kanji": "想像",
+        "reading": "そうぞう"
       }
     ],
     "difficulty": "easy",
@@ -119,7 +99,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "便",
-    "meaning": "way, means",
+    "meaning": "way; means",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -133,17 +113,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "平均",
-    "meaning": "equilibrium, balance, average, mean",
+    "meaning": "equilibrium; balance; average; mean",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "平",
-        "reading": "へい"
-      },
-      {
-        "kanji": "均",
-        "reading": "きん"
+        "kanji": "平均",
+        "reading": "へいきん"
       }
     ],
     "difficulty": "easy",
@@ -165,17 +141,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "礼儀",
-    "meaning": "manners, courtesy, etiquette",
+    "meaning": "manners; courtesy; etiquette",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "礼",
-        "reading": "れい"
-      },
-      {
-        "kanji": "儀",
-        "reading": "ぎ"
+        "kanji": "礼儀",
+        "reading": "れいぎ"
       }
     ],
     "difficulty": "hard",
@@ -183,17 +155,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "意思",
-    "meaning": "intention, purpose",
+    "meaning": "intention; purpose",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "意",
-        "reading": "い"
-      },
-      {
-        "kanji": "思",
-        "reading": "し"
+        "kanji": "意思",
+        "reading": "いし"
       }
     ],
     "difficulty": "medium",
@@ -201,17 +169,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "全く",
-    "meaning": "really, truly, entirely, completely",
+    "meaning": "really; truly; entirely; completely",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "全",
-        "reading": "まった"
-      },
-      {
-        "kanji": "く",
-        "reading": "く"
+        "kanji": "全く",
+        "reading": "まったく"
       }
     ],
     "difficulty": "easy",
@@ -219,17 +183,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "中央",
-    "meaning": "centre, central, center, middle",
+    "meaning": "centre; central; center; middle",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "中",
-        "reading": "ちゅう"
-      },
-      {
-        "kanji": "央",
-        "reading": "おう"
+        "kanji": "中央",
+        "reading": "ちゅうおう"
       }
     ],
     "difficulty": "easy",
@@ -237,17 +197,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "歓迎",
-    "meaning": "welcome, reception",
+    "meaning": "welcome; reception",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "歓",
-        "reading": "かん"
-      },
-      {
-        "kanji": "迎",
-        "reading": "げい"
+        "kanji": "歓迎",
+        "reading": "かんげい"
       }
     ],
     "difficulty": "easy",
@@ -260,12 +216,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "輸",
-        "reading": "ゆ"
-      },
-      {
-        "kanji": "出",
-        "reading": "しゅつ"
+        "kanji": "輸出",
+        "reading": "ゆしゅつ"
       }
     ],
     "difficulty": "medium",
@@ -287,7 +239,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "間",
-    "meaning": "space, room, time, pause",
+    "meaning": "space; room; time; pause",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -301,17 +253,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "修正",
-    "meaning": "amendment, correction, revision, modification",
+    "meaning": "amendment; correction; revision; modification",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "修",
-        "reading": "しゅう"
-      },
-      {
-        "kanji": "正",
-        "reading": "せい"
+        "kanji": "修正",
+        "reading": "しゅうせい"
       }
     ],
     "difficulty": "easy",
@@ -319,17 +267,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "記念",
-    "meaning": "commemoration, memory",
+    "meaning": "commemoration; memory",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "記",
-        "reading": "き"
-      },
-      {
-        "kanji": "念",
-        "reading": "ねん"
+        "kanji": "記念",
+        "reading": "きねん"
       }
     ],
     "difficulty": "easy",
@@ -337,17 +281,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "一家",
-    "meaning": "a house, a home, a family, a household",
+    "meaning": "a house; a home; a family; a household",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "一",
-        "reading": "いっ"
-      },
-      {
-        "kanji": "家",
-        "reading": "か"
+        "kanji": "一家",
+        "reading": "いっか"
       }
     ],
     "difficulty": "hard",
@@ -355,17 +295,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "活動",
-    "meaning": "action, activity",
+    "meaning": "action; activity",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "活",
-        "reading": "かつ"
-      },
-      {
-        "kanji": "動",
-        "reading": "どう"
+        "kanji": "活動",
+        "reading": "かつどう"
       }
     ],
     "difficulty": "easy",
@@ -373,17 +309,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "少年",
-    "meaning": "boys, juveniles",
+    "meaning": "boys; juveniles",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "少",
-        "reading": "しょう"
-      },
-      {
-        "kanji": "年",
-        "reading": "ねん"
+        "kanji": "少年",
+        "reading": "しょうねん"
       }
     ],
     "difficulty": "easy",
@@ -391,17 +323,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "違い",
-    "meaning": "difference, discrepancy",
+    "meaning": "difference; discrepancy",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "違",
-        "reading": "ちが"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "違い",
+        "reading": "ちがい"
       }
     ],
     "difficulty": "easy",
@@ -428,12 +356,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "適",
-        "reading": "てき"
-      },
-      {
-        "kanji": "用",
-        "reading": "よう"
+        "kanji": "適用",
+        "reading": "てきよう"
       }
     ],
     "difficulty": "medium",
@@ -441,17 +365,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "批判",
-    "meaning": "criticism, judgement, comment",
+    "meaning": "criticism; judgement; comment",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "批",
-        "reading": "ひ"
-      },
-      {
-        "kanji": "判",
-        "reading": "はん"
+        "kanji": "批判",
+        "reading": "ひはん"
       }
     ],
     "difficulty": "easy",
@@ -459,7 +379,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "場",
-    "meaning": "place, field (physics)",
+    "meaning": "place; field (physics)",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -478,12 +398,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "何",
-        "reading": "なに"
-      },
-      {
-        "kanji": "か",
-        "reading": "か"
+        "kanji": "何か",
+        "reading": "なにか"
       }
     ],
     "difficulty": "hard",
@@ -491,17 +407,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "利口",
-    "meaning": "clever, shrewd, bright, sharp, wise, intelligent",
+    "meaning": "clever; shrewd; bright; sharp; wise; intelligent",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "利",
-        "reading": "り"
-      },
-      {
-        "kanji": "口",
-        "reading": "こう"
+        "kanji": "利口",
+        "reading": "りこう"
       }
     ],
     "difficulty": "hard",
@@ -509,17 +421,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "味方",
-    "meaning": "friend, ally, supporter",
+    "meaning": "friend; ally; supporter",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "味",
-        "reading": "み"
-      },
-      {
-        "kanji": "方",
-        "reading": "かた"
+        "kanji": "味方",
+        "reading": "みかた"
       }
     ],
     "difficulty": "medium",
@@ -527,7 +435,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "局",
-    "meaning": "court lady, lady in waiting",
+    "meaning": "court lady; lady in waiting",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -541,17 +449,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "恋人",
-    "meaning": "lover, sweetheart",
+    "meaning": "lover; sweetheart",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "恋",
-        "reading": "こい"
-      },
-      {
-        "kanji": "人",
-        "reading": "びと"
+        "kanji": "恋人",
+        "reading": "こいびと"
       }
     ],
     "difficulty": "easy",
@@ -559,17 +463,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "軍隊",
-    "meaning": "army, troops",
+    "meaning": "army; troops",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "軍",
-        "reading": "ぐん"
-      },
-      {
-        "kanji": "隊",
-        "reading": "たい"
+        "kanji": "軍隊",
+        "reading": "ぐんたい"
       }
     ],
     "difficulty": "medium",
@@ -577,7 +477,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "運",
-    "meaning": "fortune, luck",
+    "meaning": "fortune; luck",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -591,17 +491,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "責任",
-    "meaning": "duty, responsibility",
+    "meaning": "duty; responsibility",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "責",
-        "reading": "せき"
-      },
-      {
-        "kanji": "任",
-        "reading": "にん"
+        "kanji": "責任",
+        "reading": "せきにん"
       }
     ],
     "difficulty": "easy",
@@ -609,17 +505,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "両替",
-    "meaning": "change, money exchange",
+    "meaning": "change; money exchange",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "両",
-        "reading": "りょう"
-      },
-      {
-        "kanji": "替",
-        "reading": "がえ"
+        "kanji": "両替",
+        "reading": "りょうがえ"
       }
     ],
     "difficulty": "hard",
@@ -627,17 +519,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "平和",
-    "meaning": "peace, harmony",
+    "meaning": "peace; harmony",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "平",
-        "reading": "へい"
-      },
-      {
-        "kanji": "和",
-        "reading": "わ"
+        "kanji": "平和",
+        "reading": "へいわ"
       }
     ],
     "difficulty": "easy",
@@ -645,17 +533,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "経由",
-    "meaning": "go by the way, via",
+    "meaning": "go by the way; via",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "経",
-        "reading": "けい"
-      },
-      {
-        "kanji": "由",
-        "reading": "ゆ"
+        "kanji": "経由",
+        "reading": "けいゆ"
       }
     ],
     "difficulty": "medium",
@@ -668,12 +552,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "国",
-        "reading": "こっ"
-      },
-      {
-        "kanji": "境",
-        "reading": "きょう"
+        "kanji": "国境",
+        "reading": "こっきょう"
       }
     ],
     "difficulty": "medium",
@@ -681,17 +561,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "昼食",
-    "meaning": "lunch, midday meal",
+    "meaning": "lunch; midday meal",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "昼",
-        "reading": "ちゅう"
-      },
-      {
-        "kanji": "食",
-        "reading": "しょく"
+        "kanji": "昼食",
+        "reading": "ちゅうしょく"
       }
     ],
     "difficulty": "hard",
@@ -704,12 +580,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "弁",
-        "reading": "べん"
-      },
-      {
-        "kanji": "当",
-        "reading": "とう"
+        "kanji": "弁当",
+        "reading": "べんとう"
       }
     ],
     "difficulty": "medium",
@@ -717,17 +589,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "手間",
-    "meaning": "time, labour",
+    "meaning": "time; labour",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "手",
-        "reading": "て"
-      },
-      {
-        "kanji": "間",
-        "reading": "ま"
+        "kanji": "手間",
+        "reading": "てま"
       }
     ],
     "difficulty": "medium",
@@ -735,17 +603,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "逮捕",
-    "meaning": "arrest, apprehension, capture",
+    "meaning": "arrest; apprehension; capture",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "逮",
-        "reading": "たい"
-      },
-      {
-        "kanji": "捕",
-        "reading": "ほ"
+        "kanji": "逮捕",
+        "reading": "たいほ"
       }
     ],
     "difficulty": "easy",
@@ -753,17 +617,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "批評",
-    "meaning": "criticism, review, commentary",
+    "meaning": "criticism; review; commentary",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "批",
-        "reading": "ひ"
-      },
-      {
-        "kanji": "評",
-        "reading": "ひょう"
+        "kanji": "批評",
+        "reading": "ひひょう"
       }
     ],
     "difficulty": "hard",
@@ -771,7 +631,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "管",
-    "meaning": "pipe, tube",
+    "meaning": "pipe; tube",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -785,7 +645,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "板",
-    "meaning": "board, plank",
+    "meaning": "board; plank",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -799,17 +659,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "冒険",
-    "meaning": "risk, venture, adventure",
+    "meaning": "risk; venture; adventure",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "冒",
-        "reading": "ぼう"
-      },
-      {
-        "kanji": "険",
-        "reading": "けん"
+        "kanji": "冒険",
+        "reading": "ぼうけん"
       }
     ],
     "difficulty": "medium",
@@ -817,17 +673,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "周囲",
-    "meaning": "surroundings, circumference, environs",
+    "meaning": "surroundings; circumference; environs",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "周",
-        "reading": "しゅう"
-      },
-      {
-        "kanji": "囲",
-        "reading": "い"
+        "kanji": "周囲",
+        "reading": "しゅうい"
       }
     ],
     "difficulty": "medium",
@@ -840,12 +692,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "乗",
-        "reading": "じょう"
-      },
-      {
-        "kanji": "客",
-        "reading": "きゃく"
+        "kanji": "乗客",
+        "reading": "じょうきゃく"
       }
     ],
     "difficulty": "hard",
@@ -853,17 +701,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "勝ち",
-    "meaning": "win, victory",
+    "meaning": "win; victory",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "勝",
-        "reading": "か"
-      },
-      {
-        "kanji": "ち",
-        "reading": "ち"
+        "kanji": "勝ち",
+        "reading": "かち"
       }
     ],
     "difficulty": "easy",
@@ -876,12 +720,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "曜",
-        "reading": "よう"
-      },
-      {
-        "kanji": "日",
-        "reading": "び"
+        "kanji": "曜日",
+        "reading": "ようび"
       }
     ],
     "difficulty": "hard",
@@ -889,17 +729,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "関心",
-    "meaning": "concern, interest",
+    "meaning": "concern; interest",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "関",
-        "reading": "かん"
-      },
-      {
-        "kanji": "心",
-        "reading": "しん"
+        "kanji": "関心",
+        "reading": "かんしん"
       }
     ],
     "difficulty": "medium",
@@ -907,7 +743,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "棒",
-    "meaning": "pole, rod, stick",
+    "meaning": "pole; rod; stick",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -921,17 +757,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "更に",
-    "meaning": "furthermore, again, after all, more and more, moreover",
+    "meaning": "furthermore; again; after all; more and more; moreover",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "更",
-        "reading": "さら"
-      },
-      {
-        "kanji": "に",
-        "reading": "に"
+        "kanji": "更に",
+        "reading": "さらに"
       }
     ],
     "difficulty": "easy",
@@ -944,12 +776,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "地",
-        "reading": "ち"
-      },
-      {
-        "kanji": "球",
-        "reading": "きゅう"
+        "kanji": "地球",
+        "reading": "ちきゅう"
       }
     ],
     "difficulty": "easy",
@@ -962,12 +790,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "担",
-        "reading": "たん"
-      },
-      {
-        "kanji": "当",
-        "reading": "とう"
+        "kanji": "担当",
+        "reading": "たんとう"
       }
     ],
     "difficulty": "easy",
@@ -975,7 +799,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "直",
-    "meaning": "earnestly, immediately, exactly",
+    "meaning": "earnestly; immediately; exactly",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -989,17 +813,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "お昼",
-    "meaning": "lunch, noon",
+    "meaning": "lunch; noon",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "お",
-        "reading": "お"
-      },
-      {
-        "kanji": "昼",
-        "reading": "ひる"
+        "kanji": "お昼",
+        "reading": "おひる"
       }
     ],
     "difficulty": "hard",
@@ -1007,17 +827,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "建設",
-    "meaning": "construction, establishment",
+    "meaning": "construction; establishment",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "建",
-        "reading": "けん"
-      },
-      {
-        "kanji": "設",
-        "reading": "せつ"
+        "kanji": "建設",
+        "reading": "けんせつ"
       }
     ],
     "difficulty": "easy",
@@ -1044,12 +860,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "人",
-        "reading": "にん"
-      },
-      {
-        "kanji": "気",
-        "reading": "き"
+        "kanji": "人気",
+        "reading": "にんき"
       }
     ],
     "difficulty": "easy",
@@ -1057,17 +869,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "消防",
-    "meaning": "fire fighting, fire department",
+    "meaning": "fire fighting; fire department",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "消",
-        "reading": "しょう"
-      },
-      {
-        "kanji": "防",
-        "reading": "ぼう"
+        "kanji": "消防",
+        "reading": "しょうぼう"
       }
     ],
     "difficulty": "hard",
@@ -1075,17 +883,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "単に",
-    "meaning": "simply, merely, only, solely",
+    "meaning": "simply; merely; only; solely",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "単",
-        "reading": "たん"
-      },
-      {
-        "kanji": "に",
-        "reading": "に"
+        "kanji": "単に",
+        "reading": "たんに"
       }
     ],
     "difficulty": "medium",
@@ -1093,17 +897,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "値段",
-    "meaning": "price, cost",
+    "meaning": "price; cost",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "値",
-        "reading": "ね"
-      },
-      {
-        "kanji": "段",
-        "reading": "だん"
+        "kanji": "値段",
+        "reading": "ねだん"
       }
     ],
     "difficulty": "easy",
@@ -1111,7 +911,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "様々",
-    "meaning": "varied, various",
+    "meaning": "varied; various",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -1130,12 +930,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "生",
-        "reading": "き"
-      },
-      {
-        "kanji": "地",
-        "reading": "じ"
+        "kanji": "生地",
+        "reading": "きじ"
       }
     ],
     "difficulty": "hard",
@@ -1143,17 +939,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "容易",
-    "meaning": "easy, simple, plain",
+    "meaning": "easy; simple; plain",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "容",
-        "reading": "よう"
-      },
-      {
-        "kanji": "易",
-        "reading": "い"
+        "kanji": "容易",
+        "reading": "ようい"
       }
     ],
     "difficulty": "medium",
@@ -1161,17 +953,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "事情",
-    "meaning": "circumstances, consideration, conditions, situation, reasons",
+    "meaning": "circumstances; consideration; conditions; situation; reasons",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "事",
-        "reading": "じ"
-      },
-      {
-        "kanji": "情",
-        "reading": "じょう"
+        "kanji": "事情",
+        "reading": "じじょう"
       }
     ],
     "difficulty": "easy",
@@ -1179,17 +967,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "一時",
-    "meaning": "moment, time",
+    "meaning": "moment; time",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "一",
-        "reading": "いち"
-      },
-      {
-        "kanji": "時",
-        "reading": "じ"
+        "kanji": "一時",
+        "reading": "いちじ"
       }
     ],
     "difficulty": "medium",
@@ -1197,17 +981,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "文明",
-    "meaning": "civilization, culture",
+    "meaning": "civilization; culture",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "文",
-        "reading": "ぶん"
-      },
-      {
-        "kanji": "明",
-        "reading": "めい"
+        "kanji": "文明",
+        "reading": "ぶんめい"
       }
     ],
     "difficulty": "medium",
@@ -1215,17 +995,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "貸し",
-    "meaning": "loan, lending",
+    "meaning": "loan; lending",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "貸",
-        "reading": "か"
-      },
-      {
-        "kanji": "し",
-        "reading": "し"
+        "kanji": "貸し",
+        "reading": "かし"
       }
     ],
     "difficulty": "medium",
@@ -1233,17 +1009,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "要するに",
-    "meaning": "in a word, after all, the point is .., in short ..",
+    "meaning": "in a word; after all; the point is ..; in short ..",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "要",
-        "reading": "よう"
-      },
-      {
-        "kanji": "するに",
-        "reading": "するに"
+        "kanji": "要するに",
+        "reading": "ようするに"
       }
     ],
     "difficulty": "hard",
@@ -1256,12 +1028,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "実",
-        "reading": "じっ"
-      },
-      {
-        "kanji": "験",
-        "reading": "けん"
+        "kanji": "実験",
+        "reading": "じっけん"
       }
     ],
     "difficulty": "easy",
@@ -1269,17 +1037,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "徹底",
-    "meaning": "thoroughness, completeness",
+    "meaning": "thoroughness; completeness",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "徹",
-        "reading": "てっ"
-      },
-      {
-        "kanji": "底",
-        "reading": "てい"
+        "kanji": "徹底",
+        "reading": "てってい"
       }
     ],
     "difficulty": "medium",
@@ -1287,17 +1051,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "尊敬",
-    "meaning": "respect, esteem, reverence, honour",
+    "meaning": "respect; esteem; reverence; honour",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "尊",
-        "reading": "そん"
-      },
-      {
-        "kanji": "敬",
-        "reading": "けい"
+        "kanji": "尊敬",
+        "reading": "そんけい"
       }
     ],
     "difficulty": "medium",
@@ -1310,12 +1070,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "心",
-        "reading": "しん"
-      },
-      {
-        "kanji": "臓",
-        "reading": "ぞう"
+        "kanji": "心臓",
+        "reading": "しんぞう"
       }
     ],
     "difficulty": "medium",
@@ -1323,17 +1079,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "完全",
-    "meaning": "perfection, completeness",
+    "meaning": "perfection; completeness",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "完",
-        "reading": "かん"
-      },
-      {
-        "kanji": "全",
-        "reading": "ぜん"
+        "kanji": "完全",
+        "reading": "かんぜん"
       }
     ],
     "difficulty": "easy",
@@ -1346,12 +1098,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "家",
-        "reading": "か"
-      },
-      {
-        "kanji": "具",
-        "reading": "ぐ"
+        "kanji": "家具",
+        "reading": "かぐ"
       }
     ],
     "difficulty": "hard",
@@ -1359,17 +1107,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "試し",
-    "meaning": "trial, test",
+    "meaning": "trial; test",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "試",
-        "reading": "ため"
-      },
-      {
-        "kanji": "し",
-        "reading": "し"
+        "kanji": "試し",
+        "reading": "ためし"
       }
     ],
     "difficulty": "easy",
@@ -1377,17 +1121,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "才能",
-    "meaning": "talent, ability",
+    "meaning": "talent; ability",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "才",
-        "reading": "さい"
-      },
-      {
-        "kanji": "能",
-        "reading": "のう"
+        "kanji": "才能",
+        "reading": "さいのう"
       }
     ],
     "difficulty": "medium",
@@ -1395,17 +1135,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "有効",
-    "meaning": "validity, availability, effectiveness",
+    "meaning": "validity; availability; effectiveness",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "有",
-        "reading": "ゆう"
-      },
-      {
-        "kanji": "効",
-        "reading": "こう"
+        "kanji": "有効",
+        "reading": "ゆうこう"
       }
     ],
     "difficulty": "medium",
@@ -1413,17 +1149,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "笑い",
-    "meaning": "laugh, laughter, smile",
+    "meaning": "laugh; laughter; smile",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "笑",
-        "reading": "わら"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "笑い",
+        "reading": "わらい"
       }
     ],
     "difficulty": "medium",
@@ -1431,17 +1163,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "大家",
-    "meaning": "rich family, distinguished family",
+    "meaning": "rich family; distinguished family",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "大",
-        "reading": "おお"
-      },
-      {
-        "kanji": "家",
-        "reading": "や"
+        "kanji": "大家",
+        "reading": "おおや"
       }
     ],
     "difficulty": "hard",
@@ -1449,17 +1177,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "突然",
-    "meaning": "abruptly, suddenly, unexpectedly, all at once",
+    "meaning": "abruptly; suddenly; unexpectedly; all at once",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "突",
-        "reading": "とつ"
-      },
-      {
-        "kanji": "然",
-        "reading": "ぜん"
+        "kanji": "突然",
+        "reading": "とつぜん"
       }
     ],
     "difficulty": "easy",
@@ -1467,7 +1191,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "券",
-    "meaning": "ticket, coupon, bond, certificate",
+    "meaning": "ticket; coupon; bond; certificate",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -1481,17 +1205,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "遂に",
-    "meaning": "finally, at last",
+    "meaning": "finally; at last",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "遂",
-        "reading": "つい"
-      },
-      {
-        "kanji": "に",
-        "reading": "に"
+        "kanji": "遂に",
+        "reading": "ついに"
       }
     ],
     "difficulty": "hard",
@@ -1499,7 +1219,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "墓",
-    "meaning": "grave, tomb",
+    "meaning": "grave; tomb",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -1513,17 +1233,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "選択",
-    "meaning": "selection, choice",
+    "meaning": "selection; choice",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "選",
-        "reading": "せん"
-      },
-      {
-        "kanji": "択",
-        "reading": "たく"
+        "kanji": "選択",
+        "reading": "せんたく"
       }
     ],
     "difficulty": "easy",
@@ -1531,17 +1247,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "気の毒",
-    "meaning": "pitiful, a pity",
+    "meaning": "pitiful; a pity",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "気",
-        "reading": "き"
-      },
-      {
-        "kanji": "の",
-        "reading": "の"
+        "kanji": "気の",
+        "reading": "きの"
       },
       {
         "kanji": "毒",
@@ -1567,7 +1279,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "組",
-    "meaning": "class, group, team, set",
+    "meaning": "class; group; team; set",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -1595,17 +1307,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "注目",
-    "meaning": "notice, attention, observation",
+    "meaning": "notice; attention; observation",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "注",
-        "reading": "ちゅう"
-      },
-      {
-        "kanji": "目",
-        "reading": "もく"
+        "kanji": "注目",
+        "reading": "ちゅうもく"
       }
     ],
     "difficulty": "easy",
@@ -1627,17 +1335,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "地区",
-    "meaning": "district, section, sector",
+    "meaning": "district; section; sector",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "地",
-        "reading": "ち"
-      },
-      {
-        "kanji": "区",
-        "reading": "く"
+        "kanji": "地区",
+        "reading": "ちく"
       }
     ],
     "difficulty": "medium",
@@ -1645,17 +1349,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "人工",
-    "meaning": "artificial, manmade, human work, human skill, artificiality",
+    "meaning": "artificial; manmade; human work; human skill; artificiality",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "人",
-        "reading": "じん"
-      },
-      {
-        "kanji": "工",
-        "reading": "こう"
+        "kanji": "人工",
+        "reading": "じんこう"
       }
     ],
     "difficulty": "medium",
@@ -1668,12 +1368,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "火",
-        "reading": "か"
-      },
-      {
-        "kanji": "曜",
-        "reading": "よう"
+        "kanji": "火曜",
+        "reading": "かよう"
       }
     ],
     "difficulty": "hard",
@@ -1681,17 +1377,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "俳優",
-    "meaning": "actor, actress, player, performer",
+    "meaning": "actor; actress; player; performer",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "俳",
-        "reading": "はい"
-      },
-      {
-        "kanji": "優",
-        "reading": "ゆう"
+        "kanji": "俳優",
+        "reading": "はいゆう"
       }
     ],
     "difficulty": "medium",
@@ -1704,12 +1396,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "歌",
-        "reading": "か"
-      },
-      {
-        "kanji": "手",
-        "reading": "しゅ"
+        "kanji": "歌手",
+        "reading": "かしゅ"
       }
     ],
     "difficulty": "medium",
@@ -1717,17 +1405,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "特徴",
-    "meaning": "feature, characteristic",
+    "meaning": "feature; characteristic",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "特",
-        "reading": "とく"
-      },
-      {
-        "kanji": "徴",
-        "reading": "ちょう"
+        "kanji": "特徴",
+        "reading": "とくちょう"
       }
     ],
     "difficulty": "easy",
@@ -1735,7 +1419,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "銀",
-    "meaning": "(1) silver, silver coin, silver paint",
+    "meaning": "silver; silver coin; silver paint",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -1749,17 +1433,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "進歩",
-    "meaning": "progress, development",
+    "meaning": "progress; development",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "進",
-        "reading": "しん"
-      },
-      {
-        "kanji": "歩",
-        "reading": "ぽ"
+        "kanji": "進歩",
+        "reading": "しんぽ"
       }
     ],
     "difficulty": "medium",
@@ -1767,21 +1447,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "雰囲気",
-    "meaning": "atmosphere (e.g. musical), mood, ambience",
+    "meaning": "atmosphere (e.g. musical); mood; ambience",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "雰",
-        "reading": "ふん"
-      },
-      {
-        "kanji": "囲",
-        "reading": "い"
-      },
-      {
-        "kanji": "気",
-        "reading": "き"
+        "kanji": "雰囲気",
+        "reading": "ふんいき"
       }
     ],
     "difficulty": "easy",
@@ -1789,7 +1461,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "嫁",
-    "meaning": "bride, daughter-in-law",
+    "meaning": "bride; daughter-in-law",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -1803,7 +1475,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "次々",
-    "meaning": "in succession, one by one",
+    "meaning": "in succession; one by one",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -1817,7 +1489,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "順",
-    "meaning": "order, turn",
+    "meaning": "order; turn",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -1831,17 +1503,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "承認",
-    "meaning": "recognition, acknowledgement, approval, consent, agreement",
+    "meaning": "recognition; acknowledgement; approval; consent; agreement",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "承",
-        "reading": "しょう"
-      },
-      {
-        "kanji": "認",
-        "reading": "にん"
+        "kanji": "承認",
+        "reading": "しょうにん"
       }
     ],
     "difficulty": "medium",
@@ -1849,7 +1517,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "豆",
-    "meaning": "beans, peas",
+    "meaning": "beans; peas",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -1863,17 +1531,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "合格",
-    "meaning": "success, passing (e.g. exam), eligibility",
+    "meaning": "success; passing (e.g. exam); eligibility",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "合",
-        "reading": "ごう"
-      },
-      {
-        "kanji": "格",
-        "reading": "かく"
+        "kanji": "合格",
+        "reading": "ごうかく"
       }
     ],
     "difficulty": "medium",
@@ -1881,17 +1545,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "以前",
-    "meaning": "ago, since, before, previous",
+    "meaning": "ago; since; before; previous",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "以",
-        "reading": "い"
-      },
-      {
-        "kanji": "前",
-        "reading": "ぜん"
+        "kanji": "以前",
+        "reading": "いぜん"
       }
     ],
     "difficulty": "easy",
@@ -1899,17 +1559,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "筋肉",
-    "meaning": "muscle, sinew",
+    "meaning": "muscle; sinew",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "筋",
-        "reading": "きん"
-      },
-      {
-        "kanji": "肉",
-        "reading": "にく"
+        "kanji": "筋肉",
+        "reading": "きんにく"
       }
     ],
     "difficulty": "medium",
@@ -1917,7 +1573,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "下",
-    "meaning": "under, below, beneath",
+    "meaning": "under; below; beneath",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -1931,17 +1587,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "暮らし",
-    "meaning": "living, livelihood, subsistence, circumstances",
+    "meaning": "living; livelihood; subsistence; circumstances",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "暮",
-        "reading": "く"
-      },
-      {
-        "kanji": "らし",
-        "reading": "らし"
+        "kanji": "暮らし",
+        "reading": "くらし"
       }
     ],
     "difficulty": "easy",
@@ -1949,17 +1601,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "方法",
-    "meaning": "method, manner, way, means, technique",
+    "meaning": "method; manner; way; means; technique",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "方",
-        "reading": "ほう"
-      },
-      {
-        "kanji": "法",
-        "reading": "ほう"
+        "kanji": "方法",
+        "reading": "ほうほう"
       }
     ],
     "difficulty": "easy",
@@ -1967,17 +1615,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "生産",
-    "meaning": "production, manufacture",
+    "meaning": "production; manufacture",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "生",
-        "reading": "せい"
-      },
-      {
-        "kanji": "産",
-        "reading": "さん"
+        "kanji": "生産",
+        "reading": "せいさん"
       }
     ],
     "difficulty": "easy",
@@ -1985,17 +1629,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "次第",
-    "meaning": "(1) order, precedence, (2) circumstances, (3) immediate(ly)",
+    "meaning": "order; precedence; circumstances; immediate(ly)",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "次",
-        "reading": "し"
-      },
-      {
-        "kanji": "第",
-        "reading": "だい"
+        "kanji": "次第",
+        "reading": "しだい"
       }
     ],
     "difficulty": "easy",
@@ -2003,17 +1643,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "家事",
-    "meaning": "housework, domestic chores",
+    "meaning": "housework; domestic chores",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "家",
-        "reading": "か"
-      },
-      {
-        "kanji": "事",
-        "reading": "じ"
+        "kanji": "家事",
+        "reading": "かじ"
       }
     ],
     "difficulty": "hard",
@@ -2021,17 +1657,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "結局",
-    "meaning": "after all, eventually",
+    "meaning": "after all; eventually",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "結",
-        "reading": "けっ"
-      },
-      {
-        "kanji": "局",
-        "reading": "きょく"
+        "kanji": "結局",
+        "reading": "けっきょく"
       }
     ],
     "difficulty": "easy",
@@ -2039,17 +1671,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "身長",
-    "meaning": "height (of body), stature",
+    "meaning": "height (of body); stature",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "身",
-        "reading": "しん"
-      },
-      {
-        "kanji": "長",
-        "reading": "ちょう"
+        "kanji": "身長",
+        "reading": "しんちょう"
       }
     ],
     "difficulty": "medium",
@@ -2057,17 +1685,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "計画",
-    "meaning": "plan, project, schedule, scheme, program",
+    "meaning": "plan; project; schedule; scheme; program",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "計",
-        "reading": "けい"
-      },
-      {
-        "kanji": "画",
-        "reading": "かく"
+        "kanji": "計画",
+        "reading": "けいかく"
       }
     ],
     "difficulty": "easy",
@@ -2080,12 +1704,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "物",
-        "reading": "ぶつ"
-      },
-      {
-        "kanji": "理",
-        "reading": "り"
+        "kanji": "物理",
+        "reading": "ぶつり"
       }
     ],
     "difficulty": "medium",
@@ -2093,17 +1713,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "教授",
-    "meaning": "teaching, instruction, professor",
+    "meaning": "teaching; instruction; professor",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "教",
-        "reading": "きょう"
-      },
-      {
-        "kanji": "授",
-        "reading": "じゅ"
+        "kanji": "教授",
+        "reading": "きょうじゅ"
       }
     ],
     "difficulty": "easy",
@@ -2116,12 +1732,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "書",
-        "reading": "しょ"
-      },
-      {
-        "kanji": "斎",
-        "reading": "さい"
+        "kanji": "書斎",
+        "reading": "しょさい"
       }
     ],
     "difficulty": "hard",
@@ -2134,12 +1746,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "飛",
-        "reading": "ひ"
-      },
-      {
-        "kanji": "行",
-        "reading": "こう"
+        "kanji": "飛行",
+        "reading": "ひこう"
       }
     ],
     "difficulty": "medium",
@@ -2147,17 +1755,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "必死",
-    "meaning": "inevitable death, desperation, frantic, inevitable result",
+    "meaning": "inevitable death; desperation; frantic; inevitable result",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "必",
-        "reading": "ひっ"
-      },
-      {
-        "kanji": "死",
-        "reading": "し"
+        "kanji": "必死",
+        "reading": "ひっし"
       }
     ],
     "difficulty": "medium",
@@ -2170,12 +1774,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "満",
-        "reading": "まん"
-      },
-      {
-        "kanji": "足",
-        "reading": "ぞく"
+        "kanji": "満足",
+        "reading": "まんぞく"
       }
     ],
     "difficulty": "easy",
@@ -2188,12 +1788,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "誤",
-        "reading": "あやま"
-      },
-      {
-        "kanji": "り",
-        "reading": "り"
+        "kanji": "誤り",
+        "reading": "あやまり"
       }
     ],
     "difficulty": "hard",
@@ -2215,7 +1811,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "奥",
-    "meaning": "interior, inner part",
+    "meaning": "interior; inner part",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -2229,17 +1825,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "地下",
-    "meaning": "basement, underground",
+    "meaning": "basement; underground",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "地",
-        "reading": "ち"
-      },
-      {
-        "kanji": "下",
-        "reading": "か"
+        "kanji": "地下",
+        "reading": "ちか"
       }
     ],
     "difficulty": "easy",
@@ -2247,17 +1839,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "文句",
-    "meaning": "phrase, complaint",
+    "meaning": "phrase; complaint",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "文",
-        "reading": "もん"
-      },
-      {
-        "kanji": "句",
-        "reading": "く"
+        "kanji": "文句",
+        "reading": "もんく"
       }
     ],
     "difficulty": "medium",
@@ -2270,12 +1858,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "食",
-        "reading": "しょく"
-      },
-      {
-        "kanji": "卓",
-        "reading": "たく"
+        "kanji": "食卓",
+        "reading": "しょくたく"
       }
     ],
     "difficulty": "hard",
@@ -2283,17 +1867,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "情報",
-    "meaning": "information, (military) intelligence",
+    "meaning": "information; (military) intelligence",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "情",
-        "reading": "じょう"
-      },
-      {
-        "kanji": "報",
-        "reading": "ほう"
+        "kanji": "情報",
+        "reading": "じょうほう"
       }
     ],
     "difficulty": "easy",
@@ -2306,12 +1886,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "泳",
-        "reading": "およ"
-      },
-      {
-        "kanji": "ぎ",
-        "reading": "ぎ"
+        "kanji": "泳ぎ",
+        "reading": "およぎ"
       }
     ],
     "difficulty": "hard",
@@ -2319,7 +1895,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "泉",
-    "meaning": "spring, fountain",
+    "meaning": "spring; fountain",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -2338,12 +1914,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "観",
-        "reading": "かん"
-      },
-      {
-        "kanji": "光",
-        "reading": "こう"
+        "kanji": "観光",
+        "reading": "かんこう"
       }
     ],
     "difficulty": "easy",
@@ -2351,17 +1923,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "航空",
-    "meaning": "aviation, flying",
+    "meaning": "aviation; flying",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "航",
-        "reading": "こう"
-      },
-      {
-        "kanji": "空",
-        "reading": "くう"
+        "kanji": "航空",
+        "reading": "こうくう"
       }
     ],
     "difficulty": "medium",
@@ -2369,7 +1937,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "嘘",
-    "meaning": "lie, falsehood, incorrect fact, inappropriate",
+    "meaning": "lie; falsehood; incorrect fact; inappropriate",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -2383,17 +1951,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "日付",
-    "meaning": "date, dating",
+    "meaning": "date; dating",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "日",
-        "reading": "ひ"
-      },
-      {
-        "kanji": "付",
-        "reading": "づけ"
+        "kanji": "日付",
+        "reading": "ひづけ"
       }
     ],
     "difficulty": "medium",
@@ -2401,7 +1965,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "物語",
-    "meaning": "tale, story, legend",
+    "meaning": "tale; story; legend",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -2415,17 +1979,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "食品",
-    "meaning": "commodity, foodstuff",
+    "meaning": "commodity; foodstuff",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "食",
-        "reading": "しょく"
-      },
-      {
-        "kanji": "品",
-        "reading": "ひん"
+        "kanji": "食品",
+        "reading": "しょくひん"
       }
     ],
     "difficulty": "medium",
@@ -2433,17 +1993,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "結果",
-    "meaning": "result, consequence",
+    "meaning": "result; consequence",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "結",
-        "reading": "けっ"
-      },
-      {
-        "kanji": "果",
-        "reading": "か"
+        "kanji": "結果",
+        "reading": "けっか"
       }
     ],
     "difficulty": "easy",
@@ -2451,17 +2007,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "騒ぎ",
-    "meaning": "uproar, disturbance",
+    "meaning": "uproar; disturbance",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "騒",
-        "reading": "さわ"
-      },
-      {
-        "kanji": "ぎ",
-        "reading": "ぎ"
+        "kanji": "騒ぎ",
+        "reading": "さわぎ"
       }
     ],
     "difficulty": "medium",
@@ -2474,12 +2026,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "語",
-        "reading": "ご"
-      },
-      {
-        "kanji": "学",
-        "reading": "がく"
+        "kanji": "語学",
+        "reading": "ごがく"
       }
     ],
     "difficulty": "hard",
@@ -2487,17 +2035,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "申し訳",
-    "meaning": "apology, excuse",
+    "meaning": "apology; excuse",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "申",
-        "reading": "もう"
-      },
-      {
-        "kanji": "し",
-        "reading": "し"
+        "kanji": "申し",
+        "reading": "もうし"
       },
       {
         "kanji": "訳",
@@ -2537,17 +2081,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "尤も",
-    "meaning": "quite right, plausible, natural, but then, although",
+    "meaning": "quite right; plausible; natural; but then; although",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "尤",
-        "reading": "もっと"
-      },
-      {
-        "kanji": "も",
-        "reading": "も"
+        "kanji": "尤も",
+        "reading": "もっとも"
       }
     ],
     "difficulty": "hard",
@@ -2560,12 +2100,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "教",
-        "reading": "きょう"
-      },
-      {
-        "kanji": "師",
-        "reading": "し"
+        "kanji": "教師",
+        "reading": "きょうし"
       }
     ],
     "difficulty": "easy",
@@ -2573,17 +2109,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "裁判",
-    "meaning": "trial, judgement",
+    "meaning": "trial; judgement",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "裁",
-        "reading": "さい"
-      },
-      {
-        "kanji": "判",
-        "reading": "ばん"
+        "kanji": "裁判",
+        "reading": "さいばん"
       }
     ],
     "difficulty": "easy",
@@ -2591,17 +2123,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "心配",
-    "meaning": "worry, concern, anxiety, care",
+    "meaning": "worry; concern; anxiety; care",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "心",
-        "reading": "しん"
-      },
-      {
-        "kanji": "配",
-        "reading": "ぱい"
+        "kanji": "心配",
+        "reading": "しんぱい"
       }
     ],
     "difficulty": "easy",
@@ -2614,12 +2142,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "小",
-        "reading": "こ"
-      },
-      {
-        "kanji": "麦",
-        "reading": "むぎ"
+        "kanji": "小麦",
+        "reading": "こむぎ"
       }
     ],
     "difficulty": "hard",
@@ -2627,17 +2151,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "混雑",
-    "meaning": "confusion, congestion",
+    "meaning": "confusion; congestion",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "混",
-        "reading": "こん"
-      },
-      {
-        "kanji": "雑",
-        "reading": "ざつ"
+        "kanji": "混雑",
+        "reading": "こんざつ"
       }
     ],
     "difficulty": "hard",
@@ -2645,17 +2165,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "余り",
-    "meaning": "not very (used as adverb), not much",
+    "meaning": "not very (used as adverb); not much",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "余",
-        "reading": "あま"
-      },
-      {
-        "kanji": "り",
-        "reading": "り"
+        "kanji": "余り",
+        "reading": "あまり"
       }
     ],
     "difficulty": "hard",
@@ -2663,7 +2179,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "岩",
-    "meaning": "rock, crag",
+    "meaning": "rock; crag",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -2682,12 +2198,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "月",
-        "reading": "げつ"
-      },
-      {
-        "kanji": "曜",
-        "reading": "よう"
+        "kanji": "月曜",
+        "reading": "げつよう"
       }
     ],
     "difficulty": "medium",
@@ -2695,17 +2207,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "前進",
-    "meaning": "advance, drive, progress",
+    "meaning": "advance; drive; progress",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "前",
-        "reading": "ぜん"
-      },
-      {
-        "kanji": "進",
-        "reading": "しん"
+        "kanji": "前進",
+        "reading": "ぜんしん"
       }
     ],
     "difficulty": "hard",
@@ -2713,17 +2221,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "資本",
-    "meaning": "funds, capital",
+    "meaning": "funds; capital",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "資",
-        "reading": "し"
-      },
-      {
-        "kanji": "本",
-        "reading": "ほん"
+        "kanji": "資本",
+        "reading": "しほん"
       }
     ],
     "difficulty": "medium",
@@ -2731,17 +2235,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "演説",
-    "meaning": "speech, address",
+    "meaning": "speech; address",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "演",
-        "reading": "えん"
-      },
-      {
-        "kanji": "説",
-        "reading": "ぜつ"
+        "kanji": "演説",
+        "reading": "えんぜつ"
       }
     ],
     "difficulty": "hard",
@@ -2749,7 +2249,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "見事",
-    "meaning": "splendid, magnificent, beautiful, admirable",
+    "meaning": "splendid; magnificent; beautiful; admirable",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -2763,17 +2263,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "再び",
-    "meaning": "again, once more, a second time",
+    "meaning": "again; once more; a second time",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "再",
-        "reading": "ふたた"
-      },
-      {
-        "kanji": "び",
-        "reading": "び"
+        "kanji": "再び",
+        "reading": "ふたたび"
       }
     ],
     "difficulty": "easy",
@@ -2781,17 +2277,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "万一",
-    "meaning": "by some chance, by some possibility, if by any chance",
+    "meaning": "by some chance; by some possibility; if by any chance",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "万",
-        "reading": "まん"
-      },
-      {
-        "kanji": "一",
-        "reading": "いち"
+        "kanji": "万一",
+        "reading": "まんいち"
       }
     ],
     "difficulty": "hard",
@@ -2799,17 +2291,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "常に",
-    "meaning": "always, constantly",
+    "meaning": "always; constantly",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "常",
-        "reading": "つね"
-      },
-      {
-        "kanji": "に",
-        "reading": "に"
+        "kanji": "常に",
+        "reading": "つねに"
       }
     ],
     "difficulty": "easy",
@@ -2822,16 +2310,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "地",
-        "reading": "ち"
-      },
-      {
-        "kanji": "平",
-        "reading": "へい"
-      },
-      {
-        "kanji": "線",
-        "reading": "せん"
+        "kanji": "地平線",
+        "reading": "ちへいせん"
       }
     ],
     "difficulty": "hard",
@@ -2839,17 +2319,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "医師",
-    "meaning": "doctor, physician",
+    "meaning": "doctor; physician",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "医",
-        "reading": "い"
-      },
-      {
-        "kanji": "師",
-        "reading": "し"
+        "kanji": "医師",
+        "reading": "いし"
       }
     ],
     "difficulty": "easy",
@@ -2862,12 +2338,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "身",
-        "reading": "しん"
-      },
-      {
-        "kanji": "体",
-        "reading": "たい"
+        "kanji": "身体",
+        "reading": "しんたい"
       }
     ],
     "difficulty": "easy",
@@ -2880,12 +2352,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "出",
-        "reading": "しゅっ"
-      },
-      {
-        "kanji": "版",
-        "reading": "ぱん"
+        "kanji": "出版",
+        "reading": "しゅっぱん"
       }
     ],
     "difficulty": "medium",
@@ -2893,17 +2361,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "技師",
-    "meaning": "engineer, technician",
+    "meaning": "engineer; technician",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "技",
-        "reading": "ぎ"
-      },
-      {
-        "kanji": "師",
-        "reading": "し"
+        "kanji": "技師",
+        "reading": "ぎし"
       }
     ],
     "difficulty": "hard",
@@ -2911,17 +2375,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "精々",
-    "meaning": "at the most, at best, to the utmost, as much (far) as possible",
+    "meaning": "at the most; at best; to the utmost; as much (far) as possible",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "精",
-        "reading": "きよし"
-      },
-      {
-        "kanji": "々",
-        "reading": "々"
+        "kanji": "精々",
+        "reading": "きよし々"
       }
     ],
     "difficulty": "hard",
@@ -2929,17 +2389,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "大抵",
-    "meaning": "usually, generally",
+    "meaning": "usually; generally",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "大",
-        "reading": "たい"
-      },
-      {
-        "kanji": "抵",
-        "reading": "てい"
+        "kanji": "大抵",
+        "reading": "たいてい"
       }
     ],
     "difficulty": "hard",
@@ -2947,17 +2403,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "区別",
-    "meaning": "distinction, differentiation, classification",
+    "meaning": "distinction; differentiation; classification",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "区",
-        "reading": "く"
-      },
-      {
-        "kanji": "別",
-        "reading": "べつ"
+        "kanji": "区別",
+        "reading": "くべつ"
       }
     ],
     "difficulty": "medium",
@@ -2970,16 +2422,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "博",
-        "reading": "はく"
-      },
-      {
-        "kanji": "物",
-        "reading": "ぶつ"
-      },
-      {
-        "kanji": "館",
-        "reading": "かん"
+        "kanji": "博物館",
+        "reading": "はくぶつかん"
       }
     ],
     "difficulty": "medium",
@@ -2987,17 +2431,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "目的",
-    "meaning": "purpose, goal, aim, objective, intention",
+    "meaning": "purpose; goal; aim; objective; intention",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "目",
-        "reading": "もく"
-      },
-      {
-        "kanji": "的",
-        "reading": "てき"
+        "kanji": "目的",
+        "reading": "もくてき"
       }
     ],
     "difficulty": "easy",
@@ -3005,17 +2445,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "予算",
-    "meaning": "estimate, budget",
+    "meaning": "estimate; budget",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "予",
-        "reading": "よ"
-      },
-      {
-        "kanji": "算",
-        "reading": "さん"
+        "kanji": "予算",
+        "reading": "よさん"
       }
     ],
     "difficulty": "medium",
@@ -3023,17 +2459,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "我慢",
-    "meaning": "patience, endurance, perseverance",
+    "meaning": "patience; endurance; perseverance",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "我",
-        "reading": "が"
-      },
-      {
-        "kanji": "慢",
-        "reading": "まん"
+        "kanji": "我慢",
+        "reading": "がまん"
       }
     ],
     "difficulty": "easy",
@@ -3041,7 +2473,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "底",
-    "meaning": "bottom, sole",
+    "meaning": "bottom; sole",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -3060,12 +2492,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "気",
-        "reading": "き"
-      },
-      {
-        "kanji": "候",
-        "reading": "こう"
+        "kanji": "気候",
+        "reading": "きこう"
       }
     ],
     "difficulty": "hard",
@@ -3078,12 +2506,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "風",
-        "reading": "ふ"
-      },
-      {
-        "kanji": "呂",
-        "reading": "ろ"
+        "kanji": "風呂",
+        "reading": "ふろ"
       }
     ],
     "difficulty": "easy",
@@ -3091,7 +2515,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "今日",
-    "meaning": "today, this day",
+    "meaning": "today; this day",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -3105,17 +2529,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "制度",
-    "meaning": "system, institution, organization",
+    "meaning": "system; institution; organization",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "制",
-        "reading": "せい"
-      },
-      {
-        "kanji": "度",
-        "reading": "ど"
+        "kanji": "制度",
+        "reading": "せいど"
       }
     ],
     "difficulty": "easy",
@@ -3123,7 +2543,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "牛",
-    "meaning": "cattle, cow",
+    "meaning": "cattle; cow",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -3137,17 +2557,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "栄養",
-    "meaning": "nutrition, nourishment",
+    "meaning": "nutrition; nourishment",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "栄",
-        "reading": "えい"
-      },
-      {
-        "kanji": "養",
-        "reading": "よう"
+        "kanji": "栄養",
+        "reading": "えいよう"
       }
     ],
     "difficulty": "medium",
@@ -3155,7 +2571,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "尻",
-    "meaning": "buttocks, bottom",
+    "meaning": "buttocks; bottom",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -3169,7 +2585,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "跡",
-    "meaning": "(1) trace, tracks, mark, sign, (2) remains, ruins, (3) scar",
+    "meaning": "trace; tracks; mark; sign; remains; ruins; scar",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -3183,17 +2599,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "入場",
-    "meaning": "entrance, admission, entering",
+    "meaning": "entrance; admission; entering",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "入",
-        "reading": "にゅう"
-      },
-      {
-        "kanji": "場",
-        "reading": "じょう"
+        "kanji": "入場",
+        "reading": "にゅうじょう"
       }
     ],
     "difficulty": "medium",
@@ -3201,17 +2613,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "唯一",
-    "meaning": "only, sole, unique",
+    "meaning": "only; sole; unique",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "唯",
-        "reading": "ゆい"
-      },
-      {
-        "kanji": "一",
-        "reading": "いつ"
+        "kanji": "唯一",
+        "reading": "ゆいいつ"
       }
     ],
     "difficulty": "easy",
@@ -3219,17 +2627,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "幸せ",
-    "meaning": "happiness, good fortune, luck, blessing",
+    "meaning": "happiness; good fortune; luck; blessing",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "幸",
-        "reading": "しあわ"
-      },
-      {
-        "kanji": "せ",
-        "reading": "せ"
+        "kanji": "幸せ",
+        "reading": "しあわせ"
       }
     ],
     "difficulty": "easy",
@@ -3237,17 +2641,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "書類",
-    "meaning": "documents, official papers",
+    "meaning": "documents; official papers",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "書",
-        "reading": "しょ"
-      },
-      {
-        "kanji": "類",
-        "reading": "るい"
+        "kanji": "書類",
+        "reading": "しょるい"
       }
     ],
     "difficulty": "medium",
@@ -3255,17 +2655,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "喧嘩",
-    "meaning": "quarrel, (drunken) brawl, failure",
+    "meaning": "quarrel; (drunken) brawl; failure",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "喧",
-        "reading": "けん"
-      },
-      {
-        "kanji": "嘩",
-        "reading": "か"
+        "kanji": "喧嘩",
+        "reading": "けんか"
       }
     ],
     "difficulty": "medium",
@@ -3278,12 +2674,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "骨",
-        "reading": "こっ"
-      },
-      {
-        "kanji": "折",
-        "reading": "せつ"
+        "kanji": "骨折",
+        "reading": "こっせつ"
       }
     ],
     "difficulty": "hard",
@@ -3296,16 +2688,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "教",
-        "reading": "きょう"
-      },
-      {
-        "kanji": "科",
-        "reading": "か"
-      },
-      {
-        "kanji": "書",
-        "reading": "しょ"
+        "kanji": "教科書",
+        "reading": "きょうかしょ"
       }
     ],
     "difficulty": "medium",
@@ -3327,17 +2711,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "相当",
-    "meaning": "suitable, fair, tolerable, proper",
+    "meaning": "suitable; fair; tolerable; proper",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "相",
-        "reading": "そう"
-      },
-      {
-        "kanji": "当",
-        "reading": "とう"
+        "kanji": "相当",
+        "reading": "そうとう"
       }
     ],
     "difficulty": "easy",
@@ -3345,17 +2725,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "全員",
-    "meaning": "all members (unanimity), all hands, the whole crew",
+    "meaning": "all members (unanimity); all hands; the whole crew",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "全",
-        "reading": "ぜん"
-      },
-      {
-        "kanji": "員",
-        "reading": "いん"
+        "kanji": "全員",
+        "reading": "ぜんいん"
       }
     ],
     "difficulty": "easy",
@@ -3368,12 +2744,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "比",
-        "reading": "ひ"
-      },
-      {
-        "kanji": "較",
-        "reading": "かく"
+        "kanji": "比較",
+        "reading": "ひかく"
       }
     ],
     "difficulty": "easy",
@@ -3381,17 +2753,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "契約",
-    "meaning": "contract, compact, agreement",
+    "meaning": "contract; compact; agreement",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "契",
-        "reading": "けい"
-      },
-      {
-        "kanji": "約",
-        "reading": "やく"
+        "kanji": "契約",
+        "reading": "けいやく"
       }
     ],
     "difficulty": "easy",
@@ -3413,7 +2781,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "境",
-    "meaning": "border, boundary, mental state",
+    "meaning": "border; boundary; mental state",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -3427,17 +2795,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "場面",
-    "meaning": "scene, setting (e.g. of novel)",
+    "meaning": "scene; setting (e.g. of novel)",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "場",
-        "reading": "ば"
-      },
-      {
-        "kanji": "面",
-        "reading": "めん"
+        "kanji": "場面",
+        "reading": "ばめん"
       }
     ],
     "difficulty": "medium",
@@ -3445,17 +2809,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "環境",
-    "meaning": "environment, circumstance",
+    "meaning": "environment; circumstance",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "環",
-        "reading": "かん"
-      },
-      {
-        "kanji": "境",
-        "reading": "きょう"
+        "kanji": "環境",
+        "reading": "かんきょう"
       }
     ],
     "difficulty": "easy",
@@ -3468,12 +2828,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "気",
-        "reading": "き"
-      },
-      {
-        "kanji": "温",
-        "reading": "おん"
+        "kanji": "気温",
+        "reading": "きおん"
       }
     ],
     "difficulty": "medium",
@@ -3481,17 +2837,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "実は",
-    "meaning": "as a matter of fact, by the way",
+    "meaning": "as a matter of fact; by the way",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "実",
-        "reading": "じつ"
-      },
-      {
-        "kanji": "は",
-        "reading": "は"
+        "kanji": "実は",
+        "reading": "じつは"
       }
     ],
     "difficulty": "easy",
@@ -3499,17 +2851,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "物質",
-    "meaning": "material, substance",
+    "meaning": "material; substance",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "物",
-        "reading": "ぶっ"
-      },
-      {
-        "kanji": "質",
-        "reading": "しつ"
+        "kanji": "物質",
+        "reading": "ぶっしつ"
       }
     ],
     "difficulty": "easy",
@@ -3522,12 +2870,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "家",
-        "reading": "や"
-      },
-      {
-        "kanji": "賃",
-        "reading": "ちん"
+        "kanji": "家賃",
+        "reading": "やちん"
       }
     ],
     "difficulty": "hard",
@@ -3535,17 +2879,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "回り",
-    "meaning": "circumference, surroundings, circulation",
+    "meaning": "circumference; surroundings; circulation",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "回",
-        "reading": "まわ"
-      },
-      {
-        "kanji": "り",
-        "reading": "り"
+        "kanji": "回り",
+        "reading": "まわり"
       }
     ],
     "difficulty": "medium",
@@ -3553,17 +2893,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "全て",
-    "meaning": "all, the whole, entirely, in general, wholly",
+    "meaning": "all; the whole; entirely; in general; wholly",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "全",
-        "reading": "すべ"
-      },
-      {
-        "kanji": "て",
-        "reading": "て"
+        "kanji": "全て",
+        "reading": "すべて"
       }
     ],
     "difficulty": "easy",
@@ -3571,17 +2907,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "不平",
-    "meaning": "complaint, discontent, dissatisfaction",
+    "meaning": "complaint; discontent; dissatisfaction",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "不",
-        "reading": "ふ"
-      },
-      {
-        "kanji": "平",
-        "reading": "へい"
+        "kanji": "不平",
+        "reading": "ふへい"
       }
     ],
     "difficulty": "hard",
@@ -3594,12 +2926,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "硬",
-        "reading": "こう"
-      },
-      {
-        "kanji": "貨",
-        "reading": "か"
+        "kanji": "硬貨",
+        "reading": "こうか"
       }
     ],
     "difficulty": "hard",
@@ -3607,17 +2935,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "援助",
-    "meaning": "assistance, aid, support",
+    "meaning": "assistance; aid; support",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "援",
-        "reading": "えん"
-      },
-      {
-        "kanji": "助",
-        "reading": "じょ"
+        "kanji": "援助",
+        "reading": "えんじょ"
       }
     ],
     "difficulty": "medium",
@@ -3625,17 +2949,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "工場",
-    "meaning": "factory, plant, mill, workshop",
+    "meaning": "factory; plant; mill; workshop",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "工",
-        "reading": "こう"
-      },
-      {
-        "kanji": "場",
-        "reading": "じょう"
+        "kanji": "工場",
+        "reading": "こうじょう"
       }
     ],
     "difficulty": "easy",
@@ -3643,17 +2963,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "偶々",
-    "meaning": "casually, unexpectedly, accidentally, by chance",
+    "meaning": "casually; unexpectedly; accidentally; by chance",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "偶",
-        "reading": "偶"
-      },
-      {
-        "kanji": "々",
-        "reading": "々"
+        "kanji": "偶々",
+        "reading": "偶々"
       }
     ],
     "difficulty": "hard",
@@ -3661,17 +2977,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "永久",
-    "meaning": "eternity, perpetuity, immortality",
+    "meaning": "eternity; perpetuity; immortality",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "永",
-        "reading": "えい"
-      },
-      {
-        "kanji": "久",
-        "reading": "きゅう"
+        "kanji": "永久",
+        "reading": "えいきゅう"
       }
     ],
     "difficulty": "medium",
@@ -3679,17 +2991,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "需要",
-    "meaning": "demand, request",
+    "meaning": "demand; request",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "需",
-        "reading": "じゅ"
-      },
-      {
-        "kanji": "要",
-        "reading": "よう"
+        "kanji": "需要",
+        "reading": "じゅよう"
       }
     ],
     "difficulty": "medium",
@@ -3697,17 +3005,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "立派",
-    "meaning": "splendid, fine, handsome, elegant, imposing, prominent, legal, legitimate",
+    "meaning": "splendid; fine; handsome; elegant; imposing; prominent; legal; legitimate",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "立",
-        "reading": "りっ"
-      },
-      {
-        "kanji": "派",
-        "reading": "ぱ"
+        "kanji": "立派",
+        "reading": "りっぱ"
       }
     ],
     "difficulty": "medium",
@@ -3720,12 +3024,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "発",
-        "reading": "はつ"
-      },
-      {
-        "kanji": "明",
-        "reading": "めい"
+        "kanji": "発明",
+        "reading": "はつめい"
       }
     ],
     "difficulty": "medium",
@@ -3733,17 +3033,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "火災",
-    "meaning": "conflagration, fire",
+    "meaning": "conflagration; fire",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "火",
-        "reading": "か"
-      },
-      {
-        "kanji": "災",
-        "reading": "さい"
+        "kanji": "火災",
+        "reading": "かさい"
       }
     ],
     "difficulty": "medium",
@@ -3756,12 +3052,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "酸",
-        "reading": "さん"
-      },
-      {
-        "kanji": "素",
-        "reading": "そ"
+        "kanji": "酸素",
+        "reading": "さんそ"
       }
     ],
     "difficulty": "medium",
@@ -3769,7 +3061,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "質",
-    "meaning": "quality, nature (of person)",
+    "meaning": "quality; nature (of person)",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -3783,7 +3075,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "諺",
-    "meaning": "proverb, maxim",
+    "meaning": "proverb; maxim",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -3797,17 +3089,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "開始",
-    "meaning": "start, commencement, beginning",
+    "meaning": "start; commencement; beginning",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "開",
-        "reading": "かい"
-      },
-      {
-        "kanji": "始",
-        "reading": "し"
+        "kanji": "開始",
+        "reading": "かいし"
       }
     ],
     "difficulty": "easy",
@@ -3815,17 +3103,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "幸い",
-    "meaning": "happiness, blessedness",
+    "meaning": "happiness; blessedness",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "幸",
-        "reading": "さいわ"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "幸い",
+        "reading": "さいわい"
       }
     ],
     "difficulty": "medium",
@@ -3833,17 +3117,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "老い",
-    "meaning": "old age, old person, the old, the aged",
+    "meaning": "old age; old person; the old; the aged",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "老",
-        "reading": "お"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "老い",
+        "reading": "おい"
       }
     ],
     "difficulty": "hard",
@@ -3851,7 +3131,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "王",
-    "meaning": "king, ruler, sovereign, monarch",
+    "meaning": "king; ruler; sovereign; monarch",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -3884,12 +3164,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "砂",
-        "reading": "さ"
-      },
-      {
-        "kanji": "漠",
-        "reading": "ばく"
+        "kanji": "砂漠",
+        "reading": "さばく"
       }
     ],
     "difficulty": "hard",
@@ -3902,12 +3178,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "支",
-        "reading": "し"
-      },
-      {
-        "kanji": "払",
-        "reading": "はらい"
+        "kanji": "支払",
+        "reading": "しはらい"
       }
     ],
     "difficulty": "hard",
@@ -3915,17 +3187,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "大した",
-    "meaning": "considerable, great, important, significant, a big deal",
+    "meaning": "considerable; great; important; significant; a big deal",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "大",
-        "reading": "たい"
-      },
-      {
-        "kanji": "した",
-        "reading": "した"
+        "kanji": "大した",
+        "reading": "たいした"
       }
     ],
     "difficulty": "medium",
@@ -3938,12 +3206,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "頭",
-        "reading": "ず"
-      },
-      {
-        "kanji": "痛",
-        "reading": "つう"
+        "kanji": "頭痛",
+        "reading": "ずつう"
       }
     ],
     "difficulty": "medium",
@@ -3956,12 +3220,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "彼",
-        "reading": "かれ"
-      },
-      {
-        "kanji": "等",
-        "reading": "ら"
+        "kanji": "彼等",
+        "reading": "かれら"
       }
     ],
     "difficulty": "hard",
@@ -3969,17 +3229,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "真っ赤",
-    "meaning": "deep red, flushed (of face)",
+    "meaning": "deep red; flushed (of face)",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "真",
-        "reading": "ま"
-      },
-      {
-        "kanji": "っ",
-        "reading": "っ"
+        "kanji": "真っ",
+        "reading": "まっ"
       },
       {
         "kanji": "赤",
@@ -3996,12 +3252,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "体",
-        "reading": "たい"
-      },
-      {
-        "kanji": "温",
-        "reading": "おん"
+        "kanji": "体温",
+        "reading": "たいおん"
       }
     ],
     "difficulty": "hard",
@@ -4009,17 +3261,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "悪口",
-    "meaning": "abuse, insult, slander, evil speaking",
+    "meaning": "abuse; insult; slander; evil speaking",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "悪",
-        "reading": "わる"
-      },
-      {
-        "kanji": "口",
-        "reading": "ぐち"
+        "kanji": "悪口",
+        "reading": "わるぐち"
       }
     ],
     "difficulty": "hard",
@@ -4032,12 +3280,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "通",
-        "reading": "つう"
-      },
-      {
-        "kanji": "学",
-        "reading": "がく"
+        "kanji": "通学",
+        "reading": "つうがく"
       }
     ],
     "difficulty": "hard",
@@ -4045,7 +3289,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "息",
-    "meaning": "breath, tone",
+    "meaning": "breath; tone",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -4059,17 +3303,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "抵抗",
-    "meaning": "electrical resistance, resistance, opposition",
+    "meaning": "electrical resistance; resistance; opposition",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "抵",
-        "reading": "てい"
-      },
-      {
-        "kanji": "抗",
-        "reading": "こう"
+        "kanji": "抵抗",
+        "reading": "ていこう"
       }
     ],
     "difficulty": "medium",
@@ -4077,7 +3317,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "台",
-    "meaning": "stand, rack, table, support",
+    "meaning": "stand; rack; table; support",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -4091,17 +3331,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "同一",
-    "meaning": "identity, sameness, similarity",
+    "meaning": "identity; sameness; similarity",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "同",
-        "reading": "どう"
-      },
-      {
-        "kanji": "一",
-        "reading": "いつ"
+        "kanji": "同一",
+        "reading": "どういつ"
       }
     ],
     "difficulty": "hard",
@@ -4109,7 +3345,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "唯",
-    "meaning": "free of charge, mere, sole, only, usual, common",
+    "meaning": "free of charge; mere; sole; only; usual; common",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -4137,17 +3373,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "青年",
-    "meaning": "youth, young man",
+    "meaning": "youth; young man",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "青",
-        "reading": "せい"
-      },
-      {
-        "kanji": "年",
-        "reading": "ねん"
+        "kanji": "青年",
+        "reading": "せいねん"
       }
     ],
     "difficulty": "medium",
@@ -4160,12 +3392,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "誤",
-        "reading": "ご"
-      },
-      {
-        "kanji": "解",
-        "reading": "かい"
+        "kanji": "誤解",
+        "reading": "ごかい"
       }
     ],
     "difficulty": "medium",
@@ -4173,17 +3401,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "代理",
-    "meaning": "representation, agency, proxy, deputy, agent",
+    "meaning": "representation; agency; proxy; deputy; agent",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "代",
-        "reading": "だい"
-      },
-      {
-        "kanji": "理",
-        "reading": "り"
+        "kanji": "代理",
+        "reading": "だいり"
       }
     ],
     "difficulty": "medium",
@@ -4205,7 +3429,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "出会い",
-    "meaning": "meeting, rendezvous, encounter",
+    "meaning": "meeting; rendezvous; encounter",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -4223,17 +3447,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "意外",
-    "meaning": "unexpected, surprising",
+    "meaning": "unexpected; surprising",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "意",
-        "reading": "い"
-      },
-      {
-        "kanji": "外",
-        "reading": "がい"
+        "kanji": "意外",
+        "reading": "いがい"
       }
     ],
     "difficulty": "medium",
@@ -4241,7 +3461,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "玉",
-    "meaning": "ball, sphere, coin",
+    "meaning": "ball; sphere; coin",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -4269,17 +3489,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "状況",
-    "meaning": "state of affairs, situation, circumstances",
+    "meaning": "state of affairs; situation; circumstances",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "状",
-        "reading": "じょう"
-      },
-      {
-        "kanji": "況",
-        "reading": "きょう"
+        "kanji": "状況",
+        "reading": "じょうきょう"
       }
     ],
     "difficulty": "easy",
@@ -4292,12 +3508,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "風",
-        "reading": "ふう"
-      },
-      {
-        "kanji": "景",
-        "reading": "けい"
+        "kanji": "風景",
+        "reading": "ふうけい"
       }
     ],
     "difficulty": "medium",
@@ -4310,12 +3522,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "姉",
-        "reading": "し"
-      },
-      {
-        "kanji": "妹",
-        "reading": "まい"
+        "kanji": "姉妹",
+        "reading": "しまい"
       }
     ],
     "difficulty": "medium",
@@ -4323,7 +3531,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "年中",
-    "meaning": "whole year, always, everyday",
+    "meaning": "whole year; always; everyday",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -4337,17 +3545,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "学習",
-    "meaning": "study, learning",
+    "meaning": "study; learning",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "学",
-        "reading": "がく"
-      },
-      {
-        "kanji": "習",
-        "reading": "しゅう"
+        "kanji": "学習",
+        "reading": "がくしゅう"
       }
     ],
     "difficulty": "medium",
@@ -4355,17 +3559,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "不満",
-    "meaning": "dissatisfaction, displeasure, discontent, complaints, unhappiness",
+    "meaning": "dissatisfaction; displeasure; discontent; complaints; unhappiness",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "不",
-        "reading": "ふ"
-      },
-      {
-        "kanji": "満",
-        "reading": "まん"
+        "kanji": "不満",
+        "reading": "ふまん"
       }
     ],
     "difficulty": "medium",
@@ -4373,17 +3573,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "刑事",
-    "meaning": "criminal case, (police) detective",
+    "meaning": "criminal case; (police) detective",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "刑",
-        "reading": "けい"
-      },
-      {
-        "kanji": "事",
-        "reading": "じ"
+        "kanji": "刑事",
+        "reading": "けいじ"
       }
     ],
     "difficulty": "easy",
@@ -4391,17 +3587,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "哀れ",
-    "meaning": "helpless, pity, sorrow, grief",
+    "meaning": "helpless; pity; sorrow; grief",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "哀",
-        "reading": "あわ"
-      },
-      {
-        "kanji": "れ",
-        "reading": "れ"
+        "kanji": "哀れ",
+        "reading": "あわれ"
       }
     ],
     "difficulty": "hard",
@@ -4409,7 +3601,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "時",
-    "meaning": "(1) time, hour, (2) occasion, moment",
+    "meaning": "time; hour; occasion; moment",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -4423,17 +3615,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "夜中",
-    "meaning": "midnight, dead of night",
+    "meaning": "midnight; dead of night",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "夜",
-        "reading": "よ"
-      },
-      {
-        "kanji": "中",
-        "reading": "なか"
+        "kanji": "夜中",
+        "reading": "よなか"
       }
     ],
     "difficulty": "medium",
@@ -4441,17 +3629,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "当時",
-    "meaning": "at that time, in those days",
+    "meaning": "at that time; in those days",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "当",
-        "reading": "とう"
-      },
-      {
-        "kanji": "時",
-        "reading": "じ"
+        "kanji": "当時",
+        "reading": "とうじ"
       }
     ],
     "difficulty": "easy",
@@ -4459,17 +3643,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "面倒",
-    "meaning": "trouble, difficulty, care, attention",
+    "meaning": "trouble; difficulty; care; attention",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "面",
-        "reading": "めん"
-      },
-      {
-        "kanji": "倒",
-        "reading": "どう"
+        "kanji": "面倒",
+        "reading": "めんどう"
       }
     ],
     "difficulty": "easy",
@@ -4491,17 +3671,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "明らか",
-    "meaning": "obvious, evident, clear",
+    "meaning": "obvious; evident; clear",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "明",
-        "reading": "あき"
-      },
-      {
-        "kanji": "らか",
-        "reading": "らか"
+        "kanji": "明らか",
+        "reading": "あきらか"
       }
     ],
     "difficulty": "easy",
@@ -4509,17 +3685,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "思い出",
-    "meaning": "memories, recollections, reminiscence",
+    "meaning": "memories; recollections; reminiscence",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "思",
-        "reading": "おも"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "思い",
+        "reading": "おもい"
       },
       {
         "kanji": "出",
@@ -4531,17 +3703,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "未来",
-    "meaning": "future (life, tense)",
+    "meaning": "future (life; tense)",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "未",
-        "reading": "み"
-      },
-      {
-        "kanji": "来",
-        "reading": "らい"
+        "kanji": "未来",
+        "reading": "みらい"
       }
     ],
     "difficulty": "easy",
@@ -4549,17 +3717,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "邪魔",
-    "meaning": "hindrance, intrusion",
+    "meaning": "hindrance; intrusion",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "邪",
-        "reading": "じゃ"
-      },
-      {
-        "kanji": "魔",
-        "reading": "ま"
+        "kanji": "邪魔",
+        "reading": "じゃま"
       }
     ],
     "difficulty": "easy",
@@ -4581,17 +3745,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "急激",
-    "meaning": "sudden, precipitous, radical",
+    "meaning": "sudden; precipitous; radical",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "急",
-        "reading": "きゅう"
-      },
-      {
-        "kanji": "激",
-        "reading": "げき"
+        "kanji": "急激",
+        "reading": "きゅうげき"
       }
     ],
     "difficulty": "hard",
@@ -4599,21 +3759,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "出来事",
-    "meaning": "incident, affair, happening, event",
+    "meaning": "incident; affair; happening; event",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "出",
-        "reading": "で"
-      },
-      {
-        "kanji": "来",
-        "reading": "き"
-      },
-      {
-        "kanji": "事",
-        "reading": "ごと"
+        "kanji": "出来事",
+        "reading": "できごと"
       }
     ],
     "difficulty": "medium",
@@ -4626,12 +3778,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "結",
-        "reading": "けつ"
-      },
-      {
-        "kanji": "論",
-        "reading": "ろん"
+        "kanji": "結論",
+        "reading": "けつろん"
       }
     ],
     "difficulty": "medium",
@@ -4639,7 +3787,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "土",
-    "meaning": "earth, soil",
+    "meaning": "earth; soil",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -4653,17 +3801,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "独特",
-    "meaning": "peculiarity, uniqueness, characteristic",
+    "meaning": "peculiarity; uniqueness; characteristic",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "独",
-        "reading": "どく"
-      },
-      {
-        "kanji": "特",
-        "reading": "とく"
+        "kanji": "独特",
+        "reading": "どくとく"
       }
     ],
     "difficulty": "medium",
@@ -4671,7 +3815,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "丘",
-    "meaning": "hill, height, knoll, rising ground",
+    "meaning": "hill; height; knoll; rising ground",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -4685,7 +3829,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "小包",
-    "meaning": "parcel, package",
+    "meaning": "parcel; package",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -4699,17 +3843,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "重要",
-    "meaning": "important, momentous, essential, principal, major",
+    "meaning": "important; momentous; essential; principal; major",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "重",
-        "reading": "じゅう"
-      },
-      {
-        "kanji": "要",
-        "reading": "よう"
+        "kanji": "重要",
+        "reading": "じゅうよう"
       }
     ],
     "difficulty": "easy",
@@ -4717,17 +3857,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "表現",
-    "meaning": "expression, presentation, representation (math)",
+    "meaning": "expression; presentation; representation (math)",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "表",
-        "reading": "ひょう"
-      },
-      {
-        "kanji": "現",
-        "reading": "げん"
+        "kanji": "表現",
+        "reading": "ひょうげん"
       }
     ],
     "difficulty": "easy",
@@ -4735,17 +3871,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "世紀",
-    "meaning": "century, era",
+    "meaning": "century; era",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "世",
-        "reading": "せい"
-      },
-      {
-        "kanji": "紀",
-        "reading": "き"
+        "kanji": "世紀",
+        "reading": "せいき"
       }
     ],
     "difficulty": "easy",
@@ -4753,7 +3885,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "値",
-    "meaning": "value, price, cost",
+    "meaning": "value; price; cost",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -4767,17 +3899,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "喜び",
-    "meaning": "(a) joy, (a) delight, rapture, pleasure, gratification, rejoicing, congratulations, felicitations",
+    "meaning": "(a) joy; (a) delight; rapture; pleasure; gratification; rejoicing; congratulations; felicitations",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "喜",
-        "reading": "よろこ"
-      },
-      {
-        "kanji": "び",
-        "reading": "び"
+        "kanji": "喜び",
+        "reading": "よろこび"
       }
     ],
     "difficulty": "medium",
@@ -4790,12 +3918,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "ジェット",
-        "reading": "ジェット"
-      },
-      {
-        "kanji": "機",
-        "reading": "き"
+        "kanji": "ジェット機",
+        "reading": "ジェットき"
       }
     ],
     "difficulty": "hard",
@@ -4803,7 +3927,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "梅雨",
-    "meaning": "rainy season, rain during the rainy season",
+    "meaning": "rainy season; rain during the rainy season",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -4822,12 +3946,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "首",
-        "reading": "しゅ"
-      },
-      {
-        "kanji": "相",
-        "reading": "しょう"
+        "kanji": "首相",
+        "reading": "しゅしょう"
       }
     ],
     "difficulty": "easy",
@@ -4835,17 +3955,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "望み",
-    "meaning": "wish, desire, (a) hope",
+    "meaning": "wish; desire; (a) hope",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "望",
-        "reading": "のぞ"
-      },
-      {
-        "kanji": "み",
-        "reading": "み"
+        "kanji": "望み",
+        "reading": "のぞみ"
       }
     ],
     "difficulty": "hard",
@@ -4858,12 +3974,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "木",
-        "reading": "もく"
-      },
-      {
-        "kanji": "曜",
-        "reading": "よう"
+        "kanji": "木曜",
+        "reading": "もくよう"
       }
     ],
     "difficulty": "hard",
@@ -4876,12 +3988,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "書",
-        "reading": "しょ"
-      },
-      {
-        "kanji": "物",
-        "reading": "もつ"
+        "kanji": "書物",
+        "reading": "しょもつ"
       }
     ],
     "difficulty": "hard",
@@ -4889,7 +3997,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "腹",
-    "meaning": "abdomen, belly, stomach",
+    "meaning": "abdomen; belly; stomach",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -4903,17 +4011,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "現れ",
-    "meaning": "embodiment, materialization",
+    "meaning": "embodiment; materialization",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "現",
-        "reading": "あらわ"
-      },
-      {
-        "kanji": "れ",
-        "reading": "れ"
+        "kanji": "現れ",
+        "reading": "あらわれ"
       }
     ],
     "difficulty": "easy",
@@ -4926,12 +4030,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "定",
-        "reading": "てい"
-      },
-      {
-        "kanji": "期",
-        "reading": "き"
+        "kanji": "定期",
+        "reading": "ていき"
       }
     ],
     "difficulty": "easy",
@@ -4944,12 +4044,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "都",
-        "reading": "と"
-      },
-      {
-        "kanji": "会",
-        "reading": "かい"
+        "kanji": "都会",
+        "reading": "とかい"
       }
     ],
     "difficulty": "hard",
@@ -4957,17 +4053,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "年代",
-    "meaning": "age, era, period, date",
+    "meaning": "age; era; period; date",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "年",
-        "reading": "ねん"
-      },
-      {
-        "kanji": "代",
-        "reading": "だい"
+        "kanji": "年代",
+        "reading": "ねんだい"
       }
     ],
     "difficulty": "easy",
@@ -4975,7 +4067,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "正",
-    "meaning": "(logical) true, regular",
+    "meaning": "(logical) true; regular",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -4989,7 +4081,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "表",
-    "meaning": "table (e.g. Tab 1), chart, list",
+    "meaning": "table (e.g. Tab 1); chart; list",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -5003,7 +4095,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "籠",
-    "meaning": "basket, cage",
+    "meaning": "basket; cage",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -5017,25 +4109,17 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "付き合い",
-    "meaning": "association, socializing, fellowship",
+    "meaning": "association; socializing; fellowship",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "付",
-        "reading": "つ"
+        "kanji": "付き",
+        "reading": "つき"
       },
       {
-        "kanji": "き",
-        "reading": "き"
-      },
-      {
-        "kanji": "合",
-        "reading": "あ"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "合い",
+        "reading": "あい"
       }
     ],
     "difficulty": "medium",
@@ -5043,17 +4127,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "植物",
-    "meaning": "plant, vegetation",
+    "meaning": "plant; vegetation",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "植",
-        "reading": "しょく"
-      },
-      {
-        "kanji": "物",
-        "reading": "ぶつ"
+        "kanji": "植物",
+        "reading": "しょくぶつ"
       }
     ],
     "difficulty": "medium",
@@ -5066,12 +4146,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "学",
-        "reading": "がく"
-      },
-      {
-        "kanji": "者",
-        "reading": "しゃ"
+        "kanji": "学者",
+        "reading": "がくしゃ"
       }
     ],
     "difficulty": "medium",
@@ -5079,17 +4155,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "気味",
-    "meaning": "-like, -looking, -looked",
+    "meaning": "-like; -looking; -looked",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "気",
-        "reading": "き"
-      },
-      {
-        "kanji": "味",
-        "reading": "み"
+        "kanji": "気味",
+        "reading": "きみ"
       }
     ],
     "difficulty": "medium",
@@ -5097,7 +4169,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "性",
-    "meaning": "sex, gender",
+    "meaning": "sex; gender",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -5111,7 +4183,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "役",
-    "meaning": "use, service, role, position",
+    "meaning": "use; service; role; position",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -5125,17 +4197,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "幾ら",
-    "meaning": "how much?, how many?",
+    "meaning": "how much?; how many?",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "幾",
-        "reading": "いく"
-      },
-      {
-        "kanji": "ら",
-        "reading": "ら"
+        "kanji": "幾ら",
+        "reading": "いくら"
       }
     ],
     "difficulty": "hard",
@@ -5143,17 +4211,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "渋滞",
-    "meaning": "congestion (e.g. traffic), delay, stagnation",
+    "meaning": "congestion (e.g. traffic); delay; stagnation",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "渋",
-        "reading": "じゅう"
-      },
-      {
-        "kanji": "滞",
-        "reading": "たい"
+        "kanji": "渋滞",
+        "reading": "じゅうたい"
       }
     ],
     "difficulty": "hard",
@@ -5161,17 +4225,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "無料",
-    "meaning": "free, no charge",
+    "meaning": "free; no charge",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "無",
-        "reading": "む"
-      },
-      {
-        "kanji": "料",
-        "reading": "りょう"
+        "kanji": "無料",
+        "reading": "むりょう"
       }
     ],
     "difficulty": "easy",
@@ -5184,12 +4244,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "随",
-        "reading": "ずい"
-      },
-      {
-        "kanji": "分",
-        "reading": "ぶん"
+        "kanji": "随分",
+        "reading": "ずいぶん"
       }
     ],
     "difficulty": "medium",
@@ -5197,17 +4253,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "真剣",
-    "meaning": "seriousness, earnestness",
+    "meaning": "seriousness; earnestness",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "真",
-        "reading": "しん"
-      },
-      {
-        "kanji": "剣",
-        "reading": "けん"
+        "kanji": "真剣",
+        "reading": "しんけん"
       }
     ],
     "difficulty": "medium",
@@ -5220,12 +4272,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "推",
-        "reading": "すい"
-      },
-      {
-        "kanji": "薦",
-        "reading": "せん"
+        "kanji": "推薦",
+        "reading": "すいせん"
       }
     ],
     "difficulty": "hard",
@@ -5233,17 +4281,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "優秀",
-    "meaning": "superiority, excellence",
+    "meaning": "superiority; excellence",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "優",
-        "reading": "ゆう"
-      },
-      {
-        "kanji": "秀",
-        "reading": "しゅう"
+        "kanji": "優秀",
+        "reading": "ゆうしゅう"
       }
     ],
     "difficulty": "medium",
@@ -5251,17 +4295,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "敬意",
-    "meaning": "respect, honour",
+    "meaning": "respect; honour",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "敬",
-        "reading": "けい"
-      },
-      {
-        "kanji": "意",
-        "reading": "い"
+        "kanji": "敬意",
+        "reading": "けいい"
       }
     ],
     "difficulty": "hard",
@@ -5274,12 +4314,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "衣",
-        "reading": "い"
-      },
-      {
-        "kanji": "服",
-        "reading": "ふく"
+        "kanji": "衣服",
+        "reading": "いふく"
       }
     ],
     "difficulty": "hard",
@@ -5301,17 +4337,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "処理",
-    "meaning": "processing, dealing with, treatment, disposition, disposal",
+    "meaning": "processing; dealing with; treatment; disposition; disposal",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "処",
-        "reading": "しょ"
-      },
-      {
-        "kanji": "理",
-        "reading": "り"
+        "kanji": "処理",
+        "reading": "しょり"
       }
     ],
     "difficulty": "easy",
@@ -5324,12 +4356,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "患",
-        "reading": "かん"
-      },
-      {
-        "kanji": "者",
-        "reading": "じゃ"
+        "kanji": "患者",
+        "reading": "かんじゃ"
       }
     ],
     "difficulty": "easy",
@@ -5337,17 +4365,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "順調",
-    "meaning": "favourable, doing well, O.K., all right",
+    "meaning": "favourable; doing well; O.K.; all right",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "順",
-        "reading": "じゅん"
-      },
-      {
-        "kanji": "調",
-        "reading": "ちょう"
+        "kanji": "順調",
+        "reading": "じゅんちょう"
       }
     ],
     "difficulty": "hard",
@@ -5355,17 +4379,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "行動",
-    "meaning": "action, conduct, behaviour, mobilization",
+    "meaning": "action; conduct; behaviour; mobilization",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "行",
-        "reading": "こう"
-      },
-      {
-        "kanji": "動",
-        "reading": "どう"
+        "kanji": "行動",
+        "reading": "こうどう"
       }
     ],
     "difficulty": "easy",
@@ -5373,17 +4393,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "演技",
-    "meaning": "acting, performance",
+    "meaning": "acting; performance",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "演",
-        "reading": "えん"
-      },
-      {
-        "kanji": "技",
-        "reading": "ぎ"
+        "kanji": "演技",
+        "reading": "えんぎ"
       }
     ],
     "difficulty": "medium",
@@ -5391,7 +4407,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "後",
-    "meaning": "afterwards, since then, in the future",
+    "meaning": "afterwards; since then; in the future",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -5405,7 +4421,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "幅",
-    "meaning": "width, breadth",
+    "meaning": "width; breadth",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -5419,7 +4435,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "生",
-    "meaning": "(1) draft (beer), (2) raw, unprocessed",
+    "meaning": "draft (beer); raw; unprocessed",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -5433,17 +4449,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "過去",
-    "meaning": "the past, bygone days, the previous",
+    "meaning": "the past; bygone days; the previous",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "過",
-        "reading": "か"
-      },
-      {
-        "kanji": "去",
-        "reading": "こ"
+        "kanji": "過去",
+        "reading": "かこ"
       }
     ],
     "difficulty": "easy",
@@ -5451,17 +4463,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "勢い",
-    "meaning": "force, vigor, energy, spirit",
+    "meaning": "force; vigor; energy; spirit",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "勢",
-        "reading": "いきお"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "勢い",
+        "reading": "いきおい"
       }
     ],
     "difficulty": "medium",
@@ -5469,17 +4477,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "保証",
-    "meaning": "guarantee, security, assurance, pledge, warranty",
+    "meaning": "guarantee; security; assurance; pledge; warranty",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "保",
-        "reading": "ほ"
-      },
-      {
-        "kanji": "証",
-        "reading": "しょう"
+        "kanji": "保証",
+        "reading": "ほしょう"
       }
     ],
     "difficulty": "medium",
@@ -5492,12 +4496,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "居",
-        "reading": "い"
-      },
-      {
-        "kanji": "間",
-        "reading": "ま"
+        "kanji": "居間",
+        "reading": "いま"
       }
     ],
     "difficulty": "hard",
@@ -5505,17 +4505,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "全国",
-    "meaning": "country-wide, nation-wide, whole country, national",
+    "meaning": "country-wide; nation-wide; whole country; national",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "全",
-        "reading": "ぜん"
-      },
-      {
-        "kanji": "国",
-        "reading": "こく"
+        "kanji": "全国",
+        "reading": "ぜんこく"
       }
     ],
     "difficulty": "easy",
@@ -5523,17 +4519,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "微妙",
-    "meaning": "delicate, subtle",
+    "meaning": "delicate; subtle",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "微",
-        "reading": "び"
-      },
-      {
-        "kanji": "妙",
-        "reading": "みょう"
+        "kanji": "微妙",
+        "reading": "びみょう"
       }
     ],
     "difficulty": "medium",
@@ -5541,17 +4533,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "感じ",
-    "meaning": "feeling, sense, impression",
+    "meaning": "feeling; sense; impression",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "感",
-        "reading": "かん"
-      },
-      {
-        "kanji": "じ",
-        "reading": "じ"
+        "kanji": "感じ",
+        "reading": "かんじ"
       }
     ],
     "difficulty": "easy",
@@ -5559,17 +4547,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "徹夜",
-    "meaning": "all night, all night vigil, sleepless night",
+    "meaning": "all night; all night vigil; sleepless night",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "徹",
-        "reading": "てつ"
-      },
-      {
-        "kanji": "夜",
-        "reading": "や"
+        "kanji": "徹夜",
+        "reading": "てつや"
       }
     ],
     "difficulty": "hard",
@@ -5577,17 +4561,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "価格",
-    "meaning": "price, value, cost",
+    "meaning": "price; value; cost",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "価",
-        "reading": "か"
-      },
-      {
-        "kanji": "格",
-        "reading": "かく"
+        "kanji": "価格",
+        "reading": "かかく"
       }
     ],
     "difficulty": "easy",
@@ -5614,12 +4594,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "熱",
-        "reading": "ねっ"
-      },
-      {
-        "kanji": "帯",
-        "reading": "たい"
+        "kanji": "熱帯",
+        "reading": "ねったい"
       }
     ],
     "difficulty": "hard",
@@ -5627,17 +4603,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "自身",
-    "meaning": "by oneself, personally",
+    "meaning": "by oneself; personally",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "自",
-        "reading": "じ"
-      },
-      {
-        "kanji": "身",
-        "reading": "しん"
+        "kanji": "自身",
+        "reading": "じしん"
       }
     ],
     "difficulty": "easy",
@@ -5645,17 +4617,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "対象",
-    "meaning": "target, object (of worship, study, etc), subject (of taxation, etc)",
+    "meaning": "target; object (of worship; study; etc); subject (of taxation; etc)",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "対",
-        "reading": "たい"
-      },
-      {
-        "kanji": "象",
-        "reading": "しょう"
+        "kanji": "対象",
+        "reading": "たいしょう"
       }
     ],
     "difficulty": "easy",
@@ -5663,17 +4631,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "二十",
-    "meaning": "20 years old, 20th year",
+    "meaning": "20 years old; 20th year",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "二",
-        "reading": "に"
-      },
-      {
-        "kanji": "十",
-        "reading": "じゅう"
+        "kanji": "二十",
+        "reading": "にじゅう"
       }
     ],
     "difficulty": "hard",
@@ -5681,17 +4645,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "武器",
-    "meaning": "weapon, arms, ordinance",
+    "meaning": "weapon; arms; ordinance",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "武",
-        "reading": "ぶ"
-      },
-      {
-        "kanji": "器",
-        "reading": "き"
+        "kanji": "武器",
+        "reading": "ぶき"
       }
     ],
     "difficulty": "easy",
@@ -5699,7 +4659,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "膝",
-    "meaning": "knee, lap",
+    "meaning": "knee; lap",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -5718,12 +4678,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "入",
-        "reading": "にゅう"
-      },
-      {
-        "kanji": "院",
-        "reading": "いん"
+        "kanji": "入院",
+        "reading": "にゅういん"
       }
     ],
     "difficulty": "medium",
@@ -5731,17 +4687,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "農民",
-    "meaning": "farmers, peasants",
+    "meaning": "farmers; peasants",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "農",
-        "reading": "のう"
-      },
-      {
-        "kanji": "民",
-        "reading": "みん"
+        "kanji": "農民",
+        "reading": "のうみん"
       }
     ],
     "difficulty": "hard",
@@ -5749,17 +4701,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "辺り",
-    "meaning": "vicinity, nearby",
+    "meaning": "vicinity; nearby",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "辺",
-        "reading": "あた"
-      },
-      {
-        "kanji": "り",
-        "reading": "り"
+        "kanji": "辺り",
+        "reading": "あたり"
       }
     ],
     "difficulty": "medium",
@@ -5767,7 +4715,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "宅",
-    "meaning": "house, home, husband",
+    "meaning": "house; home; husband",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -5781,17 +4729,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "戦い",
-    "meaning": "battle, fight, struggle, conflict",
+    "meaning": "battle; fight; struggle; conflict",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "戦",
-        "reading": "たたか"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "戦い",
+        "reading": "たたかい"
       }
     ],
     "difficulty": "easy",
@@ -5799,17 +4743,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "神経",
-    "meaning": "nerve, sensitivity",
+    "meaning": "nerve; sensitivity",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "神",
-        "reading": "しん"
-      },
-      {
-        "kanji": "経",
-        "reading": "けい"
+        "kanji": "神経",
+        "reading": "しんけい"
       }
     ],
     "difficulty": "medium",
@@ -5817,17 +4757,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "郵便",
-    "meaning": "mail, postal service",
+    "meaning": "mail; postal service",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "郵",
-        "reading": "ゆう"
-      },
-      {
-        "kanji": "便",
-        "reading": "びん"
+        "kanji": "郵便",
+        "reading": "ゆうびん"
       }
     ],
     "difficulty": "medium",
@@ -5835,17 +4771,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "連れ",
-    "meaning": "companion, company",
+    "meaning": "companion; company",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "連",
-        "reading": "つ"
-      },
-      {
-        "kanji": "れ",
-        "reading": "れ"
+        "kanji": "連れ",
+        "reading": "つれ"
       }
     ],
     "difficulty": "easy",
@@ -5853,17 +4785,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "包み",
-    "meaning": "bundle, package, parcel, bale",
+    "meaning": "bundle; package; parcel; bale",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "包",
-        "reading": "つつ"
-      },
-      {
-        "kanji": "み",
-        "reading": "み"
+        "kanji": "包み",
+        "reading": "つつみ"
       }
     ],
     "difficulty": "hard",
@@ -5871,17 +4799,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "納得",
-    "meaning": "consent, assent, understanding",
+    "meaning": "consent; assent; understanding",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "納",
-        "reading": "なっ"
-      },
-      {
-        "kanji": "得",
-        "reading": "とく"
+        "kanji": "納得",
+        "reading": "なっとく"
       }
     ],
     "difficulty": "easy",
@@ -5889,17 +4813,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "豊富",
-    "meaning": "abundance, wealth, plenty, bounty",
+    "meaning": "abundance; wealth; plenty; bounty",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "豊",
-        "reading": "ほう"
-      },
-      {
-        "kanji": "富",
-        "reading": "ふ"
+        "kanji": "豊富",
+        "reading": "ほうふ"
       }
     ],
     "difficulty": "medium",
@@ -5921,17 +4841,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "何とか",
-    "meaning": "somehow, anyhow, one way or another",
+    "meaning": "somehow; anyhow; one way or another",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "何",
-        "reading": "なん"
-      },
-      {
-        "kanji": "とか",
-        "reading": "とか"
+        "kanji": "何とか",
+        "reading": "なんとか"
       }
     ],
     "difficulty": "medium",
@@ -5953,17 +4869,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "存在",
-    "meaning": "existence, being",
+    "meaning": "existence; being",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "存",
-        "reading": "そん"
-      },
-      {
-        "kanji": "在",
-        "reading": "ざい"
+        "kanji": "存在",
+        "reading": "そんざい"
       }
     ],
     "difficulty": "easy",
@@ -5971,17 +4883,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "料金",
-    "meaning": "fee, charge, fare",
+    "meaning": "fee; charge; fare",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "料",
-        "reading": "りょう"
-      },
-      {
-        "kanji": "金",
-        "reading": "きん"
+        "kanji": "料金",
+        "reading": "りょうきん"
       }
     ],
     "difficulty": "medium",
@@ -5989,17 +4897,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "用心",
-    "meaning": "care, precaution, guarding, caution",
+    "meaning": "care; precaution; guarding; caution",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "用",
-        "reading": "よう"
-      },
-      {
-        "kanji": "心",
-        "reading": "じん"
+        "kanji": "用心",
+        "reading": "ようじん"
       }
     ],
     "difficulty": "hard",
@@ -6007,21 +4911,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "大統領",
-    "meaning": "president, chief executive",
+    "meaning": "president; chief executive",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "大",
-        "reading": "だい"
-      },
-      {
-        "kanji": "統",
-        "reading": "とう"
-      },
-      {
-        "kanji": "領",
-        "reading": "りょう"
+        "kanji": "大統領",
+        "reading": "だいとうりょう"
       }
     ],
     "difficulty": "easy",
@@ -6029,17 +4925,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "正確",
-    "meaning": "accurate, punctuality, exactness, authenticity, veracity",
+    "meaning": "accurate; punctuality; exactness; authenticity; veracity",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "正",
-        "reading": "せい"
-      },
-      {
-        "kanji": "確",
-        "reading": "かく"
+        "kanji": "正確",
+        "reading": "せいかく"
       }
     ],
     "difficulty": "easy",
@@ -6047,17 +4939,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "注文",
-    "meaning": "order, request",
+    "meaning": "order; request",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "注",
-        "reading": "ちゅう"
-      },
-      {
-        "kanji": "文",
-        "reading": "もん"
+        "kanji": "注文",
+        "reading": "ちゅうもん"
       }
     ],
     "difficulty": "medium",
@@ -6065,17 +4953,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "夫婦",
-    "meaning": "married couple, husband and wife",
+    "meaning": "married couple; husband and wife",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "夫",
-        "reading": "ふう"
-      },
-      {
-        "kanji": "婦",
-        "reading": "ふ"
+        "kanji": "夫婦",
+        "reading": "ふうふ"
       }
     ],
     "difficulty": "medium",
@@ -6083,17 +4967,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "障害",
-    "meaning": "obstacle, impediment (fault), damage",
+    "meaning": "obstacle; impediment (fault); damage",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "障",
-        "reading": "しょう"
-      },
-      {
-        "kanji": "害",
-        "reading": "がい"
+        "kanji": "障害",
+        "reading": "しょうがい"
       }
     ],
     "difficulty": "easy",
@@ -6106,12 +4986,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "演",
-        "reading": "えん"
-      },
-      {
-        "kanji": "奏",
-        "reading": "そう"
+        "kanji": "演奏",
+        "reading": "えんそう"
       }
     ],
     "difficulty": "easy",
@@ -6119,17 +4995,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "一番",
-    "meaning": "best, first, number one",
+    "meaning": "best; first; number one",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "一",
-        "reading": "いち"
-      },
-      {
-        "kanji": "番",
-        "reading": "ばん"
+        "kanji": "一番",
+        "reading": "いちばん"
       }
     ],
     "difficulty": "easy",
@@ -6142,12 +5014,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "日",
-        "reading": "にっ"
-      },
-      {
-        "kanji": "本",
-        "reading": "ぽん"
+        "kanji": "日本",
+        "reading": "にっぽん"
       }
     ],
     "difficulty": "easy",
@@ -6160,12 +5028,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "母",
-        "reading": "はは"
-      },
-      {
-        "kanji": "親",
-        "reading": "おや"
+        "kanji": "母親",
+        "reading": "ははおや"
       }
     ],
     "difficulty": "easy",
@@ -6173,17 +5037,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "優勝",
-    "meaning": "overall victory, championship",
+    "meaning": "overall victory; championship",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "優",
-        "reading": "ゆう"
-      },
-      {
-        "kanji": "勝",
-        "reading": "しょう"
+        "kanji": "優勝",
+        "reading": "ゆうしょう"
       }
     ],
     "difficulty": "easy",
@@ -6196,12 +5056,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "誇",
-        "reading": "ほこ"
-      },
-      {
-        "kanji": "り",
-        "reading": "り"
+        "kanji": "誇り",
+        "reading": "ほこり"
       }
     ],
     "difficulty": "medium",
@@ -6209,7 +5065,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "縦",
-    "meaning": "length, height",
+    "meaning": "length; height",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -6223,7 +5079,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "端",
-    "meaning": "end (e.g. of street), edge, tip, margin, point",
+    "meaning": "end (e.g. of street); edge; tip; margin; point",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -6237,17 +5093,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "一般",
-    "meaning": "general, liberal, universal, ordinary, average",
+    "meaning": "general; liberal; universal; ordinary; average",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "一",
-        "reading": "いっ"
-      },
-      {
-        "kanji": "般",
-        "reading": "ぱん"
+        "kanji": "一般",
+        "reading": "いっぱん"
       }
     ],
     "difficulty": "easy",
@@ -6255,17 +5107,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "費用",
-    "meaning": "cost, expense",
+    "meaning": "cost; expense",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "費",
-        "reading": "ひ"
-      },
-      {
-        "kanji": "用",
-        "reading": "よう"
+        "kanji": "費用",
+        "reading": "ひよう"
       }
     ],
     "difficulty": "medium",
@@ -6278,12 +5126,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "舞",
-        "reading": "ぶ"
-      },
-      {
-        "kanji": "台",
-        "reading": "たい"
+        "kanji": "舞台",
+        "reading": "ぶたい"
       }
     ],
     "difficulty": "easy",
@@ -6291,17 +5135,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "道路",
-    "meaning": "road, highway",
+    "meaning": "road; highway",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "道",
-        "reading": "どう"
-      },
-      {
-        "kanji": "路",
-        "reading": "ろ"
+        "kanji": "道路",
+        "reading": "どうろ"
       }
     ],
     "difficulty": "easy",
@@ -6309,17 +5149,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "信頼",
-    "meaning": "reliance, trust, confidence",
+    "meaning": "reliance; trust; confidence",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "信",
-        "reading": "しん"
-      },
-      {
-        "kanji": "頼",
-        "reading": "らい"
+        "kanji": "信頼",
+        "reading": "しんらい"
       }
     ],
     "difficulty": "easy",
@@ -6327,17 +5163,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "可能",
-    "meaning": "possible, practicable, feasible",
+    "meaning": "possible; practicable; feasible",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "可",
-        "reading": "か"
-      },
-      {
-        "kanji": "能",
-        "reading": "のう"
+        "kanji": "可能",
+        "reading": "かのう"
       }
     ],
     "difficulty": "easy",
@@ -6345,17 +5177,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "日中",
-    "meaning": "daytime, broad daylight",
+    "meaning": "daytime; broad daylight",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "日",
-        "reading": "にち"
-      },
-      {
-        "kanji": "中",
-        "reading": "ちゅう"
+        "kanji": "日中",
+        "reading": "にちちゅう"
       }
     ],
     "difficulty": "hard",
@@ -6363,17 +5191,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "実施",
-    "meaning": "enforcement, enact, put into practice, carry out, operation",
+    "meaning": "enforcement; enact; put into practice; carry out; operation",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "実",
-        "reading": "じっ"
-      },
-      {
-        "kanji": "施",
-        "reading": "し"
+        "kanji": "実施",
+        "reading": "じっし"
       }
     ],
     "difficulty": "easy",
@@ -6381,17 +5205,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "年齢",
-    "meaning": "age, years",
+    "meaning": "age; years",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "年",
-        "reading": "ねん"
-      },
-      {
-        "kanji": "齢",
-        "reading": "れい"
+        "kanji": "年齢",
+        "reading": "ねんれい"
       }
     ],
     "difficulty": "easy",
@@ -6399,17 +5219,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "評判",
-    "meaning": "fame, reputation, popularity, arrant",
+    "meaning": "fame; reputation; popularity; arrant",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "評",
-        "reading": "ひょう"
-      },
-      {
-        "kanji": "判",
-        "reading": "ばん"
+        "kanji": "評判",
+        "reading": "ひょうばん"
       }
     ],
     "difficulty": "medium",
@@ -6445,17 +5261,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "記入",
-    "meaning": "entry, filling in of forms",
+    "meaning": "entry; filling in of forms",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "記",
-        "reading": "き"
-      },
-      {
-        "kanji": "入",
-        "reading": "にゅう"
+        "kanji": "記入",
+        "reading": "きにゅう"
       }
     ],
     "difficulty": "hard",
@@ -6463,17 +5275,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "欠点",
-    "meaning": "faults, defect, weakness",
+    "meaning": "faults; defect; weakness",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "欠",
-        "reading": "けっ"
-      },
-      {
-        "kanji": "点",
-        "reading": "てん"
+        "kanji": "欠点",
+        "reading": "けってん"
       }
     ],
     "difficulty": "hard",
@@ -6495,17 +5303,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "本当",
-    "meaning": "truth, reality",
+    "meaning": "truth; reality",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "本",
-        "reading": "ほん"
-      },
-      {
-        "kanji": "当",
-        "reading": "とう"
+        "kanji": "本当",
+        "reading": "ほんとう"
       }
     ],
     "difficulty": "easy",
@@ -6513,17 +5317,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "遠慮",
-    "meaning": "diffidence, restraint, reserve",
+    "meaning": "diffidence; restraint; reserve",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "遠",
-        "reading": "えん"
-      },
-      {
-        "kanji": "慮",
-        "reading": "りょ"
+        "kanji": "遠慮",
+        "reading": "えんりょ"
       }
     ],
     "difficulty": "medium",
@@ -6531,17 +5331,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "全体",
-    "meaning": "whole, entirety, whatever (is the matter)",
+    "meaning": "whole; entirety; whatever (is the matter)",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "全",
-        "reading": "ぜん"
-      },
-      {
-        "kanji": "体",
-        "reading": "たい"
+        "kanji": "全体",
+        "reading": "ぜんたい"
       }
     ],
     "difficulty": "easy",
@@ -6549,17 +5345,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "迷惑",
-    "meaning": "trouble, bother, annoyance",
+    "meaning": "trouble; bother; annoyance",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "迷",
-        "reading": "めい"
-      },
-      {
-        "kanji": "惑",
-        "reading": "わく"
+        "kanji": "迷惑",
+        "reading": "めいわく"
       }
     ],
     "difficulty": "easy",
@@ -6567,17 +5359,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "人類",
-    "meaning": "mankind, humanity",
+    "meaning": "mankind; humanity",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "人",
-        "reading": "じん"
-      },
-      {
-        "kanji": "類",
-        "reading": "るい"
+        "kanji": "人類",
+        "reading": "じんるい"
       }
     ],
     "difficulty": "easy",
@@ -6585,17 +5373,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "独り",
-    "meaning": "alone, unmarried",
+    "meaning": "alone; unmarried",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "独",
-        "reading": "ひと"
-      },
-      {
-        "kanji": "り",
-        "reading": "り"
+        "kanji": "独り",
+        "reading": "ひとり"
       }
     ],
     "difficulty": "hard",
@@ -6603,7 +5387,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "束",
-    "meaning": "handbreadth, bundle",
+    "meaning": "handbreadth; bundle",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -6617,17 +5401,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "具体",
-    "meaning": "concrete, tangible, material",
+    "meaning": "concrete; tangible; material",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "具",
-        "reading": "ぐ"
-      },
-      {
-        "kanji": "体",
-        "reading": "たい"
+        "kanji": "具体",
+        "reading": "ぐたい"
       }
     ],
     "difficulty": "medium",
@@ -6635,7 +5415,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "額",
-    "meaning": "forehead, brow",
+    "meaning": "forehead; brow",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -6649,17 +5429,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "芸術",
-    "meaning": "(fine) art, the arts",
+    "meaning": "(fine) art; the arts",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "芸",
-        "reading": "げい"
-      },
-      {
-        "kanji": "術",
-        "reading": "じゅつ"
+        "kanji": "芸術",
+        "reading": "げいじゅつ"
       }
     ],
     "difficulty": "medium",
@@ -6672,12 +5448,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "市",
-        "reading": "し"
-      },
-      {
-        "kanji": "場",
-        "reading": "じょう"
+        "kanji": "市場",
+        "reading": "しじょう"
       }
     ],
     "difficulty": "easy",
@@ -6685,7 +5457,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "皮",
-    "meaning": "skin, hide, leather, fur, pelt, bark, shell",
+    "meaning": "skin; hide; leather; fur; pelt; bark; shell",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -6699,17 +5471,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "滞在",
-    "meaning": "stay, sojourn",
+    "meaning": "stay; sojourn",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "滞",
-        "reading": "たい"
-      },
-      {
-        "kanji": "在",
-        "reading": "ざい"
+        "kanji": "滞在",
+        "reading": "たいざい"
       }
     ],
     "difficulty": "medium",
@@ -6731,17 +5499,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "不幸",
-    "meaning": "unhappiness, sorrow, misfortune, disaster, accident, death",
+    "meaning": "unhappiness; sorrow; misfortune; disaster; accident; death",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "不",
-        "reading": "ふ"
-      },
-      {
-        "kanji": "幸",
-        "reading": "こう"
+        "kanji": "不幸",
+        "reading": "ふこう"
       }
     ],
     "difficulty": "medium",
@@ -6749,17 +5513,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "有能",
-    "meaning": "able, capable, efficient, skill",
+    "meaning": "able; capable; efficient; skill",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "有",
-        "reading": "ゆう"
-      },
-      {
-        "kanji": "能",
-        "reading": "のう"
+        "kanji": "有能",
+        "reading": "ゆうのう"
       }
     ],
     "difficulty": "hard",
@@ -6767,17 +5527,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "拍手",
-    "meaning": "clapping hands, applause",
+    "meaning": "clapping hands; applause",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "拍",
-        "reading": "はく"
-      },
-      {
-        "kanji": "手",
-        "reading": "しゅ"
+        "kanji": "拍手",
+        "reading": "はくしゅ"
       }
     ],
     "difficulty": "hard",
@@ -6785,17 +5541,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "立場",
-    "meaning": "standpoint, position, situation",
+    "meaning": "standpoint; position; situation",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "立",
-        "reading": "たち"
-      },
-      {
-        "kanji": "場",
-        "reading": "ば"
+        "kanji": "立場",
+        "reading": "たちば"
       }
     ],
     "difficulty": "easy",
@@ -6803,17 +5555,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "無視",
-    "meaning": "disregard, ignore",
+    "meaning": "disregard; ignore",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "無",
-        "reading": "む"
-      },
-      {
-        "kanji": "視",
-        "reading": "し"
+        "kanji": "無視",
+        "reading": "むし"
       }
     ],
     "difficulty": "medium",
@@ -6821,17 +5569,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "半ば",
-    "meaning": "middle, half, semi, halfway, partly",
+    "meaning": "middle; half; semi; halfway; partly",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "半",
-        "reading": "なか"
-      },
-      {
-        "kanji": "ば",
-        "reading": "ば"
+        "kanji": "半ば",
+        "reading": "なかば"
       }
     ],
     "difficulty": "hard",
@@ -6839,7 +5583,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "兎",
-    "meaning": "rabbit, hare, cony",
+    "meaning": "rabbit; hare; cony",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -6853,17 +5597,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "正午",
-    "meaning": "noon, mid-day",
+    "meaning": "noon; mid-day",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "正",
-        "reading": "しょう"
-      },
-      {
-        "kanji": "午",
-        "reading": "ご"
+        "kanji": "正午",
+        "reading": "しょうご"
       }
     ],
     "difficulty": "hard",
@@ -6871,17 +5611,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "仲間",
-    "meaning": "company, fellow, colleague, associate",
+    "meaning": "company; fellow; colleague; associate",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "仲",
-        "reading": "なか"
-      },
-      {
-        "kanji": "間",
-        "reading": "ま"
+        "kanji": "仲間",
+        "reading": "なかま"
       }
     ],
     "difficulty": "easy",
@@ -6889,7 +5625,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "級",
-    "meaning": "class, grade, rank, school class, grade",
+    "meaning": "class; grade; rank; school class; grade",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -6903,17 +5639,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "感心",
-    "meaning": "admiration, Well done!",
+    "meaning": "admiration; Well done!",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "感",
-        "reading": "かん"
-      },
-      {
-        "kanji": "心",
-        "reading": "しん"
+        "kanji": "感心",
+        "reading": "かんしん"
       }
     ],
     "difficulty": "hard",
@@ -6935,17 +5667,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "便り",
-    "meaning": "news, tidings, information, correspondence, letter",
+    "meaning": "news; tidings; information; correspondence; letter",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "便",
-        "reading": "たよ"
-      },
-      {
-        "kanji": "り",
-        "reading": "り"
+        "kanji": "便り",
+        "reading": "たより"
       }
     ],
     "difficulty": "hard",
@@ -6958,12 +5686,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "日",
-        "reading": "にち"
-      },
-      {
-        "kanji": "曜",
-        "reading": "よう"
+        "kanji": "日曜",
+        "reading": "にちよう"
       }
     ],
     "difficulty": "medium",
@@ -6971,17 +5695,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "相談",
-    "meaning": "consultation, discussion",
+    "meaning": "consultation; discussion",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "相",
-        "reading": "そう"
-      },
-      {
-        "kanji": "談",
-        "reading": "だん"
+        "kanji": "相談",
+        "reading": "そうだん"
       }
     ],
     "difficulty": "easy",
@@ -6989,17 +5709,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "生き物",
-    "meaning": "living thing, animal",
+    "meaning": "living thing; animal",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "生",
-        "reading": "い"
-      },
-      {
-        "kanji": "き",
-        "reading": "き"
+        "kanji": "生き",
+        "reading": "いき"
       },
       {
         "kanji": "物",
@@ -7011,17 +5727,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "助手",
-    "meaning": "helper, helpmeet, assistant, tutor",
+    "meaning": "helper; helpmeet; assistant; tutor",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "助",
-        "reading": "じょ"
-      },
-      {
-        "kanji": "手",
-        "reading": "しゅ"
+        "kanji": "助手",
+        "reading": "じょしゅ"
       }
     ],
     "difficulty": "medium",
@@ -7043,17 +5755,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "金銭",
-    "meaning": "money, cash",
+    "meaning": "money; cash",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "金",
-        "reading": "きん"
-      },
-      {
-        "kanji": "銭",
-        "reading": "せん"
+        "kanji": "金銭",
+        "reading": "きんせん"
       }
     ],
     "difficulty": "hard",
@@ -7061,17 +5769,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "合計",
-    "meaning": "sum total, total amount",
+    "meaning": "sum total; total amount",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "合",
-        "reading": "ごう"
-      },
-      {
-        "kanji": "計",
-        "reading": "けい"
+        "kanji": "合計",
+        "reading": "ごうけい"
       }
     ],
     "difficulty": "medium",
@@ -7084,12 +5788,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "詩",
-        "reading": "し"
-      },
-      {
-        "kanji": "人",
-        "reading": "じん"
+        "kanji": "詩人",
+        "reading": "しじん"
       }
     ],
     "difficulty": "hard",
@@ -7097,17 +5797,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "機械",
-    "meaning": "machine, mechanism",
+    "meaning": "machine; mechanism",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "機",
-        "reading": "き"
-      },
-      {
-        "kanji": "械",
-        "reading": "かい"
+        "kanji": "機械",
+        "reading": "きかい"
       }
     ],
     "difficulty": "easy",
@@ -7115,17 +5811,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "限界",
-    "meaning": "limit, bound",
+    "meaning": "limit; bound",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "限",
-        "reading": "げん"
-      },
-      {
-        "kanji": "界",
-        "reading": "かい"
+        "kanji": "限界",
+        "reading": "げんかい"
       }
     ],
     "difficulty": "medium",
@@ -7133,7 +5825,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "縄",
-    "meaning": "rope, hemp",
+    "meaning": "rope; hemp",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -7147,17 +5839,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "金融",
-    "meaning": "monetary circulation, credit situation",
+    "meaning": "monetary circulation; credit situation",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "金",
-        "reading": "きん"
-      },
-      {
-        "kanji": "融",
-        "reading": "ゆう"
+        "kanji": "金融",
+        "reading": "きんゆう"
       }
     ],
     "difficulty": "medium",
@@ -7165,17 +5853,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "明かり",
-    "meaning": "lamplight, light (in general), brightness",
+    "meaning": "lamplight; light (in general); brightness",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "明",
-        "reading": "あ"
-      },
-      {
-        "kanji": "かり",
-        "reading": "かり"
+        "kanji": "明かり",
+        "reading": "あかり"
       }
     ],
     "difficulty": "hard",
@@ -7183,17 +5867,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "少しも",
-    "meaning": "anything of, not one bit",
+    "meaning": "anything of; not one bit",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "少",
-        "reading": "すこ"
-      },
-      {
-        "kanji": "しも",
-        "reading": "しも"
+        "kanji": "少しも",
+        "reading": "すこしも"
       }
     ],
     "difficulty": "hard",
@@ -7201,7 +5881,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "頃",
-    "meaning": "time, about, toward, approximately (time)",
+    "meaning": "time; about; toward; approximately (time)",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -7215,17 +5895,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "冗談",
-    "meaning": "jest, joke",
+    "meaning": "jest; joke",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "冗",
-        "reading": "じょう"
-      },
-      {
-        "kanji": "談",
-        "reading": "だん"
+        "kanji": "冗談",
+        "reading": "じょうだん"
       }
     ],
     "difficulty": "medium",
@@ -7233,17 +5909,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "正式",
-    "meaning": "due form, official, formality",
+    "meaning": "due form; official; formality",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "正",
-        "reading": "せい"
-      },
-      {
-        "kanji": "式",
-        "reading": "しき"
+        "kanji": "正式",
+        "reading": "せいしき"
       }
     ],
     "difficulty": "medium",
@@ -7251,7 +5923,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "式",
-    "meaning": "equation, formula, ceremony",
+    "meaning": "equation; formula; ceremony",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -7279,7 +5951,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "損",
-    "meaning": "loss, disadvantage",
+    "meaning": "loss; disadvantage",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -7293,7 +5965,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "文字",
-    "meaning": "letter (of alphabet), character",
+    "meaning": "letter (of alphabet); character",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -7307,17 +5979,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "禁止",
-    "meaning": "prohibition, ban",
+    "meaning": "prohibition; ban",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "禁",
-        "reading": "きん"
-      },
-      {
-        "kanji": "止",
-        "reading": "し"
+        "kanji": "禁止",
+        "reading": "きんし"
       }
     ],
     "difficulty": "easy",
@@ -7339,17 +6007,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "幸運",
-    "meaning": "good luck, fortune",
+    "meaning": "good luck; fortune",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "幸",
-        "reading": "こう"
-      },
-      {
-        "kanji": "運",
-        "reading": "うん"
+        "kanji": "幸運",
+        "reading": "こううん"
       }
     ],
     "difficulty": "hard",
@@ -7357,7 +6021,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "昨",
-    "meaning": "last (year), yesterday",
+    "meaning": "last (year); yesterday",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -7371,17 +6035,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "会計",
-    "meaning": "account, finance, accountant",
+    "meaning": "account; finance; accountant",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "会",
-        "reading": "かい"
-      },
-      {
-        "kanji": "計",
-        "reading": "けい"
+        "kanji": "会計",
+        "reading": "かいけい"
       }
     ],
     "difficulty": "medium",
@@ -7408,12 +6068,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "温",
-        "reading": "おん"
-      },
-      {
-        "kanji": "暖",
-        "reading": "だん"
+        "kanji": "温暖",
+        "reading": "おんだん"
       }
     ],
     "difficulty": "hard",
@@ -7435,17 +6091,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "確実",
-    "meaning": "certainty, reliability, soundness",
+    "meaning": "certainty; reliability; soundness",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "確",
-        "reading": "かく"
-      },
-      {
-        "kanji": "実",
-        "reading": "じつ"
+        "kanji": "確実",
+        "reading": "かくじつ"
       }
     ],
     "difficulty": "easy",
@@ -7453,7 +6105,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "胸",
-    "meaning": "breast, chest",
+    "meaning": "breast; chest",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -7467,17 +6119,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "記憶",
-    "meaning": "memory, recollection, remembrance",
+    "meaning": "memory; recollection; remembrance",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "記",
-        "reading": "き"
-      },
-      {
-        "kanji": "憶",
-        "reading": "おく"
+        "kanji": "記憶",
+        "reading": "きおく"
       }
     ],
     "difficulty": "easy",
@@ -7485,17 +6133,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "建築",
-    "meaning": "construction, architecture",
+    "meaning": "construction; architecture",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "建",
-        "reading": "けん"
-      },
-      {
-        "kanji": "築",
-        "reading": "ちく"
+        "kanji": "建築",
+        "reading": "けんちく"
       }
     ],
     "difficulty": "medium",
@@ -7503,7 +6147,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "煙",
-    "meaning": "smoke, fumes",
+    "meaning": "smoke; fumes",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -7522,12 +6166,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "知",
-        "reading": "し"
-      },
-      {
-        "kanji": "らせ",
-        "reading": "らせ"
+        "kanji": "知らせ",
+        "reading": "しらせ"
       }
     ],
     "difficulty": "hard",
@@ -7535,17 +6175,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "掲示",
-    "meaning": "notice, bulletin",
+    "meaning": "notice; bulletin",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "掲",
-        "reading": "けい"
-      },
-      {
-        "kanji": "示",
-        "reading": "じ"
+        "kanji": "掲示",
+        "reading": "けいじ"
       }
     ],
     "difficulty": "hard",
@@ -7553,17 +6189,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "刺激",
-    "meaning": "stimulus, impetus, incentive",
+    "meaning": "stimulus; impetus; incentive",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "刺",
-        "reading": "し"
-      },
-      {
-        "kanji": "激",
-        "reading": "げき"
+        "kanji": "刺激",
+        "reading": "しげき"
       }
     ],
     "difficulty": "medium",
@@ -7576,12 +6208,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "診",
-        "reading": "しん"
-      },
-      {
-        "kanji": "察",
-        "reading": "さつ"
+        "kanji": "診察",
+        "reading": "しんさつ"
       }
     ],
     "difficulty": "hard",
@@ -7589,17 +6217,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "機関",
-    "meaning": "organ, mechanism, facility, engine",
+    "meaning": "organ; mechanism; facility; engine",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "機",
-        "reading": "き"
-      },
-      {
-        "kanji": "関",
-        "reading": "かん"
+        "kanji": "機関",
+        "reading": "きかん"
       }
     ],
     "difficulty": "easy",
@@ -7607,17 +6231,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "石油",
-    "meaning": "oil, petroleum, kerosene",
+    "meaning": "oil; petroleum; kerosene",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "石",
-        "reading": "せき"
-      },
-      {
-        "kanji": "油",
-        "reading": "ゆ"
+        "kanji": "石油",
+        "reading": "せきゆ"
       }
     ],
     "difficulty": "hard",
@@ -7625,17 +6245,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "駄目",
-    "meaning": "useless, no good, hopeless",
+    "meaning": "useless; no good; hopeless",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "駄",
-        "reading": "だ"
-      },
-      {
-        "kanji": "目",
-        "reading": "め"
+        "kanji": "駄目",
+        "reading": "だめ"
       }
     ],
     "difficulty": "medium",
@@ -7648,12 +6264,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "食",
-        "reading": "しょく"
-      },
-      {
-        "kanji": "欲",
-        "reading": "よく"
+        "kanji": "食欲",
+        "reading": "しょくよく"
       }
     ],
     "difficulty": "hard",
@@ -7666,12 +6278,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "破",
-        "reading": "は"
-      },
-      {
-        "kanji": "産",
-        "reading": "さん"
+        "kanji": "破産",
+        "reading": "はさん"
       }
     ],
     "difficulty": "hard",
@@ -7684,12 +6292,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "印",
-        "reading": "いん"
-      },
-      {
-        "kanji": "刷",
-        "reading": "さつ"
+        "kanji": "印刷",
+        "reading": "いんさつ"
       }
     ],
     "difficulty": "medium",
@@ -7697,7 +6301,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "名",
-    "meaning": "name, reputation",
+    "meaning": "name; reputation",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -7711,17 +6315,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "見当",
-    "meaning": "be found, aim, estimate, guess, approx",
+    "meaning": "be found; aim; estimate; guess; approx",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "見",
-        "reading": "けん"
-      },
-      {
-        "kanji": "当",
-        "reading": "とう"
+        "kanji": "見当",
+        "reading": "けんとう"
       }
     ],
     "difficulty": "hard",
@@ -7734,12 +6334,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "言",
-        "reading": "い"
-      },
-      {
-        "kanji": "わば",
-        "reading": "わば"
+        "kanji": "言わば",
+        "reading": "いわば"
       }
     ],
     "difficulty": "hard",
@@ -7761,17 +6357,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "陽気",
-    "meaning": "season, weather, cheerfulness",
+    "meaning": "season; weather; cheerfulness",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "陽",
-        "reading": "よう"
-      },
-      {
-        "kanji": "気",
-        "reading": "き"
+        "kanji": "陽気",
+        "reading": "ようき"
       }
     ],
     "difficulty": "hard",
@@ -7784,12 +6376,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "人",
-        "reading": "じん"
-      },
-      {
-        "kanji": "種",
-        "reading": "しゅ"
+        "kanji": "人種",
+        "reading": "じんしゅ"
       }
     ],
     "difficulty": "medium",
@@ -7797,7 +6385,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "縁",
-    "meaning": "a means, e.g. of living",
+    "meaning": "a means; e.g. of living",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -7811,17 +6399,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "相手",
-    "meaning": "companion, partner, company",
+    "meaning": "companion; partner; company",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "相",
-        "reading": "あい"
-      },
-      {
-        "kanji": "手",
-        "reading": "て"
+        "kanji": "相手",
+        "reading": "あいて"
       }
     ],
     "difficulty": "easy",
@@ -7829,17 +6413,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "決心",
-    "meaning": "determination, resolution",
+    "meaning": "determination; resolution",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "決",
-        "reading": "けっ"
-      },
-      {
-        "kanji": "心",
-        "reading": "しん"
+        "kanji": "決心",
+        "reading": "けっしん"
       }
     ],
     "difficulty": "hard",
@@ -7847,17 +6427,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "愛情",
-    "meaning": "love, affection",
+    "meaning": "love; affection",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "愛",
-        "reading": "あい"
-      },
-      {
-        "kanji": "情",
-        "reading": "じょう"
+        "kanji": "愛情",
+        "reading": "あいじょう"
       }
     ],
     "difficulty": "medium",
@@ -7865,17 +6441,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "幸福",
-    "meaning": "happiness, blessedness",
+    "meaning": "happiness; blessedness",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "幸",
-        "reading": "こう"
-      },
-      {
-        "kanji": "福",
-        "reading": "ふく"
+        "kanji": "幸福",
+        "reading": "こうふく"
       }
     ],
     "difficulty": "medium",
@@ -7883,7 +6455,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "量",
-    "meaning": "quantity, amount, volume, portion (of food)",
+    "meaning": "quantity; amount; volume; portion (of food)",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -7897,17 +6469,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "豪華",
-    "meaning": "wonderful, gorgeous, splendor, pomp, extravagance",
+    "meaning": "wonderful; gorgeous; splendor; pomp; extravagance",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "豪",
-        "reading": "ごう"
-      },
-      {
-        "kanji": "華",
-        "reading": "か"
+        "kanji": "豪華",
+        "reading": "ごうか"
       }
     ],
     "difficulty": "medium",
@@ -7915,17 +6483,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "有利",
-    "meaning": "advantageous, better, profitable, lucrative",
+    "meaning": "advantageous; better; profitable; lucrative",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "有",
-        "reading": "ゆう"
-      },
-      {
-        "kanji": "利",
-        "reading": "り"
+        "kanji": "有利",
+        "reading": "ゆうり"
       }
     ],
     "difficulty": "medium",
@@ -7933,17 +6497,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "引用",
-    "meaning": "quotation, citation",
+    "meaning": "quotation; citation",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "引",
-        "reading": "いん"
-      },
-      {
-        "kanji": "用",
-        "reading": "よう"
+        "kanji": "引用",
+        "reading": "いんよう"
       }
     ],
     "difficulty": "medium",
@@ -7951,7 +6511,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "桜",
-    "meaning": "cherry blossom, cherry tree",
+    "meaning": "cherry blossom; cherry tree",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -7983,7 +6543,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "仲",
-    "meaning": "relation, relationship",
+    "meaning": "relation; relationship",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -7997,17 +6557,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "論文",
-    "meaning": "thesis, essay, treatise, paper",
+    "meaning": "thesis; essay; treatise; paper",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "論",
-        "reading": "ろん"
-      },
-      {
-        "kanji": "文",
-        "reading": "ぶん"
+        "kanji": "論文",
+        "reading": "ろんぶん"
       }
     ],
     "difficulty": "medium",
@@ -8015,7 +6571,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "約",
-    "meaning": "approximately, about, some",
+    "meaning": "approximately; about; some",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -8034,12 +6590,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "美",
-        "reading": "び"
-      },
-      {
-        "kanji": "人",
-        "reading": "じん"
+        "kanji": "美人",
+        "reading": "びじん"
       }
     ],
     "difficulty": "medium",
@@ -8047,17 +6599,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "予報",
-    "meaning": "forecast, prediction",
+    "meaning": "forecast; prediction",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "予",
-        "reading": "よ"
-      },
-      {
-        "kanji": "報",
-        "reading": "ほう"
+        "kanji": "予報",
+        "reading": "よほう"
       }
     ],
     "difficulty": "medium",
@@ -8070,12 +6618,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "毛",
-        "reading": "もう"
-      },
-      {
-        "kanji": "布",
-        "reading": "ふ"
+        "kanji": "毛布",
+        "reading": "もうふ"
       }
     ],
     "difficulty": "hard",
@@ -8083,17 +6627,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "賛成",
-    "meaning": "approval, agreement, support, favour",
+    "meaning": "approval; agreement; support; favour",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "賛",
-        "reading": "さん"
-      },
-      {
-        "kanji": "成",
-        "reading": "せい"
+        "kanji": "賛成",
+        "reading": "さんせい"
       }
     ],
     "difficulty": "medium",
@@ -8101,17 +6641,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "発見",
-    "meaning": "discovery, detection, finding",
+    "meaning": "discovery; detection; finding",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "発",
-        "reading": "はっ"
-      },
-      {
-        "kanji": "見",
-        "reading": "けん"
+        "kanji": "発見",
+        "reading": "はっけん"
       }
     ],
     "difficulty": "easy",
@@ -8119,7 +6655,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "輪",
-    "meaning": "ring, hoop, circle",
+    "meaning": "ring; hoop; circle",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -8133,7 +6669,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "見舞い",
-    "meaning": "enquiry, expression of sympathy, expression of concern",
+    "meaning": "enquiry; expression of sympathy; expression of concern",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -8151,17 +6687,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "巨大",
-    "meaning": "huge, gigantic, enormous",
+    "meaning": "huge; gigantic; enormous",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "巨",
-        "reading": "きょ"
-      },
-      {
-        "kanji": "大",
-        "reading": "だい"
+        "kanji": "巨大",
+        "reading": "きょだい"
       }
     ],
     "difficulty": "easy",
@@ -8169,17 +6701,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "物価",
-    "meaning": "prices of commodities, prices (in general)",
+    "meaning": "prices of commodities; prices (in general)",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "物",
-        "reading": "ぶっ"
-      },
-      {
-        "kanji": "価",
-        "reading": "か"
+        "kanji": "物価",
+        "reading": "ぶっか"
       }
     ],
     "difficulty": "hard",
@@ -8187,17 +6715,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "中学",
-    "meaning": "middle school, junior high school",
+    "meaning": "middle school; junior high school",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "中",
-        "reading": "ちゅう"
-      },
-      {
-        "kanji": "学",
-        "reading": "がく"
+        "kanji": "中学",
+        "reading": "ちゅうがく"
       }
     ],
     "difficulty": "medium",
@@ -8205,17 +6729,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "実際",
-    "meaning": "practical, actual condition, status quo",
+    "meaning": "practical; actual condition; status quo",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "実",
-        "reading": "じっ"
-      },
-      {
-        "kanji": "際",
-        "reading": "さい"
+        "kanji": "実際",
+        "reading": "じっさい"
       }
     ],
     "difficulty": "easy",
@@ -8223,17 +6743,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "模様",
-    "meaning": "pattern, figure, design",
+    "meaning": "pattern; figure; design",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "模",
-        "reading": "も"
-      },
-      {
-        "kanji": "様",
-        "reading": "よう"
+        "kanji": "模様",
+        "reading": "もよう"
       }
     ],
     "difficulty": "easy",
@@ -8255,17 +6771,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "直ちに",
-    "meaning": "at once, immediately, directly, in person",
+    "meaning": "at once; immediately; directly; in person",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "直",
-        "reading": "ただ"
-      },
-      {
-        "kanji": "ちに",
-        "reading": "ちに"
+        "kanji": "直ちに",
+        "reading": "ただちに"
       }
     ],
     "difficulty": "hard",
@@ -8292,12 +6804,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "土",
-        "reading": "ど"
-      },
-      {
-        "kanji": "曜",
-        "reading": "よう"
+        "kanji": "土曜",
+        "reading": "どよう"
       }
     ],
     "difficulty": "medium",
@@ -8310,12 +6818,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "服",
-        "reading": "ふく"
-      },
-      {
-        "kanji": "装",
-        "reading": "そう"
+        "kanji": "服装",
+        "reading": "ふくそう"
       }
     ],
     "difficulty": "hard",
@@ -8323,7 +6827,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "塵",
-    "meaning": "dust, dirt",
+    "meaning": "dust; dirt",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -8337,7 +6841,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "河",
-    "meaning": "river, stream",
+    "meaning": "river; stream",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -8351,17 +6855,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "議会",
-    "meaning": "Diet, congress, parliament",
+    "meaning": "Diet; congress; parliament",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "議",
-        "reading": "ぎ"
-      },
-      {
-        "kanji": "会",
-        "reading": "かい"
+        "kanji": "議会",
+        "reading": "ぎかい"
       }
     ],
     "difficulty": "medium",
@@ -8369,17 +6869,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "発表",
-    "meaning": "announcement, publication",
+    "meaning": "announcement; publication",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "発",
-        "reading": "はっ"
-      },
-      {
-        "kanji": "表",
-        "reading": "ぴょう"
+        "kanji": "発表",
+        "reading": "はっぴょう"
       }
     ],
     "difficulty": "easy",
@@ -8387,17 +6883,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "勤め",
-    "meaning": "(1) service, duty, business, responsibility, task, (2) Buddhist religious services",
+    "meaning": "service; duty; business; responsibility; task; Buddhist religious services",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "勤",
-        "reading": "つと"
-      },
-      {
-        "kanji": "め",
-        "reading": "め"
+        "kanji": "勤め",
+        "reading": "つとめ"
       }
     ],
     "difficulty": "hard",
@@ -8405,17 +6897,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "影響",
-    "meaning": "influence, effect",
+    "meaning": "influence; effect",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "影",
-        "reading": "えい"
-      },
-      {
-        "kanji": "響",
-        "reading": "きょう"
+        "kanji": "影響",
+        "reading": "えいきょう"
       }
     ],
     "difficulty": "easy",
@@ -8423,17 +6911,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "実行",
-    "meaning": "practice, performance, execution (e.g. program), realization",
+    "meaning": "practice; performance; execution (e.g. program); realization",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "実",
-        "reading": "じっ"
-      },
-      {
-        "kanji": "行",
-        "reading": "こう"
+        "kanji": "実行",
+        "reading": "じっこう"
       }
     ],
     "difficulty": "easy",
@@ -8460,12 +6944,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "髪",
-        "reading": "かみ"
-      },
-      {
-        "kanji": "の",
-        "reading": "の"
+        "kanji": "髪の",
+        "reading": "かみの"
       },
       {
         "kanji": "毛",
@@ -8477,7 +6957,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "宿",
-    "meaning": "inn, lodging",
+    "meaning": "inn; lodging",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -8491,17 +6971,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "食物",
-    "meaning": "food, foodstuff",
+    "meaning": "food; foodstuff",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "食",
-        "reading": "しょく"
-      },
-      {
-        "kanji": "物",
-        "reading": "もつ"
+        "kanji": "食物",
+        "reading": "しょくもつ"
       }
     ],
     "difficulty": "hard",
@@ -8509,17 +6985,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "期待",
-    "meaning": "expectation, anticipation, hope",
+    "meaning": "expectation; anticipation; hope",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "期",
-        "reading": "き"
-      },
-      {
-        "kanji": "待",
-        "reading": "たい"
+        "kanji": "期待",
+        "reading": "きたい"
       }
     ],
     "difficulty": "easy",
@@ -8527,17 +6999,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "健康",
-    "meaning": "health, sound, wholesome",
+    "meaning": "health; sound; wholesome",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "健",
-        "reading": "けん"
-      },
-      {
-        "kanji": "康",
-        "reading": "こう"
+        "kanji": "健康",
+        "reading": "けんこう"
       }
     ],
     "difficulty": "easy",
@@ -8559,17 +7027,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "務め",
-    "meaning": "(1) service, duty, (2) Buddhist religious services",
+    "meaning": "service; duty; Buddhist religious services",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "務",
-        "reading": "つと"
-      },
-      {
-        "kanji": "め",
-        "reading": "め"
+        "kanji": "務め",
+        "reading": "つとめ"
       }
     ],
     "difficulty": "medium",
@@ -8577,7 +7041,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "真似",
-    "meaning": "mimicry, imitation, behavior, pretense",
+    "meaning": "mimicry; imitation; behavior; pretense",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -8610,12 +7074,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "心",
-        "reading": "しん"
-      },
-      {
-        "kanji": "理",
-        "reading": "り"
+        "kanji": "心理",
+        "reading": "しんり"
       }
     ],
     "difficulty": "medium",
@@ -8623,17 +7083,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "代金",
-    "meaning": "price, payment, cost, charge",
+    "meaning": "price; payment; cost; charge",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "代",
-        "reading": "だい"
-      },
-      {
-        "kanji": "金",
-        "reading": "きん"
+        "kanji": "代金",
+        "reading": "だいきん"
       }
     ],
     "difficulty": "hard",
@@ -8641,17 +7097,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "何で",
-    "meaning": "Why?, What for?",
+    "meaning": "Why?; What for?",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "何",
-        "reading": "なん"
-      },
-      {
-        "kanji": "で",
-        "reading": "で"
+        "kanji": "何で",
+        "reading": "なんで"
       }
     ],
     "difficulty": "easy",
@@ -8659,7 +7111,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "札",
-    "meaning": "(1) token, label, (2) ticket, (3) charm",
+    "meaning": "token; label; ticket; charm",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -8678,12 +7130,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "座",
-        "reading": "ざ"
-      },
-      {
-        "kanji": "席",
-        "reading": "せき"
+        "kanji": "座席",
+        "reading": "ざせき"
       }
     ],
     "difficulty": "hard",
@@ -8691,7 +7139,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "傷",
-    "meaning": "wound, injury, hurt, cut",
+    "meaning": "wound; injury; hurt; cut",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -8705,17 +7153,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "重視",
-    "meaning": "importance, stress, serious consideration",
+    "meaning": "importance; stress; serious consideration",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "重",
-        "reading": "じゅう"
-      },
-      {
-        "kanji": "視",
-        "reading": "し"
+        "kanji": "重視",
+        "reading": "じゅうし"
       }
     ],
     "difficulty": "medium",
@@ -8723,17 +7167,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "販売",
-    "meaning": "sale, selling, marketing",
+    "meaning": "sale; selling; marketing",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "販",
-        "reading": "はん"
-      },
-      {
-        "kanji": "売",
-        "reading": "ばい"
+        "kanji": "販売",
+        "reading": "はんばい"
       }
     ],
     "difficulty": "easy",
@@ -8741,7 +7181,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "差",
-    "meaning": "difference, variation",
+    "meaning": "difference; variation",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -8755,7 +7195,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "恋",
-    "meaning": "love, tender passion",
+    "meaning": "love; tender passion",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -8797,17 +7237,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "最も",
-    "meaning": "most, extremely",
+    "meaning": "most; extremely",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "最",
-        "reading": "もっと"
-      },
-      {
-        "kanji": "も",
-        "reading": "も"
+        "kanji": "最も",
+        "reading": "もっとも"
       }
     ],
     "difficulty": "easy",
@@ -8815,17 +7251,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "態度",
-    "meaning": "attitude, manner",
+    "meaning": "attitude; manner",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "態",
-        "reading": "たい"
-      },
-      {
-        "kanji": "度",
-        "reading": "ど"
+        "kanji": "態度",
+        "reading": "たいど"
       }
     ],
     "difficulty": "medium",
@@ -8838,12 +7270,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "偉",
-        "reading": "い"
-      },
-      {
-        "kanji": "大",
-        "reading": "だい"
+        "kanji": "偉大",
+        "reading": "いだい"
       }
     ],
     "difficulty": "hard",
@@ -8851,7 +7279,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "岸",
-    "meaning": "bank, coast, shore",
+    "meaning": "bank; coast; shore",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -8865,17 +7293,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "途端",
-    "meaning": "just (now, at the moment, etc.)",
+    "meaning": "just (now; at the moment; etc.)",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "途",
-        "reading": "と"
-      },
-      {
-        "kanji": "端",
-        "reading": "たん"
+        "kanji": "途端",
+        "reading": "とたん"
       }
     ],
     "difficulty": "hard",
@@ -8883,17 +7307,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "覚悟",
-    "meaning": "resolution, resignation, readiness, preparedness",
+    "meaning": "resolution; resignation; readiness; preparedness",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "覚",
-        "reading": "かく"
-      },
-      {
-        "kanji": "悟",
-        "reading": "ご"
+        "kanji": "覚悟",
+        "reading": "かくご"
       }
     ],
     "difficulty": "medium",
@@ -8906,12 +7326,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "出",
-        "reading": "しゅっ"
-      },
-      {
-        "kanji": "発",
-        "reading": "ぱつ"
+        "kanji": "出発",
+        "reading": "しゅっぱつ"
       }
     ],
     "difficulty": "medium",
@@ -8919,7 +7335,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "紐",
-    "meaning": "(1) string, cord, (2) pimp",
+    "meaning": "string; cord; pimp",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -8933,7 +7349,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "泡",
-    "meaning": "bubble, foam, froth, head on beer",
+    "meaning": "bubble; foam; froth; head on beer",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -8947,7 +7363,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "丸",
-    "meaning": "circle, full (month), perfection, purity, suffix for ship names",
+    "meaning": "circle; full (month); perfection; purity; suffix for ship names",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -8961,17 +7377,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "実現",
-    "meaning": "implementation, materialization, realization",
+    "meaning": "implementation; materialization; realization",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "実",
-        "reading": "じつ"
-      },
-      {
-        "kanji": "現",
-        "reading": "げん"
+        "kanji": "実現",
+        "reading": "じつげん"
       }
     ],
     "difficulty": "easy",
@@ -8984,12 +7396,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "日",
-        "reading": "にっ"
-      },
-      {
-        "kanji": "光",
-        "reading": "こう"
+        "kanji": "日光",
+        "reading": "にっこう"
       }
     ],
     "difficulty": "hard",
@@ -8997,17 +7405,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "信仰",
-    "meaning": "(religious) faith, belief, creed",
+    "meaning": "(religious) faith; belief; creed",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "信",
-        "reading": "しん"
-      },
-      {
-        "kanji": "仰",
-        "reading": "こう"
+        "kanji": "信仰",
+        "reading": "しんこう"
       }
     ],
     "difficulty": "medium",
@@ -9020,12 +7424,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "印",
-        "reading": "いん"
-      },
-      {
-        "kanji": "象",
-        "reading": "しょう"
+        "kanji": "印象",
+        "reading": "いんしょう"
       }
     ],
     "difficulty": "easy",
@@ -9033,17 +7433,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "眺め",
-    "meaning": "scene, view, prospect, outlook",
+    "meaning": "scene; view; prospect; outlook",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "眺",
-        "reading": "なが"
-      },
-      {
-        "kanji": "め",
-        "reading": "め"
+        "kanji": "眺め",
+        "reading": "ながめ"
       }
     ],
     "difficulty": "medium",
@@ -9051,17 +7447,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "生まれ",
-    "meaning": "birth, birth-place",
+    "meaning": "birth; birth-place",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "生",
-        "reading": "う"
-      },
-      {
-        "kanji": "まれ",
-        "reading": "まれ"
+        "kanji": "生まれ",
+        "reading": "うまれ"
       }
     ],
     "difficulty": "easy",
@@ -9069,7 +7461,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "極",
-    "meaning": "quite, very",
+    "meaning": "quite; very",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -9083,17 +7475,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "単なる",
-    "meaning": "mere, simple, sheer",
+    "meaning": "mere; simple; sheer",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "単",
-        "reading": "たん"
-      },
-      {
-        "kanji": "なる",
-        "reading": "なる"
+        "kanji": "単なる",
+        "reading": "たんなる"
       }
     ],
     "difficulty": "medium",
@@ -9101,7 +7489,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "筋",
-    "meaning": "muscle, string, line",
+    "meaning": "muscle; string; line",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -9115,17 +7503,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "種類",
-    "meaning": "variety, kind, type",
+    "meaning": "variety; kind; type",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "種",
-        "reading": "しゅ"
-      },
-      {
-        "kanji": "類",
-        "reading": "るい"
+        "kanji": "種類",
+        "reading": "しゅるい"
       }
     ],
     "difficulty": "easy",
@@ -9133,7 +7517,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "球",
-    "meaning": "globe, sphere, ball",
+    "meaning": "globe; sphere; ball",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -9152,12 +7536,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "石",
-        "reading": "せき"
-      },
-      {
-        "kanji": "炭",
-        "reading": "たん"
+        "kanji": "石炭",
+        "reading": "せきたん"
       }
     ],
     "difficulty": "hard",
@@ -9165,17 +7545,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "今回",
-    "meaning": "now, this time, lately",
+    "meaning": "now; this time; lately",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "今",
-        "reading": "こん"
-      },
-      {
-        "kanji": "回",
-        "reading": "かい"
+        "kanji": "今回",
+        "reading": "こんかい"
       }
     ],
     "difficulty": "easy",
@@ -9183,17 +7559,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "不正",
-    "meaning": "injustice, unfairness",
+    "meaning": "injustice; unfairness",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "不",
-        "reading": "ふ"
-      },
-      {
-        "kanji": "正",
-        "reading": "せい"
+        "kanji": "不正",
+        "reading": "ふせい"
       }
     ],
     "difficulty": "medium",
@@ -9201,17 +7573,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "全然",
-    "meaning": "(1) wholly, entirely, completely, (2) not at all (with neg. verb)",
+    "meaning": "wholly; entirely; completely; not at all (with neg. verb)",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "全",
-        "reading": "ぜん"
-      },
-      {
-        "kanji": "然",
-        "reading": "ぜん"
+        "kanji": "全然",
+        "reading": "ぜんぜん"
       }
     ],
     "difficulty": "easy",
@@ -9219,17 +7587,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "切れ",
-    "meaning": "cloth, piece, cut, chop",
+    "meaning": "cloth; piece; cut; chop",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "切",
-        "reading": "き"
-      },
-      {
-        "kanji": "れ",
-        "reading": "れ"
+        "kanji": "切れ",
+        "reading": "きれ"
       }
     ],
     "difficulty": "easy",
@@ -9251,17 +7615,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "改善",
-    "meaning": "betterment, improvement",
+    "meaning": "betterment; improvement",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "改",
-        "reading": "かい"
-      },
-      {
-        "kanji": "善",
-        "reading": "ぜん"
+        "kanji": "改善",
+        "reading": "かいぜん"
       }
     ],
     "difficulty": "easy",
@@ -9283,7 +7643,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "等",
-    "meaning": "et cetera, etc., and the like",
+    "meaning": "et cetera; etc.; and the like",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -9297,7 +7657,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "松",
-    "meaning": "(1) pine tree, (2) highest (of a three-tier ranking system)",
+    "meaning": "pine tree; highest (of a three-tier ranking system)",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -9311,7 +7671,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "噂",
-    "meaning": "rumour, report, gossip, common talk",
+    "meaning": "rumour; report; gossip; common talk",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -9325,7 +7685,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "鍋",
-    "meaning": "saucepan, pot",
+    "meaning": "saucepan; pot",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -9344,24 +7704,12 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "お",
-        "reading": "お"
+        "kanji": "お目に",
+        "reading": "おめに"
       },
       {
-        "kanji": "目",
-        "reading": "め"
-      },
-      {
-        "kanji": "に",
-        "reading": "に"
-      },
-      {
-        "kanji": "掛",
-        "reading": "か"
-      },
-      {
-        "kanji": "かる",
-        "reading": "かる"
+        "kanji": "掛かる",
+        "reading": "かかる"
       }
     ],
     "difficulty": "hard",
@@ -9369,17 +7717,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "克服",
-    "meaning": "subjugation, conquest",
+    "meaning": "subjugation; conquest",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "克",
-        "reading": "こく"
-      },
-      {
-        "kanji": "服",
-        "reading": "ふく"
+        "kanji": "克服",
+        "reading": "こくふく"
       }
     ],
     "difficulty": "hard",
@@ -9387,17 +7731,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "意識",
-    "meaning": "consciousness, senses",
+    "meaning": "consciousness; senses",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "意",
-        "reading": "い"
-      },
-      {
-        "kanji": "識",
-        "reading": "しき"
+        "kanji": "意識",
+        "reading": "いしき"
       }
     ],
     "difficulty": "easy",
@@ -9405,7 +7745,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "善",
-    "meaning": "good, goodness, right, virtue",
+    "meaning": "good; goodness; right; virtue",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -9419,17 +7759,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "熱中",
-    "meaning": "nuts!, enthusiasm, zeal, mania",
+    "meaning": "nuts!; enthusiasm; zeal; mania",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "熱",
-        "reading": "ねっ"
-      },
-      {
-        "kanji": "中",
-        "reading": "ちゅう"
+        "kanji": "熱中",
+        "reading": "ねっちゅう"
       }
     ],
     "difficulty": "hard",
@@ -9437,17 +7773,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "男子",
-    "meaning": "youth, young man",
+    "meaning": "youth; young man",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "男",
-        "reading": "だん"
-      },
-      {
-        "kanji": "子",
-        "reading": "し"
+        "kanji": "男子",
+        "reading": "だんし"
       }
     ],
     "difficulty": "easy",
@@ -9455,17 +7787,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "恐怖",
-    "meaning": "be afraid, dread, dismay, terror",
+    "meaning": "be afraid; dread; dismay; terror",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "恐",
-        "reading": "きょう"
-      },
-      {
-        "kanji": "怖",
-        "reading": "ふ"
+        "kanji": "恐怖",
+        "reading": "きょうふ"
       }
     ],
     "difficulty": "medium",
@@ -9487,17 +7815,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "主義",
-    "meaning": "doctrine, rule, principle",
+    "meaning": "doctrine; rule; principle",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "主",
-        "reading": "しゅ"
-      },
-      {
-        "kanji": "義",
-        "reading": "ぎ"
+        "kanji": "主義",
+        "reading": "しゅぎ"
       }
     ],
     "difficulty": "easy",
@@ -9505,17 +7829,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "準備",
-    "meaning": "preparation, arrangements, provision, reserve",
+    "meaning": "preparation; arrangements; provision; reserve",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "準",
-        "reading": "じゅん"
-      },
-      {
-        "kanji": "備",
-        "reading": "び"
+        "kanji": "準備",
+        "reading": "じゅんび"
       }
     ],
     "difficulty": "easy",
@@ -9523,7 +7843,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "軍",
-    "meaning": "army, force, troops",
+    "meaning": "army; force; troops",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -9537,17 +7857,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "苦労",
-    "meaning": "troubles, hardships",
+    "meaning": "troubles; hardships",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "苦",
-        "reading": "く"
-      },
-      {
-        "kanji": "労",
-        "reading": "ろう"
+        "kanji": "苦労",
+        "reading": "くろう"
       }
     ],
     "difficulty": "medium",
@@ -9560,12 +7876,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "高",
-        "reading": "こう"
-      },
-      {
-        "kanji": "価",
-        "reading": "か"
+        "kanji": "高価",
+        "reading": "こうか"
       }
     ],
     "difficulty": "hard",
@@ -9573,7 +7885,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "逆",
-    "meaning": "reverse, opposite",
+    "meaning": "reverse; opposite",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -9601,7 +7913,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "不",
-    "meaning": "un, non, negative prefix",
+    "meaning": "un; non; negative prefix",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -9615,7 +7927,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "仏",
-    "meaning": "Buddha, merciful person, Buddhist image, the dead",
+    "meaning": "Buddha; merciful person; Buddhist image; the dead",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -9629,7 +7941,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "側",
-    "meaning": "side, edge, third person",
+    "meaning": "side; edge; third person",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -9643,17 +7955,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "運動",
-    "meaning": "motion, exercise",
+    "meaning": "motion; exercise",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "運",
-        "reading": "うん"
-      },
-      {
-        "kanji": "動",
-        "reading": "どう"
+        "kanji": "運動",
+        "reading": "うんどう"
       }
     ],
     "difficulty": "easy",
@@ -9661,17 +7969,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "先ず",
-    "meaning": "first (of all), to start with, about, almost, hardly (with neg. verb)",
+    "meaning": "first (of all); to start with; about; almost; hardly (with neg. verb)",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "先",
-        "reading": "ま"
-      },
-      {
-        "kanji": "ず",
-        "reading": "ず"
+        "kanji": "先ず",
+        "reading": "まず"
       }
     ],
     "difficulty": "hard",
@@ -9679,7 +7983,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "面",
-    "meaning": "face, mug, surface, facial features, mask, face guard, side or facet, corner, page",
+    "meaning": "face; mug; surface; facial features; mask; face guard; side or facet; corner; page",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -9693,7 +7997,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "船",
-    "meaning": "ship, boat, watercraft, shipping, vessel, steamship",
+    "meaning": "ship; boat; watercraft; shipping; vessel; steamship",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -9707,17 +8011,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "中心",
-    "meaning": "center, core, heart, pivot, emphasis, balance",
+    "meaning": "center; core; heart; pivot; emphasis; balance",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "中",
-        "reading": "ちゅう"
-      },
-      {
-        "kanji": "心",
-        "reading": "しん"
+        "kanji": "中心",
+        "reading": "ちゅうしん"
       }
     ],
     "difficulty": "easy",
@@ -9725,7 +8025,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "鬼",
-    "meaning": "ogre, demon, it (i.e., in a game of tag)",
+    "meaning": "ogre; demon; it (i.e.; in a game of tag)",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -9739,7 +8039,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "原",
-    "meaning": "field, plain, prairie, tundra, moor, wilderness",
+    "meaning": "field; plain; prairie; tundra; moor; wilderness",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -9753,17 +8053,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "見解",
-    "meaning": "opinion, point of view",
+    "meaning": "opinion; point of view",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "見",
-        "reading": "けん"
-      },
-      {
-        "kanji": "解",
-        "reading": "かい"
+        "kanji": "見解",
+        "reading": "けんかい"
       }
     ],
     "difficulty": "medium",
@@ -9771,17 +8067,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "監督",
-    "meaning": "supervision, control, superintendence",
+    "meaning": "supervision; control; superintendence",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "監",
-        "reading": "かん"
-      },
-      {
-        "kanji": "督",
-        "reading": "とく"
+        "kanji": "監督",
+        "reading": "かんとく"
       }
     ],
     "difficulty": "easy",
@@ -9794,12 +8086,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "本",
-        "reading": "ほん"
-      },
-      {
-        "kanji": "人",
-        "reading": "にん"
+        "kanji": "本人",
+        "reading": "ほんにん"
       }
     ],
     "difficulty": "easy",
@@ -9807,7 +8095,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "品",
-    "meaning": "thing, article, goods, dignity, article (goods), counter for meal courses",
+    "meaning": "thing; article; goods; dignity; article (goods); counter for meal courses",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -9821,17 +8109,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "故郷",
-    "meaning": "home town, birthplace, old village, historic village",
+    "meaning": "home town; birthplace; old village; historic village",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "故",
-        "reading": "こ"
-      },
-      {
-        "kanji": "郷",
-        "reading": "きょう"
+        "kanji": "故郷",
+        "reading": "こきょう"
       }
     ],
     "difficulty": "medium",
@@ -9839,17 +8123,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "困難",
-    "meaning": "difficulty, distress",
+    "meaning": "difficulty; distress",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "困",
-        "reading": "こん"
-      },
-      {
-        "kanji": "難",
-        "reading": "なん"
+        "kanji": "困難",
+        "reading": "こんなん"
       }
     ],
     "difficulty": "medium",
@@ -9857,17 +8137,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "調査",
-    "meaning": "investigation, examination, inquiry, survey",
+    "meaning": "investigation; examination; inquiry; survey",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "調",
-        "reading": "ちょう"
-      },
-      {
-        "kanji": "査",
-        "reading": "さ"
+        "kanji": "調査",
+        "reading": "ちょうさ"
       }
     ],
     "difficulty": "easy",
@@ -9889,17 +8165,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "疲れ",
-    "meaning": "tiredness, fatigue",
+    "meaning": "tiredness; fatigue",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "疲",
-        "reading": "つか"
-      },
-      {
-        "kanji": "れ",
-        "reading": "れ"
+        "kanji": "疲れ",
+        "reading": "つかれ"
       }
     ],
     "difficulty": "easy",
@@ -9907,7 +8179,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "注",
-    "meaning": "annotation, explanatory note",
+    "meaning": "annotation; explanatory note",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -9926,12 +8198,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "委",
-        "reading": "い"
-      },
-      {
-        "kanji": "員",
-        "reading": "いん"
+        "kanji": "委員",
+        "reading": "いいん"
       }
     ],
     "difficulty": "easy",
@@ -9939,17 +8207,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "輸入",
-    "meaning": "importation, import, introduction",
+    "meaning": "importation; import; introduction",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "輸",
-        "reading": "ゆ"
-      },
-      {
-        "kanji": "入",
-        "reading": "にゅう"
+        "kanji": "輸入",
+        "reading": "ゆにゅう"
       }
     ],
     "difficulty": "medium",
@@ -9957,17 +8221,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "現代",
-    "meaning": "nowadays, modern times, present-day",
+    "meaning": "nowadays; modern times; present-day",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "現",
-        "reading": "げん"
-      },
-      {
-        "kanji": "代",
-        "reading": "だい"
+        "kanji": "現代",
+        "reading": "げんだい"
       }
     ],
     "difficulty": "easy",
@@ -9980,12 +8240,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "金",
-        "reading": "きん"
-      },
-      {
-        "kanji": "額",
-        "reading": "がく"
+        "kanji": "金額",
+        "reading": "きんがく"
       }
     ],
     "difficulty": "medium",
@@ -9998,12 +8254,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "友",
-        "reading": "ゆう"
-      },
-      {
-        "kanji": "人",
-        "reading": "じん"
+        "kanji": "友人",
+        "reading": "ゆうじん"
       }
     ],
     "difficulty": "easy",
@@ -10011,17 +8263,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "作品",
-    "meaning": "work, opus, performance, production",
+    "meaning": "work; opus; performance; production",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "作",
-        "reading": "さく"
-      },
-      {
-        "kanji": "品",
-        "reading": "ひん"
+        "kanji": "作品",
+        "reading": "さくひん"
       }
     ],
     "difficulty": "easy",
@@ -10029,17 +8277,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "絶滅",
-    "meaning": "destruction, extinction",
+    "meaning": "destruction; extinction",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "絶",
-        "reading": "ぜつ"
-      },
-      {
-        "kanji": "滅",
-        "reading": "めつ"
+        "kanji": "絶滅",
+        "reading": "ぜつめつ"
       }
     ],
     "difficulty": "medium",
@@ -10052,12 +8296,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "表",
-        "reading": "ひょう"
-      },
-      {
-        "kanji": "情",
-        "reading": "じょう"
+        "kanji": "表情",
+        "reading": "ひょうじょう"
       }
     ],
     "difficulty": "medium",
@@ -10070,12 +8310,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "言",
-        "reading": "げん"
-      },
-      {
-        "kanji": "語",
-        "reading": "ご"
+        "kanji": "言語",
+        "reading": "げんご"
       }
     ],
     "difficulty": "easy",
@@ -10097,7 +8333,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "綿",
-    "meaning": "cotton, padding",
+    "meaning": "cotton; padding",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -10116,12 +8352,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "大",
-        "reading": "だい"
-      },
-      {
-        "kanji": "臣",
-        "reading": "じん"
+        "kanji": "大臣",
+        "reading": "だいじん"
       }
     ],
     "difficulty": "easy",
@@ -10134,12 +8366,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "引",
-        "reading": "いん"
-      },
-      {
-        "kanji": "退",
-        "reading": "たい"
+        "kanji": "引退",
+        "reading": "いんたい"
       }
     ],
     "difficulty": "medium",
@@ -10147,17 +8375,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "女子",
-    "meaning": "woman, girl",
+    "meaning": "woman; girl",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "女",
-        "reading": "じょ"
-      },
-      {
-        "kanji": "子",
-        "reading": "し"
+        "kanji": "女子",
+        "reading": "じょし"
       }
     ],
     "difficulty": "easy",
@@ -10179,17 +8403,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "少女",
-    "meaning": "daughter, young lady, virgin, maiden, little girl",
+    "meaning": "daughter; young lady; virgin; maiden; little girl",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "少",
-        "reading": "しょう"
-      },
-      {
-        "kanji": "女",
-        "reading": "じょ"
+        "kanji": "少女",
+        "reading": "しょうじょ"
       }
     ],
     "difficulty": "easy",
@@ -10197,17 +8417,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "一層",
-    "meaning": "much more, still more, all the more",
+    "meaning": "much more; still more; all the more",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "一",
-        "reading": "いっ"
-      },
-      {
-        "kanji": "層",
-        "reading": "そう"
+        "kanji": "一層",
+        "reading": "いっそう"
       }
     ],
     "difficulty": "hard",
@@ -10215,17 +8431,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "期間",
-    "meaning": "period, term",
+    "meaning": "period; term",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "期",
-        "reading": "き"
-      },
-      {
-        "kanji": "間",
-        "reading": "かん"
+        "kanji": "期間",
+        "reading": "きかん"
       }
     ],
     "difficulty": "easy",
@@ -10233,17 +8445,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "掃除",
-    "meaning": "cleaning, sweeping",
+    "meaning": "cleaning; sweeping",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "掃",
-        "reading": "そう"
-      },
-      {
-        "kanji": "除",
-        "reading": "じ"
+        "kanji": "掃除",
+        "reading": "そうじ"
       }
     ],
     "difficulty": "easy",
@@ -10251,17 +8459,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "確認",
-    "meaning": "affirmation, confirmation",
+    "meaning": "affirmation; confirmation",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "確",
-        "reading": "かく"
-      },
-      {
-        "kanji": "認",
-        "reading": "にん"
+        "kanji": "確認",
+        "reading": "かくにん"
       }
     ],
     "difficulty": "easy",
@@ -10269,17 +8473,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "問い",
-    "meaning": "question, query",
+    "meaning": "question; query",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "問",
-        "reading": "と"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "問い",
+        "reading": "とい"
       }
     ],
     "difficulty": "hard",
@@ -10287,17 +8487,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "機嫌",
-    "meaning": "humour, temper, mood",
+    "meaning": "humour; temper; mood",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "機",
-        "reading": "き"
-      },
-      {
-        "kanji": "嫌",
-        "reading": "げん"
+        "kanji": "機嫌",
+        "reading": "きげん"
       }
     ],
     "difficulty": "hard",
@@ -10305,17 +8501,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "予期",
-    "meaning": "expectation, assume will happen, forecast",
+    "meaning": "expectation; assume will happen; forecast",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "予",
-        "reading": "よ"
-      },
-      {
-        "kanji": "期",
-        "reading": "き"
+        "kanji": "予期",
+        "reading": "よき"
       }
     ],
     "difficulty": "hard",
@@ -10323,17 +8515,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "犯人",
-    "meaning": "offender, criminal",
+    "meaning": "offender; criminal",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "犯",
-        "reading": "はん"
-      },
-      {
-        "kanji": "人",
-        "reading": "にん"
+        "kanji": "犯人",
+        "reading": "はんにん"
       }
     ],
     "difficulty": "medium",
@@ -10346,12 +8534,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "資",
-        "reading": "し"
-      },
-      {
-        "kanji": "源",
-        "reading": "げん"
+        "kanji": "資源",
+        "reading": "しげん"
       }
     ],
     "difficulty": "medium",
@@ -10359,7 +8543,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "対",
-    "meaning": "pair, couple, set",
+    "meaning": "pair; couple; set",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -10378,12 +8562,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "後",
-        "reading": "こう"
-      },
-      {
-        "kanji": "者",
-        "reading": "しゃ"
+        "kanji": "後者",
+        "reading": "こうしゃ"
       }
     ],
     "difficulty": "hard",
@@ -10391,7 +8571,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "姿",
-    "meaning": "figure, shape, appearance",
+    "meaning": "figure; shape; appearance",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -10405,17 +8585,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "支出",
-    "meaning": "expenditure, expenses",
+    "meaning": "expenditure; expenses",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "支",
-        "reading": "し"
-      },
-      {
-        "kanji": "出",
-        "reading": "しゅつ"
+        "kanji": "支出",
+        "reading": "ししゅつ"
       }
     ],
     "difficulty": "hard",
@@ -10428,12 +8604,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "読",
-        "reading": "どく"
-      },
-      {
-        "kanji": "書",
-        "reading": "しょ"
+        "kanji": "読書",
+        "reading": "どくしょ"
       }
     ],
     "difficulty": "medium",
@@ -10455,7 +8627,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "例",
-    "meaning": "instance, example, case",
+    "meaning": "instance; example; case",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -10469,7 +8641,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "金",
-    "meaning": "(1) gold, (2) gold general (shogi) (abbr)",
+    "meaning": "gold; gold general (shogi) (abbr)",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -10483,17 +8655,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "通信",
-    "meaning": "correspondence, communication, news, signal",
+    "meaning": "correspondence; communication; news; signal",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "通",
-        "reading": "つう"
-      },
-      {
-        "kanji": "信",
-        "reading": "しん"
+        "kanji": "通信",
+        "reading": "つうしん"
       }
     ],
     "difficulty": "easy",
@@ -10501,17 +8669,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "訓練",
-    "meaning": "practice, training",
+    "meaning": "practice; training",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "訓",
-        "reading": "くん"
-      },
-      {
-        "kanji": "練",
-        "reading": "れん"
+        "kanji": "訓練",
+        "reading": "くんれん"
       }
     ],
     "difficulty": "easy",
@@ -10519,7 +8683,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "近頃",
-    "meaning": "lately, recently, nowadays",
+    "meaning": "lately; recently; nowadays",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -10538,12 +8702,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "登",
-        "reading": "と"
-      },
-      {
-        "kanji": "山",
-        "reading": "ざん"
+        "kanji": "登山",
+        "reading": "とざん"
       }
     ],
     "difficulty": "medium",
@@ -10551,17 +8711,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "国家",
-    "meaning": "state, country, nation",
+    "meaning": "state; country; nation",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "国",
-        "reading": "こっ"
-      },
-      {
-        "kanji": "家",
-        "reading": "か"
+        "kanji": "国家",
+        "reading": "こっか"
       }
     ],
     "difficulty": "easy",
@@ -10569,17 +8725,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "作家",
-    "meaning": "author, writer, novelist, artist",
+    "meaning": "author; writer; novelist; artist",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "作",
-        "reading": "さっ"
-      },
-      {
-        "kanji": "家",
-        "reading": "か"
+        "kanji": "作家",
+        "reading": "さっか"
       }
     ],
     "difficulty": "medium",
@@ -10587,17 +8739,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "勿論",
-    "meaning": "of course, certainly, naturally",
+    "meaning": "of course; certainly; naturally",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "勿",
-        "reading": "もち"
-      },
-      {
-        "kanji": "論",
-        "reading": "ろん"
+        "kanji": "勿論",
+        "reading": "もちろん"
       }
     ],
     "difficulty": "medium",
@@ -10605,17 +8753,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "独身",
-    "meaning": "bachelorhood, single, unmarried, celibate",
+    "meaning": "bachelorhood; single; unmarried; celibate",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "独",
-        "reading": "どく"
-      },
-      {
-        "kanji": "身",
-        "reading": "しん"
+        "kanji": "独身",
+        "reading": "どくしん"
       }
     ],
     "difficulty": "hard",
@@ -10623,17 +8767,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "休憩",
-    "meaning": "rest, break, recess, intermission",
+    "meaning": "rest; break; recess; intermission",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "休",
-        "reading": "きゅう"
-      },
-      {
-        "kanji": "憩",
-        "reading": "けい"
+        "kanji": "休憩",
+        "reading": "きゅうけい"
       }
     ],
     "difficulty": "medium",
@@ -10646,12 +8786,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "成",
-        "reading": "せい"
-      },
-      {
-        "kanji": "人",
-        "reading": "じん"
+        "kanji": "成人",
+        "reading": "せいじん"
       }
     ],
     "difficulty": "medium",
@@ -10659,17 +8795,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "作業",
-    "meaning": "work, operation, manufacturing, fatigue duty",
+    "meaning": "work; operation; manufacturing; fatigue duty",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "作",
-        "reading": "さ"
-      },
-      {
-        "kanji": "業",
-        "reading": "ぎょう"
+        "kanji": "作業",
+        "reading": "さぎょう"
       }
     ],
     "difficulty": "easy",
@@ -10677,17 +8809,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "投票",
-    "meaning": "voting, poll",
+    "meaning": "voting; poll",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "投",
-        "reading": "とう"
-      },
-      {
-        "kanji": "票",
-        "reading": "ひょう"
+        "kanji": "投票",
+        "reading": "とうひょう"
       }
     ],
     "difficulty": "easy",
@@ -10695,7 +8823,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "会",
-    "meaning": "meeting, assembly, party, association, club",
+    "meaning": "meeting; assembly; party; association; club",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -10709,17 +8837,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "世間",
-    "meaning": "world, society",
+    "meaning": "world; society",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "世",
-        "reading": "せ"
-      },
-      {
-        "kanji": "間",
-        "reading": "けん"
+        "kanji": "世間",
+        "reading": "せけん"
       }
     ],
     "difficulty": "medium",
@@ -10727,7 +8851,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "末",
-    "meaning": "the end of, powder",
+    "meaning": "the end of; powder",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -10741,17 +8865,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "活気",
-    "meaning": "energy, liveliness",
+    "meaning": "energy; liveliness",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "活",
-        "reading": "かっ"
-      },
-      {
-        "kanji": "気",
-        "reading": "き"
+        "kanji": "活気",
+        "reading": "かっき"
       }
     ],
     "difficulty": "hard",
@@ -10759,17 +8879,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "金庫",
-    "meaning": "safe, vault, treasury, provider of funds",
+    "meaning": "safe; vault; treasury; provider of funds",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "金",
-        "reading": "きん"
-      },
-      {
-        "kanji": "庫",
-        "reading": "こ"
+        "kanji": "金庫",
+        "reading": "きんこ"
       }
     ],
     "difficulty": "hard",
@@ -10777,17 +8893,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "世話",
-    "meaning": "looking after, help, aid, assistance",
+    "meaning": "looking after; help; aid; assistance",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "世",
-        "reading": "せ"
-      },
-      {
-        "kanji": "話",
-        "reading": "わ"
+        "kanji": "世話",
+        "reading": "せわ"
       }
     ],
     "difficulty": "hard",
@@ -10795,7 +8907,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "旅",
-    "meaning": "travel, trip, journey",
+    "meaning": "travel; trip; journey",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -10809,17 +8921,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "制限",
-    "meaning": "restriction, restraint, limitation",
+    "meaning": "restriction; restraint; limitation",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "制",
-        "reading": "せい"
-      },
-      {
-        "kanji": "限",
-        "reading": "げん"
+        "kanji": "制限",
+        "reading": "せいげん"
       }
     ],
     "difficulty": "easy",
@@ -10832,12 +8940,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "王",
-        "reading": "おう"
-      },
-      {
-        "kanji": "様",
-        "reading": "さま"
+        "kanji": "王様",
+        "reading": "おうさま"
       }
     ],
     "difficulty": "hard",
@@ -10845,17 +8949,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "未だ",
-    "meaning": "yet, still, more, besides",
+    "meaning": "yet; still; more; besides",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "未",
-        "reading": "いま"
-      },
-      {
-        "kanji": "だ",
-        "reading": "だ"
+        "kanji": "未だ",
+        "reading": "いまだ"
       }
     ],
     "difficulty": "hard",
@@ -10863,17 +8963,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "記事",
-    "meaning": "article, news story, report, account",
+    "meaning": "article; news story; report; account",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "記",
-        "reading": "き"
-      },
-      {
-        "kanji": "事",
-        "reading": "じ"
+        "kanji": "記事",
+        "reading": "きじ"
       }
     ],
     "difficulty": "easy",
@@ -10881,17 +8977,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "混乱",
-    "meaning": "disorder, chaos, confusion, mayhem",
+    "meaning": "disorder; chaos; confusion; mayhem",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "混",
-        "reading": "こん"
-      },
-      {
-        "kanji": "乱",
-        "reading": "らん"
+        "kanji": "混乱",
+        "reading": "こんらん"
       }
     ],
     "difficulty": "medium",
@@ -10899,17 +8991,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "給料",
-    "meaning": "salary, wages",
+    "meaning": "salary; wages",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "給",
-        "reading": "きゅう"
-      },
-      {
-        "kanji": "料",
-        "reading": "りょう"
+        "kanji": "給料",
+        "reading": "きゅうりょう"
       }
     ],
     "difficulty": "medium",
@@ -10922,12 +9010,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "男",
-        "reading": "おとこ"
-      },
-      {
-        "kanji": "の",
-        "reading": "の"
+        "kanji": "男の",
+        "reading": "おとこの"
       },
       {
         "kanji": "人",
@@ -10944,12 +9028,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "練",
-        "reading": "れん"
-      },
-      {
-        "kanji": "習",
-        "reading": "しゅう"
+        "kanji": "練習",
+        "reading": "れんしゅう"
       }
     ],
     "difficulty": "easy",
@@ -10957,17 +9037,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "一方",
-    "meaning": "(1) on the other hand, (2) meanwhile, (3) only, simple, in turn",
+    "meaning": "on the other hand; meanwhile; only; simple; in turn",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "一",
-        "reading": "いっ"
-      },
-      {
-        "kanji": "方",
-        "reading": "ぽう"
+        "kanji": "一方",
+        "reading": "いっぽう"
       }
     ],
     "difficulty": "easy",
@@ -10975,17 +9051,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "修理",
-    "meaning": "repairing, mending",
+    "meaning": "repairing; mending",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "修",
-        "reading": "しゅう"
-      },
-      {
-        "kanji": "理",
-        "reading": "り"
+        "kanji": "修理",
+        "reading": "しゅうり"
       }
     ],
     "difficulty": "medium",
@@ -11007,17 +9079,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "感情",
-    "meaning": "emotion(s), feeling(s), sentiment",
+    "meaning": "emotion(s); feeling(s); sentiment",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "感",
-        "reading": "かん"
-      },
-      {
-        "kanji": "情",
-        "reading": "じょう"
+        "kanji": "感情",
+        "reading": "かんじょう"
       }
     ],
     "difficulty": "easy",
@@ -11025,17 +9093,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "知識",
-    "meaning": "knowledge, information",
+    "meaning": "knowledge; information",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "知",
-        "reading": "ち"
-      },
-      {
-        "kanji": "識",
-        "reading": "しき"
+        "kanji": "知識",
+        "reading": "ちしき"
       }
     ],
     "difficulty": "easy",
@@ -11043,17 +9107,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "組合",
-    "meaning": "association, union",
+    "meaning": "association; union",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "組",
-        "reading": "くみ"
-      },
-      {
-        "kanji": "合",
-        "reading": "あい"
+        "kanji": "組合",
+        "reading": "くみあい"
       }
     ],
     "difficulty": "medium",
@@ -11066,12 +9126,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "首",
-        "reading": "しゅ"
-      },
-      {
-        "kanji": "都",
-        "reading": "と"
+        "kanji": "首都",
+        "reading": "しゅと"
       }
     ],
     "difficulty": "medium",
@@ -11093,17 +9149,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "講演",
-    "meaning": "lecture, address",
+    "meaning": "lecture; address",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "講",
-        "reading": "こう"
-      },
-      {
-        "kanji": "演",
-        "reading": "えん"
+        "kanji": "講演",
+        "reading": "こうえん"
       }
     ],
     "difficulty": "medium",
@@ -11111,17 +9163,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "直接",
-    "meaning": "direct, immediate, personal, firsthand",
+    "meaning": "direct; immediate; personal; firsthand",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "直",
-        "reading": "ちょく"
-      },
-      {
-        "kanji": "接",
-        "reading": "せつ"
+        "kanji": "直接",
+        "reading": "ちょくせつ"
       }
     ],
     "difficulty": "easy",
@@ -11143,7 +9191,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "恩",
-    "meaning": "favour, obligation, debt of gratitude",
+    "meaning": "favour; obligation; debt of gratitude",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -11157,17 +9205,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "位置",
-    "meaning": "place, situation, position, location",
+    "meaning": "place; situation; position; location",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "位",
-        "reading": "い"
-      },
-      {
-        "kanji": "置",
-        "reading": "ち"
+        "kanji": "位置",
+        "reading": "いち"
       }
     ],
     "difficulty": "easy",
@@ -11175,17 +9219,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "余裕",
-    "meaning": "surplus, composure, margin, room, time, allowance, scope, rope",
+    "meaning": "surplus; composure; margin; room; time; allowance; scope; rope",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "余",
-        "reading": "よ"
-      },
-      {
-        "kanji": "裕",
-        "reading": "ゆう"
+        "kanji": "余裕",
+        "reading": "よゆう"
       }
     ],
     "difficulty": "easy",
@@ -11193,7 +9233,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "率",
-    "meaning": "rate, ratio, proportion, percentage",
+    "meaning": "rate; ratio; proportion; percentage",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -11207,17 +9247,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "消費",
-    "meaning": "consumption, expenditure",
+    "meaning": "consumption; expenditure",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "消",
-        "reading": "しょう"
-      },
-      {
-        "kanji": "費",
-        "reading": "ひ"
+        "kanji": "消費",
+        "reading": "しょうひ"
       }
     ],
     "difficulty": "easy",
@@ -11225,17 +9261,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "精神",
-    "meaning": "mind, soul, heart, spirit, intention",
+    "meaning": "mind; soul; heart; spirit; intention",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "精",
-        "reading": "せい"
-      },
-      {
-        "kanji": "神",
-        "reading": "しん"
+        "kanji": "精神",
+        "reading": "せいしん"
       }
     ],
     "difficulty": "easy",
@@ -11243,7 +9275,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "手伝い",
-    "meaning": "help, helper, assistant",
+    "meaning": "help; helper; assistant",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -11261,17 +9293,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "今後",
-    "meaning": "from now on, hereafter",
+    "meaning": "from now on; hereafter",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "今",
-        "reading": "こん"
-      },
-      {
-        "kanji": "後",
-        "reading": "ご"
+        "kanji": "今後",
+        "reading": "こんご"
       }
     ],
     "difficulty": "easy",
@@ -11284,12 +9312,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "大",
-        "reading": "たい"
-      },
-      {
-        "kanji": "気",
-        "reading": "き"
+        "kanji": "大気",
+        "reading": "たいき"
       }
     ],
     "difficulty": "hard",
@@ -11297,7 +9321,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "全",
-    "meaning": "all, whole, entire, complete, overall, pan",
+    "meaning": "all; whole; entire; complete; overall; pan",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -11316,12 +9340,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "下",
-        "reading": "くだ"
-      },
-      {
-        "kanji": "り",
-        "reading": "り"
+        "kanji": "下り",
+        "reading": "くだり"
       }
     ],
     "difficulty": "medium",
@@ -11329,7 +9349,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "柄",
-    "meaning": "handle, grip",
+    "meaning": "handle; grip",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -11343,17 +9363,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "収穫",
-    "meaning": "harvest, crop, ingathering",
+    "meaning": "harvest; crop; ingathering",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "収",
-        "reading": "しゅう"
-      },
-      {
-        "kanji": "穫",
-        "reading": "かく"
+        "kanji": "収穫",
+        "reading": "しゅうかく"
       }
     ],
     "difficulty": "hard",
@@ -11361,17 +9377,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "反抗",
-    "meaning": "opposition, resistance",
+    "meaning": "opposition; resistance",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "反",
-        "reading": "はん"
-      },
-      {
-        "kanji": "抗",
-        "reading": "こう"
+        "kanji": "反抗",
+        "reading": "はんこう"
       }
     ],
     "difficulty": "hard",
@@ -11379,17 +9391,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "参考",
-    "meaning": "reference, consultation",
+    "meaning": "reference; consultation",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "参",
-        "reading": "さん"
-      },
-      {
-        "kanji": "考",
-        "reading": "こう"
+        "kanji": "参考",
+        "reading": "さんこう"
       }
     ],
     "difficulty": "easy",
@@ -11397,17 +9405,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "食糧",
-    "meaning": "provisions, rations",
+    "meaning": "provisions; rations",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "食",
-        "reading": "しょく"
-      },
-      {
-        "kanji": "糧",
-        "reading": "りょう"
+        "kanji": "食糧",
+        "reading": "しょくりょう"
       }
     ],
     "difficulty": "hard",
@@ -11415,17 +9419,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "範囲",
-    "meaning": "extent, scope, sphere, range",
+    "meaning": "extent; scope; sphere; range",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "範",
-        "reading": "はん"
-      },
-      {
-        "kanji": "囲",
-        "reading": "い"
+        "kanji": "範囲",
+        "reading": "はんい"
       }
     ],
     "difficulty": "easy",
@@ -11447,7 +9447,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "妙",
-    "meaning": "strange, unusual",
+    "meaning": "strange; unusual",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -11475,7 +9475,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "羽",
-    "meaning": "counter for birds, counter for rabbits",
+    "meaning": "counter for birds; counter for rabbits",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -11503,17 +9503,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "知能",
-    "meaning": "intelligence, brains",
+    "meaning": "intelligence; brains",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "知",
-        "reading": "ち"
-      },
-      {
-        "kanji": "能",
-        "reading": "のう"
+        "kanji": "知能",
+        "reading": "ちのう"
       }
     ],
     "difficulty": "hard",
@@ -11521,17 +9517,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "協力",
-    "meaning": "cooperation, collaboration",
+    "meaning": "cooperation; collaboration",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "協",
-        "reading": "きょう"
-      },
-      {
-        "kanji": "力",
-        "reading": "りょく"
+        "kanji": "協力",
+        "reading": "きょうりょく"
       }
     ],
     "difficulty": "easy",
@@ -11539,7 +9531,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "章",
-    "meaning": "(1) chapter, section, (2) medal",
+    "meaning": "chapter; section; medal",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -11553,17 +9545,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "集団",
-    "meaning": "group, mass",
+    "meaning": "group; mass",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "集",
-        "reading": "しゅう"
-      },
-      {
-        "kanji": "団",
-        "reading": "だん"
+        "kanji": "集団",
+        "reading": "しゅうだん"
       }
     ],
     "difficulty": "easy",
@@ -11576,16 +9564,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "明",
-        "reading": "みょう"
-      },
-      {
-        "kanji": "後",
-        "reading": "ご"
-      },
-      {
-        "kanji": "日",
-        "reading": "にち"
+        "kanji": "明後日",
+        "reading": "みょうごにち"
       }
     ],
     "difficulty": "hard",
@@ -11598,12 +9578,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "一",
-        "reading": "ひと"
-      },
-      {
-        "kanji": "言",
-        "reading": "こと"
+        "kanji": "一言",
+        "reading": "ひとこと"
       }
     ],
     "difficulty": "medium",
@@ -11611,17 +9587,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "虫歯",
-    "meaning": "cavity, tooth decay, decayed tooth, caries",
+    "meaning": "cavity; tooth decay; decayed tooth; caries",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "虫",
-        "reading": "むし"
-      },
-      {
-        "kanji": "歯",
-        "reading": "ば"
+        "kanji": "虫歯",
+        "reading": "むしば"
       }
     ],
     "difficulty": "hard",
@@ -11629,17 +9601,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "解決",
-    "meaning": "settlement, solution, resolution",
+    "meaning": "settlement; solution; resolution",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "解",
-        "reading": "かい"
-      },
-      {
-        "kanji": "決",
-        "reading": "けつ"
+        "kanji": "解決",
+        "reading": "かいけつ"
       }
     ],
     "difficulty": "easy",
@@ -11661,7 +9629,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "塔",
-    "meaning": "tower, pagoda",
+    "meaning": "tower; pagoda",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -11680,12 +9648,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "お",
-        "reading": "お"
-      },
-      {
-        "kanji": "腹",
-        "reading": "なか"
+        "kanji": "お腹",
+        "reading": "おなか"
       }
     ],
     "difficulty": "medium",
@@ -11693,17 +9657,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "不可",
-    "meaning": "wrong, bad, improper, unjustifiable, inadvisable",
+    "meaning": "wrong; bad; improper; unjustifiable; inadvisable",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "不",
-        "reading": "ふ"
-      },
-      {
-        "kanji": "可",
-        "reading": "か"
+        "kanji": "不可",
+        "reading": "ふか"
       }
     ],
     "difficulty": "medium",
@@ -11716,12 +9676,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "議",
-        "reading": "ぎ"
-      },
-      {
-        "kanji": "長",
-        "reading": "ちょう"
+        "kanji": "議長",
+        "reading": "ぎちょう"
       }
     ],
     "difficulty": "medium",
@@ -11729,17 +9685,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "放送",
-    "meaning": "broadcast, broadcasting",
+    "meaning": "broadcast; broadcasting",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "放",
-        "reading": "ほう"
-      },
-      {
-        "kanji": "送",
-        "reading": "そう"
+        "kanji": "放送",
+        "reading": "ほうそう"
       }
     ],
     "difficulty": "easy",
@@ -11752,12 +9704,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "支",
-        "reading": "し"
-      },
-      {
-        "kanji": "度",
-        "reading": "たく"
+        "kanji": "支度",
+        "reading": "したく"
       }
     ],
     "difficulty": "hard",
@@ -11765,17 +9713,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "作法",
-    "meaning": "manners, etiquette, propriety",
+    "meaning": "manners; etiquette; propriety",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "作",
-        "reading": "さ"
-      },
-      {
-        "kanji": "法",
-        "reading": "ほう"
+        "kanji": "作法",
+        "reading": "さほう"
       }
     ],
     "difficulty": "hard",
@@ -11783,17 +9727,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "双子",
-    "meaning": "twins, a twin",
+    "meaning": "twins; a twin",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "双",
-        "reading": "ふた"
-      },
-      {
-        "kanji": "子",
-        "reading": "ご"
+        "kanji": "双子",
+        "reading": "ふたご"
       }
     ],
     "difficulty": "medium",
@@ -11801,17 +9741,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "熱心",
-    "meaning": "zeal, enthusiasm",
+    "meaning": "zeal; enthusiasm",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "熱",
-        "reading": "ねっ"
-      },
-      {
-        "kanji": "心",
-        "reading": "しん"
+        "kanji": "熱心",
+        "reading": "ねっしん"
       }
     ],
     "difficulty": "hard",
@@ -11819,17 +9755,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "景気",
-    "meaning": "condition, state, business (condition)",
+    "meaning": "condition; state; business (condition)",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "景",
-        "reading": "けい"
-      },
-      {
-        "kanji": "気",
-        "reading": "き"
+        "kanji": "景気",
+        "reading": "けいき"
       }
     ],
     "difficulty": "hard",
@@ -11837,17 +9769,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "多少",
-    "meaning": "more or less, somewhat, a little, some",
+    "meaning": "more or less; somewhat; a little; some",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "多",
-        "reading": "た"
-      },
-      {
-        "kanji": "少",
-        "reading": "しょう"
+        "kanji": "多少",
+        "reading": "たしょう"
       }
     ],
     "difficulty": "medium",
@@ -11855,7 +9783,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "氷",
-    "meaning": "ice, hail",
+    "meaning": "ice; hail",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -11874,12 +9802,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "生",
-        "reading": "せい"
-      },
-      {
-        "kanji": "物",
-        "reading": "ぶつ"
+        "kanji": "生物",
+        "reading": "せいぶつ"
       }
     ],
     "difficulty": "medium",
@@ -11887,17 +9811,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "死亡",
-    "meaning": "death, mortality",
+    "meaning": "death; mortality",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "死",
-        "reading": "し"
-      },
-      {
-        "kanji": "亡",
-        "reading": "ぼう"
+        "kanji": "死亡",
+        "reading": "しぼう"
       }
     ],
     "difficulty": "easy",
@@ -11905,17 +9825,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "商品",
-    "meaning": "commodity, article of commerce, goods, stock, merchandise",
+    "meaning": "commodity; article of commerce; goods; stock; merchandise",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "商",
-        "reading": "しょう"
-      },
-      {
-        "kanji": "品",
-        "reading": "ひん"
+        "kanji": "商品",
+        "reading": "しょうひん"
       }
     ],
     "difficulty": "easy",
@@ -11923,17 +9839,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "傾向",
-    "meaning": "tendency, trend, inclination",
+    "meaning": "tendency; trend; inclination",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "傾",
-        "reading": "けい"
-      },
-      {
-        "kanji": "向",
-        "reading": "こう"
+        "kanji": "傾向",
+        "reading": "けいこう"
       }
     ],
     "difficulty": "medium",
@@ -11941,17 +9853,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "計算",
-    "meaning": "calculation, reckoning",
+    "meaning": "calculation; reckoning",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "計",
-        "reading": "けい"
-      },
-      {
-        "kanji": "算",
-        "reading": "さん"
+        "kanji": "計算",
+        "reading": "けいさん"
       }
     ],
     "difficulty": "easy",
@@ -11959,7 +9867,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "土産",
-    "meaning": "present, souvenir",
+    "meaning": "present; souvenir",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -11973,17 +9881,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "内容",
-    "meaning": "subject, contents, matter, substance, detail, import",
+    "meaning": "subject; contents; matter; substance; detail; import",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "内",
-        "reading": "ない"
-      },
-      {
-        "kanji": "容",
-        "reading": "よう"
+        "kanji": "内容",
+        "reading": "ないよう"
       }
     ],
     "difficulty": "easy",
@@ -12005,17 +9909,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "通り",
-    "meaning": "in accordance with ~, following ~, ~ Street, ~ Avenue",
+    "meaning": "in accordance with ~; following ~; ~ Street; ~ Avenue",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "通",
-        "reading": "とお"
-      },
-      {
-        "kanji": "り",
-        "reading": "り"
+        "kanji": "通り",
+        "reading": "とおり"
       }
     ],
     "difficulty": "easy",
@@ -12023,17 +9923,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "大変",
-    "meaning": "awful, dreadful, terrible, very",
+    "meaning": "awful; dreadful; terrible; very",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "大",
-        "reading": "たい"
-      },
-      {
-        "kanji": "変",
-        "reading": "へん"
+        "kanji": "大変",
+        "reading": "たいへん"
       }
     ],
     "difficulty": "easy",
@@ -12041,7 +9937,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "月",
-    "meaning": "moon, month",
+    "meaning": "moon; month",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -12055,17 +9951,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "悪魔",
-    "meaning": "devil, demon, evil spirit",
+    "meaning": "devil; demon; evil spirit",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "悪",
-        "reading": "あく"
-      },
-      {
-        "kanji": "魔",
-        "reading": "ま"
+        "kanji": "悪魔",
+        "reading": "あくま"
       }
     ],
     "difficulty": "medium",
@@ -12078,12 +9970,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "鉄",
-        "reading": "てつ"
-      },
-      {
-        "kanji": "道",
-        "reading": "どう"
+        "kanji": "鉄道",
+        "reading": "てつどう"
       }
     ],
     "difficulty": "medium",
@@ -12091,7 +9979,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "日",
-    "meaning": "sun, sunshine, day",
+    "meaning": "sun; sunshine; day",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -12105,17 +9993,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "貢献",
-    "meaning": "contribution, services",
+    "meaning": "contribution; services",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "貢",
-        "reading": "こう"
-      },
-      {
-        "kanji": "献",
-        "reading": "けん"
+        "kanji": "貢献",
+        "reading": "こうけん"
       }
     ],
     "difficulty": "medium",
@@ -12123,17 +10007,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "吸収",
-    "meaning": "absorption, suction, attraction",
+    "meaning": "absorption; suction; attraction",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "吸",
-        "reading": "きゅう"
-      },
-      {
-        "kanji": "収",
-        "reading": "しゅう"
+        "kanji": "吸収",
+        "reading": "きゅうしゅう"
       }
     ],
     "difficulty": "medium",
@@ -12146,12 +10026,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "騒",
-        "reading": "そう"
-      },
-      {
-        "kanji": "音",
-        "reading": "おん"
+        "kanji": "騒音",
+        "reading": "そうおん"
       }
     ],
     "difficulty": "hard",
@@ -12159,17 +10035,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "伝統",
-    "meaning": "tradition, convention",
+    "meaning": "tradition; convention",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "伝",
-        "reading": "でん"
-      },
-      {
-        "kanji": "統",
-        "reading": "とう"
+        "kanji": "伝統",
+        "reading": "でんとう"
       }
     ],
     "difficulty": "easy",
@@ -12182,12 +10054,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "化",
-        "reading": "け"
-      },
-      {
-        "kanji": "粧",
-        "reading": "しょう"
+        "kanji": "化粧",
+        "reading": "けしょう"
       }
     ],
     "difficulty": "medium",
@@ -12195,17 +10063,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "何でも",
-    "meaning": "by all means, everything",
+    "meaning": "by all means; everything",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "何",
-        "reading": "なに"
-      },
-      {
-        "kanji": "でも",
-        "reading": "でも"
+        "kanji": "何でも",
+        "reading": "なにでも"
       }
     ],
     "difficulty": "hard",
@@ -12218,12 +10082,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "本",
-        "reading": "ほん"
-      },
-      {
-        "kanji": "物",
-        "reading": "もの"
+        "kanji": "本物",
+        "reading": "ほんもの"
       }
     ],
     "difficulty": "easy",
@@ -12231,17 +10091,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "始まり",
-    "meaning": "origin, beginning",
+    "meaning": "origin; beginning",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "始",
-        "reading": "はじ"
-      },
-      {
-        "kanji": "まり",
-        "reading": "まり"
+        "kanji": "始まり",
+        "reading": "はじまり"
       }
     ],
     "difficulty": "easy",
@@ -12249,17 +10105,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "増加",
-    "meaning": "increase, addition",
+    "meaning": "increase; addition",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "増",
-        "reading": "ぞう"
-      },
-      {
-        "kanji": "加",
-        "reading": "か"
+        "kanji": "増加",
+        "reading": "ぞうか"
       }
     ],
     "difficulty": "medium",
@@ -12267,17 +10119,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "事務",
-    "meaning": "business, office work",
+    "meaning": "business; office work",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "事",
-        "reading": "じ"
-      },
-      {
-        "kanji": "務",
-        "reading": "む"
+        "kanji": "事務",
+        "reading": "じむ"
       }
     ],
     "difficulty": "medium",
@@ -12290,12 +10138,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "菓",
-        "reading": "か"
-      },
-      {
-        "kanji": "子",
-        "reading": "し"
+        "kanji": "菓子",
+        "reading": "かし"
       }
     ],
     "difficulty": "hard",
@@ -12303,17 +10147,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "今にも",
-    "meaning": "at any time, soon",
+    "meaning": "at any time; soon",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "今",
-        "reading": "いま"
-      },
-      {
-        "kanji": "にも",
-        "reading": "にも"
+        "kanji": "今にも",
+        "reading": "いまにも"
       }
     ],
     "difficulty": "hard",
@@ -12321,17 +10161,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "老人",
-    "meaning": "the aged, old person",
+    "meaning": "the aged; old person",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "老",
-        "reading": "ろう"
-      },
-      {
-        "kanji": "人",
-        "reading": "じん"
+        "kanji": "老人",
+        "reading": "ろうじん"
       }
     ],
     "difficulty": "medium",
@@ -12339,17 +10175,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "運転",
-    "meaning": "operation, motion, driving",
+    "meaning": "operation; motion; driving",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "運",
-        "reading": "うん"
-      },
-      {
-        "kanji": "転",
-        "reading": "てん"
+        "kanji": "運転",
+        "reading": "うんてん"
       }
     ],
     "difficulty": "easy",
@@ -12357,17 +10189,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "非常",
-    "meaning": "emergency, extraordinary, unusual",
+    "meaning": "emergency; extraordinary; unusual",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "非",
-        "reading": "ひ"
-      },
-      {
-        "kanji": "常",
-        "reading": "じょう"
+        "kanji": "非常",
+        "reading": "ひじょう"
       }
     ],
     "difficulty": "easy",
@@ -12389,17 +10217,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "表面",
-    "meaning": "surface, outside, face, appearance",
+    "meaning": "surface; outside; face; appearance",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "表",
-        "reading": "ひょう"
-      },
-      {
-        "kanji": "面",
-        "reading": "めん"
+        "kanji": "表面",
+        "reading": "ひょうめん"
       }
     ],
     "difficulty": "medium",
@@ -12407,17 +10231,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "自動",
-    "meaning": "automatic, self-motion",
+    "meaning": "automatic; self-motion",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "自",
-        "reading": "じ"
-      },
-      {
-        "kanji": "動",
-        "reading": "どう"
+        "kanji": "自動",
+        "reading": "じどう"
       }
     ],
     "difficulty": "easy",
@@ -12439,7 +10259,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "汗",
-    "meaning": "sweat, perspiration",
+    "meaning": "sweat; perspiration",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -12453,17 +10273,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "報告",
-    "meaning": "report, information",
+    "meaning": "report; information",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "報",
-        "reading": "ほう"
-      },
-      {
-        "kanji": "告",
-        "reading": "こく"
+        "kanji": "報告",
+        "reading": "ほうこく"
       }
     ],
     "difficulty": "easy",
@@ -12471,17 +10287,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "目標",
-    "meaning": "mark, objective, target",
+    "meaning": "mark; objective; target",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "目",
-        "reading": "もく"
-      },
-      {
-        "kanji": "標",
-        "reading": "ひょう"
+        "kanji": "目標",
+        "reading": "もくひょう"
       }
     ],
     "difficulty": "easy",
@@ -12489,7 +10301,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "楽",
-    "meaning": "comfort, ease",
+    "meaning": "comfort; ease",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -12508,12 +10320,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "手",
-        "reading": "しゅ"
-      },
-      {
-        "kanji": "術",
-        "reading": "じゅつ"
+        "kanji": "手術",
+        "reading": "しゅじゅつ"
       }
     ],
     "difficulty": "medium",
@@ -12521,17 +10329,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "世の中",
-    "meaning": "society, the world, the times",
+    "meaning": "society; the world; the times",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "世",
-        "reading": "よ"
-      },
-      {
-        "kanji": "の",
-        "reading": "の"
+        "kanji": "世の",
+        "reading": "よの"
       },
       {
         "kanji": "中",
@@ -12543,17 +10347,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "故障",
-    "meaning": "break-down, failure, accident, out of order",
+    "meaning": "break-down; failure; accident; out of order",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "故",
-        "reading": "こ"
-      },
-      {
-        "kanji": "障",
-        "reading": "しょう"
+        "kanji": "故障",
+        "reading": "こしょう"
       }
     ],
     "difficulty": "medium",
@@ -12566,12 +10366,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "急",
-        "reading": "きゅう"
-      },
-      {
-        "kanji": "速",
-        "reading": "そく"
+        "kanji": "急速",
+        "reading": "きゅうそく"
       }
     ],
     "difficulty": "hard",
@@ -12584,12 +10380,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "絵",
-        "reading": "かい"
-      },
-      {
-        "kanji": "画",
-        "reading": "が"
+        "kanji": "絵画",
+        "reading": "かいが"
       }
     ],
     "difficulty": "hard",
@@ -12611,17 +10403,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "損害",
-    "meaning": "damage, injury, loss",
+    "meaning": "damage; injury; loss",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "損",
-        "reading": "そん"
-      },
-      {
-        "kanji": "害",
-        "reading": "がい"
+        "kanji": "損害",
+        "reading": "そんがい"
       }
     ],
     "difficulty": "medium",
@@ -12629,17 +10417,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "快適",
-    "meaning": "pleasant, agreeable, comfortable",
+    "meaning": "pleasant; agreeable; comfortable",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "快",
-        "reading": "かい"
-      },
-      {
-        "kanji": "適",
-        "reading": "てき"
+        "kanji": "快適",
+        "reading": "かいてき"
       }
     ],
     "difficulty": "medium",
@@ -12647,17 +10431,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "単位",
-    "meaning": "unit, denomination, credit (in school)",
+    "meaning": "unit; denomination; credit (in school)",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "単",
-        "reading": "たん"
-      },
-      {
-        "kanji": "位",
-        "reading": "い"
+        "kanji": "単位",
+        "reading": "たんい"
       }
     ],
     "difficulty": "medium",
@@ -12665,17 +10445,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "所為",
-    "meaning": "cause, reason, fault",
+    "meaning": "cause; reason; fault",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "所",
-        "reading": "しょ"
-      },
-      {
-        "kanji": "為",
-        "reading": "い"
+        "kanji": "所為",
+        "reading": "しょい"
       }
     ],
     "difficulty": "hard",
@@ -12683,17 +10459,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "穀物",
-    "meaning": "grain, cereal, corn",
+    "meaning": "grain; cereal; corn",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "穀",
-        "reading": "こく"
-      },
-      {
-        "kanji": "物",
-        "reading": "もつ"
+        "kanji": "穀物",
+        "reading": "こくもつ"
       }
     ],
     "difficulty": "hard",
@@ -12706,12 +10478,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "常",
-        "reading": "じょう"
-      },
-      {
-        "kanji": "識",
-        "reading": "しき"
+        "kanji": "常識",
+        "reading": "じょうしき"
       }
     ],
     "difficulty": "medium",
@@ -12719,17 +10487,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "指導",
-    "meaning": "leadership, guidance, coaching",
+    "meaning": "leadership; guidance; coaching",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "指",
-        "reading": "し"
-      },
-      {
-        "kanji": "導",
-        "reading": "どう"
+        "kanji": "指導",
+        "reading": "しどう"
       }
     ],
     "difficulty": "easy",
@@ -12737,7 +10501,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "語",
-    "meaning": "language, word",
+    "meaning": "language; word",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -12751,7 +10515,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "中",
-    "meaning": "inside, middle, among",
+    "meaning": "inside; middle; among",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -12783,17 +10547,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "利益",
-    "meaning": "profits, gains, (political, economic) interest",
+    "meaning": "profits; gains; (political; economic) interest",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "利",
-        "reading": "り"
-      },
-      {
-        "kanji": "益",
-        "reading": "えき"
+        "kanji": "利益",
+        "reading": "りえき"
       }
     ],
     "difficulty": "easy",
@@ -12815,7 +10575,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "又",
-    "meaning": "again, and",
+    "meaning": "again; and",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -12834,12 +10594,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "発",
-        "reading": "はっ"
-      },
-      {
-        "kanji": "行",
-        "reading": "こう"
+        "kanji": "発行",
+        "reading": "はっこう"
       }
     ],
     "difficulty": "medium",
@@ -12847,17 +10603,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "成功",
-    "meaning": "success, hit",
+    "meaning": "success; hit",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "成",
-        "reading": "せい"
-      },
-      {
-        "kanji": "功",
-        "reading": "こう"
+        "kanji": "成功",
+        "reading": "せいこう"
       }
     ],
     "difficulty": "easy",
@@ -12865,17 +10617,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "現状",
-    "meaning": "present condition, existing state, status quo",
+    "meaning": "present condition; existing state; status quo",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "現",
-        "reading": "げん"
-      },
-      {
-        "kanji": "状",
-        "reading": "じょう"
+        "kanji": "現状",
+        "reading": "げんじょう"
       }
     ],
     "difficulty": "medium",
@@ -12897,17 +10645,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "勉強",
-    "meaning": "study, diligence, discount, reduction",
+    "meaning": "study; diligence; discount; reduction",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "勉",
-        "reading": "べん"
-      },
-      {
-        "kanji": "強",
-        "reading": "きょう"
+        "kanji": "勉強",
+        "reading": "べんきょう"
       }
     ],
     "difficulty": "easy",
@@ -12915,17 +10659,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "人間",
-    "meaning": "human being, man, person",
+    "meaning": "human being; man; person",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "人",
-        "reading": "にん"
-      },
-      {
-        "kanji": "間",
-        "reading": "げん"
+        "kanji": "人間",
+        "reading": "にんげん"
       }
     ],
     "difficulty": "easy",
@@ -12938,12 +10678,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "女",
-        "reading": "じょ"
-      },
-      {
-        "kanji": "優",
-        "reading": "ゆう"
+        "kanji": "女優",
+        "reading": "じょゆう"
       }
     ],
     "difficulty": "easy",
@@ -12951,17 +10687,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "天然",
-    "meaning": "nature, spontaneity",
+    "meaning": "nature; spontaneity",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "天",
-        "reading": "てん"
-      },
-      {
-        "kanji": "然",
-        "reading": "ねん"
+        "kanji": "天然",
+        "reading": "てんねん"
       }
     ],
     "difficulty": "medium",
@@ -12983,17 +10715,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "警告",
-    "meaning": "warning, advice",
+    "meaning": "warning; advice",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "警",
-        "reading": "けい"
-      },
-      {
-        "kanji": "告",
-        "reading": "こく"
+        "kanji": "警告",
+        "reading": "けいこく"
       }
     ],
     "difficulty": "medium",
@@ -13001,17 +10729,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "連続",
-    "meaning": "serial, consecutive, continuity, continuing",
+    "meaning": "serial; consecutive; continuity; continuing",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "連",
-        "reading": "れん"
-      },
-      {
-        "kanji": "続",
-        "reading": "ぞく"
+        "kanji": "連続",
+        "reading": "れんぞく"
       }
     ],
     "difficulty": "easy",
@@ -13024,12 +10748,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "現",
-        "reading": "げん"
-      },
-      {
-        "kanji": "実",
-        "reading": "じつ"
+        "kanji": "現実",
+        "reading": "げんじつ"
       }
     ],
     "difficulty": "easy",
@@ -13042,12 +10762,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "農",
-        "reading": "のう"
-      },
-      {
-        "kanji": "業",
-        "reading": "ぎょう"
+        "kanji": "農業",
+        "reading": "のうぎょう"
       }
     ],
     "difficulty": "medium",
@@ -13055,17 +10771,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "現金",
-    "meaning": "cash, ready money, mercenary, self-interested",
+    "meaning": "cash; ready money; mercenary; self-interested",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "現",
-        "reading": "げん"
-      },
-      {
-        "kanji": "金",
-        "reading": "きん"
+        "kanji": "現金",
+        "reading": "げんきん"
       }
     ],
     "difficulty": "medium",
@@ -13073,17 +10785,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "変更",
-    "meaning": "change, modification, alteration",
+    "meaning": "change; modification; alteration",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "変",
-        "reading": "へん"
-      },
-      {
-        "kanji": "更",
-        "reading": "こう"
+        "kanji": "変更",
+        "reading": "へんこう"
       }
     ],
     "difficulty": "easy",
@@ -13091,17 +10799,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "流行",
-    "meaning": "fashionable, fad, in vogue, prevailing",
+    "meaning": "fashionable; fad; in vogue; prevailing",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "流",
-        "reading": "りゅう"
-      },
-      {
-        "kanji": "行",
-        "reading": "こう"
+        "kanji": "流行",
+        "reading": "りゅうこう"
       }
     ],
     "difficulty": "medium",
@@ -13114,12 +10818,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "図",
-        "reading": "と"
-      },
-      {
-        "kanji": "書",
-        "reading": "しょ"
+        "kanji": "図書",
+        "reading": "としょ"
       }
     ],
     "difficulty": "hard",
@@ -13127,17 +10827,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "経営",
-    "meaning": "management, administration",
+    "meaning": "management; administration",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "経",
-        "reading": "けい"
-      },
-      {
-        "kanji": "営",
-        "reading": "えい"
+        "kanji": "経営",
+        "reading": "けいえい"
       }
     ],
     "difficulty": "easy",
@@ -13145,17 +10841,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "代表",
-    "meaning": "representative, representation, delegation, type, example, model",
+    "meaning": "representative; representation; delegation; type; example; model",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "代",
-        "reading": "だい"
-      },
-      {
-        "kanji": "表",
-        "reading": "ひょう"
+        "kanji": "代表",
+        "reading": "だいひょう"
       }
     ],
     "difficulty": "easy",
@@ -13163,17 +10855,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "散歩",
-    "meaning": "walk, stroll",
+    "meaning": "walk; stroll",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "散",
-        "reading": "さん"
-      },
-      {
-        "kanji": "歩",
-        "reading": "ぽ"
+        "kanji": "散歩",
+        "reading": "さんぽ"
       }
     ],
     "difficulty": "medium",
@@ -13186,12 +10874,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "深",
-        "reading": "しん"
-      },
-      {
-        "kanji": "刻",
-        "reading": "こく"
+        "kanji": "深刻",
+        "reading": "しんこく"
       }
     ],
     "difficulty": "medium",
@@ -13204,12 +10888,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "親",
-        "reading": "しん"
-      },
-      {
-        "kanji": "戚",
-        "reading": "せき"
+        "kanji": "親戚",
+        "reading": "しんせき"
       }
     ],
     "difficulty": "hard",
@@ -13217,17 +10897,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "国会",
-    "meaning": "National Diet, parliament, congress",
+    "meaning": "National Diet; parliament; congress",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "国",
-        "reading": "こっ"
-      },
-      {
-        "kanji": "会",
-        "reading": "かい"
+        "kanji": "国会",
+        "reading": "こっかい"
       }
     ],
     "difficulty": "medium",
@@ -13235,7 +10911,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "帯",
-    "meaning": "band (e.g. conduction, valence)",
+    "meaning": "band (e.g. conduction; valence)",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -13254,12 +10930,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "誕",
-        "reading": "たん"
-      },
-      {
-        "kanji": "生",
-        "reading": "じょう"
+        "kanji": "誕生",
+        "reading": "たんじょう"
       }
     ],
     "difficulty": "easy",
@@ -13272,12 +10944,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "参",
-        "reading": "さん"
-      },
-      {
-        "kanji": "加",
-        "reading": "か"
+        "kanji": "参加",
+        "reading": "さんか"
       }
     ],
     "difficulty": "easy",
@@ -13285,7 +10953,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "夜明け",
-    "meaning": "dawn, daybreak",
+    "meaning": "dawn; daybreak",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -13303,17 +10971,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "関連",
-    "meaning": "relation, connection, relevance",
+    "meaning": "relation; connection; relevance",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "関",
-        "reading": "かん"
-      },
-      {
-        "kanji": "連",
-        "reading": "れん"
+        "kanji": "関連",
+        "reading": "かんれん"
       }
     ],
     "difficulty": "easy",
@@ -13321,17 +10985,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "順番",
-    "meaning": "turn (in line), order of things",
+    "meaning": "turn (in line); order of things",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "順",
-        "reading": "じゅん"
-      },
-      {
-        "kanji": "番",
-        "reading": "ばん"
+        "kanji": "順番",
+        "reading": "じゅんばん"
       }
     ],
     "difficulty": "medium",
@@ -13339,17 +10999,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "穏やか",
-    "meaning": "calm, gentle, quiet",
+    "meaning": "calm; gentle; quiet",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "穏",
-        "reading": "おだ"
-      },
-      {
-        "kanji": "やか",
-        "reading": "やか"
+        "kanji": "穏やか",
+        "reading": "おだやか"
       }
     ],
     "difficulty": "hard",
@@ -13357,7 +11013,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "弾",
-    "meaning": "bullet, shot, shell",
+    "meaning": "bullet; shot; shell",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -13376,12 +11032,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "宗",
-        "reading": "しゅう"
-      },
-      {
-        "kanji": "教",
-        "reading": "きょう"
+        "kanji": "宗教",
+        "reading": "しゅうきょう"
       }
     ],
     "difficulty": "easy",
@@ -13389,17 +11041,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "完成",
-    "meaning": "(1) complete, completion, (2) perfection, accomplishment",
+    "meaning": "complete; completion; perfection; accomplishment",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "完",
-        "reading": "かん"
-      },
-      {
-        "kanji": "成",
-        "reading": "せい"
+        "kanji": "完成",
+        "reading": "かんせい"
       }
     ],
     "difficulty": "easy",
@@ -13407,21 +11055,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "お互い",
-    "meaning": "mutual, reciprocal, each other",
+    "meaning": "mutual; reciprocal; each other",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "お",
-        "reading": "お"
-      },
-      {
-        "kanji": "互",
-        "reading": "たが"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "お互い",
+        "reading": "おたがい"
       }
     ],
     "difficulty": "easy",
@@ -13443,17 +11083,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "程度",
-    "meaning": "degree, amount, grade, standard, of the order of (following a number)",
+    "meaning": "degree; amount; grade; standard; of the order of (following a number)",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "程",
-        "reading": "てい"
-      },
-      {
-        "kanji": "度",
-        "reading": "ど"
+        "kanji": "程度",
+        "reading": "ていど"
       }
     ],
     "difficulty": "easy",
@@ -13461,17 +11097,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "以来",
-    "meaning": "since, henceforth",
+    "meaning": "since; henceforth",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "以",
-        "reading": "い"
-      },
-      {
-        "kanji": "来",
-        "reading": "らい"
+        "kanji": "以来",
+        "reading": "いらい"
       }
     ],
     "difficulty": "easy",
@@ -13484,12 +11116,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "支",
-        "reading": "し"
-      },
-      {
-        "kanji": "店",
-        "reading": "てん"
+        "kanji": "支店",
+        "reading": "してん"
       }
     ],
     "difficulty": "hard",
@@ -13497,17 +11125,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "尊重",
-    "meaning": "respect, esteem, regard",
+    "meaning": "respect; esteem; regard",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "尊",
-        "reading": "そん"
-      },
-      {
-        "kanji": "重",
-        "reading": "ちょう"
+        "kanji": "尊重",
+        "reading": "そんちょう"
       }
     ],
     "difficulty": "hard",
@@ -13515,7 +11139,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "段",
-    "meaning": "step, stair, flight of steps, grade, rank, level",
+    "meaning": "step; stair; flight of steps; grade; rank; level",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -13529,17 +11153,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "政府",
-    "meaning": "government, administration",
+    "meaning": "government; administration",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "政",
-        "reading": "せい"
-      },
-      {
-        "kanji": "府",
-        "reading": "ふ"
+        "kanji": "政府",
+        "reading": "せいふ"
       }
     ],
     "difficulty": "easy",
@@ -13547,17 +11167,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "配達",
-    "meaning": "delivery, distribution",
+    "meaning": "delivery; distribution",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "配",
-        "reading": "はい"
-      },
-      {
-        "kanji": "達",
-        "reading": "たつ"
+        "kanji": "配達",
+        "reading": "はいたつ"
       }
     ],
     "difficulty": "medium",
@@ -13565,17 +11181,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "強盗",
-    "meaning": "robbery, burglary",
+    "meaning": "robbery; burglary",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "強",
-        "reading": "ごう"
-      },
-      {
-        "kanji": "盗",
-        "reading": "とう"
+        "kanji": "強盗",
+        "reading": "ごうとう"
       }
     ],
     "difficulty": "hard",
@@ -13588,12 +11200,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "駐",
-        "reading": "ちゅう"
-      },
-      {
-        "kanji": "車",
-        "reading": "しゃ"
+        "kanji": "駐車",
+        "reading": "ちゅうしゃ"
       }
     ],
     "difficulty": "medium",
@@ -13601,7 +11209,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "梅",
-    "meaning": "plum, plum-tree, lowest (of a three-tier ranking system)",
+    "meaning": "plum; plum-tree; lowest (of a three-tier ranking system)",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -13615,7 +11223,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "否",
-    "meaning": "no, the noes",
+    "meaning": "no; the noes",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -13629,17 +11237,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "厄介",
-    "meaning": "trouble, burden, care, bother",
+    "meaning": "trouble; burden; care; bother",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "厄",
-        "reading": "やっ"
-      },
-      {
-        "kanji": "介",
-        "reading": "かい"
+        "kanji": "厄介",
+        "reading": "やっかい"
       }
     ],
     "difficulty": "hard",
@@ -13675,7 +11279,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "方々",
-    "meaning": "persons, this and that, here and there, everywhere",
+    "meaning": "persons; this and that; here and there; everywhere",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -13694,12 +11298,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "国",
-        "reading": "こく"
-      },
-      {
-        "kanji": "語",
-        "reading": "ご"
+        "kanji": "国語",
+        "reading": "こくご"
       }
     ],
     "difficulty": "hard",
@@ -13707,17 +11307,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "能力",
-    "meaning": "ability, faculty",
+    "meaning": "ability; faculty",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "能",
-        "reading": "のう"
-      },
-      {
-        "kanji": "力",
-        "reading": "りょく"
+        "kanji": "能力",
+        "reading": "のうりょく"
       }
     ],
     "difficulty": "easy",
@@ -13739,17 +11335,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "支配",
-    "meaning": "rule, control, direction",
+    "meaning": "rule; control; direction",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "支",
-        "reading": "し"
-      },
-      {
-        "kanji": "配",
-        "reading": "はい"
+        "kanji": "支配",
+        "reading": "しはい"
       }
     ],
     "difficulty": "easy",
@@ -13757,17 +11349,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "材料",
-    "meaning": "ingredients, material",
+    "meaning": "ingredients; material",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "材",
-        "reading": "ざい"
-      },
-      {
-        "kanji": "料",
-        "reading": "りょう"
+        "kanji": "材料",
+        "reading": "ざいりょう"
       }
     ],
     "difficulty": "medium",
@@ -13775,17 +11363,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "名人",
-    "meaning": "master, expert",
+    "meaning": "master; expert",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "名",
-        "reading": "めい"
-      },
-      {
-        "kanji": "人",
-        "reading": "じん"
+        "kanji": "名人",
+        "reading": "めいじん"
       }
     ],
     "difficulty": "hard",
@@ -13807,17 +11391,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "僅か",
-    "meaning": "only, merely, a little, small quantity",
+    "meaning": "only; merely; a little; small quantity",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "僅",
-        "reading": "わず"
-      },
-      {
-        "kanji": "か",
-        "reading": "か"
+        "kanji": "僅か",
+        "reading": "わずか"
       }
     ],
     "difficulty": "hard",
@@ -13825,17 +11405,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "画家",
-    "meaning": "painter, artist",
+    "meaning": "painter; artist",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "画",
-        "reading": "が"
-      },
-      {
-        "kanji": "家",
-        "reading": "か"
+        "kanji": "画家",
+        "reading": "がか"
       }
     ],
     "difficulty": "hard",
@@ -13843,7 +11419,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "皆",
-    "meaning": "all, everyone, everybody",
+    "meaning": "all; everyone; everybody",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -13857,7 +11433,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "影",
-    "meaning": "shade, shadow, other side",
+    "meaning": "shade; shadow; other side",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -13871,17 +11447,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "感動",
-    "meaning": "being deeply moved, excitement, impression, deep emotion",
+    "meaning": "being deeply moved; excitement; impression; deep emotion",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "感",
-        "reading": "かん"
-      },
-      {
-        "kanji": "動",
-        "reading": "どう"
+        "kanji": "感動",
+        "reading": "かんどう"
       }
     ],
     "difficulty": "medium",
@@ -13889,17 +11461,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "現在",
-    "meaning": "present, up to now, nowadays, modern times, current",
+    "meaning": "present; up to now; nowadays; modern times; current",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "現",
-        "reading": "げん"
-      },
-      {
-        "kanji": "在",
-        "reading": "ざい"
+        "kanji": "現在",
+        "reading": "げんざい"
       }
     ],
     "difficulty": "easy",
@@ -13912,12 +11480,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "屋",
-        "reading": "や"
-      },
-      {
-        "kanji": "根",
-        "reading": "ね"
+        "kanji": "屋根",
+        "reading": "やね"
       }
     ],
     "difficulty": "medium",
@@ -13930,12 +11494,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "天",
-        "reading": "てん"
-      },
-      {
-        "kanji": "候",
-        "reading": "こう"
+        "kanji": "天候",
+        "reading": "てんこう"
       }
     ],
     "difficulty": "hard",
@@ -13943,17 +11503,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "自慢",
-    "meaning": "pride, boast",
+    "meaning": "pride; boast",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "自",
-        "reading": "じ"
-      },
-      {
-        "kanji": "慢",
-        "reading": "まん"
+        "kanji": "自慢",
+        "reading": "じまん"
       }
     ],
     "difficulty": "medium",
@@ -13966,12 +11522,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "失",
-        "reading": "しつ"
-      },
-      {
-        "kanji": "業",
-        "reading": "ぎょう"
+        "kanji": "失業",
+        "reading": "しつぎょう"
       }
     ],
     "difficulty": "hard",
@@ -13979,17 +11531,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "大戦",
-    "meaning": "great war, great battle",
+    "meaning": "great war; great battle",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "大",
-        "reading": "たい"
-      },
-      {
-        "kanji": "戦",
-        "reading": "せん"
+        "kanji": "大戦",
+        "reading": "たいせん"
       }
     ],
     "difficulty": "medium",
@@ -13997,17 +11545,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "価値",
-    "meaning": "value, worth, merit",
+    "meaning": "value; worth; merit",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "価",
-        "reading": "か"
-      },
-      {
-        "kanji": "値",
-        "reading": "ち"
+        "kanji": "価値",
+        "reading": "かち"
       }
     ],
     "difficulty": "easy",
@@ -14015,17 +11559,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "集まり",
-    "meaning": "gathering, meeting, assembly, collection",
+    "meaning": "gathering; meeting; assembly; collection",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "集",
-        "reading": "あつ"
-      },
-      {
-        "kanji": "まり",
-        "reading": "まり"
+        "kanji": "集まり",
+        "reading": "あつまり"
       }
     ],
     "difficulty": "medium",
@@ -14038,12 +11578,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "大",
-        "reading": "たい"
-      },
-      {
-        "kanji": "使",
-        "reading": "し"
+        "kanji": "大使",
+        "reading": "たいし"
       }
     ],
     "difficulty": "hard",
@@ -14056,12 +11592,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "分",
-        "reading": "ぶん"
-      },
-      {
-        "kanji": "析",
-        "reading": "せき"
+        "kanji": "分析",
+        "reading": "ぶんせき"
       }
     ],
     "difficulty": "easy",
@@ -14069,17 +11601,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "先日",
-    "meaning": "the other day, a few days ago",
+    "meaning": "the other day; a few days ago",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "先",
-        "reading": "せん"
-      },
-      {
-        "kanji": "日",
-        "reading": "じつ"
+        "kanji": "先日",
+        "reading": "せんじつ"
       }
     ],
     "difficulty": "medium",
@@ -14092,12 +11620,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "悲",
-        "reading": "ひ"
-      },
-      {
-        "kanji": "劇",
-        "reading": "げき"
+        "kanji": "悲劇",
+        "reading": "ひげき"
       }
     ],
     "difficulty": "medium",
@@ -14105,17 +11629,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "友情",
-    "meaning": "friendship, fellowship",
+    "meaning": "friendship; fellowship",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "友",
-        "reading": "ゆう"
-      },
-      {
-        "kanji": "情",
-        "reading": "じょう"
+        "kanji": "友情",
+        "reading": "ゆうじょう"
       }
     ],
     "difficulty": "hard",
@@ -14137,7 +11657,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "刀",
-    "meaning": "sword, saber, knife, engraving tool",
+    "meaning": "sword; saber; knife; engraving tool",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -14151,17 +11671,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "話題",
-    "meaning": "topic, subject",
+    "meaning": "topic; subject",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "話",
-        "reading": "わ"
-      },
-      {
-        "kanji": "題",
-        "reading": "だい"
+        "kanji": "話題",
+        "reading": "わだい"
       }
     ],
     "difficulty": "easy",
@@ -14169,17 +11685,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "通過",
-    "meaning": "passage through, passing",
+    "meaning": "passage through; passing",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "通",
-        "reading": "つう"
-      },
-      {
-        "kanji": "過",
-        "reading": "か"
+        "kanji": "通過",
+        "reading": "つうか"
       }
     ],
     "difficulty": "medium",
@@ -14187,21 +11699,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "滅多に",
-    "meaning": "rarely (with neg. verb), seldom",
+    "meaning": "rarely (with neg. verb); seldom",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "滅",
-        "reading": "めっ"
-      },
-      {
-        "kanji": "多",
-        "reading": "た"
-      },
-      {
-        "kanji": "に",
-        "reading": "に"
+        "kanji": "滅多に",
+        "reading": "めったに"
       }
     ],
     "difficulty": "hard",
@@ -14223,17 +11727,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "希望",
-    "meaning": "hope, wish, aspiration",
+    "meaning": "hope; wish; aspiration",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "希",
-        "reading": "き"
-      },
-      {
-        "kanji": "望",
-        "reading": "ぼう"
+        "kanji": "希望",
+        "reading": "きぼう"
       }
     ],
     "difficulty": "easy",
@@ -14241,17 +11741,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "様子",
-    "meaning": "aspect, state, appearance",
+    "meaning": "aspect; state; appearance",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "様",
-        "reading": "よう"
-      },
-      {
-        "kanji": "子",
-        "reading": "す"
+        "kanji": "様子",
+        "reading": "ようす"
       }
     ],
     "difficulty": "easy",
@@ -14259,17 +11755,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "交際",
-    "meaning": "company, friendship, association, society, acquaintance",
+    "meaning": "company; friendship; association; society; acquaintance",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "交",
-        "reading": "こう"
-      },
-      {
-        "kanji": "際",
-        "reading": "さい"
+        "kanji": "交際",
+        "reading": "こうさい"
       }
     ],
     "difficulty": "medium",
@@ -14277,7 +11769,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "程",
-    "meaning": "degree, extent, bounds, limit",
+    "meaning": "degree; extent; bounds; limit",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -14291,17 +11783,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "救助",
-    "meaning": "relief, aid, rescue",
+    "meaning": "relief; aid; rescue",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "救",
-        "reading": "きゅう"
-      },
-      {
-        "kanji": "助",
-        "reading": "じょ"
+        "kanji": "救助",
+        "reading": "きゅうじょ"
       }
     ],
     "difficulty": "hard",
@@ -14309,17 +11797,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "新た",
-    "meaning": "new, fresh, novel",
+    "meaning": "new; fresh; novel",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "新",
-        "reading": "あら"
-      },
-      {
-        "kanji": "た",
-        "reading": "た"
+        "kanji": "新た",
+        "reading": "あらた"
       }
     ],
     "difficulty": "easy",
@@ -14332,12 +11816,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "列",
-        "reading": "れっ"
-      },
-      {
-        "kanji": "車",
-        "reading": "しゃ"
+        "kanji": "列車",
+        "reading": "れっしゃ"
       }
     ],
     "difficulty": "medium",
@@ -14345,17 +11825,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "一種",
-    "meaning": "a species, a kind, a variety",
+    "meaning": "a species; a kind; a variety",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "一",
-        "reading": "いっ"
-      },
-      {
-        "kanji": "種",
-        "reading": "しゅ"
+        "kanji": "一種",
+        "reading": "いっしゅ"
       }
     ],
     "difficulty": "hard",
@@ -14363,17 +11839,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "考え",
-    "meaning": "thinking, thought, ideas, intention",
+    "meaning": "thinking; thought; ideas; intention",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "考",
-        "reading": "かんが"
-      },
-      {
-        "kanji": "え",
-        "reading": "え"
+        "kanji": "考え",
+        "reading": "かんがえ"
       }
     ],
     "difficulty": "easy",
@@ -14381,17 +11853,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "商売",
-    "meaning": "trade, business, commerce, transaction, occupation",
+    "meaning": "trade; business; commerce; transaction; occupation",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "商",
-        "reading": "しょう"
-      },
-      {
-        "kanji": "売",
-        "reading": "ばい"
+        "kanji": "商売",
+        "reading": "しょうばい"
       }
     ],
     "difficulty": "hard",
@@ -14399,17 +11867,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "欠席",
-    "meaning": "absence, non-attendance",
+    "meaning": "absence; non-attendance",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "欠",
-        "reading": "けっ"
-      },
-      {
-        "kanji": "席",
-        "reading": "せき"
+        "kanji": "欠席",
+        "reading": "けっせき"
       }
     ],
     "difficulty": "hard",
@@ -14417,17 +11881,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "絶対",
-    "meaning": "absolute, unconditional, absoluteness",
+    "meaning": "absolute; unconditional; absoluteness",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "絶",
-        "reading": "ぜっ"
-      },
-      {
-        "kanji": "対",
-        "reading": "たい"
+        "kanji": "絶対",
+        "reading": "ぜったい"
       }
     ],
     "difficulty": "easy",
@@ -14435,17 +11895,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "農家",
-    "meaning": "farmer, farm family",
+    "meaning": "farmer; farm family",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "農",
-        "reading": "のう"
-      },
-      {
-        "kanji": "家",
-        "reading": "か"
+        "kanji": "農家",
+        "reading": "のうか"
       }
     ],
     "difficulty": "hard",
@@ -14453,17 +11909,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "幾つ",
-    "meaning": "how many?, how old?",
+    "meaning": "how many?; how old?",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "幾",
-        "reading": "いく"
-      },
-      {
-        "kanji": "つ",
-        "reading": "つ"
+        "kanji": "幾つ",
+        "reading": "いくつ"
       }
     ],
     "difficulty": "hard",
@@ -14471,17 +11923,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "信号",
-    "meaning": "traffic lights, signal, semaphore",
+    "meaning": "traffic lights; signal; semaphore",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "信",
-        "reading": "しん"
-      },
-      {
-        "kanji": "号",
-        "reading": "ごう"
+        "kanji": "信号",
+        "reading": "しんごう"
       }
     ],
     "difficulty": "medium",
@@ -14489,17 +11937,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "生命",
-    "meaning": "life, existence",
+    "meaning": "life; existence",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "生",
-        "reading": "せい"
-      },
-      {
-        "kanji": "命",
-        "reading": "めい"
+        "kanji": "生命",
+        "reading": "せいめい"
       }
     ],
     "difficulty": "easy",
@@ -14507,17 +11951,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "交換",
-    "meaning": "exchange, interchange, reciprocity",
+    "meaning": "exchange; interchange; reciprocity",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "交",
-        "reading": "こう"
-      },
-      {
-        "kanji": "換",
-        "reading": "かん"
+        "kanji": "交換",
+        "reading": "こうかん"
       }
     ],
     "difficulty": "easy",
@@ -14530,12 +11970,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "知",
-        "reading": "ち"
-      },
-      {
-        "kanji": "事",
-        "reading": "じ"
+        "kanji": "知事",
+        "reading": "ちじ"
       }
     ],
     "difficulty": "medium",
@@ -14543,17 +11979,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "爆発",
-    "meaning": "explosion, detonation, eruption",
+    "meaning": "explosion; detonation; eruption",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "爆",
-        "reading": "ばく"
-      },
-      {
-        "kanji": "発",
-        "reading": "はつ"
+        "kanji": "爆発",
+        "reading": "ばくはつ"
       }
     ],
     "difficulty": "easy",
@@ -14561,7 +11993,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "害",
-    "meaning": "injury, harm, evil influence, damage",
+    "meaning": "injury; harm; evil influence; damage",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -14580,12 +12012,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "自",
-        "reading": "じ"
-      },
-      {
-        "kanji": "殺",
-        "reading": "さつ"
+        "kanji": "自殺",
+        "reading": "じさつ"
       }
     ],
     "difficulty": "easy",
@@ -14593,17 +12021,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "承知",
-    "meaning": "consent, acceptance, assent, admitting",
+    "meaning": "consent; acceptance; assent; admitting",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "承",
-        "reading": "しょう"
-      },
-      {
-        "kanji": "知",
-        "reading": "ち"
+        "kanji": "承知",
+        "reading": "しょうち"
       }
     ],
     "difficulty": "hard",
@@ -14611,17 +12035,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "宇宙",
-    "meaning": "universe, cosmos, space",
+    "meaning": "universe; cosmos; space",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "宇",
-        "reading": "う"
-      },
-      {
-        "kanji": "宙",
-        "reading": "ちゅう"
+        "kanji": "宇宙",
+        "reading": "うちゅう"
       }
     ],
     "difficulty": "easy",
@@ -14629,17 +12049,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "適切",
-    "meaning": "pertinent, appropriate, adequate, relevance",
+    "meaning": "pertinent; appropriate; adequate; relevance",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "適",
-        "reading": "てき"
-      },
-      {
-        "kanji": "切",
-        "reading": "せつ"
+        "kanji": "適切",
+        "reading": "てきせつ"
       }
     ],
     "difficulty": "medium",
@@ -14647,17 +12063,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "管理",
-    "meaning": "control, management (e.g. of a business)",
+    "meaning": "control; management (e.g. of a business)",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "管",
-        "reading": "かん"
-      },
-      {
-        "kanji": "理",
-        "reading": "り"
+        "kanji": "管理",
+        "reading": "かんり"
       }
     ],
     "difficulty": "easy",
@@ -14665,17 +12077,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "豊か",
-    "meaning": "abundant, wealthy, plentiful, rich",
+    "meaning": "abundant; wealthy; plentiful; rich",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "豊",
-        "reading": "ゆた"
-      },
-      {
-        "kanji": "か",
-        "reading": "か"
+        "kanji": "豊か",
+        "reading": "ゆたか"
       }
     ],
     "difficulty": "medium",
@@ -14683,17 +12091,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "競技",
-    "meaning": "game, match, contest",
+    "meaning": "game; match; contest",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "競",
-        "reading": "きょう"
-      },
-      {
-        "kanji": "技",
-        "reading": "ぎ"
+        "kanji": "競技",
+        "reading": "きょうぎ"
       }
     ],
     "difficulty": "medium",
@@ -14701,17 +12105,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "設計",
-    "meaning": "plan, design",
+    "meaning": "plan; design",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "設",
-        "reading": "せっ"
-      },
-      {
-        "kanji": "計",
-        "reading": "けい"
+        "kanji": "設計",
+        "reading": "せっけい"
       }
     ],
     "difficulty": "easy",
@@ -14719,17 +12119,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "汚染",
-    "meaning": "pollution, contamination",
+    "meaning": "pollution; contamination",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "汚",
-        "reading": "お"
-      },
-      {
-        "kanji": "染",
-        "reading": "せん"
+        "kanji": "汚染",
+        "reading": "おせん"
       }
     ],
     "difficulty": "medium",
@@ -14737,17 +12133,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "調子",
-    "meaning": "tune, tone, key",
+    "meaning": "tune; tone; key",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "調",
-        "reading": "ちょう"
-      },
-      {
-        "kanji": "子",
-        "reading": "し"
+        "kanji": "調子",
+        "reading": "ちょうし"
       }
     ],
     "difficulty": "easy",
@@ -14755,17 +12147,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "海外",
-    "meaning": "foreign, abroad, overseas",
+    "meaning": "foreign; abroad; overseas",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "海",
-        "reading": "かい"
-      },
-      {
-        "kanji": "外",
-        "reading": "がい"
+        "kanji": "海外",
+        "reading": "かいがい"
       }
     ],
     "difficulty": "easy",
@@ -14773,17 +12161,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "安定",
-    "meaning": "stability, equilibrium",
+    "meaning": "stability; equilibrium",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "安",
-        "reading": "あん"
-      },
-      {
-        "kanji": "定",
-        "reading": "てい"
+        "kanji": "安定",
+        "reading": "あんてい"
       }
     ],
     "difficulty": "easy",
@@ -14796,12 +12180,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "記",
-        "reading": "き"
-      },
-      {
-        "kanji": "者",
-        "reading": "しゃ"
+        "kanji": "記者",
+        "reading": "きしゃ"
       }
     ],
     "difficulty": "easy",
@@ -14809,17 +12189,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "負け",
-    "meaning": "defeat, loss, losing (a game)",
+    "meaning": "defeat; loss; losing (a game)",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "負",
-        "reading": "ま"
-      },
-      {
-        "kanji": "け",
-        "reading": "け"
+        "kanji": "負け",
+        "reading": "まけ"
       }
     ],
     "difficulty": "easy",
@@ -14827,17 +12203,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "流れ",
-    "meaning": "stream, current",
+    "meaning": "stream; current",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "流",
-        "reading": "なが"
-      },
-      {
-        "kanji": "れ",
-        "reading": "れ"
+        "kanji": "流れ",
+        "reading": "ながれ"
       }
     ],
     "difficulty": "easy",
@@ -14845,17 +12217,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "評価",
-    "meaning": "valuation, estimation, assessment, evaluation",
+    "meaning": "valuation; estimation; assessment; evaluation",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "評",
-        "reading": "ひょう"
-      },
-      {
-        "kanji": "価",
-        "reading": "か"
+        "kanji": "評価",
+        "reading": "ひょうか"
       }
     ],
     "difficulty": "easy",
@@ -14868,12 +12236,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "憲",
-        "reading": "けん"
-      },
-      {
-        "kanji": "法",
-        "reading": "ぽう"
+        "kanji": "憲法",
+        "reading": "けんぽう"
       }
     ],
     "difficulty": "medium",
@@ -14881,17 +12245,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "劇場",
-    "meaning": "theatre, playhouse",
+    "meaning": "theatre; playhouse",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "劇",
-        "reading": "げき"
-      },
-      {
-        "kanji": "場",
-        "reading": "じょう"
+        "kanji": "劇場",
+        "reading": "げきじょう"
       }
     ],
     "difficulty": "easy",
@@ -14899,17 +12259,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "働き",
-    "meaning": "work, labor",
+    "meaning": "work; labor",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "働",
-        "reading": "はたら"
-      },
-      {
-        "kanji": "き",
-        "reading": "き"
+        "kanji": "働き",
+        "reading": "はたらき"
       }
     ],
     "difficulty": "medium",
@@ -14922,16 +12278,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "停",
-        "reading": "てい"
-      },
-      {
-        "kanji": "留",
-        "reading": "りゅう"
-      },
-      {
-        "kanji": "所",
-        "reading": "じょ"
+        "kanji": "停留所",
+        "reading": "ていりゅうじょ"
       }
     ],
     "difficulty": "hard",
@@ -14953,7 +12301,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "癖",
-    "meaning": "a habit (often a bad habit), peculiarity",
+    "meaning": "a habit (often a bad habit); peculiarity",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -14967,7 +12315,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "詩",
-    "meaning": "poem, verse of poetry",
+    "meaning": "poem; verse of poetry",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -14981,7 +12329,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "上",
-    "meaning": "upper, outer, surface",
+    "meaning": "upper; outer; surface",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -14995,17 +12343,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "保存",
-    "meaning": "preservation, conservation, storage, maintenance",
+    "meaning": "preservation; conservation; storage; maintenance",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "保",
-        "reading": "ほ"
-      },
-      {
-        "kanji": "存",
-        "reading": "ぞん"
+        "kanji": "保存",
+        "reading": "ほぞん"
       }
     ],
     "difficulty": "easy",
@@ -15018,12 +12362,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "適",
-        "reading": "てき"
-      },
-      {
-        "kanji": "度",
-        "reading": "ど"
+        "kanji": "適度",
+        "reading": "てきど"
       }
     ],
     "difficulty": "hard",
@@ -15036,12 +12376,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "横",
-        "reading": "おう"
-      },
-      {
-        "kanji": "断",
-        "reading": "だん"
+        "kanji": "横断",
+        "reading": "おうだん"
       }
     ],
     "difficulty": "hard",
@@ -15068,12 +12404,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "夕",
-        "reading": "ゆう"
-      },
-      {
-        "kanji": "べ",
-        "reading": "べ"
+        "kanji": "夕べ",
+        "reading": "ゆうべ"
       }
     ],
     "difficulty": "hard",
@@ -15081,17 +12413,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "専攻",
-    "meaning": "major subject, special study",
+    "meaning": "major subject; special study",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "専",
-        "reading": "せん"
-      },
-      {
-        "kanji": "攻",
-        "reading": "こう"
+        "kanji": "専攻",
+        "reading": "せんこう"
       }
     ],
     "difficulty": "hard",
@@ -15099,17 +12427,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "答案",
-    "meaning": "examination paper, examination script",
+    "meaning": "examination paper; examination script",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "答",
-        "reading": "とう"
-      },
-      {
-        "kanji": "案",
-        "reading": "あん"
+        "kanji": "答案",
+        "reading": "とうあん"
       }
     ],
     "difficulty": "hard",
@@ -15117,17 +12441,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "寄付",
-    "meaning": "contribution, donation",
+    "meaning": "contribution; donation",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "寄",
-        "reading": "き"
-      },
-      {
-        "kanji": "付",
-        "reading": "ふ"
+        "kanji": "寄付",
+        "reading": "きふ"
       }
     ],
     "difficulty": "medium",
@@ -15135,7 +12455,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "円",
-    "meaning": "circle, money",
+    "meaning": "circle; money",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -15149,7 +12469,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "係",
-    "meaning": "official, duty, person in charge",
+    "meaning": "official; duty; person in charge",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -15163,7 +12483,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "偶",
-    "meaning": "even number, couple, man and wife, friend",
+    "meaning": "even number; couple; man and wife; friend",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -15177,17 +12497,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "検査",
-    "meaning": "inspection (e.g. customs, factory), examination",
+    "meaning": "inspection (e.g. customs; factory); examination",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "検",
-        "reading": "けん"
-      },
-      {
-        "kanji": "査",
-        "reading": "さ"
+        "kanji": "検査",
+        "reading": "けんさ"
       }
     ],
     "difficulty": "easy",
@@ -15195,7 +12511,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "位",
-    "meaning": "grade, rank, about",
+    "meaning": "grade; rank; about",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -15209,17 +12525,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "維持",
-    "meaning": "maintenance, preservation",
+    "meaning": "maintenance; preservation",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "維",
-        "reading": "い"
-      },
-      {
-        "kanji": "持",
-        "reading": "じ"
+        "kanji": "維持",
+        "reading": "いじ"
       }
     ],
     "difficulty": "easy",
@@ -15227,7 +12539,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "陰",
-    "meaning": "shade, shadow, other side",
+    "meaning": "shade; shadow; other side",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -15241,17 +12553,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "節約",
-    "meaning": "economising, saving",
+    "meaning": "economising; saving",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "節",
-        "reading": "せつ"
-      },
-      {
-        "kanji": "約",
-        "reading": "やく"
+        "kanji": "節約",
+        "reading": "せつやく"
       }
     ],
     "difficulty": "hard",
@@ -15259,17 +12567,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "光景",
-    "meaning": "scene, spectacle",
+    "meaning": "scene; spectacle",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "光",
-        "reading": "こう"
-      },
-      {
-        "kanji": "景",
-        "reading": "けい"
+        "kanji": "光景",
+        "reading": "こうけい"
       }
     ],
     "difficulty": "hard",
@@ -15277,17 +12581,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "他人",
-    "meaning": "another person, unrelated person, outsider, stranger",
+    "meaning": "another person; unrelated person; outsider; stranger",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "他",
-        "reading": "た"
-      },
-      {
-        "kanji": "人",
-        "reading": "にん"
+        "kanji": "他人",
+        "reading": "たにん"
       }
     ],
     "difficulty": "easy",
@@ -15295,17 +12595,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "祝い",
-    "meaning": "celebration, festival",
+    "meaning": "celebration; festival",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "祝",
-        "reading": "いわ"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "祝い",
+        "reading": "いわい"
       }
     ],
     "difficulty": "hard",
@@ -15313,17 +12609,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "主婦",
-    "meaning": "housewife, mistress",
+    "meaning": "housewife; mistress",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "主",
-        "reading": "しゅ"
-      },
-      {
-        "kanji": "婦",
-        "reading": "ふ"
+        "kanji": "主婦",
+        "reading": "しゅふ"
       }
     ],
     "difficulty": "medium",
@@ -15331,17 +12623,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "思わず",
-    "meaning": "unintentional, spontaneous",
+    "meaning": "unintentional; spontaneous",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "思",
-        "reading": "おも"
-      },
-      {
-        "kanji": "わず",
-        "reading": "わず"
+        "kanji": "思わず",
+        "reading": "おもわず"
       }
     ],
     "difficulty": "medium",
@@ -15349,17 +12637,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "団体",
-    "meaning": "organization, association",
+    "meaning": "organization; association",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "団",
-        "reading": "だん"
-      },
-      {
-        "kanji": "体",
-        "reading": "たい"
+        "kanji": "団体",
+        "reading": "だんたい"
       }
     ],
     "difficulty": "easy",
@@ -15367,17 +12651,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "日常",
-    "meaning": "ordinary, regular, everyday, usual",
+    "meaning": "ordinary; regular; everyday; usual",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "日",
-        "reading": "にち"
-      },
-      {
-        "kanji": "常",
-        "reading": "じょう"
+        "kanji": "日常",
+        "reading": "にちじょう"
       }
     ],
     "difficulty": "easy",
@@ -15385,17 +12665,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "基本",
-    "meaning": "foundation, basis, standard",
+    "meaning": "foundation; basis; standard",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "基",
-        "reading": "き"
-      },
-      {
-        "kanji": "本",
-        "reading": "ほん"
+        "kanji": "基本",
+        "reading": "きほん"
       }
     ],
     "difficulty": "easy",
@@ -15403,7 +12679,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "敵",
-    "meaning": "enemy, rival",
+    "meaning": "enemy; rival",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -15417,17 +12693,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "製品",
-    "meaning": "manufactured goods, finished goods",
+    "meaning": "manufactured goods; finished goods",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "製",
-        "reading": "せい"
-      },
-      {
-        "kanji": "品",
-        "reading": "ひん"
+        "kanji": "製品",
+        "reading": "せいひん"
       }
     ],
     "difficulty": "easy",
@@ -15435,17 +12707,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "案内",
-    "meaning": "information, guidance, leading",
+    "meaning": "information; guidance; leading",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "案",
-        "reading": "あん"
-      },
-      {
-        "kanji": "内",
-        "reading": "ない"
+        "kanji": "案内",
+        "reading": "あんない"
       }
     ],
     "difficulty": "easy",
@@ -15458,12 +12726,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "電",
-        "reading": "でん"
-      },
-      {
-        "kanji": "子",
-        "reading": "し"
+        "kanji": "電子",
+        "reading": "でんし"
       }
     ],
     "difficulty": "easy",
@@ -15471,17 +12735,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "拡大",
-    "meaning": "magnification, enlargement",
+    "meaning": "magnification; enlargement",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "拡",
-        "reading": "かく"
-      },
-      {
-        "kanji": "大",
-        "reading": "だい"
+        "kanji": "拡大",
+        "reading": "かくだい"
       }
     ],
     "difficulty": "easy",
@@ -15489,17 +12749,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "一致",
-    "meaning": "(1) coincidence, agreement, (2) conformity",
+    "meaning": "coincidence; agreement; conformity",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "一",
-        "reading": "いっ"
-      },
-      {
-        "kanji": "致",
-        "reading": "ち"
+        "kanji": "一致",
+        "reading": "いっち"
       }
     ],
     "difficulty": "medium",
@@ -15521,17 +12777,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "税金",
-    "meaning": "tax, duty",
+    "meaning": "tax; duty",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "税",
-        "reading": "ぜい"
-      },
-      {
-        "kanji": "金",
-        "reading": "きん"
+        "kanji": "税金",
+        "reading": "ぜいきん"
       }
     ],
     "difficulty": "medium",
@@ -15553,17 +12805,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "強力",
-    "meaning": "herculean strength, mountain carrier-guide",
+    "meaning": "herculean strength; mountain carrier-guide",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "強",
-        "reading": "きょう"
-      },
-      {
-        "kanji": "力",
-        "reading": "りょく"
+        "kanji": "強力",
+        "reading": "きょうりょく"
       }
     ],
     "difficulty": "medium",
@@ -15576,12 +12824,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "現",
-        "reading": "げん"
-      },
-      {
-        "kanji": "象",
-        "reading": "しょう"
+        "kanji": "現象",
+        "reading": "げんしょう"
       }
     ],
     "difficulty": "medium",
@@ -15589,17 +12833,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "主張",
-    "meaning": "claim, request, insistence, assertion",
+    "meaning": "claim; request; insistence; assertion",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "主",
-        "reading": "しゅ"
-      },
-      {
-        "kanji": "張",
-        "reading": "ちょう"
+        "kanji": "主張",
+        "reading": "しゅちょう"
       }
     ],
     "difficulty": "easy",
@@ -15607,7 +12847,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "音",
-    "meaning": "sound, note",
+    "meaning": "sound; note",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -15621,17 +12861,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "小屋",
-    "meaning": "hut, cabin, shed, (animal) pen",
+    "meaning": "hut; cabin; shed; (animal) pen",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "小",
-        "reading": "こ"
-      },
-      {
-        "kanji": "屋",
-        "reading": "や"
+        "kanji": "小屋",
+        "reading": "こや"
       }
     ],
     "difficulty": "hard",
@@ -15639,17 +12875,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "個人",
-    "meaning": "individual, private person, personal, private",
+    "meaning": "individual; private person; personal; private",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "個",
-        "reading": "こ"
-      },
-      {
-        "kanji": "人",
-        "reading": "じん"
+        "kanji": "個人",
+        "reading": "こじん"
       }
     ],
     "difficulty": "easy",
@@ -15657,7 +12889,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "苦手",
-    "meaning": "poor (at), weak (in), dislike (of)",
+    "meaning": "poor (at); weak (in); dislike (of)",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -15671,17 +12903,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "通行",
-    "meaning": "passage, passing",
+    "meaning": "passage; passing",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "通",
-        "reading": "つう"
-      },
-      {
-        "kanji": "行",
-        "reading": "こう"
+        "kanji": "通行",
+        "reading": "つうこう"
       }
     ],
     "difficulty": "hard",
@@ -15703,17 +12931,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "知恵",
-    "meaning": "wisdom, wit, sagacity, sense, intelligence, advice",
+    "meaning": "wisdom; wit; sagacity; sense; intelligence; advice",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "知",
-        "reading": "ち"
-      },
-      {
-        "kanji": "恵",
-        "reading": "え"
+        "kanji": "知恵",
+        "reading": "ちえ"
       }
     ],
     "difficulty": "hard",
@@ -15721,17 +12945,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "宝石",
-    "meaning": "gem, jewel",
+    "meaning": "gem; jewel",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "宝",
-        "reading": "ほう"
-      },
-      {
-        "kanji": "石",
-        "reading": "せき"
+        "kanji": "宝石",
+        "reading": "ほうせき"
       }
     ],
     "difficulty": "medium",
@@ -15739,17 +12959,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "婚約",
-    "meaning": "engagement, betrothal",
+    "meaning": "engagement; betrothal",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "婚",
-        "reading": "こん"
-      },
-      {
-        "kanji": "約",
-        "reading": "やく"
+        "kanji": "婚約",
+        "reading": "こんやく"
       }
     ],
     "difficulty": "hard",
@@ -15771,17 +12987,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "年寄",
-    "meaning": "old people, the aged",
+    "meaning": "old people; the aged",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "年",
-        "reading": "とし"
-      },
-      {
-        "kanji": "寄",
-        "reading": "より"
+        "kanji": "年寄",
+        "reading": "としより"
       }
     ],
     "difficulty": "hard",
@@ -15794,12 +13006,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "外",
-        "reading": "がい"
-      },
-      {
-        "kanji": "交",
-        "reading": "こう"
+        "kanji": "外交",
+        "reading": "がいこう"
       }
     ],
     "difficulty": "medium",
@@ -15807,17 +13015,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "観客",
-    "meaning": "audience, spectator(s)",
+    "meaning": "audience; spectator(s)",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "観",
-        "reading": "かん"
-      },
-      {
-        "kanji": "客",
-        "reading": "きゃく"
+        "kanji": "観客",
+        "reading": "かんきゃく"
       }
     ],
     "difficulty": "medium",
@@ -15830,12 +13034,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "衛",
-        "reading": "えい"
-      },
-      {
-        "kanji": "星",
-        "reading": "せい"
+        "kanji": "衛星",
+        "reading": "えいせい"
       }
     ],
     "difficulty": "medium",
@@ -15843,17 +13043,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "義務",
-    "meaning": "duty, obligation, responsibility",
+    "meaning": "duty; obligation; responsibility",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "義",
-        "reading": "ぎ"
-      },
-      {
-        "kanji": "務",
-        "reading": "む"
+        "kanji": "義務",
+        "reading": "ぎむ"
       }
     ],
     "difficulty": "medium",
@@ -15866,12 +13062,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "候",
-        "reading": "こう"
-      },
-      {
-        "kanji": "補",
-        "reading": "ほ"
+        "kanji": "候補",
+        "reading": "こうほ"
       }
     ],
     "difficulty": "easy",
@@ -15879,17 +13071,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "水準",
-    "meaning": "(1) water level, (2) level, standard",
+    "meaning": "water level; level; standard",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "水",
-        "reading": "すい"
-      },
-      {
-        "kanji": "準",
-        "reading": "じゅん"
+        "kanji": "水準",
+        "reading": "すいじゅん"
       }
     ],
     "difficulty": "hard",
@@ -15897,17 +13085,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "平ら",
-    "meaning": "flatness, level, smooth, calm, plain",
+    "meaning": "flatness; level; smooth; calm; plain",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "平",
-        "reading": "たい"
-      },
-      {
-        "kanji": "ら",
-        "reading": "ら"
+        "kanji": "平ら",
+        "reading": "たいら"
       }
     ],
     "difficulty": "hard",
@@ -15915,17 +13099,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "作物",
-    "meaning": "produce (e.g. agricultural), crops",
+    "meaning": "produce (e.g. agricultural); crops",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "作",
-        "reading": "さく"
-      },
-      {
-        "kanji": "物",
-        "reading": "もつ"
+        "kanji": "作物",
+        "reading": "さくもつ"
       }
     ],
     "difficulty": "hard",
@@ -15933,7 +13113,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "飯",
-    "meaning": "(sl) meals, food",
+    "meaning": "(sl) meals; food",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -15947,7 +13127,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "型",
-    "meaning": "mold, model, style, shape, data-type",
+    "meaning": "mold; model; style; shape; data-type",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -15961,17 +13141,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "収入",
-    "meaning": "income, receipts, revenue",
+    "meaning": "income; receipts; revenue",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "収",
-        "reading": "しゅう"
-      },
-      {
-        "kanji": "入",
-        "reading": "にゅう"
+        "kanji": "収入",
+        "reading": "しゅうにゅう"
       }
     ],
     "difficulty": "easy",
@@ -15984,12 +13160,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "広",
-        "reading": "こう"
-      },
-      {
-        "kanji": "告",
-        "reading": "こく"
+        "kanji": "広告",
+        "reading": "こうこく"
       }
     ],
     "difficulty": "easy",
@@ -16002,12 +13174,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "帰",
-        "reading": "き"
-      },
-      {
-        "kanji": "宅",
-        "reading": "たく"
+        "kanji": "帰宅",
+        "reading": "きたく"
       }
     ],
     "difficulty": "medium",
@@ -16015,17 +13183,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "暮れ",
-    "meaning": "year end, sunset, nightfall, end",
+    "meaning": "year end; sunset; nightfall; end",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "暮",
-        "reading": "く"
-      },
-      {
-        "kanji": "れ",
-        "reading": "れ"
+        "kanji": "暮れ",
+        "reading": "くれ"
       }
     ],
     "difficulty": "hard",
@@ -16038,12 +13202,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "禁",
-        "reading": "きん"
-      },
-      {
-        "kanji": "煙",
-        "reading": "えん"
+        "kanji": "禁煙",
+        "reading": "きんえん"
       }
     ],
     "difficulty": "hard",
@@ -16051,17 +13211,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "寧ろ",
-    "meaning": "rather, better, instead",
+    "meaning": "rather; better; instead",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "寧",
-        "reading": "むし"
-      },
-      {
-        "kanji": "ろ",
-        "reading": "ろ"
+        "kanji": "寧ろ",
+        "reading": "むしろ"
       }
     ],
     "difficulty": "hard",
@@ -16069,17 +13225,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "疑問",
-    "meaning": "question, problem, doubt, guess",
+    "meaning": "question; problem; doubt; guess",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "疑",
-        "reading": "ぎ"
-      },
-      {
-        "kanji": "問",
-        "reading": "もん"
+        "kanji": "疑問",
+        "reading": "ぎもん"
       }
     ],
     "difficulty": "medium",
@@ -16087,17 +13239,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "供給",
-    "meaning": "supply, provision",
+    "meaning": "supply; provision",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "供",
-        "reading": "きょう"
-      },
-      {
-        "kanji": "給",
-        "reading": "きゅう"
+        "kanji": "供給",
+        "reading": "きょうきゅう"
       }
     ],
     "difficulty": "medium",
@@ -16105,17 +13253,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "議員",
-    "meaning": "member of the Diet, congress or parliament",
+    "meaning": "member of the Diet; congress or parliament",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "議",
-        "reading": "ぎ"
-      },
-      {
-        "kanji": "員",
-        "reading": "いん"
+        "kanji": "議員",
+        "reading": "ぎいん"
       }
     ],
     "difficulty": "easy",
@@ -16123,17 +13267,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "最低",
-    "meaning": "least, lowest, worst",
+    "meaning": "least; lowest; worst",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "最",
-        "reading": "さい"
-      },
-      {
-        "kanji": "低",
-        "reading": "てい"
+        "kanji": "最低",
+        "reading": "さいてい"
       }
     ],
     "difficulty": "easy",
@@ -16141,17 +13281,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "科目",
-    "meaning": "(school) subject, curriculum, course",
+    "meaning": "(school) subject; curriculum; course",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "科",
-        "reading": "か"
-      },
-      {
-        "kanji": "目",
-        "reading": "もく"
+        "kanji": "科目",
+        "reading": "かもく"
       }
     ],
     "difficulty": "hard",
@@ -16164,12 +13300,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "長",
-        "reading": "ちょう"
-      },
-      {
-        "kanji": "期",
-        "reading": "き"
+        "kanji": "長期",
+        "reading": "ちょうき"
       }
     ],
     "difficulty": "medium",
@@ -16177,17 +13309,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "空き",
-    "meaning": "room, time to spare, emptiness",
+    "meaning": "room; time to spare; emptiness",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "空",
-        "reading": "あ"
-      },
-      {
-        "kanji": "き",
-        "reading": "き"
+        "kanji": "空き",
+        "reading": "あき"
       }
     ],
     "difficulty": "hard",
@@ -16195,17 +13323,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "芝居",
-    "meaning": "play, drama",
+    "meaning": "play; drama",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "芝",
-        "reading": "しば"
-      },
-      {
-        "kanji": "居",
-        "reading": "い"
+        "kanji": "芝居",
+        "reading": "しばい"
       }
     ],
     "difficulty": "hard",
@@ -16213,17 +13337,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "土地",
-    "meaning": "plot of land, lot, soil",
+    "meaning": "plot of land; lot; soil",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "土",
-        "reading": "と"
-      },
-      {
-        "kanji": "地",
-        "reading": "ち"
+        "kanji": "土地",
+        "reading": "とち"
       }
     ],
     "difficulty": "easy",
@@ -16231,7 +13351,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "塀",
-    "meaning": "wall, fence",
+    "meaning": "wall; fence",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -16250,12 +13370,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "離",
-        "reading": "り"
-      },
-      {
-        "kanji": "婚",
-        "reading": "こん"
+        "kanji": "離婚",
+        "reading": "りこん"
       }
     ],
     "difficulty": "medium",
@@ -16263,17 +13379,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "共同",
-    "meaning": "cooperation, association, collaboration, joint",
+    "meaning": "cooperation; association; collaboration; joint",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "共",
-        "reading": "きょう"
-      },
-      {
-        "kanji": "同",
-        "reading": "どう"
+        "kanji": "共同",
+        "reading": "きょうどう"
       }
     ],
     "difficulty": "medium",
@@ -16281,17 +13393,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "住民",
-    "meaning": "citizens, inhabitants, residents, population",
+    "meaning": "citizens; inhabitants; residents; population",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "住",
-        "reading": "じゅう"
-      },
-      {
-        "kanji": "民",
-        "reading": "みん"
+        "kanji": "住民",
+        "reading": "じゅうみん"
       }
     ],
     "difficulty": "easy",
@@ -16299,7 +13407,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "街",
-    "meaning": "(1) town, (2) street, road",
+    "meaning": "town; street; road",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -16313,17 +13421,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "感覚",
-    "meaning": "sense, sensation",
+    "meaning": "sense; sensation",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "感",
-        "reading": "かん"
-      },
-      {
-        "kanji": "覚",
-        "reading": "かく"
+        "kanji": "感覚",
+        "reading": "かんかく"
       }
     ],
     "difficulty": "easy",
@@ -16331,7 +13435,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "居眠り",
-    "meaning": "dozing, nodding off",
+    "meaning": "dozing; nodding off",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -16349,17 +13453,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "緊張",
-    "meaning": "tension, mental strain, nervousness",
+    "meaning": "tension; mental strain; nervousness",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "緊",
-        "reading": "きん"
-      },
-      {
-        "kanji": "張",
-        "reading": "ちょう"
+        "kanji": "緊張",
+        "reading": "きんちょう"
       }
     ],
     "difficulty": "medium",
@@ -16372,12 +13472,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "物",
-        "reading": "もの"
-      },
-      {
-        "kanji": "音",
-        "reading": "おと"
+        "kanji": "物音",
+        "reading": "ものおと"
       }
     ],
     "difficulty": "hard",
@@ -16385,17 +13481,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "変化",
-    "meaning": "goblin, ghost, apparition, bugbear",
+    "meaning": "goblin; ghost; apparition; bugbear",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "変",
-        "reading": "へん"
-      },
-      {
-        "kanji": "化",
-        "reading": "か"
+        "kanji": "変化",
+        "reading": "へんか"
       }
     ],
     "difficulty": "easy",
@@ -16403,7 +13495,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "節",
-    "meaning": "tune, tone, knot, knob, point",
+    "meaning": "tune; tone; knot; knob; point",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -16417,17 +13509,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "検討",
-    "meaning": "consideration, examination, investigation, study, scrutiny",
+    "meaning": "consideration; examination; investigation; study; scrutiny",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "検",
-        "reading": "けん"
-      },
-      {
-        "kanji": "討",
-        "reading": "とう"
+        "kanji": "検討",
+        "reading": "けんとう"
       }
     ],
     "difficulty": "easy",
@@ -16435,17 +13523,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "別に",
-    "meaning": "(not) particularly, nothing",
+    "meaning": "(not) particularly; nothing",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "別",
-        "reading": "べつ"
-      },
-      {
-        "kanji": "に",
-        "reading": "に"
+        "kanji": "別に",
+        "reading": "べつに"
       }
     ],
     "difficulty": "easy",
@@ -16453,17 +13537,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "財産",
-    "meaning": "property, fortune, assets",
+    "meaning": "property; fortune; assets",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "財",
-        "reading": "ざい"
-      },
-      {
-        "kanji": "産",
-        "reading": "さん"
+        "kanji": "財産",
+        "reading": "ざいさん"
       }
     ],
     "difficulty": "medium",
@@ -16485,17 +13565,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "発展",
-    "meaning": "development, growth",
+    "meaning": "development; growth",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "発",
-        "reading": "はっ"
-      },
-      {
-        "kanji": "展",
-        "reading": "てん"
+        "kanji": "発展",
+        "reading": "はってん"
       }
     ],
     "difficulty": "medium",
@@ -16503,17 +13579,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "不安",
-    "meaning": "anxiety, uneasiness, insecurity, suspense",
+    "meaning": "anxiety; uneasiness; insecurity; suspense",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "不",
-        "reading": "ふ"
-      },
-      {
-        "kanji": "安",
-        "reading": "あん"
+        "kanji": "不安",
+        "reading": "ふあん"
       }
     ],
     "difficulty": "easy",
@@ -16521,7 +13593,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "粉",
-    "meaning": "flour, meal, powder",
+    "meaning": "flour; meal; powder",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -16535,17 +13607,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "必ずしも",
-    "meaning": "(not) always, (not) necessarily, (not) all, (not) entirely",
+    "meaning": "(not) always; (not) necessarily; (not) all; (not) entirely",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "必",
-        "reading": "かなら"
-      },
-      {
-        "kanji": "ずしも",
-        "reading": "ずしも"
+        "kanji": "必ずしも",
+        "reading": "かならずしも"
       }
     ],
     "difficulty": "hard",
@@ -16553,17 +13621,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "左右",
-    "meaning": "(1) left and right, (2) influence, control, domination",
+    "meaning": "left and right; influence; control; domination",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "左",
-        "reading": "さ"
-      },
-      {
-        "kanji": "右",
-        "reading": "ゆう"
+        "kanji": "左右",
+        "reading": "さゆう"
       }
     ],
     "difficulty": "medium",
@@ -16571,17 +13635,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "速度",
-    "meaning": "speed, velocity, rate",
+    "meaning": "speed; velocity; rate",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "速",
-        "reading": "そく"
-      },
-      {
-        "kanji": "度",
-        "reading": "ど"
+        "kanji": "速度",
+        "reading": "そくど"
       }
     ],
     "difficulty": "medium",
@@ -16589,7 +13649,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "印",
-    "meaning": "(1) mark, (2) symbol, (3) evidence",
+    "meaning": "mark; symbol; evidence",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -16603,17 +13663,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "移動",
-    "meaning": "removal, migration, movement",
+    "meaning": "removal; migration; movement",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "移",
-        "reading": "い"
-      },
-      {
-        "kanji": "動",
-        "reading": "どう"
+        "kanji": "移動",
+        "reading": "いどう"
       }
     ],
     "difficulty": "easy",
@@ -16621,7 +13677,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "友",
-    "meaning": "friend, companion, pal",
+    "meaning": "friend; companion; pal",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -16635,7 +13691,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "命",
-    "meaning": "command, decree, life, destiny",
+    "meaning": "command; decree; life; destiny",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -16654,12 +13710,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "黒",
-        "reading": "こく"
-      },
-      {
-        "kanji": "板",
-        "reading": "ばん"
+        "kanji": "黒板",
+        "reading": "こくばん"
       }
     ],
     "difficulty": "hard",
@@ -16667,17 +13719,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "著者",
-    "meaning": "author, writer",
+    "meaning": "author; writer",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "著",
-        "reading": "ちょ"
-      },
-      {
-        "kanji": "者",
-        "reading": "しゃ"
+        "kanji": "著者",
+        "reading": "ちょしゃ"
       }
     ],
     "difficulty": "medium",
@@ -16685,17 +13733,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "審判",
-    "meaning": "refereeing, trial, judgement, umpire, referee",
+    "meaning": "refereeing; trial; judgement; umpire; referee",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "審",
-        "reading": "しん"
-      },
-      {
-        "kanji": "判",
-        "reading": "ぱん"
+        "kanji": "審判",
+        "reading": "しんぱん"
       }
     ],
     "difficulty": "hard",
@@ -16703,17 +13747,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "休暇",
-    "meaning": "holiday, day off, furlough",
+    "meaning": "holiday; day off; furlough",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "休",
-        "reading": "きゅう"
-      },
-      {
-        "kanji": "暇",
-        "reading": "か"
+        "kanji": "休暇",
+        "reading": "きゅうか"
       }
     ],
     "difficulty": "hard",
@@ -16721,17 +13761,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "共に",
-    "meaning": "sharing with, participate in",
+    "meaning": "sharing with; participate in",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "共",
-        "reading": "とも"
-      },
-      {
-        "kanji": "に",
-        "reading": "に"
+        "kanji": "共に",
+        "reading": "ともに"
       }
     ],
     "difficulty": "medium",
@@ -16739,7 +13775,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "少々",
-    "meaning": "just a minute, small quantity",
+    "meaning": "just a minute; small quantity",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -16767,17 +13803,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "苦痛",
-    "meaning": "pain, agony",
+    "meaning": "pain; agony",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "苦",
-        "reading": "く"
-      },
-      {
-        "kanji": "痛",
-        "reading": "つう"
+        "kanji": "苦痛",
+        "reading": "くつう"
       }
     ],
     "difficulty": "hard",
@@ -16785,17 +13817,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "免許",
-    "meaning": "license, permit, licence, certificate",
+    "meaning": "license; permit; licence; certificate",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "免",
-        "reading": "めん"
-      },
-      {
-        "kanji": "許",
-        "reading": "きょ"
+        "kanji": "免許",
+        "reading": "めんきょ"
       }
     ],
     "difficulty": "medium",
@@ -16803,17 +13831,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "依頼",
-    "meaning": "(1) request, commission, dispatch, (2) dependence, trust",
+    "meaning": "request; commission; dispatch; dependence; trust",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "依",
-        "reading": "い"
-      },
-      {
-        "kanji": "頼",
-        "reading": "らい"
+        "kanji": "依頼",
+        "reading": "いらい"
       }
     ],
     "difficulty": "easy",
@@ -16821,17 +13845,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "完了",
-    "meaning": "completion, conclusion",
+    "meaning": "completion; conclusion",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "完",
-        "reading": "かん"
-      },
-      {
-        "kanji": "了",
-        "reading": "りょう"
+        "kanji": "完了",
+        "reading": "かんりょう"
       }
     ],
     "difficulty": "easy",
@@ -16839,7 +13859,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "鼠",
-    "meaning": "(1) mouse, rat, (2) dark gray, slate color",
+    "meaning": "mouse; rat; dark gray; slate color",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -16853,17 +13873,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "上達",
-    "meaning": "improvement, advance, progress",
+    "meaning": "improvement; advance; progress",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "上",
-        "reading": "じょう"
-      },
-      {
-        "kanji": "達",
-        "reading": "たつ"
+        "kanji": "上達",
+        "reading": "じょうたつ"
       }
     ],
     "difficulty": "hard",
@@ -16871,17 +13887,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "考慮",
-    "meaning": "consideration, taking into account",
+    "meaning": "consideration; taking into account",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "考",
-        "reading": "こう"
-      },
-      {
-        "kanji": "慮",
-        "reading": "りょ"
+        "kanji": "考慮",
+        "reading": "こうりょ"
       }
     ],
     "difficulty": "medium",
@@ -16894,12 +13906,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "近",
-        "reading": "きん"
-      },
-      {
-        "kanji": "代",
-        "reading": "だい"
+        "kanji": "近代",
+        "reading": "きんだい"
       }
     ],
     "difficulty": "medium",
@@ -16907,17 +13915,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "許可",
-    "meaning": "permission, approval",
+    "meaning": "permission; approval",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "許",
-        "reading": "きょ"
-      },
-      {
-        "kanji": "可",
-        "reading": "か"
+        "kanji": "許可",
+        "reading": "きょか"
       }
     ],
     "difficulty": "easy",
@@ -16925,17 +13929,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "活用",
-    "meaning": "conjugation, practical use",
+    "meaning": "conjugation; practical use",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "活",
-        "reading": "かつ"
-      },
-      {
-        "kanji": "用",
-        "reading": "よう"
+        "kanji": "活用",
+        "reading": "かつよう"
       }
     ],
     "difficulty": "medium",
@@ -16943,7 +13943,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "実",
-    "meaning": "fruit, nut, seed, content, good result",
+    "meaning": "fruit; nut; seed; content; good result",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -16962,12 +13962,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "睡",
-        "reading": "すい"
-      },
-      {
-        "kanji": "眠",
-        "reading": "みん"
+        "kanji": "睡眠",
+        "reading": "すいみん"
       }
     ],
     "difficulty": "medium",
@@ -16975,17 +13971,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "労働",
-    "meaning": "manual labor, toil, work",
+    "meaning": "manual labor; toil; work",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "労",
-        "reading": "ろう"
-      },
-      {
-        "kanji": "働",
-        "reading": "どう"
+        "kanji": "労働",
+        "reading": "ろうどう"
       }
     ],
     "difficulty": "easy",
@@ -16993,7 +13985,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "巣",
-    "meaning": "nest, rookery, breeding place, beehive, cobweb",
+    "meaning": "nest; rookery; breeding place; beehive; cobweb",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -17007,17 +13999,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "直に",
-    "meaning": "immediately, readily, directly",
+    "meaning": "immediately; readily; directly",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "直",
-        "reading": "じか"
-      },
-      {
-        "kanji": "に",
-        "reading": "に"
+        "kanji": "直に",
+        "reading": "じかに"
       }
     ],
     "difficulty": "hard",
@@ -17025,17 +14013,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "出席",
-    "meaning": "attendance, presence",
+    "meaning": "attendance; presence",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "出",
-        "reading": "しゅっ"
-      },
-      {
-        "kanji": "席",
-        "reading": "せき"
+        "kanji": "出席",
+        "reading": "しゅっせき"
       }
     ],
     "difficulty": "medium",
@@ -17043,17 +14027,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "匂い",
-    "meaning": "odour, scent, smell, stench",
+    "meaning": "odour; scent; smell; stench",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "匂",
-        "reading": "にお"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "匂い",
+        "reading": "におい"
       }
     ],
     "difficulty": "medium",
@@ -17061,17 +14041,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "大半",
-    "meaning": "majority, mostly, generally",
+    "meaning": "majority; mostly; generally",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "大",
-        "reading": "たい"
-      },
-      {
-        "kanji": "半",
-        "reading": "はん"
+        "kanji": "大半",
+        "reading": "たいはん"
       }
     ],
     "difficulty": "medium",
@@ -17079,17 +14055,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "単語",
-    "meaning": "word, vocabulary, (usually) single-character word",
+    "meaning": "word; vocabulary; (usually) single-character word",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "単",
-        "reading": "たん"
-      },
-      {
-        "kanji": "語",
-        "reading": "ご"
+        "kanji": "単語",
+        "reading": "たんご"
       }
     ],
     "difficulty": "medium",
@@ -17102,16 +14074,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "一",
-        "reading": "いち"
-      },
-      {
-        "kanji": "度",
-        "reading": "ど"
-      },
-      {
-        "kanji": "に",
-        "reading": "に"
+        "kanji": "一度に",
+        "reading": "いちどに"
       }
     ],
     "difficulty": "hard",
@@ -17119,17 +14083,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "余分",
-    "meaning": "extra, excess, surplus",
+    "meaning": "extra; excess; surplus",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "余",
-        "reading": "よ"
-      },
-      {
-        "kanji": "分",
-        "reading": "ぶん"
+        "kanji": "余分",
+        "reading": "よぶん"
       }
     ],
     "difficulty": "hard",
@@ -17137,17 +14097,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "地方",
-    "meaning": "area, locality, district, region, the coast",
+    "meaning": "area; locality; district; region; the coast",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "地",
-        "reading": "ち"
-      },
-      {
-        "kanji": "方",
-        "reading": "ほう"
+        "kanji": "地方",
+        "reading": "ちほう"
       }
     ],
     "difficulty": "easy",
@@ -17155,17 +14111,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "呼吸",
-    "meaning": "breath, respiration",
+    "meaning": "breath; respiration",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "呼",
-        "reading": "こ"
-      },
-      {
-        "kanji": "吸",
-        "reading": "きゅう"
+        "kanji": "呼吸",
+        "reading": "こきゅう"
       }
     ],
     "difficulty": "medium",
@@ -17173,17 +14125,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "高速",
-    "meaning": "high speed, high gear",
+    "meaning": "high speed; high gear",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "高",
-        "reading": "こう"
-      },
-      {
-        "kanji": "速",
-        "reading": "そく"
+        "kanji": "高速",
+        "reading": "こうそく"
       }
     ],
     "difficulty": "easy",
@@ -17205,17 +14153,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "普段",
-    "meaning": "usually, habitually, ordinarily, always",
+    "meaning": "usually; habitually; ordinarily; always",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "普",
-        "reading": "ふ"
-      },
-      {
-        "kanji": "段",
-        "reading": "だん"
+        "kanji": "普段",
+        "reading": "ふだん"
       }
     ],
     "difficulty": "easy",
@@ -17223,17 +14167,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "格好",
-    "meaning": "shape, form, posture, suitability",
+    "meaning": "shape; form; posture; suitability",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "格",
-        "reading": "かっ"
-      },
-      {
-        "kanji": "好",
-        "reading": "こう"
+        "kanji": "格好",
+        "reading": "かっこう"
       }
     ],
     "difficulty": "medium",
@@ -17241,17 +14181,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "永遠",
-    "meaning": "eternity, perpetuity, immortality, permanence",
+    "meaning": "eternity; perpetuity; immortality; permanence",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "永",
-        "reading": "えい"
-      },
-      {
-        "kanji": "遠",
-        "reading": "えん"
+        "kanji": "永遠",
+        "reading": "えいえん"
       }
     ],
     "difficulty": "medium",
@@ -17259,17 +14195,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "頂上",
-    "meaning": "top, summit, peak",
+    "meaning": "top; summit; peak",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "頂",
-        "reading": "ちょう"
-      },
-      {
-        "kanji": "上",
-        "reading": "じょう"
+        "kanji": "頂上",
+        "reading": "ちょうじょう"
       }
     ],
     "difficulty": "hard",
@@ -17282,12 +14214,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "握",
-        "reading": "あく"
-      },
-      {
-        "kanji": "手",
-        "reading": "しゅ"
+        "kanji": "握手",
+        "reading": "あくしゅ"
       }
     ],
     "difficulty": "hard",
@@ -17295,17 +14223,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "今に",
-    "meaning": "before long, even now",
+    "meaning": "before long; even now",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "今",
-        "reading": "いま"
-      },
-      {
-        "kanji": "に",
-        "reading": "に"
+        "kanji": "今に",
+        "reading": "いまに"
       }
     ],
     "difficulty": "hard",
@@ -17318,12 +14242,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "女",
-        "reading": "じょ"
-      },
-      {
-        "kanji": "王",
-        "reading": "おう"
+        "kanji": "女王",
+        "reading": "じょおう"
       }
     ],
     "difficulty": "medium",
@@ -17331,7 +14251,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "夜",
-    "meaning": "evening, night",
+    "meaning": "evening; night",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -17345,7 +14265,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "背",
-    "meaning": "height, stature",
+    "meaning": "height; stature",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -17359,17 +14279,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "平等",
-    "meaning": "equality (a), impartiality, evenness",
+    "meaning": "equality (a); impartiality; evenness",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "平",
-        "reading": "びょう"
-      },
-      {
-        "kanji": "等",
-        "reading": "どう"
+        "kanji": "平等",
+        "reading": "びょうどう"
       }
     ],
     "difficulty": "hard",
@@ -17377,17 +14293,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "感謝",
-    "meaning": "thanks, gratitude",
+    "meaning": "thanks; gratitude",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "感",
-        "reading": "かん"
-      },
-      {
-        "kanji": "謝",
-        "reading": "しゃ"
+        "kanji": "感謝",
+        "reading": "かんしゃ"
       }
     ],
     "difficulty": "easy",
@@ -17395,17 +14307,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "部分",
-    "meaning": "portion, section, part",
+    "meaning": "portion; section; part",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "部",
-        "reading": "ぶ"
-      },
-      {
-        "kanji": "分",
-        "reading": "ぶん"
+        "kanji": "部分",
+        "reading": "ぶぶん"
       }
     ],
     "difficulty": "easy",
@@ -17413,17 +14321,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "性格",
-    "meaning": "character, personality",
+    "meaning": "character; personality",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "性",
-        "reading": "せい"
-      },
-      {
-        "kanji": "格",
-        "reading": "かく"
+        "kanji": "性格",
+        "reading": "せいかく"
       }
     ],
     "difficulty": "easy",
@@ -17431,7 +14335,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "劇",
-    "meaning": "drama, play",
+    "meaning": "drama; play",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -17450,12 +14354,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "被",
-        "reading": "ひ"
-      },
-      {
-        "kanji": "害",
-        "reading": "がい"
+        "kanji": "被害",
+        "reading": "ひがい"
       }
     ],
     "difficulty": "easy",
@@ -17463,17 +14363,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "瞬間",
-    "meaning": "moment, second, instant",
+    "meaning": "moment; second; instant",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "瞬",
-        "reading": "しゅん"
-      },
-      {
-        "kanji": "間",
-        "reading": "かん"
+        "kanji": "瞬間",
+        "reading": "しゅんかん"
       }
     ],
     "difficulty": "easy",
@@ -17486,12 +14382,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "哲",
-        "reading": "てつ"
-      },
-      {
-        "kanji": "学",
-        "reading": "がく"
+        "kanji": "哲学",
+        "reading": "てつがく"
       }
     ],
     "difficulty": "medium",
@@ -17499,17 +14391,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "訪問",
-    "meaning": "call, visit",
+    "meaning": "call; visit",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "訪",
-        "reading": "ほう"
-      },
-      {
-        "kanji": "問",
-        "reading": "もん"
+        "kanji": "訪問",
+        "reading": "ほうもん"
       }
     ],
     "difficulty": "medium",
@@ -17517,17 +14405,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "会合",
-    "meaning": "meeting, assembly",
+    "meaning": "meeting; assembly",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "会",
-        "reading": "かい"
-      },
-      {
-        "kanji": "合",
-        "reading": "ごう"
+        "kanji": "会合",
+        "reading": "かいごう"
       }
     ],
     "difficulty": "hard",
@@ -17535,7 +14419,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "針",
-    "meaning": "needle, hand (e.g. clock)",
+    "meaning": "needle; hand (e.g. clock)",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -17554,12 +14438,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "招",
-        "reading": "しょう"
-      },
-      {
-        "kanji": "待",
-        "reading": "たい"
+        "kanji": "招待",
+        "reading": "しょうたい"
       }
     ],
     "difficulty": "medium",
@@ -17567,17 +14447,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "数字",
-    "meaning": "numeral, figure",
+    "meaning": "numeral; figure",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "数",
-        "reading": "すう"
-      },
-      {
-        "kanji": "字",
-        "reading": "じ"
+        "kanji": "数字",
+        "reading": "すうじ"
       }
     ],
     "difficulty": "medium",
@@ -17585,7 +14461,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "数",
-    "meaning": "number, figure",
+    "meaning": "number; figure",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -17599,7 +14475,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "元",
-    "meaning": "(1) origin, original, (2) former",
+    "meaning": "origin; original; former",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -17618,12 +14494,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "行",
-        "reading": "ぎょう"
-      },
-      {
-        "kanji": "儀",
-        "reading": "ぎ"
+        "kanji": "行儀",
+        "reading": "ぎょうぎ"
       }
     ],
     "difficulty": "hard",
@@ -17636,12 +14508,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "署",
-        "reading": "しょ"
-      },
-      {
-        "kanji": "名",
-        "reading": "めい"
+        "kanji": "署名",
+        "reading": "しょめい"
       }
     ],
     "difficulty": "medium",
@@ -17649,17 +14517,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "中止",
-    "meaning": "suspension, stoppage, discontinuance, interruption",
+    "meaning": "suspension; stoppage; discontinuance; interruption",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "中",
-        "reading": "ちゅう"
-      },
-      {
-        "kanji": "止",
-        "reading": "し"
+        "kanji": "中止",
+        "reading": "ちゅうし"
       }
     ],
     "difficulty": "medium",
@@ -17681,17 +14545,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "観察",
-    "meaning": "observation, survey",
+    "meaning": "observation; survey",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "観",
-        "reading": "かん"
-      },
-      {
-        "kanji": "察",
-        "reading": "さつ"
+        "kanji": "観察",
+        "reading": "かんさつ"
       }
     ],
     "difficulty": "medium",
@@ -17704,12 +14564,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "最",
-        "reading": "さい"
-      },
-      {
-        "kanji": "中",
-        "reading": "ちゅう"
+        "kanji": "最中",
+        "reading": "さいちゅう"
       }
     ],
     "difficulty": "medium",
@@ -17717,17 +14573,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "成長",
-    "meaning": "growth, grow to adulthood",
+    "meaning": "growth; grow to adulthood",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "成",
-        "reading": "せい"
-      },
-      {
-        "kanji": "長",
-        "reading": "ちょう"
+        "kanji": "成長",
+        "reading": "せいちょう"
       }
     ],
     "difficulty": "easy",
@@ -17735,17 +14587,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "集中",
-    "meaning": "concentration, focusing the mind",
+    "meaning": "concentration; focusing the mind",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "集",
-        "reading": "しゅう"
-      },
-      {
-        "kanji": "中",
-        "reading": "ちゅう"
+        "kanji": "集中",
+        "reading": "しゅうちゅう"
       }
     ],
     "difficulty": "easy",
@@ -17753,17 +14601,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "企業",
-    "meaning": "enterprise, undertaking",
+    "meaning": "enterprise; undertaking",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "企",
-        "reading": "き"
-      },
-      {
-        "kanji": "業",
-        "reading": "ぎょう"
+        "kanji": "企業",
+        "reading": "きぎょう"
       }
     ],
     "difficulty": "easy",
@@ -17771,17 +14615,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "明確",
-    "meaning": "clear up, clarify, define",
+    "meaning": "clear up; clarify; define",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "明",
-        "reading": "めい"
-      },
-      {
-        "kanji": "確",
-        "reading": "かく"
+        "kanji": "明確",
+        "reading": "めいかく"
       }
     ],
     "difficulty": "medium",
@@ -17789,17 +14629,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "機能",
-    "meaning": "function, faculty",
+    "meaning": "function; faculty",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "機",
-        "reading": "き"
-      },
-      {
-        "kanji": "能",
-        "reading": "のう"
+        "kanji": "機能",
+        "reading": "きのう"
       }
     ],
     "difficulty": "easy",
@@ -17821,7 +14657,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "十",
-    "meaning": "10, ten",
+    "meaning": "ten",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -17835,7 +14671,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "様",
-    "meaning": "way, manner, kind",
+    "meaning": "way; manner; kind",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -17849,17 +14685,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "請求",
-    "meaning": "claim, demand, application, request",
+    "meaning": "claim; demand; application; request",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "請",
-        "reading": "せい"
-      },
-      {
-        "kanji": "求",
-        "reading": "きゅう"
+        "kanji": "請求",
+        "reading": "せいきゅう"
       }
     ],
     "difficulty": "medium",
@@ -17867,7 +14699,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "笛",
-    "meaning": "flute, pipe",
+    "meaning": "flute; pipe",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -17886,12 +14718,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "道",
-        "reading": "どう"
-      },
-      {
-        "kanji": "徳",
-        "reading": "とく"
+        "kanji": "道徳",
+        "reading": "どうとく"
       }
     ],
     "difficulty": "hard",
@@ -17899,17 +14727,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "権利",
-    "meaning": "right, privilege",
+    "meaning": "right; privilege",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "権",
-        "reading": "けん"
-      },
-      {
-        "kanji": "利",
-        "reading": "り"
+        "kanji": "権利",
+        "reading": "けんり"
       }
     ],
     "difficulty": "easy",
@@ -17917,17 +14741,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "発達",
-    "meaning": "development, growth",
+    "meaning": "development; growth",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "発",
-        "reading": "はっ"
-      },
-      {
-        "kanji": "達",
-        "reading": "たつ"
+        "kanji": "発達",
+        "reading": "はったつ"
       }
     ],
     "difficulty": "medium",
@@ -17935,17 +14755,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "症状",
-    "meaning": "symptoms, condition",
+    "meaning": "symptoms; condition",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "症",
-        "reading": "しょう"
-      },
-      {
-        "kanji": "状",
-        "reading": "じょう"
+        "kanji": "症状",
+        "reading": "しょうじょう"
       }
     ],
     "difficulty": "medium",
@@ -17958,12 +14774,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "金",
-        "reading": "きん"
-      },
-      {
-        "kanji": "属",
-        "reading": "ぞく"
+        "kanji": "金属",
+        "reading": "きんぞく"
       }
     ],
     "difficulty": "medium",
@@ -17971,17 +14783,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "同様",
-    "meaning": "identical, equal to, same (kind), like",
+    "meaning": "identical; equal to; same (kind); like",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "同",
-        "reading": "どう"
-      },
-      {
-        "kanji": "様",
-        "reading": "よう"
+        "kanji": "同様",
+        "reading": "どうよう"
       }
     ],
     "difficulty": "easy",
@@ -17989,17 +14797,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "製造",
-    "meaning": "manufacture, production",
+    "meaning": "manufacture; production",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "製",
-        "reading": "せい"
-      },
-      {
-        "kanji": "造",
-        "reading": "ぞう"
+        "kanji": "製造",
+        "reading": "せいぞう"
       }
     ],
     "difficulty": "easy",
@@ -18007,17 +14811,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "正直",
-    "meaning": "honesty, integrity, frankness",
+    "meaning": "honesty; integrity; frankness",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "正",
-        "reading": "しょう"
-      },
-      {
-        "kanji": "直",
-        "reading": "じき"
+        "kanji": "正直",
+        "reading": "しょうじき"
       }
     ],
     "difficulty": "easy",
@@ -18025,17 +14825,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "論争",
-    "meaning": "controversy, dispute",
+    "meaning": "controversy; dispute",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "論",
-        "reading": "ろん"
-      },
-      {
-        "kanji": "争",
-        "reading": "そう"
+        "kanji": "論争",
+        "reading": "ろんそう"
       }
     ],
     "difficulty": "hard",
@@ -18057,21 +14853,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "不自由",
-    "meaning": "discomfort, disability, inconvenience, destitution",
+    "meaning": "discomfort; disability; inconvenience; destitution",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "不",
-        "reading": "ふ"
-      },
-      {
-        "kanji": "自",
-        "reading": "じ"
-      },
-      {
-        "kanji": "由",
-        "reading": "ゆう"
+        "kanji": "不自由",
+        "reading": "ふじゆう"
       }
     ],
     "difficulty": "hard",
@@ -18079,17 +14867,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "地位",
-    "meaning": "(social) position, status",
+    "meaning": "(social) position; status",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "地",
-        "reading": "ち"
-      },
-      {
-        "kanji": "位",
-        "reading": "い"
+        "kanji": "地位",
+        "reading": "ちい"
       }
     ],
     "difficulty": "medium",
@@ -18097,7 +14881,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "毒",
-    "meaning": "poison, toxicant",
+    "meaning": "poison; toxicant",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -18111,17 +14895,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "提出",
-    "meaning": "presentation, submission, filing",
+    "meaning": "presentation; submission; filing",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "提",
-        "reading": "てい"
-      },
-      {
-        "kanji": "出",
-        "reading": "しゅつ"
+        "kanji": "提出",
+        "reading": "ていしゅつ"
       }
     ],
     "difficulty": "medium",
@@ -18129,7 +14909,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "外",
-    "meaning": "other place, the rest",
+    "meaning": "other place; the rest",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -18143,7 +14923,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "氏",
-    "meaning": "family name, lineage, birth",
+    "meaning": "family name; lineage; birth",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -18157,7 +14937,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "学",
-    "meaning": "learning, scholarship, erudition, knowledge",
+    "meaning": "learning; scholarship; erudition; knowledge",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -18171,17 +14951,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "構成",
-    "meaning": "organization, composition",
+    "meaning": "organization; composition",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "構",
-        "reading": "こう"
-      },
-      {
-        "kanji": "成",
-        "reading": "せい"
+        "kanji": "構成",
+        "reading": "こうせい"
       }
     ],
     "difficulty": "easy",
@@ -18189,17 +14965,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "欠陥",
-    "meaning": "defect, fault, deficiency",
+    "meaning": "defect; fault; deficiency",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "欠",
-        "reading": "けっ"
-      },
-      {
-        "kanji": "陥",
-        "reading": "かん"
+        "kanji": "欠陥",
+        "reading": "けっかん"
       }
     ],
     "difficulty": "hard",
@@ -18207,7 +14979,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "分",
-    "meaning": "dividing, part",
+    "meaning": "dividing; part",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -18221,17 +14993,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "努力",
-    "meaning": "great effort, exertion, endeavour, effort",
+    "meaning": "great effort; exertion; endeavour; effort",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "努",
-        "reading": "ど"
-      },
-      {
-        "kanji": "力",
-        "reading": "りょく"
+        "kanji": "努力",
+        "reading": "どりょく"
       }
     ],
     "difficulty": "easy",
@@ -18244,12 +15012,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "食",
-        "reading": "しょく"
-      },
-      {
-        "kanji": "事",
-        "reading": "じ"
+        "kanji": "食事",
+        "reading": "しょくじ"
       }
     ],
     "difficulty": "easy",
@@ -18257,17 +15021,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "使用",
-    "meaning": "use, application, employment, utilization",
+    "meaning": "use; application; employment; utilization",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "使",
-        "reading": "し"
-      },
-      {
-        "kanji": "用",
-        "reading": "よう"
+        "kanji": "使用",
+        "reading": "しよう"
       }
     ],
     "difficulty": "easy",
@@ -18280,12 +15040,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "宿",
-        "reading": "しゅく"
-      },
-      {
-        "kanji": "泊",
-        "reading": "はく"
+        "kanji": "宿泊",
+        "reading": "しゅくはく"
       }
     ],
     "difficulty": "hard",
@@ -18293,17 +15049,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "勘定",
-    "meaning": "calculation, counting, consideration",
+    "meaning": "calculation; counting; consideration",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "勘",
-        "reading": "かん"
-      },
-      {
-        "kanji": "定",
-        "reading": "じょう"
+        "kanji": "勘定",
+        "reading": "かんじょう"
       }
     ],
     "difficulty": "hard",
@@ -18311,17 +15063,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "分野",
-    "meaning": "field, sphere, realm, division, branch",
+    "meaning": "field; sphere; realm; division; branch",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "分",
-        "reading": "ぶん"
-      },
-      {
-        "kanji": "野",
-        "reading": "や"
+        "kanji": "分野",
+        "reading": "ぶんや"
       }
     ],
     "difficulty": "easy",
@@ -18329,17 +15077,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "好み",
-    "meaning": "liking, taste, choice",
+    "meaning": "liking; taste; choice",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "好",
-        "reading": "この"
-      },
-      {
-        "kanji": "み",
-        "reading": "み"
+        "kanji": "好み",
+        "reading": "このみ"
       }
     ],
     "difficulty": "easy",
@@ -18347,17 +15091,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "整理",
-    "meaning": "sorting, arrangement, adjustment, regulation",
+    "meaning": "sorting; arrangement; adjustment; regulation",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "整",
-        "reading": "せい"
-      },
-      {
-        "kanji": "理",
-        "reading": "り"
+        "kanji": "整理",
+        "reading": "せいり"
       }
     ],
     "difficulty": "medium",
@@ -18365,7 +15105,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "酒",
-    "meaning": "alcohol, sake",
+    "meaning": "alcohol; sake",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -18379,17 +15119,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "学問",
-    "meaning": "scholarship, study, learning",
+    "meaning": "scholarship; study; learning",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "学",
-        "reading": "がく"
-      },
-      {
-        "kanji": "問",
-        "reading": "もん"
+        "kanji": "学問",
+        "reading": "がくもん"
       }
     ],
     "difficulty": "hard",
@@ -18397,7 +15133,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "曇",
-    "meaning": "cloudiness, cloudy weather, shadow",
+    "meaning": "cloudiness; cloudy weather; shadow",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -18411,17 +15147,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "無駄",
-    "meaning": "futility, uselessness",
+    "meaning": "futility; uselessness",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "無",
-        "reading": "む"
-      },
-      {
-        "kanji": "駄",
-        "reading": "だ"
+        "kanji": "無駄",
+        "reading": "むだ"
       }
     ],
     "difficulty": "easy",
@@ -18434,12 +15166,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "大",
-        "reading": "たい"
-      },
-      {
-        "kanji": "陸",
-        "reading": "りく"
+        "kanji": "大陸",
+        "reading": "たいりく"
       }
     ],
     "difficulty": "medium",
@@ -18461,7 +15189,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "真面目",
-    "meaning": "diligent, serious, honest",
+    "meaning": "diligent; serious; honest",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -18475,17 +15203,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "大いに",
-    "meaning": "very, much, greatly",
+    "meaning": "very; much; greatly",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "大",
-        "reading": "おお"
-      },
-      {
-        "kanji": "いに",
-        "reading": "いに"
+        "kanji": "大いに",
+        "reading": "おおいに"
       }
     ],
     "difficulty": "hard",
@@ -18507,25 +15231,17 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "真っ直ぐ",
-    "meaning": "straight (ahead), direct, upright",
+    "meaning": "straight (ahead); direct; upright",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "真",
-        "reading": "ま"
+        "kanji": "真っ",
+        "reading": "まっ"
       },
       {
-        "kanji": "っ",
-        "reading": "っ"
-      },
-      {
-        "kanji": "直",
-        "reading": "す"
-      },
-      {
-        "kanji": "ぐ",
-        "reading": "ぐ"
+        "kanji": "直ぐ",
+        "reading": "すぐ"
       }
     ],
     "difficulty": "hard",
@@ -18533,7 +15249,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "身",
-    "meaning": "body, main part, oneself, sword",
+    "meaning": "body; main part; oneself; sword",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -18547,21 +15263,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "不思議",
-    "meaning": "mystery, curiosity",
+    "meaning": "mystery; curiosity",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "不",
-        "reading": "ふ"
-      },
-      {
-        "kanji": "思",
-        "reading": "し"
-      },
-      {
-        "kanji": "議",
-        "reading": "ぎ"
+        "kanji": "不思議",
+        "reading": "ふしぎ"
       }
     ],
     "difficulty": "easy",
@@ -18569,17 +15277,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "国民",
-    "meaning": "national, people, citizen",
+    "meaning": "national; people; citizen",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "国",
-        "reading": "こく"
-      },
-      {
-        "kanji": "民",
-        "reading": "みん"
+        "kanji": "国民",
+        "reading": "こくみん"
       }
     ],
     "difficulty": "easy",
@@ -18587,7 +15291,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "勘",
-    "meaning": "perception, intuition, the sixth sense",
+    "meaning": "perception; intuition; the sixth sense",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -18601,17 +15305,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "主要",
-    "meaning": "chief, main, principal, major",
+    "meaning": "chief; main; principal; major",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "主",
-        "reading": "しゅ"
-      },
-      {
-        "kanji": "要",
-        "reading": "よう"
+        "kanji": "主要",
+        "reading": "しゅよう"
       }
     ],
     "difficulty": "medium",
@@ -18619,17 +15319,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "典型",
-    "meaning": "type, pattern, archetypal",
+    "meaning": "type; pattern; archetypal",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "典",
-        "reading": "てん"
-      },
-      {
-        "kanji": "型",
-        "reading": "けい"
+        "kanji": "典型",
+        "reading": "てんけい"
       }
     ],
     "difficulty": "hard",
@@ -18637,7 +15333,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "袋",
-    "meaning": "bag, sack",
+    "meaning": "bag; sack",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -18651,17 +15347,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "秘密",
-    "meaning": "secret, secrecy",
+    "meaning": "secret; secrecy",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "秘",
-        "reading": "ひ"
-      },
-      {
-        "kanji": "密",
-        "reading": "みつ"
+        "kanji": "秘密",
+        "reading": "ひみつ"
       }
     ],
     "difficulty": "easy",
@@ -18669,17 +15361,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "物事",
-    "meaning": "things, everything",
+    "meaning": "things; everything",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "物",
-        "reading": "もの"
-      },
-      {
-        "kanji": "事",
-        "reading": "ごと"
+        "kanji": "物事",
+        "reading": "ものごと"
       }
     ],
     "difficulty": "hard",
@@ -18687,17 +15375,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "要求",
-    "meaning": "request, demand, requisition",
+    "meaning": "request; demand; requisition",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "要",
-        "reading": "よう"
-      },
-      {
-        "kanji": "求",
-        "reading": "きゅう"
+        "kanji": "要求",
+        "reading": "ようきゅう"
       }
     ],
     "difficulty": "easy",
@@ -18705,17 +15389,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "同時",
-    "meaning": "simultaneous(ly), concurrent, same time, synchronous",
+    "meaning": "simultaneous(ly); concurrent; same time; synchronous",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "同",
-        "reading": "どう"
-      },
-      {
-        "kanji": "時",
-        "reading": "じ"
+        "kanji": "同時",
+        "reading": "どうじ"
       }
     ],
     "difficulty": "medium",
@@ -18723,17 +15403,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "時刻",
-    "meaning": "instant, time, moment",
+    "meaning": "instant; time; moment",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "時",
-        "reading": "じ"
-      },
-      {
-        "kanji": "刻",
-        "reading": "こく"
+        "kanji": "時刻",
+        "reading": "じこく"
       }
     ],
     "difficulty": "medium",
@@ -18746,12 +15422,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "食",
-        "reading": "しょく"
-      },
-      {
-        "kanji": "料",
-        "reading": "りょう"
+        "kanji": "食料",
+        "reading": "しょくりょう"
       }
     ],
     "difficulty": "medium",
@@ -18759,17 +15431,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "大会",
-    "meaning": "convention, tournament, mass meeting, rally",
+    "meaning": "convention; tournament; mass meeting; rally",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "大",
-        "reading": "たい"
-      },
-      {
-        "kanji": "会",
-        "reading": "かい"
+        "kanji": "大会",
+        "reading": "たいかい"
       }
     ],
     "difficulty": "easy",
@@ -18782,12 +15450,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "理",
-        "reading": "り"
-      },
-      {
-        "kanji": "想",
-        "reading": "そう"
+        "kanji": "理想",
+        "reading": "りそう"
       }
     ],
     "difficulty": "medium",
@@ -18795,17 +15459,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "意志",
-    "meaning": "will, volition",
+    "meaning": "will; volition",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "意",
-        "reading": "い"
-      },
-      {
-        "kanji": "志",
-        "reading": "し"
+        "kanji": "意志",
+        "reading": "いし"
       }
     ],
     "difficulty": "medium",
@@ -18813,7 +15473,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "罪",
-    "meaning": "crime, fault, indiscretion",
+    "meaning": "crime; fault; indiscretion",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -18832,12 +15492,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "要",
-        "reading": "よう"
-      },
-      {
-        "kanji": "素",
-        "reading": "そ"
+        "kanji": "要素",
+        "reading": "ようそ"
       }
     ],
     "difficulty": "easy",
@@ -18850,16 +15506,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "奨",
-        "reading": "しょう"
-      },
-      {
-        "kanji": "学",
-        "reading": "がく"
-      },
-      {
-        "kanji": "金",
-        "reading": "きん"
+        "kanji": "奨学金",
+        "reading": "しょうがくきん"
       }
     ],
     "difficulty": "hard",
@@ -18867,17 +15515,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "時期",
-    "meaning": "time, season, period",
+    "meaning": "time; season; period",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "時",
-        "reading": "じ"
-      },
-      {
-        "kanji": "期",
-        "reading": "き"
+        "kanji": "時期",
+        "reading": "じき"
       }
     ],
     "difficulty": "easy",
@@ -18885,17 +15529,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "愉快",
-    "meaning": "pleasant, happy",
+    "meaning": "pleasant; happy",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "愉",
-        "reading": "ゆ"
-      },
-      {
-        "kanji": "快",
-        "reading": "かい"
+        "kanji": "愉快",
+        "reading": "ゆかい"
       }
     ],
     "difficulty": "hard",
@@ -18903,17 +15543,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "回復",
-    "meaning": "recovery (from illness), improvement, rehabilitation, restoration",
+    "meaning": "recovery (from illness); improvement; rehabilitation; restoration",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "回",
-        "reading": "かい"
-      },
-      {
-        "kanji": "復",
-        "reading": "ふく"
+        "kanji": "回復",
+        "reading": "かいふく"
       }
     ],
     "difficulty": "easy",
@@ -18921,17 +15557,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "慎重",
-    "meaning": "discretion, prudence",
+    "meaning": "discretion; prudence",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "慎",
-        "reading": "しん"
-      },
-      {
-        "kanji": "重",
-        "reading": "ちょう"
+        "kanji": "慎重",
+        "reading": "しんちょう"
       }
     ],
     "difficulty": "medium",
@@ -18939,17 +15571,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "信用",
-    "meaning": "confidence, dependence, credit, faith",
+    "meaning": "confidence; dependence; credit; faith",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "信",
-        "reading": "しん"
-      },
-      {
-        "kanji": "用",
-        "reading": "よう"
+        "kanji": "信用",
+        "reading": "しんよう"
       }
     ],
     "difficulty": "easy",
@@ -18957,17 +15585,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "出身",
-    "meaning": "graduate from, come from",
+    "meaning": "graduate from; come from",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "出",
-        "reading": "しゅっ"
-      },
-      {
-        "kanji": "身",
-        "reading": "しん"
+        "kanji": "出身",
+        "reading": "しゅっしん"
       }
     ],
     "difficulty": "easy",
@@ -18980,12 +15604,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "金",
-        "reading": "きん"
-      },
-      {
-        "kanji": "曜",
-        "reading": "よう"
+        "kanji": "金曜",
+        "reading": "きんよう"
       }
     ],
     "difficulty": "medium",
@@ -18993,17 +15613,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "贅沢",
-    "meaning": "luxury, extravagance",
+    "meaning": "luxury; extravagance",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "贅",
-        "reading": "ぜい"
-      },
-      {
-        "kanji": "沢",
-        "reading": "たく"
+        "kanji": "贅沢",
+        "reading": "ぜいたく"
       }
     ],
     "difficulty": "medium",
@@ -19016,12 +15632,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "急",
-        "reading": "きゅう"
-      },
-      {
-        "kanji": "に",
-        "reading": "に"
+        "kanji": "急に",
+        "reading": "きゅうに"
       }
     ],
     "difficulty": "hard",
@@ -19029,17 +15641,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "入学",
-    "meaning": "entry to school or university, matriculation",
+    "meaning": "entry to school or university; matriculation",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "入",
-        "reading": "にゅう"
-      },
-      {
-        "kanji": "学",
-        "reading": "がく"
+        "kanji": "入学",
+        "reading": "にゅうがく"
       }
     ],
     "difficulty": "medium",
@@ -19061,7 +15669,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "皿",
-    "meaning": "plate, dish",
+    "meaning": "plate; dish",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -19075,17 +15683,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "貴重",
-    "meaning": "precious, valuable",
+    "meaning": "precious; valuable",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "貴",
-        "reading": "き"
-      },
-      {
-        "kanji": "重",
-        "reading": "ちょう"
+        "kanji": "貴重",
+        "reading": "きちょう"
       }
     ],
     "difficulty": "medium",
@@ -19093,17 +15697,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "判断",
-    "meaning": "judgement, decision",
+    "meaning": "judgement; decision",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "判",
-        "reading": "はん"
-      },
-      {
-        "kanji": "断",
-        "reading": "だん"
+        "kanji": "判断",
+        "reading": "はんだん"
       }
     ],
     "difficulty": "easy",
@@ -19111,17 +15711,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "成績",
-    "meaning": "results, record",
+    "meaning": "results; record",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "成",
-        "reading": "せい"
-      },
-      {
-        "kanji": "績",
-        "reading": "せき"
+        "kanji": "成績",
+        "reading": "せいせき"
       }
     ],
     "difficulty": "medium",
@@ -19143,17 +15739,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "実に",
-    "meaning": "indeed, truly, surely",
+    "meaning": "indeed; truly; surely",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "実",
-        "reading": "じつ"
-      },
-      {
-        "kanji": "に",
-        "reading": "に"
+        "kanji": "実に",
+        "reading": "じつに"
       }
     ],
     "difficulty": "medium",
@@ -19175,17 +15767,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "奇妙",
-    "meaning": "strange, queer, curious",
+    "meaning": "strange; queer; curious",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "奇",
-        "reading": "き"
-      },
-      {
-        "kanji": "妙",
-        "reading": "みょう"
+        "kanji": "奇妙",
+        "reading": "きみょう"
       }
     ],
     "difficulty": "hard",
@@ -19193,7 +15781,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "嵐",
-    "meaning": "storm, tempest",
+    "meaning": "storm; tempest",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -19207,7 +15795,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "能",
-    "meaning": "being skilled in, nicely, properly",
+    "meaning": "being skilled in; nicely; properly",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -19226,12 +15814,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "到",
-        "reading": "とう"
-      },
-      {
-        "kanji": "着",
-        "reading": "ちゃく"
+        "kanji": "到着",
+        "reading": "とうちゃく"
       }
     ],
     "difficulty": "easy",
@@ -19239,17 +15823,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "既に",
-    "meaning": "already, too late",
+    "meaning": "already; too late",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "既",
-        "reading": "すで"
-      },
-      {
-        "kanji": "に",
-        "reading": "に"
+        "kanji": "既に",
+        "reading": "すでに"
       }
     ],
     "difficulty": "easy",
@@ -19257,17 +15837,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "異常",
-    "meaning": "strangeness, abnormality, disorder",
+    "meaning": "strangeness; abnormality; disorder",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "異",
-        "reading": "い"
-      },
-      {
-        "kanji": "常",
-        "reading": "じょう"
+        "kanji": "異常",
+        "reading": "いじょう"
       }
     ],
     "difficulty": "easy",
@@ -19289,17 +15865,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "都市",
-    "meaning": "town, city, municipal, urban",
+    "meaning": "town; city; municipal; urban",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "都",
-        "reading": "と"
-      },
-      {
-        "kanji": "市",
-        "reading": "し"
+        "kanji": "都市",
+        "reading": "とし"
       }
     ],
     "difficulty": "easy",
@@ -19307,7 +15879,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "無",
-    "meaning": "nothing, naught, nil, zero",
+    "meaning": "nothing; naught; nil; zero",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -19321,17 +15893,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "提案",
-    "meaning": "proposal, proposition, suggestion",
+    "meaning": "proposal; proposition; suggestion",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "提",
-        "reading": "てい"
-      },
-      {
-        "kanji": "案",
-        "reading": "あん"
+        "kanji": "提案",
+        "reading": "ていあん"
       }
     ],
     "difficulty": "easy",
@@ -19339,17 +15907,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "延期",
-    "meaning": "postponement, adjournment",
+    "meaning": "postponement; adjournment",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "延",
-        "reading": "えん"
-      },
-      {
-        "kanji": "期",
-        "reading": "き"
+        "kanji": "延期",
+        "reading": "えんき"
       }
     ],
     "difficulty": "medium",
@@ -19357,17 +15921,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "互い",
-    "meaning": "mutual, reciprocal",
+    "meaning": "mutual; reciprocal",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "互",
-        "reading": "たが"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "互い",
+        "reading": "たがい"
       }
     ],
     "difficulty": "hard",
@@ -19375,17 +15935,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "設備",
-    "meaning": "equipment, device, facilities, installation",
+    "meaning": "equipment; device; facilities; installation",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "設",
-        "reading": "せつ"
-      },
-      {
-        "kanji": "備",
-        "reading": "び"
+        "kanji": "設備",
+        "reading": "せつび"
       }
     ],
     "difficulty": "medium",
@@ -19393,17 +15949,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "解釈",
-    "meaning": "explanation, interpretation",
+    "meaning": "explanation; interpretation",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "解",
-        "reading": "かい"
-      },
-      {
-        "kanji": "釈",
-        "reading": "しゃく"
+        "kanji": "解釈",
+        "reading": "かいしゃく"
       }
     ],
     "difficulty": "medium",
@@ -19411,17 +15963,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "外出",
-    "meaning": "outing, going out",
+    "meaning": "outing; going out",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "外",
-        "reading": "がい"
-      },
-      {
-        "kanji": "出",
-        "reading": "しゅつ"
+        "kanji": "外出",
+        "reading": "がいしゅつ"
       }
     ],
     "difficulty": "medium",
@@ -19429,21 +15977,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "大部分",
-    "meaning": "most part, greater part, majority",
+    "meaning": "most part; greater part; majority",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "大",
-        "reading": "だい"
-      },
-      {
-        "kanji": "部",
-        "reading": "ぶ"
-      },
-      {
-        "kanji": "分",
-        "reading": "ぶん"
+        "kanji": "大部分",
+        "reading": "だいぶぶん"
       }
     ],
     "difficulty": "hard",
@@ -19451,7 +15991,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "際",
-    "meaning": "on the occasion of, circumstances",
+    "meaning": "on the occasion of; circumstances",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -19465,17 +16005,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "予測",
-    "meaning": "prediction, estimation",
+    "meaning": "prediction; estimation",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "予",
-        "reading": "よ"
-      },
-      {
-        "kanji": "測",
-        "reading": "そく"
+        "kanji": "予測",
+        "reading": "よそく"
       }
     ],
     "difficulty": "medium",
@@ -19483,17 +16019,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "人物",
-    "meaning": "character, personality, person, man, personage, talented man",
+    "meaning": "character; personality; person; man; personage; talented man",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "人",
-        "reading": "じん"
-      },
-      {
-        "kanji": "物",
-        "reading": "ぶつ"
+        "kanji": "人物",
+        "reading": "じんぶつ"
       }
     ],
     "difficulty": "easy",
@@ -19501,7 +16033,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "湾",
-    "meaning": "bay, gulf, inlet",
+    "meaning": "bay; gulf; inlet",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -19515,17 +16047,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "週間",
-    "meaning": "week, weekly",
+    "meaning": "week; weekly",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "週",
-        "reading": "しゅう"
-      },
-      {
-        "kanji": "間",
-        "reading": "かん"
+        "kanji": "週間",
+        "reading": "しゅうかん"
       }
     ],
     "difficulty": "easy",
@@ -19533,17 +16061,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "多分",
-    "meaning": "perhaps, probably",
+    "meaning": "perhaps; probably",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "多",
-        "reading": "た"
-      },
-      {
-        "kanji": "分",
-        "reading": "ぶん"
+        "kanji": "多分",
+        "reading": "たぶん"
       }
     ],
     "difficulty": "easy",
@@ -19551,7 +16075,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "徐々に",
-    "meaning": "slowly, little by little, gradually, steadily, quietly",
+    "meaning": "slowly; little by little; gradually; steadily; quietly",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -19565,7 +16089,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "謎",
-    "meaning": "riddle, puzzle, enigma",
+    "meaning": "riddle; puzzle; enigma",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -19579,17 +16103,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "親友",
-    "meaning": "close friend, buddy",
+    "meaning": "close friend; buddy",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "親",
-        "reading": "しん"
-      },
-      {
-        "kanji": "友",
-        "reading": "ゆう"
+        "kanji": "親友",
+        "reading": "しんゆう"
       }
     ],
     "difficulty": "medium",
@@ -19597,17 +16117,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "支給",
-    "meaning": "payment, allowance",
+    "meaning": "payment; allowance",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "支",
-        "reading": "し"
-      },
-      {
-        "kanji": "給",
-        "reading": "きゅう"
+        "kanji": "支給",
+        "reading": "しきゅう"
       }
     ],
     "difficulty": "hard",
@@ -19615,17 +16131,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "住宅",
-    "meaning": "resident, housing",
+    "meaning": "resident; housing",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "住",
-        "reading": "じゅう"
-      },
-      {
-        "kanji": "宅",
-        "reading": "たく"
+        "kanji": "住宅",
+        "reading": "じゅうたく"
       }
     ],
     "difficulty": "medium",
@@ -19633,7 +16145,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "図",
-    "meaning": "figure (e.g. Fig 1), drawing, picture, illustration",
+    "meaning": "figure (e.g. Fig 1); drawing; picture; illustration",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -19647,7 +16159,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "見送り",
-    "meaning": "seeing one off, farewell, escort",
+    "meaning": "seeing one off; farewell; escort",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -19670,12 +16182,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "上",
-        "reading": "じょう"
-      },
-      {
-        "kanji": "京",
-        "reading": "きょう"
+        "kanji": "上京",
+        "reading": "じょうきょう"
       }
     ],
     "difficulty": "hard",
@@ -19683,17 +16191,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "商人",
-    "meaning": "trader, shopkeeper, merchant",
+    "meaning": "trader; shopkeeper; merchant",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "商",
-        "reading": "しょう"
-      },
-      {
-        "kanji": "人",
-        "reading": "にん"
+        "kanji": "商人",
+        "reading": "しょうにん"
       }
     ],
     "difficulty": "hard",
@@ -19701,17 +16205,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "魅力",
-    "meaning": "charm, fascination, glamour",
+    "meaning": "charm; fascination; glamour",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "魅",
-        "reading": "み"
-      },
-      {
-        "kanji": "力",
-        "reading": "りょく"
+        "kanji": "魅力",
+        "reading": "みりょく"
       }
     ],
     "difficulty": "easy",
@@ -19719,17 +16219,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "退屈",
-    "meaning": "tedium, boredom",
+    "meaning": "tedium; boredom",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "退",
-        "reading": "たい"
-      },
-      {
-        "kanji": "屈",
-        "reading": "くつ"
+        "kanji": "退屈",
+        "reading": "たいくつ"
       }
     ],
     "difficulty": "hard",
@@ -19737,17 +16233,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "否定",
-    "meaning": "negation, denial, repudiation",
+    "meaning": "negation; denial; repudiation",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "否",
-        "reading": "ひ"
-      },
-      {
-        "kanji": "定",
-        "reading": "てい"
+        "kanji": "否定",
+        "reading": "ひてい"
       }
     ],
     "difficulty": "medium",
@@ -19760,12 +16252,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "父",
-        "reading": "ちち"
-      },
-      {
-        "kanji": "親",
-        "reading": "おや"
+        "kanji": "父親",
+        "reading": "ちちおや"
       }
     ],
     "difficulty": "easy",
@@ -19773,17 +16261,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "命令",
-    "meaning": "order, command, decree, directive, (software) instruction",
+    "meaning": "order; command; decree; directive; (software) instruction",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "命",
-        "reading": "めい"
-      },
-      {
-        "kanji": "令",
-        "reading": "れい"
+        "kanji": "命令",
+        "reading": "めいれい"
       }
     ],
     "difficulty": "medium",
@@ -19791,17 +16275,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "理解",
-    "meaning": "understanding, comprehension",
+    "meaning": "understanding; comprehension",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "理",
-        "reading": "り"
-      },
-      {
-        "kanji": "解",
-        "reading": "かい"
+        "kanji": "理解",
+        "reading": "りかい"
       }
     ],
     "difficulty": "easy",
@@ -19809,17 +16289,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "独立",
-    "meaning": "independence (e.g. Ind. Day), self-support",
+    "meaning": "independence (e.g. Ind. Day); self-support",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "独",
-        "reading": "どく"
-      },
-      {
-        "kanji": "立",
-        "reading": "りつ"
+        "kanji": "独立",
+        "reading": "どくりつ"
       }
     ],
     "difficulty": "medium",
@@ -19827,17 +16303,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "痛み",
-    "meaning": "pain, ache, sore, grief, distress",
+    "meaning": "pain; ache; sore; grief; distress",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "痛",
-        "reading": "いた"
-      },
-      {
-        "kanji": "み",
-        "reading": "み"
+        "kanji": "痛み",
+        "reading": "いたみ"
       }
     ],
     "difficulty": "easy",
@@ -19845,17 +16317,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "一生",
-    "meaning": "whole life, a lifetime, all through life",
+    "meaning": "whole life; a lifetime; all through life",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "一",
-        "reading": "いっ"
-      },
-      {
-        "kanji": "生",
-        "reading": "しょう"
+        "kanji": "一生",
+        "reading": "いっしょう"
       }
     ],
     "difficulty": "medium",
@@ -19863,17 +16331,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "予防",
-    "meaning": "prevention, precaution, protection against",
+    "meaning": "prevention; precaution; protection against",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "予",
-        "reading": "よ"
-      },
-      {
-        "kanji": "防",
-        "reading": "ぼう"
+        "kanji": "予防",
+        "reading": "よぼう"
       }
     ],
     "difficulty": "medium",
@@ -19881,17 +16345,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "会員",
-    "meaning": "member, the membership",
+    "meaning": "member; the membership",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "会",
-        "reading": "かい"
-      },
-      {
-        "kanji": "員",
-        "reading": "いん"
+        "kanji": "会員",
+        "reading": "かいいん"
       }
     ],
     "difficulty": "easy",
@@ -19899,17 +16359,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "器用",
-    "meaning": "skillful, handy",
+    "meaning": "skillful; handy",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "器",
-        "reading": "き"
-      },
-      {
-        "kanji": "用",
-        "reading": "よう"
+        "kanji": "器用",
+        "reading": "きよう"
       }
     ],
     "difficulty": "hard",
@@ -19931,17 +16387,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "差別",
-    "meaning": "discrimination, distinction, differentiation",
+    "meaning": "discrimination; distinction; differentiation",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "差",
-        "reading": "さ"
-      },
-      {
-        "kanji": "別",
-        "reading": "べつ"
+        "kanji": "差別",
+        "reading": "さべつ"
       }
     ],
     "difficulty": "medium",
@@ -19949,17 +16401,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "証明",
-    "meaning": "proof, verification",
+    "meaning": "proof; verification",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "証",
-        "reading": "しょう"
-      },
-      {
-        "kanji": "明",
-        "reading": "めい"
+        "kanji": "証明",
+        "reading": "しょうめい"
       }
     ],
     "difficulty": "easy",
@@ -19967,17 +16415,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "体育",
-    "meaning": "physical education, gymnastics, athletics",
+    "meaning": "physical education; gymnastics; athletics",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "体",
-        "reading": "たい"
-      },
-      {
-        "kanji": "育",
-        "reading": "いく"
+        "kanji": "体育",
+        "reading": "たいいく"
       }
     ],
     "difficulty": "medium",
@@ -19985,17 +16429,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "失望",
-    "meaning": "disappointment, despair",
+    "meaning": "disappointment; despair",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "失",
-        "reading": "しつ"
-      },
-      {
-        "kanji": "望",
-        "reading": "ぼう"
+        "kanji": "失望",
+        "reading": "しつぼう"
       }
     ],
     "difficulty": "hard",
@@ -20008,12 +16448,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "貯",
-        "reading": "ちょ"
-      },
-      {
-        "kanji": "金",
-        "reading": "きん"
+        "kanji": "貯金",
+        "reading": "ちょきん"
       }
     ],
     "difficulty": "medium",
@@ -20035,17 +16471,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "暗記",
-    "meaning": "memorization, learning by heart",
+    "meaning": "memorization; learning by heart",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "暗",
-        "reading": "あん"
-      },
-      {
-        "kanji": "記",
-        "reading": "き"
+        "kanji": "暗記",
+        "reading": "あんき"
       }
     ],
     "difficulty": "hard",
@@ -20053,17 +16485,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "夫人",
-    "meaning": "wife, Mrs, madam",
+    "meaning": "wife; Mrs; madam",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "夫",
-        "reading": "ふ"
-      },
-      {
-        "kanji": "人",
-        "reading": "じん"
+        "kanji": "夫人",
+        "reading": "ふじん"
       }
     ],
     "difficulty": "medium",
@@ -20071,17 +16499,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "共通",
-    "meaning": "commonness, community",
+    "meaning": "commonness; community",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "共",
-        "reading": "きょう"
-      },
-      {
-        "kanji": "通",
-        "reading": "つう"
+        "kanji": "共通",
+        "reading": "きょうつう"
       }
     ],
     "difficulty": "medium",
@@ -20094,12 +16518,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "新",
-        "reading": "しん"
-      },
-      {
-        "kanji": "鮮",
-        "reading": "せん"
+        "kanji": "新鮮",
+        "reading": "しんせん"
       }
     ],
     "difficulty": "medium",
@@ -20107,17 +16527,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "別れ",
-    "meaning": "parting, separation, farewell",
+    "meaning": "parting; separation; farewell",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "別",
-        "reading": "わか"
-      },
-      {
-        "kanji": "れ",
-        "reading": "れ"
+        "kanji": "別れ",
+        "reading": "わかれ"
       }
     ],
     "difficulty": "medium",
@@ -20125,17 +16541,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "思想",
-    "meaning": "thought, idea",
+    "meaning": "thought; idea",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "思",
-        "reading": "し"
-      },
-      {
-        "kanji": "想",
-        "reading": "そう"
+        "kanji": "思想",
+        "reading": "しそう"
       }
     ],
     "difficulty": "medium",
@@ -20143,7 +16555,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "或",
-    "meaning": "a certain..., some...",
+    "meaning": "a certain...; some...",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -20157,17 +16569,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "婦人",
-    "meaning": "woman, female",
+    "meaning": "woman; female",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "婦",
-        "reading": "ふ"
-      },
-      {
-        "kanji": "人",
-        "reading": "じん"
+        "kanji": "婦人",
+        "reading": "ふじん"
       }
     ],
     "difficulty": "hard",
@@ -20175,7 +16583,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "博士",
-    "meaning": "doctorate, PhD",
+    "meaning": "doctorate; PhD",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -20189,7 +16597,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "案",
-    "meaning": "plan, suffix meaning draft",
+    "meaning": "plan; suffix meaning draft",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -20222,12 +16630,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "人",
-        "reading": "じん"
-      },
-      {
-        "kanji": "生",
-        "reading": "せい"
+        "kanji": "人生",
+        "reading": "じんせい"
       }
     ],
     "difficulty": "easy",
@@ -20235,17 +16639,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "中古",
-    "meaning": "(1) used, second-hand, old",
+    "meaning": "used; second-hand; old",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "中",
-        "reading": "ちゅう"
-      },
-      {
-        "kanji": "古",
-        "reading": "こ"
+        "kanji": "中古",
+        "reading": "ちゅうこ"
       }
     ],
     "difficulty": "medium",
@@ -20253,17 +16653,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "条件",
-    "meaning": "conditions, terms",
+    "meaning": "conditions; terms",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "条",
-        "reading": "じょう"
-      },
-      {
-        "kanji": "件",
-        "reading": "けん"
+        "kanji": "条件",
+        "reading": "じょうけん"
       }
     ],
     "difficulty": "easy",
@@ -20271,17 +16667,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "役割",
-    "meaning": "part, assigning (allotment of) parts, role, duties",
+    "meaning": "part; assigning (allotment of) parts; role; duties",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "役",
-        "reading": "やく"
-      },
-      {
-        "kanji": "割",
-        "reading": "わり"
+        "kanji": "役割",
+        "reading": "やくわり"
       }
     ],
     "difficulty": "medium",
@@ -20303,17 +16695,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "不利",
-    "meaning": "disadvantage, handicap, unfavorable, drawback",
+    "meaning": "disadvantage; handicap; unfavorable; drawback",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "不",
-        "reading": "ふ"
-      },
-      {
-        "kanji": "利",
-        "reading": "り"
+        "kanji": "不利",
+        "reading": "ふり"
       }
     ],
     "difficulty": "hard",
@@ -20321,7 +16709,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "訳",
-    "meaning": "meaning, reason, circumstances, can be deduced, situation",
+    "meaning": "meaning; reason; circumstances; can be deduced; situation",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -20335,17 +16723,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "偶然",
-    "meaning": "(by) chance, unexpectedly, suddenly",
+    "meaning": "(by) chance; unexpectedly; suddenly",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "偶",
-        "reading": "ぐう"
-      },
-      {
-        "kanji": "然",
-        "reading": "ぜん"
+        "kanji": "偶然",
+        "reading": "ぐうぜん"
       }
     ],
     "difficulty": "medium",
@@ -20367,17 +16751,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "不足",
-    "meaning": "insufficiency, shortage, deficiency, lack, dearth",
+    "meaning": "insufficiency; shortage; deficiency; lack; dearth",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "不",
-        "reading": "ふ"
-      },
-      {
-        "kanji": "足",
-        "reading": "そく"
+        "kanji": "不足",
+        "reading": "ふそく"
       }
     ],
     "difficulty": "easy",
@@ -20385,17 +16765,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "方向",
-    "meaning": "direction, course, way",
+    "meaning": "direction; course; way",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "方",
-        "reading": "ほう"
-      },
-      {
-        "kanji": "向",
-        "reading": "こう"
+        "kanji": "方向",
+        "reading": "ほうこう"
       }
     ],
     "difficulty": "easy",
@@ -20403,17 +16779,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "強調",
-    "meaning": "emphasis, stress, stressed point",
+    "meaning": "emphasis; stress; stressed point",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "強",
-        "reading": "きょう"
-      },
-      {
-        "kanji": "調",
-        "reading": "ちょう"
+        "kanji": "強調",
+        "reading": "きょうちょう"
       }
     ],
     "difficulty": "medium",
@@ -20421,17 +16793,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "自然",
-    "meaning": "nature, spontaneous",
+    "meaning": "nature; spontaneous",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "自",
-        "reading": "し"
-      },
-      {
-        "kanji": "然",
-        "reading": "ぜん"
+        "kanji": "自然",
+        "reading": "しぜん"
       }
     ],
     "difficulty": "easy",
@@ -20439,17 +16807,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "記録",
-    "meaning": "record, minutes, document",
+    "meaning": "record; minutes; document",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "記",
-        "reading": "き"
-      },
-      {
-        "kanji": "録",
-        "reading": "ろく"
+        "kanji": "記録",
+        "reading": "きろく"
       }
     ],
     "difficulty": "easy",
@@ -20457,17 +16821,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "操作",
-    "meaning": "operation, management, processing",
+    "meaning": "operation; management; processing",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "操",
-        "reading": "そう"
-      },
-      {
-        "kanji": "作",
-        "reading": "さ"
+        "kanji": "操作",
+        "reading": "そうさ"
       }
     ],
     "difficulty": "easy",
@@ -20475,17 +16835,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "莫大",
-    "meaning": "enormous, vast",
+    "meaning": "enormous; vast",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "莫",
-        "reading": "ばく"
-      },
-      {
-        "kanji": "大",
-        "reading": "だい"
+        "kanji": "莫大",
+        "reading": "ばくだい"
       }
     ],
     "difficulty": "hard",
@@ -20493,17 +16849,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "重大",
-    "meaning": "serious, important, grave, weighty",
+    "meaning": "serious; important; grave; weighty",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "重",
-        "reading": "じゅう"
-      },
-      {
-        "kanji": "大",
-        "reading": "だい"
+        "kanji": "重大",
+        "reading": "じゅうだい"
       }
     ],
     "difficulty": "medium",
@@ -20511,7 +16863,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "株",
-    "meaning": "share, stock, stump (of tree)",
+    "meaning": "share; stock; stump (of tree)",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -20525,17 +16877,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "無事",
-    "meaning": "safety, peace, quietness",
+    "meaning": "safety; peace; quietness",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "無",
-        "reading": "ぶ"
-      },
-      {
-        "kanji": "事",
-        "reading": "じ"
+        "kanji": "無事",
+        "reading": "ぶじ"
       }
     ],
     "difficulty": "easy",
@@ -20543,17 +16891,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "違反",
-    "meaning": "violation (of law), transgression, infringement, breach",
+    "meaning": "violation (of law); transgression; infringement; breach",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "違",
-        "reading": "い"
-      },
-      {
-        "kanji": "反",
-        "reading": "はん"
+        "kanji": "違反",
+        "reading": "いはん"
       }
     ],
     "difficulty": "medium",
@@ -20561,7 +16905,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "列",
-    "meaning": "queue, line, row",
+    "meaning": "queue; line; row",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -20575,7 +16919,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "事",
-    "meaning": "thing, matter, fact, circumstances",
+    "meaning": "thing; matter; fact; circumstances",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -20589,17 +16933,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "残り",
-    "meaning": "remnant, residue, remaining, left-over",
+    "meaning": "remnant; residue; remaining; left-over",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "残",
-        "reading": "のこ"
-      },
-      {
-        "kanji": "り",
-        "reading": "り"
+        "kanji": "残り",
+        "reading": "のこり"
       }
     ],
     "difficulty": "easy",
@@ -20612,12 +16952,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "年",
-        "reading": "とし"
-      },
-      {
-        "kanji": "月",
-        "reading": "つき"
+        "kanji": "年月",
+        "reading": "としつき"
       }
     ],
     "difficulty": "hard",
@@ -20625,17 +16961,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "怪我",
-    "meaning": "injury (to animate object), hurt",
+    "meaning": "injury (to animate object); hurt",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "怪",
-        "reading": "け"
-      },
-      {
-        "kanji": "我",
-        "reading": "が"
+        "kanji": "怪我",
+        "reading": "けが"
       }
     ],
     "difficulty": "medium",
@@ -20643,17 +16975,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "議論",
-    "meaning": "argument, discussion, dispute",
+    "meaning": "argument; discussion; dispute",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "議",
-        "reading": "ぎ"
-      },
-      {
-        "kanji": "論",
-        "reading": "ろん"
+        "kanji": "議論",
+        "reading": "ぎろん"
       }
     ],
     "difficulty": "medium",
@@ -20661,17 +16989,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "事態",
-    "meaning": "situation, present state of affairs",
+    "meaning": "situation; present state of affairs",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "事",
-        "reading": "じ"
-      },
-      {
-        "kanji": "態",
-        "reading": "たい"
+        "kanji": "事態",
+        "reading": "じたい"
       }
     ],
     "difficulty": "easy",
@@ -20679,7 +17003,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "缶",
-    "meaning": "can, tin",
+    "meaning": "can; tin",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -20693,17 +17017,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "粗末",
-    "meaning": "crude, rough, plain, humble",
+    "meaning": "crude; rough; plain; humble",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "粗",
-        "reading": "そ"
-      },
-      {
-        "kanji": "末",
-        "reading": "まつ"
+        "kanji": "粗末",
+        "reading": "そまつ"
       }
     ],
     "difficulty": "hard",
@@ -20716,12 +17036,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "進",
-        "reading": "しん"
-      },
-      {
-        "kanji": "学",
-        "reading": "がく"
+        "kanji": "進学",
+        "reading": "しんがく"
       }
     ],
     "difficulty": "hard",
@@ -20729,17 +17045,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "加減",
-    "meaning": "addition and subtraction, allowance for",
+    "meaning": "addition and subtraction; allowance for",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "加",
-        "reading": "か"
-      },
-      {
-        "kanji": "減",
-        "reading": "げん"
+        "kanji": "加減",
+        "reading": "かげん"
       }
     ],
     "difficulty": "medium",
@@ -20752,12 +17064,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "前",
-        "reading": "ぜん"
-      },
-      {
-        "kanji": "者",
-        "reading": "しゃ"
+        "kanji": "前者",
+        "reading": "ぜんしゃ"
       }
     ],
     "difficulty": "hard",
@@ -20765,17 +17073,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "主に",
-    "meaning": "mainly, primarily",
+    "meaning": "mainly; primarily",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "主",
-        "reading": "おも"
-      },
-      {
-        "kanji": "に",
-        "reading": "に"
+        "kanji": "主に",
+        "reading": "おもに"
       }
     ],
     "difficulty": "hard",
@@ -20783,17 +17087,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "就職",
-    "meaning": "finding employment, inauguration",
+    "meaning": "finding employment; inauguration",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "就",
-        "reading": "しゅう"
-      },
-      {
-        "kanji": "職",
-        "reading": "しょく"
+        "kanji": "就職",
+        "reading": "しゅうしょく"
       }
     ],
     "difficulty": "medium",
@@ -20801,17 +17101,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "状態",
-    "meaning": "condition, situation, circumstances, state",
+    "meaning": "condition; situation; circumstances; state",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "状",
-        "reading": "じょう"
-      },
-      {
-        "kanji": "態",
-        "reading": "たい"
+        "kanji": "状態",
+        "reading": "じょうたい"
       }
     ],
     "difficulty": "easy",
@@ -20847,17 +17143,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "馬鹿",
-    "meaning": "fool, idiot, trivial matter, folly",
+    "meaning": "fool; idiot; trivial matter; folly",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "馬",
-        "reading": "ば"
-      },
-      {
-        "kanji": "鹿",
-        "reading": "か"
+        "kanji": "馬鹿",
+        "reading": "ばか"
       }
     ],
     "difficulty": "easy",
@@ -20865,7 +17157,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "裸",
-    "meaning": "naked, nude",
+    "meaning": "naked; nude",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -20893,7 +17185,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "題",
-    "meaning": "title, subject, theme, topic",
+    "meaning": "title; subject; theme; topic",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -20907,17 +17199,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "一体",
-    "meaning": "(1) one object, one body, (2) what on earth?, really?, (3) generally",
+    "meaning": "one object; one body; what on earth?; really?; generally",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "一",
-        "reading": "いっ"
-      },
-      {
-        "kanji": "体",
-        "reading": "たい"
+        "kanji": "一体",
+        "reading": "いったい"
       }
     ],
     "difficulty": "easy",
@@ -20925,7 +17213,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "賞",
-    "meaning": "prize, award",
+    "meaning": "prize; award",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -20939,17 +17227,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "最終",
-    "meaning": "last, final, closing",
+    "meaning": "last; final; closing",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "最",
-        "reading": "さい"
-      },
-      {
-        "kanji": "終",
-        "reading": "しゅう"
+        "kanji": "最終",
+        "reading": "さいしゅう"
       }
     ],
     "difficulty": "easy",
@@ -20957,17 +17241,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "誰か",
-    "meaning": "someone, somebody",
+    "meaning": "someone; somebody",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "誰",
-        "reading": "だれ"
-      },
-      {
-        "kanji": "か",
-        "reading": "か"
+        "kanji": "誰か",
+        "reading": "だれか"
       }
     ],
     "difficulty": "hard",
@@ -20975,17 +17255,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "借金",
-    "meaning": "debt, loan, liabilities",
+    "meaning": "debt; loan; liabilities",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "借",
-        "reading": "しゃっ"
-      },
-      {
-        "kanji": "金",
-        "reading": "きん"
+        "kanji": "借金",
+        "reading": "しゃっきん"
       }
     ],
     "difficulty": "medium",
@@ -21007,7 +17283,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "積極的",
-    "meaning": "positive, active, proactive",
+    "meaning": "positive; active; proactive",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -21025,17 +17301,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "装置",
-    "meaning": "equipment, installation, apparatus",
+    "meaning": "equipment; installation; apparatus",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "装",
-        "reading": "そう"
-      },
-      {
-        "kanji": "置",
-        "reading": "ち"
+        "kanji": "装置",
+        "reading": "そうち"
       }
     ],
     "difficulty": "easy",
@@ -21043,17 +17315,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "違いない",
-    "meaning": "(phrase) sure, no mistaking it, for certain",
+    "meaning": "(phrase) sure; no mistaking it; for certain",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "違",
-        "reading": "ちが"
-      },
-      {
-        "kanji": "いない",
-        "reading": "いない"
+        "kanji": "違いない",
+        "reading": "ちがいない"
       }
     ],
     "difficulty": "hard",
@@ -21089,17 +17357,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "公平",
-    "meaning": "fairness, impartial, justice",
+    "meaning": "fairness; impartial; justice",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "公",
-        "reading": "こう"
-      },
-      {
-        "kanji": "平",
-        "reading": "へい"
+        "kanji": "公平",
+        "reading": "こうへい"
       }
     ],
     "difficulty": "hard",
@@ -21112,12 +17376,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "温",
-        "reading": "おん"
-      },
-      {
-        "kanji": "度",
-        "reading": "ど"
+        "kanji": "温度",
+        "reading": "おんど"
       }
     ],
     "difficulty": "medium",
@@ -21139,17 +17399,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "挨拶",
-    "meaning": "greeting, salutation",
+    "meaning": "greeting; salutation",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "挨",
-        "reading": "あい"
-      },
-      {
-        "kanji": "拶",
-        "reading": "さつ"
+        "kanji": "挨拶",
+        "reading": "あいさつ"
       }
     ],
     "difficulty": "medium",
@@ -21157,17 +17413,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "効果",
-    "meaning": "effect, effectiveness, efficacy, result",
+    "meaning": "effect; effectiveness; efficacy; result",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "効",
-        "reading": "こう"
-      },
-      {
-        "kanji": "果",
-        "reading": "か"
+        "kanji": "効果",
+        "reading": "こうか"
       }
     ],
     "difficulty": "easy",
@@ -21194,12 +17446,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "留",
-        "reading": "りゅう"
-      },
-      {
-        "kanji": "学",
-        "reading": "がく"
+        "kanji": "留学",
+        "reading": "りゅうがく"
       }
     ],
     "difficulty": "medium",
@@ -21207,17 +17455,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "同僚",
-    "meaning": "coworker, colleague, associate",
+    "meaning": "coworker; colleague; associate",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "同",
-        "reading": "どう"
-      },
-      {
-        "kanji": "僚",
-        "reading": "りょう"
+        "kanji": "同僚",
+        "reading": "どうりょう"
       }
     ],
     "difficulty": "medium",
@@ -21225,17 +17469,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "連想",
-    "meaning": "association (of ideas), suggestion",
+    "meaning": "association (of ideas); suggestion",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "連",
-        "reading": "れん"
-      },
-      {
-        "kanji": "想",
-        "reading": "そう"
+        "kanji": "連想",
+        "reading": "れんそう"
       }
     ],
     "difficulty": "hard",
@@ -21243,17 +17483,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "攻撃",
-    "meaning": "attack, strike, offensive, criticism, censure",
+    "meaning": "attack; strike; offensive; criticism; censure",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "攻",
-        "reading": "こう"
-      },
-      {
-        "kanji": "撃",
-        "reading": "げき"
+        "kanji": "攻撃",
+        "reading": "こうげき"
       }
     ],
     "difficulty": "easy",
@@ -21261,17 +17497,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "是非",
-    "meaning": "certainly, without fail",
+    "meaning": "certainly; without fail",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "是",
-        "reading": "ぜ"
-      },
-      {
-        "kanji": "非",
-        "reading": "ひ"
+        "kanji": "是非",
+        "reading": "ぜひ"
       }
     ],
     "difficulty": "easy",
@@ -21279,17 +17511,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "上等",
-    "meaning": "superiority, first class, very good",
+    "meaning": "superiority; first class; very good",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "上",
-        "reading": "じょう"
-      },
-      {
-        "kanji": "等",
-        "reading": "とう"
+        "kanji": "上等",
+        "reading": "じょうとう"
       }
     ],
     "difficulty": "hard",
@@ -21297,17 +17525,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "事件",
-    "meaning": "event, affair, incident",
+    "meaning": "event; affair; incident",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "事",
-        "reading": "じ"
-      },
-      {
-        "kanji": "件",
-        "reading": "けん"
+        "kanji": "事件",
+        "reading": "じけん"
       }
     ],
     "difficulty": "easy",
@@ -21315,17 +17539,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "要点",
-    "meaning": "gist, main point",
+    "meaning": "gist; main point",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "要",
-        "reading": "よう"
-      },
-      {
-        "kanji": "点",
-        "reading": "てん"
+        "kanji": "要点",
+        "reading": "ようてん"
       }
     ],
     "difficulty": "hard",
@@ -21333,17 +17553,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "得意",
-    "meaning": "pride, triumph, prosperity",
+    "meaning": "pride; triumph; prosperity",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "得",
-        "reading": "とく"
-      },
-      {
-        "kanji": "意",
-        "reading": "い"
+        "kanji": "得意",
+        "reading": "とくい"
       }
     ],
     "difficulty": "medium",
@@ -21356,12 +17572,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "王",
-        "reading": "おう"
-      },
-      {
-        "kanji": "子",
-        "reading": "じ"
+        "kanji": "王子",
+        "reading": "おうじ"
       }
     ],
     "difficulty": "medium",
@@ -21374,12 +17586,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "単",
-        "reading": "たん"
-      },
-      {
-        "kanji": "純",
-        "reading": "じゅん"
+        "kanji": "単純",
+        "reading": "たんじゅん"
       }
     ],
     "difficulty": "medium",
@@ -21387,17 +17595,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "衝突",
-    "meaning": "collision, conflict",
+    "meaning": "collision; conflict",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "衝",
-        "reading": "しょう"
-      },
-      {
-        "kanji": "突",
-        "reading": "とつ"
+        "kanji": "衝突",
+        "reading": "しょうとつ"
       }
     ],
     "difficulty": "medium",
@@ -21405,17 +17609,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "勇気",
-    "meaning": "courage, bravery, valour, nerve, boldness",
+    "meaning": "courage; bravery; valour; nerve; boldness",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "勇",
-        "reading": "ゆう"
-      },
-      {
-        "kanji": "気",
-        "reading": "き"
+        "kanji": "勇気",
+        "reading": "ゆうき"
       }
     ],
     "difficulty": "medium",
@@ -21423,17 +17623,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "相続",
-    "meaning": "succession, inheritance",
+    "meaning": "succession; inheritance",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "相",
-        "reading": "そう"
-      },
-      {
-        "kanji": "続",
-        "reading": "ぞく"
+        "kanji": "相続",
+        "reading": "そうぞく"
       }
     ],
     "difficulty": "medium",
@@ -21441,17 +17637,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "選手",
-    "meaning": "(1) player (in game), (2) team",
+    "meaning": "player (in game); team",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "選",
-        "reading": "せん"
-      },
-      {
-        "kanji": "手",
-        "reading": "しゅ"
+        "kanji": "選手",
+        "reading": "せんしゅ"
       }
     ],
     "difficulty": "easy",
@@ -21464,12 +17656,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "年",
-        "reading": "ねん"
-      },
-      {
-        "kanji": "間",
-        "reading": "かん"
+        "kanji": "年間",
+        "reading": "ねんかん"
       }
     ],
     "difficulty": "easy",
@@ -21477,17 +17665,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "冷静",
-    "meaning": "calm, composure, coolness, serenity",
+    "meaning": "calm; composure; coolness; serenity",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "冷",
-        "reading": "れい"
-      },
-      {
-        "kanji": "静",
-        "reading": "せい"
+        "kanji": "冷静",
+        "reading": "れいせい"
       }
     ],
     "difficulty": "medium",
@@ -21495,17 +17679,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "組織",
-    "meaning": "(1) organization, (2) structure, construction, (3) tissue, (4) system",
+    "meaning": "organization; structure; construction; tissue; system",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "組",
-        "reading": "そ"
-      },
-      {
-        "kanji": "織",
-        "reading": "しき"
+        "kanji": "組織",
+        "reading": "そしき"
       }
     ],
     "difficulty": "easy",
@@ -21518,12 +17698,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "犯",
-        "reading": "はん"
-      },
-      {
-        "kanji": "罪",
-        "reading": "ざい"
+        "kanji": "犯罪",
+        "reading": "はんざい"
       }
     ],
     "difficulty": "easy",
@@ -21531,17 +17707,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "決定",
-    "meaning": "decision, determination",
+    "meaning": "decision; determination",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "決",
-        "reading": "けっ"
-      },
-      {
-        "kanji": "定",
-        "reading": "てい"
+        "kanji": "決定",
+        "reading": "けってい"
       }
     ],
     "difficulty": "easy",
@@ -21549,17 +17721,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "遅刻",
-    "meaning": "lateness, late coming",
+    "meaning": "lateness; late coming",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "遅",
-        "reading": "ち"
-      },
-      {
-        "kanji": "刻",
-        "reading": "こく"
+        "kanji": "遅刻",
+        "reading": "ちこく"
       }
     ],
     "difficulty": "hard",
@@ -21567,7 +17735,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "霧",
-    "meaning": "fog, mist",
+    "meaning": "fog; mist",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -21581,17 +17749,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "手段",
-    "meaning": "means, way, measure",
+    "meaning": "means; way; measure",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "手",
-        "reading": "しゅ"
-      },
-      {
-        "kanji": "段",
-        "reading": "だん"
+        "kanji": "手段",
+        "reading": "しゅだん"
       }
     ],
     "difficulty": "easy",
@@ -21599,7 +17763,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "粗",
-    "meaning": "defect, flaw, blemish, weak point",
+    "meaning": "defect; flaw; blemish; weak point",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -21618,12 +17782,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "化",
-        "reading": "か"
-      },
-      {
-        "kanji": "学",
-        "reading": "がく"
+        "kanji": "化学",
+        "reading": "かがく"
       }
     ],
     "difficulty": "medium",
@@ -21631,17 +17791,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "作曲",
-    "meaning": "composition, setting (of music)",
+    "meaning": "composition; setting (of music)",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "作",
-        "reading": "さっ"
-      },
-      {
-        "kanji": "曲",
-        "reading": "きょく"
+        "kanji": "作曲",
+        "reading": "さっきょく"
       }
     ],
     "difficulty": "medium",
@@ -21649,17 +17805,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "現場",
-    "meaning": "actual spot, scene, scene of the crime",
+    "meaning": "actual spot; scene; scene of the crime",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "現",
-        "reading": "げん"
-      },
-      {
-        "kanji": "場",
-        "reading": "ば"
+        "kanji": "現場",
+        "reading": "げんば"
       }
     ],
     "difficulty": "easy",
@@ -21667,17 +17819,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "営業",
-    "meaning": "business, trade, management",
+    "meaning": "business; trade; management",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "営",
-        "reading": "えい"
-      },
-      {
-        "kanji": "業",
-        "reading": "ぎょう"
+        "kanji": "営業",
+        "reading": "えいぎょう"
       }
     ],
     "difficulty": "easy",
@@ -21685,17 +17833,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "太陽",
-    "meaning": "sun, solar",
+    "meaning": "sun; solar",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "太",
-        "reading": "たい"
-      },
-      {
-        "kanji": "陽",
-        "reading": "よう"
+        "kanji": "太陽",
+        "reading": "たいよう"
       }
     ],
     "difficulty": "medium",
@@ -21703,17 +17847,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "一瞬",
-    "meaning": "a moment, an instant",
+    "meaning": "a moment; an instant",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "一",
-        "reading": "いっ"
-      },
-      {
-        "kanji": "瞬",
-        "reading": "しゅん"
+        "kanji": "一瞬",
+        "reading": "いっしゅん"
       }
     ],
     "difficulty": "medium",
@@ -21721,17 +17861,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "地域",
-    "meaning": "area, region",
+    "meaning": "area; region",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "地",
-        "reading": "ち"
-      },
-      {
-        "kanji": "域",
-        "reading": "いき"
+        "kanji": "地域",
+        "reading": "ちいき"
       }
     ],
     "difficulty": "easy",
@@ -21739,7 +17875,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "種",
-    "meaning": "(1) seed, (2) material, (3) cause, source",
+    "meaning": "seed; material; cause; source",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -21753,17 +17889,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "医療",
-    "meaning": "medical care, medical treatment",
+    "meaning": "medical care; medical treatment",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "医",
-        "reading": "い"
-      },
-      {
-        "kanji": "療",
-        "reading": "りょう"
+        "kanji": "医療",
+        "reading": "いりょう"
       }
     ],
     "difficulty": "easy",
@@ -21771,17 +17903,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "夢中",
-    "meaning": "daze, (in a) trance, ecstasy, delirium, engrossment",
+    "meaning": "daze; (in a) trance; ecstasy; delirium; engrossment",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "夢",
-        "reading": "む"
-      },
-      {
-        "kanji": "中",
-        "reading": "ちゅう"
+        "kanji": "夢中",
+        "reading": "むちゅう"
       }
     ],
     "difficulty": "medium",
@@ -21789,25 +17917,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "一人一人",
-    "meaning": "one by one, each, one at a time",
+    "meaning": "one by one; each; one at a time",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "一",
-        "reading": "いち"
-      },
-      {
-        "kanji": "人",
-        "reading": "にん"
-      },
-      {
-        "kanji": "一",
-        "reading": "いち"
-      },
-      {
-        "kanji": "人",
-        "reading": "にん"
+        "kanji": "一人一人",
+        "reading": "いちにんいちにん"
       }
     ],
     "difficulty": "hard",
@@ -21820,12 +17936,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "動",
-        "reading": "どう"
-      },
-      {
-        "kanji": "詞",
-        "reading": "し"
+        "kanji": "動詞",
+        "reading": "どうし"
       }
     ],
     "difficulty": "hard",
@@ -21833,17 +17945,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "最高",
-    "meaning": "highest, supreme, the most",
+    "meaning": "highest; supreme; the most",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "最",
-        "reading": "さい"
-      },
-      {
-        "kanji": "高",
-        "reading": "こう"
+        "kanji": "最高",
+        "reading": "さいこう"
       }
     ],
     "difficulty": "easy",
@@ -21851,17 +17959,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "事実",
-    "meaning": "fact, truth, reality",
+    "meaning": "fact; truth; reality",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "事",
-        "reading": "じ"
-      },
-      {
-        "kanji": "実",
-        "reading": "じつ"
+        "kanji": "事実",
+        "reading": "じじつ"
       }
     ],
     "difficulty": "easy",
@@ -21869,17 +17973,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "手品",
-    "meaning": "sleight of hand, conjuring trick, magic, juggling",
+    "meaning": "sleight of hand; conjuring trick; magic; juggling",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "手",
-        "reading": "て"
-      },
-      {
-        "kanji": "品",
-        "reading": "じな"
+        "kanji": "手品",
+        "reading": "てじな"
       }
     ],
     "difficulty": "hard",
@@ -21892,12 +17992,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "学",
-        "reading": "がっ"
-      },
-      {
-        "kanji": "期",
-        "reading": "き"
+        "kanji": "学期",
+        "reading": "がっき"
       }
     ],
     "difficulty": "hard",
@@ -21910,12 +18006,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "椅",
-        "reading": "い"
-      },
-      {
-        "kanji": "子",
-        "reading": "す"
+        "kanji": "椅子",
+        "reading": "いす"
       }
     ],
     "difficulty": "medium",
@@ -21946,12 +18038,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "経",
-        "reading": "けい"
-      },
-      {
-        "kanji": "験",
-        "reading": "けん"
+        "kanji": "経験",
+        "reading": "けいけん"
       }
     ],
     "difficulty": "easy",
@@ -21959,7 +18047,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "祭",
-    "meaning": "festival, feast",
+    "meaning": "festival; feast",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -21973,17 +18061,13 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "職業",
-    "meaning": "occupation, business",
+    "meaning": "occupation; business",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "職",
-        "reading": "しょく"
-      },
-      {
-        "kanji": "業",
-        "reading": "ぎょう"
+        "kanji": "職業",
+        "reading": "しょくぎょう"
       }
     ],
     "difficulty": "medium",
@@ -21991,7 +18075,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "餌",
-    "meaning": "feed, bait",
+    "meaning": "feed; bait",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -22010,12 +18094,8 @@ window.questionData_N3_nouns = [
     "category": "noun",
     "parts": [
       {
-        "kanji": "発",
-        "reading": "はっ"
-      },
-      {
-        "kanji": "車",
-        "reading": "しゃ"
+        "kanji": "発車",
+        "reading": "はっしゃ"
       }
     ],
     "difficulty": "hard",
