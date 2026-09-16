@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kanji Quiz - Flashcards</title>
-    <meta name="description" content="Self-graded flashcard practice for the Kanji Quiz app.">
+    <meta name="description" content="Multiple-choice flashcard practice for the Kanji Quiz app.">
 
     <style>
         :root {
@@ -32,7 +32,7 @@
             min-height: 100vh;
             display: flex;
             justify-content: center;
-            align-items: center;
+            align-items: flex-start;
             background-color: var(--bg-sepia);
             color: var(--text-sepia);
         }
@@ -47,7 +47,7 @@
             display: flex;
             justify-content: space-between;
             align-items: baseline;
-            margin-bottom: 40px;
+            margin-bottom: 32px;
         }
 
         h1 {
@@ -65,7 +65,7 @@
             text-align: center;
             font-size: 0.85rem;
             color: var(--text-light);
-            margin-bottom: 12px;
+            margin-bottom: 14px;
             letter-spacing: 0.04em;
         }
 
@@ -78,26 +78,44 @@
             border: 1px solid rgba(178, 93, 56, 0.25);
             border-radius: 8px;
             padding: 8px 14px;
-            margin: -20px auto 24px;
+            margin: -16px auto 24px;
             max-width: fit-content;
         }
 
         /* --- card --- */
         .card-stage {
-            perspective: 1400px;
             width: 100%;
         }
 
         .flashcard {
             position: relative;
             width: 100%;
+            min-height: 190px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 14px;
+            background: rgba(0, 0, 0, 0.02);
+            border: 1px solid var(--border-sepia);
+            border-radius: 14px;
+            padding: 30px 28px;
+        }
+
+        /* flip style (style=flip) keeps the 3D faces */
+        .flashcard.flip-mode {
+            perspective: 1400px;
+            background: none;
+            border: none;
+            padding: 0;
             min-height: 340px;
+            display: block;
             transform-style: preserve-3d;
             transition: transform 0.5s cubic-bezier(0.4, 0.2, 0.2, 1);
             cursor: pointer;
         }
 
-        .flashcard.revealed {
+        .flashcard.flip-mode.revealed {
             transform: rotateY(180deg);
             cursor: default;
         }
@@ -128,19 +146,26 @@
             justify-content: flex-start;
         }
 
+        .q-prompt {
+            font-size: 1rem;
+            color: var(--text-light);
+            text-align: center;
+            letter-spacing: 0.02em;
+        }
+
         .front-word {
             font-family: var(--font-jp);
-            font-size: clamp(2.8rem, 12vw, 4.5rem);
+            font-size: clamp(2.6rem, 11vw, 4.2rem);
             line-height: 1.2;
             letter-spacing: 0.05em;
             text-align: center;
         }
 
         .front-meaning {
-            font-size: 1.5rem;
+            font-size: 1.45rem;
             line-height: 1.5;
             text-align: center;
-            max-width: 30ch;
+            max-width: 32ch;
         }
 
         .chip-row {
@@ -164,40 +189,125 @@
             font-size: 0.8rem;
             color: var(--text-light);
             opacity: 0.75;
+            text-align: center;
         }
 
-        /* back face content */
+        /* --- A/B/C/D options --- */
+        .options {
+            display: grid;
+            gap: 10px;
+            margin-top: 20px;
+            width: 100%;
+        }
+
+        .option {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-align: left;
+            padding: 14px 16px;
+            border: 1px solid var(--border-sepia);
+            border-radius: 10px;
+            background: transparent;
+            font-family: var(--font-system);
+            font-size: 1.05rem;
+            color: var(--text-sepia);
+            cursor: pointer;
+            transition: background 0.15s ease, border-color 0.15s ease;
+            width: 100%;
+        }
+
+        .option:hover:not(.locked) {
+            background: rgba(0, 0, 0, 0.03);
+            border-color: var(--text-sepia);
+        }
+
+        .option .key {
+            flex: 0 0 26px;
+            width: 26px;
+            height: 26px;
+            display: grid;
+            place-items: center;
+            border: 1px solid var(--border-sepia);
+            border-radius: 6px;
+            font-size: 0.8rem;
+            color: var(--text-light);
+            text-transform: lowercase;
+        }
+
+        .option.option-jp {
+            font-family: var(--font-jp);
+            font-size: 1.3rem;
+        }
+
+        .option.correct {
+            border-color: var(--success);
+            background: rgba(91, 122, 91, 0.12);
+        }
+
+        .option.correct .key {
+            border-color: var(--success);
+            color: var(--success);
+        }
+
+        .option.wrong {
+            border-color: var(--error);
+            background: rgba(178, 93, 56, 0.12);
+        }
+
+        .option.wrong .key {
+            border-color: var(--error);
+            color: var(--error);
+        }
+
+        .option.locked {
+            cursor: default;
+        }
+
+        /* --- answer detail --- */
+        .detail {
+            display: none;
+            margin-top: 18px;
+            padding-top: 16px;
+            border-top: 1px solid var(--border-sepia);
+            width: 100%;
+            text-align: left;
+        }
+
+        .detail.show {
+            display: block;
+        }
+
         .back-word {
             font-family: var(--font-jp);
-            font-size: 2.2rem;
+            font-size: 1.9rem;
             line-height: 1.3;
         }
 
         .back-reading {
             font-family: var(--font-jp);
-            font-size: 1.3rem;
+            font-size: 1.2rem;
             color: var(--accent);
+            margin-top: 2px;
         }
 
         .back-meaning {
-            font-size: 1.15rem;
+            font-size: 1.05rem;
             line-height: 1.5;
+            margin-top: 6px;
         }
 
         .back-row {
             font-size: 0.85rem;
             color: var(--text-light);
-        }
-
-        .back-divider {
-            border-top: 1px solid var(--border-sepia);
-            margin: 6px 0;
+            margin-top: 8px;
         }
 
         .answer-parts {
             display: flex;
             flex-wrap: wrap;
             gap: 8px;
+            margin-top: 6px;
         }
 
         .answer-parts .part {
@@ -215,11 +325,24 @@
             font-family: var(--font-system);
         }
 
+        .verdict {
+            font-size: 1.05rem;
+            font-weight: 600;
+        }
+
+        .verdict.right {
+            color: var(--success);
+        }
+
+        .verdict.wrong {
+            color: var(--error);
+        }
+
         /* --- actions --- */
         .grade-row {
             display: none;
             gap: 12px;
-            margin-top: 24px;
+            margin-top: 20px;
         }
 
         .grade-row.show {
@@ -325,18 +448,6 @@
             font-size: 0.85rem;
             color: var(--text-light);
         }
-
-        @keyframes softFadeIn {
-            from {
-                opacity: 0;
-                transform: translateY(5px);
-            }
-
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
     </style>
 </head>
 
@@ -350,7 +461,7 @@
                     onmouseout="this.style.color='var(--text-light)'">&larr;</a>
                 <h1 id="page-title">Flashcards</h1>
             </div>
-            <div class="score-board"><span id="known">0</span> / <span id="total-questions">0</span> known</div>
+            <div class="score-board"><span id="known">0</span> / <span id="total-questions">0</span> correct</div>
         </header>
 
         <div id="customSetBanner" class="custom-set-banner">Custom set practice &mdash; results are not saved to your
@@ -360,9 +471,11 @@
 
         <main class="card-stage" id="cardStage">
             <div class="flashcard" id="flashcard">
-                <div class="face face-front" id="faceFront"></div>
-                <div class="face face-back" id="faceBack"></div>
+                <div id="cardBody"></div>
+                <div class="detail" id="detail"></div>
             </div>
+
+            <div class="options" id="options"></div>
         </main>
 
         <div class="grade-row" id="gradeRow">
@@ -370,7 +483,11 @@
             <button type="button" class="btn primary" id="gotItBtn">Got it</button>
         </div>
 
-        <div class="key-hints" id="keyHints">space reveal &middot; 1 missed &middot; 2 got it &middot; &larr; skip</div>
+        <div class="grade-row" id="nextRow">
+            <button type="button" class="btn primary" id="nextBtn">Next question</button>
+        </div>
+
+        <div class="key-hints" id="keyHints"></div>
 
         <div id="feedback" class="feedback"></div>
     </div>
@@ -433,44 +550,169 @@
             return q.parts ? q.parts.map(p => p.reading).join('') : '';
         }
 
+        function truncate(str, n) {
+            str = String(str || '');
+            return str.length > n ? str.slice(0, n - 1).trimEnd() + '\u2026' : str;
+        }
+
         const flashcard = document.getElementById('flashcard');
-        const faceFront = document.getElementById('faceFront');
-        const faceBack = document.getElementById('faceBack');
+        const cardBody = document.getElementById('cardBody');
+        const detail = document.getElementById('detail');
+        const optionsEl = document.getElementById('options');
         const gradeRow = document.getElementById('gradeRow');
+        const nextRow = document.getElementById('nextRow');
         const progressLine = document.getElementById('progressLine');
         const knownEl = document.getElementById('known');
         const totalEl = document.getElementById('total-questions');
         const feedback = document.getElementById('feedback');
         const keyHints = document.getElementById('keyHints');
 
-        let sessionDeck = [];
+        const OPTION_KEYS = ['a', 'b', 'c', 'd'];
+
+        let style = 'mcq';       // mcq | flip
+        let ask = 'mixed';        // meaning (word -> pick meaning) | word (meaning -> pick word) | mixed
+        let frontMode = 'word';   // flip style only: word | meaning | mixed
+        let faceFrontEl = null;   // flip style faces (created at boot)
+        let faceBackEl = null;
+        let questions = [];       // [{wordObj, ask, options:[{text,correct}], ...}]
+        let sessionDeck = [];     // flip style
         let currentIndex = 0;
         let revealed = false;
+        let answered = false;
         let known = 0;
         let sessionLog = [];
         let isCustomMode = false;
         let customSetId = null;
-        let frontMode = 'word';
         let currentDirection = 'word';
         let finished = false;
 
         function showEmptyState(message, linkHref, linkText) {
-            faceFront.innerHTML = '<div class="front-meaning">' + escapeHtml(message) + '</div>' +
+            optionsEl.innerHTML = '';
+            const target = faceFrontEl || cardBody;
+            target.innerHTML = '<div class="front-meaning">' + escapeHtml(message) + '</div>' +
                 '<a class="btn small primary" href="' + linkHref + '">' + escapeHtml(linkText) + '</a>';
-            flashcard.style.cursor = 'default';
             gradeRow.classList.remove('show');
+            nextRow.classList.remove('show');
             progressLine.textContent = '';
             keyHints.textContent = '';
         }
 
-        function renderCard() {
+        /* ---------- question building (A/B/C/D) ---------- */
+
+        // prefer distractors that share the level and category, then same level, then anything
+        function pickDistractors(candidates, correctText, preferLevel, preferCategory) {
+            const seen = new Set([correctText]);
+            const tiers = [[], [], [], []];
+            candidates.forEach(item => {
+                if (seen.has(item.text)) return;
+                seen.add(item.text);
+                const sameLevel = item.level === preferLevel;
+                const sameCat = preferCategory ? item.category === preferCategory : false;
+                const tier = (sameLevel && sameCat) ? 0 : (sameLevel ? 1 : (sameCat ? 2 : 3));
+                tiers[tier].push(item.text);
+            });
+            const picks = [];
+            for (const tier of tiers) {
+                if (picks.length >= 3) break;
+                picks.push(...shuffleArray(tier).slice(0, 3 - picks.length));
+            }
+            return picks;
+        }
+
+        function buildQuestions(deck, count, types, meaningPool, wordPool) {
+            const out = [];
+            for (let i = 0; out.length < count && i < count * 3 + 20; i++) {
+                const wordObj = deck[i % deck.length];
+                const type = types.length === 1 ? types[0] : types[i % types.length];
+
+                let correctText, candidates, isJp;
+                if (type === 'meaning') {
+                    // show the word, ask for its meaning
+                    correctText = truncate(wordObj.meaning, 60);
+                    candidates = meaningPool;
+                    isJp = false;
+                } else {
+                    // show the meaning, ask for the word
+                    correctText = wordObj.word;
+                    candidates = wordPool;
+                    isJp = true;
+                }
+                if (!correctText) continue;
+
+                const distractors = pickDistractors(candidates, correctText, wordObj.level, wordObj.category);
+                if (distractors.length < 3) continue;   // not enough material for 4 options
+
+                out.push({
+                    wordObj,
+                    ask: type,
+                    isJp,
+                    options: shuffleArray(
+                        [{ text: correctText, correct: true }].concat(distractors.map(d => ({ text: d, correct: false })))
+                    ),
+                    answered: false,
+                    picked: null
+                });
+            }
+            return out;
+        }
+
+        /* ---------- rendering ---------- */
+
+        function questionPrompt(q) {
+            return q.ask === 'meaning'
+                ? 'What does this word mean?'
+                : 'Which word means this?';
+        }
+
+        function renderQuestion() {
+            if (currentIndex >= questions.length) {
+                finishSession();
+                return;
+            }
+            const q = questions[currentIndex];
+            const w = q.wordObj;
+            answered = false;
+            flashcard.classList.remove('revealed');
+            detail.classList.remove('show');
+            nextRow.classList.remove('show');
+            gradeRow.classList.remove('show');
+            feedback.className = 'feedback';
+
+            cardBody.innerHTML =
+                '<div class="q-prompt">' + escapeHtml(questionPrompt(q)) + '</div>' +
+                (q.ask === 'meaning'
+                    ? '<div class="front-word">' + escapeHtml(w.word) + '</div>'
+                    : '<div class="front-meaning">' + escapeHtml(w.meaning) + '</div>') +
+                '<div class="chip-row"><span class="chip">' + escapeHtml(w.level) + '</span><span class="chip">' +
+                escapeHtml(w.category) + '</span></div>';
+
+            optionsEl.innerHTML = '';
+            q.options.forEach((opt, idx) => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'option' + (q.isJp ? ' option-jp' : '');
+                btn.innerHTML = '<span class="key">' + OPTION_KEYS[idx] + '</span><span>' + escapeHtml(opt.text) + '</span>';
+                btn.addEventListener('click', () => answerQuestion(idx));
+                optionsEl.appendChild(btn);
+            });
+
+            progressLine.textContent = (currentIndex + 1) + ' / ' + questions.length + '  ·  ' +
+                (q.ask === 'meaning' ? 'word \u2192 meaning' : 'meaning \u2192 word');
+            keyHints.innerHTML = 'a b c d answer &middot; &larr; skip';
+        }
+
+        function renderFlipCard() {
             if (currentIndex >= sessionDeck.length) {
                 finishSession();
                 return;
             }
             const q = sessionDeck[currentIndex];
             revealed = false;
+            answered = false;
             flashcard.classList.remove('revealed');
+            detail.classList.remove('show');
+            optionsEl.innerHTML = '';
+            nextRow.classList.remove('show');
 
             currentDirection = frontMode === 'mixed'
                 ? (currentIndex % 2 === 0 ? 'word' : 'meaning')
@@ -480,105 +722,165 @@
                 '<span class="chip">' + escapeHtml(q.category) + '</span>';
 
             if (currentDirection === 'word') {
-                faceFront.innerHTML =
+                faceFrontEl.innerHTML =
                     '<div class="front-word">' + escapeHtml(q.word) + '</div>' +
                     '<div class="chip-row">' + levelChip + '</div>' +
                     '<div class="hint-line">tap or press space to reveal the reading</div>';
             } else {
-                faceFront.innerHTML =
+                faceFrontEl.innerHTML =
                     '<div class="front-meaning">' + escapeHtml(q.meaning) + '</div>' +
                     '<div class="chip-row">' + levelChip + '</div>' +
                     '<div class="hint-line">name the word, then tap to check</div>';
             }
 
-            const partsHtml = (q.parts || []).map(p =>
+            faceBackEl.innerHTML = detailHtml(q);
+            progressLine.textContent = (currentIndex + 1) + ' / ' + sessionDeck.length +
+                (currentDirection === 'word' ? '  ·  word \u2192 reading' : '  ·  meaning \u2192 word');
+            keyHints.innerHTML = 'space reveal &middot; 1 missed &middot; 2 got it &middot; &larr; skip';
+        }
+
+        function detailHtml(w) {
+            const partsHtml = (w.parts || []).map(p =>
                 '<span class="part">' + escapeHtml(p.kanji) + ' <span>' + escapeHtml(p.reading) + '</span></span>'
             ).join('');
-
-            faceBack.innerHTML =
-                '<div class="back-word">' + escapeHtml(q.word) + '</div>' +
-                '<div class="back-reading">' + escapeHtml(fullReading(q)) + '</div>' +
-                '<div class="back-divider"></div>' +
-                '<div class="back-meaning">' + escapeHtml(q.meaning) + '</div>' +
-                '<div class="back-row">Clue: ' + escapeHtml(q.clue || 'Unknown') + ' &middot; difficulty: ' +
-                escapeHtml(q.difficulty) + '</div>' +
-                '<div class="back-divider"></div>' +
-                '<div class="back-row" style="margin-bottom:6px;">Word parts</div>' +
+            return '<div class="back-word">' + escapeHtml(w.word) + '</div>' +
+                '<div class="back-reading">' + escapeHtml(fullReading(w)) + '</div>' +
+                '<div class="back-meaning">' + escapeHtml(w.meaning) + '</div>' +
+                '<div class="back-row">Clue: ' + escapeHtml(w.clue || 'Unknown') + ' &middot; difficulty: ' +
+                escapeHtml(w.difficulty) + '</div>' +
                 '<div class="answer-parts">' + partsHtml + '</div>';
+        }
 
-            progressLine.textContent = (currentIndex + 1) + ' / ' + sessionDeck.length +
-                (currentDirection === 'word' ? '  ·  word → reading' : '  ·  meaning → word');
-            keyHints.innerHTML = 'space reveal &middot; 1 missed &middot; 2 got it &middot; &larr; skip';
-            feedback.className = 'feedback';
+        /* ---------- answering ---------- */
+
+        function answerQuestion(pickedIndex) {
+            if (answered || finished) return;
+            const q = questions[currentIndex];
+            if (pickedIndex == null || !q.options[pickedIndex]) return;
+
+            answered = true;
+            q.answered = true;
+            q.picked = pickedIndex;
+            const pickedCorrect = q.options[pickedIndex].correct;
+
+            Array.from(optionsEl.children).forEach((btn, idx) => {
+                btn.classList.add('locked');
+                if (q.options[idx].correct) btn.classList.add('correct');
+                else if (idx === pickedIndex) btn.classList.add('wrong');
+            });
+
+            if (!isCustomMode) {
+                tracker.recordAttempt(q.wordObj.word, q.wordObj.level, q.wordObj.meaning, pickedCorrect);
+            }
+            sessionLog.push({
+                word: q.wordObj.word,
+                answer: pickedCorrect ? 'correct' : 'wrong',
+                type: q.ask === 'meaning' ? 'word -> meaning' : 'meaning -> word'
+            });
+
+            if (pickedCorrect) {
+                known++;
+                knownEl.textContent = known;
+            }
+
+            detail.innerHTML = '<div class="verdict ' + (pickedCorrect ? 'right' : 'wrong') + '">' +
+                (pickedCorrect ? '✅ Correct' : '❌ Not quite') + '</div>' +
+                '<div style="margin-top:14px;">' + detailHtml(q.wordObj) + '</div>';
+            detail.classList.add('show');
+            nextRow.classList.add('show');
+            keyHints.innerHTML = 'space / enter next &middot; &larr; skip';
+            document.getElementById('nextBtn').focus();
         }
 
         function reveal() {
-            if (revealed || finished) return;
+            if (revealed || finished || style !== 'flip') return;
             revealed = true;
             flashcard.classList.add('revealed');
             gradeRow.classList.add('show');
             keyHints.innerHTML = '1 missed &middot; 2 got it &middot; &larr; skip';
         }
 
-        function toggleReveal() {
-            if (finished) return;
-            if (!revealed) reveal();
-        }
-
         function grade(isCorrect) {
-            if (!revealed || finished) return;
+            if (!revealed || finished || style !== 'flip') return;
             const q = sessionDeck[currentIndex];
 
             if (!isCustomMode) {
                 tracker.recordAttempt(q.word, q.level, q.meaning, isCorrect);
-                sessionLog.push({ word: q.word, answer: isCorrect ? 'got-it' : 'missed' });
-            } else {
-                sessionLog.push({ word: q.word, answer: isCorrect ? 'got-it' : 'missed' });
             }
+            sessionLog.push({ word: q.word, answer: isCorrect ? 'got-it' : 'missed', type: 'flip' });
 
             if (isCorrect) {
                 known++;
                 knownEl.textContent = known;
             }
+            nextQuestion();
+        }
 
-            goNext();
+        /* ---------- navigation ---------- */
+
+        function nextQuestion() {
+            gradeRow.classList.remove('show');
+            nextRow.classList.remove('show');
+            currentIndex++;
+            if (style === 'flip') renderFlipCard();
+            else renderQuestion();
         }
 
         function skip() {
             if (finished) return;
-            currentIndex++;
-            renderCard();
+            // log the skip so the summary shows every question, not just answered ones
+            if (style === 'flip') {
+                const q = sessionDeck[currentIndex];
+                if (q) sessionLog.push({ word: q.word, answer: 'skipped', type: 'flip' });
+            } else {
+                const q = questions[currentIndex];
+                if (q) sessionLog.push({
+                    word: q.wordObj.word,
+                    answer: 'skipped',
+                    type: q.ask === 'meaning' ? 'word -> meaning' : 'meaning -> word'
+                });
+            }
+            nextQuestion();
         }
 
-        function goNext() {
-            gradeRow.classList.remove('show');
-            currentIndex++;
-            renderCard();
-        }
+        /* ---------- summary ---------- */
 
         function finishSession() {
             finished = true;
+            optionsEl.innerHTML = '';
+            cardBody.style.display = 'none';
+            detail.style.display = 'none';
             flashcard.style.display = 'none';
             gradeRow.classList.remove('show');
+            nextRow.classList.remove('show');
             progressLine.textContent = '';
             keyHints.style.display = 'none';
             feedback.className = 'feedback show';
 
+            const totalQ = style === 'flip' ? sessionDeck.length : questions.length;
+            const skippedCount = sessionLog.filter(i => i.answer === 'skipped').length;
+
             let html = '<h2>Session Complete</h2>';
-            html += '<p style="margin: 15px 0;">Known: <strong>' + known + ' / ' + sessionDeck.length + '</strong></p>';
+            html += '<p style="margin: 15px 0;">Correct: <strong>' + known + ' / ' + totalQ + '</strong>' +
+                (skippedCount ? '<span style="color: var(--text-light); font-size: 0.9rem;"> &middot; ' + skippedCount + ' skipped</span>' : '') +
+                '</p>';
             if (isCustomMode) {
                 html += '<p style="margin: -8px 0 15px; font-size: 0.85rem; color: var(--text-light);">Custom set practice &mdash; not counted toward SRS stats.</p>';
             }
 
             html += '<div class="summary-list">';
-            sessionDeck.forEach(q => {
-                const log = sessionLog.find(l => l.word === q.word);
-                const got = log && log.answer === 'got-it';
-                const icon = got ? '✅' : (log ? '❌' : '—');
-                html += '<div class="summary-item ' + (got ? 'got' : (log ? 'missed' : '')) + '">' +
-                    '<div class="summary-word">' + escapeHtml(q.word) +
-                    ' <span class="summary-meta">(' + escapeHtml(q.meaning) + ')</span></div>' +
-                    '<div class="summary-meta">' + icon + ' ' + escapeHtml(fullReading(q)) + '</div>' +
+            sessionLog.forEach(item => {
+                const wasCorrect = item.answer === 'correct' || item.answer === 'got-it';
+                const wasSkipped = item.answer === 'skipped';
+                const wordObj = questionData.find(q => q.word === item.word);
+                const reading = wordObj ? fullReading(wordObj) : '';
+                const meaning = wordObj ? wordObj.meaning : '';
+                html += '<div class="summary-item ' + (wasCorrect ? 'got' : (wasSkipped ? '' : 'missed')) + '">' +
+                    '<div class="summary-word">' + escapeHtml(item.word) +
+                    ' <span class="summary-meta">(' + escapeHtml(meaning) + ')</span></div>' +
+                    '<div class="summary-meta">' + (wasCorrect ? '✅' : (wasSkipped ? '&mdash;' : '❌')) + ' ' +
+                    escapeHtml(reading) +
+                    (item.type ? ' &middot; ' + escapeHtml(item.type) : '') + '</div>' +
                     '</div>';
             });
             html += '</div>';
@@ -594,8 +896,8 @@
                 localStorage.setItem('kanji_session_logs', JSON.stringify(existingSessions));
             }
 
-            const replayHref = isCustomMode
-                ? '?customSet=' + encodeURIComponent(customSetId) + '&front=' + encodeURIComponent(frontMode)
+            const replayParams = isCustomMode
+                ? '?customSet=' + encodeURIComponent(customSetId) + '&style=' + style + '&ask=' + ask
                 : '#';
             const replayOnclick = isCustomMode ? '' : 'onclick="location.reload(); return false;"';
             const homeHref = isCustomMode ? 'customsets.html' : '../index.html';
@@ -603,28 +905,53 @@
 
             html += '<div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">' +
                 '<a href="' + homeHref + '" class="btn" style="flex:1; min-width:140px;">' + homeText + '</a>' +
-                '<a href="' + replayHref + '" class="btn primary" style="flex:1; min-width:140px;" ' + replayOnclick + '>Practice Again</a>' +
+                '<a href="' + replayParams + '" class="btn primary" style="flex:1; min-width:140px;" ' + replayOnclick + '>Practice Again</a>' +
                 (isCustomMode ? '' : '<a href="stats.html" class="btn" style="flex:1; min-width:140px; background: rgba(0,0,0,0.03);">View Stats</a>') +
                 '</div>';
 
             feedback.innerHTML = html;
         }
 
-        // --- interactions ---
-        flashcard.addEventListener('click', toggleReveal);
+        /* ---------- interactions ---------- */
+
+        flashcard.addEventListener('click', () => {
+            if (style === 'flip') reveal();
+        });
         document.getElementById('missedBtn').addEventListener('click', () => grade(false));
         document.getElementById('gotItBtn').addEventListener('click', () => grade(true));
+        document.getElementById('nextBtn').addEventListener('click', nextQuestion);
 
         document.addEventListener('keydown', (e) => {
             if (finished) return;
-            if (e.key === ' ' || e.key === 'Enter') {
-                e.preventDefault();
-                toggleReveal();
-            } else if (e.key === '1') {
-                grade(false);
-            } else if (e.key === '2') {
-                grade(true);
-            } else if (e.key === 'ArrowLeft') {
+            const k = e.key.toLowerCase();
+
+            if (style === 'mcq') {
+                const q = questions[currentIndex];
+                const optionCount = q ? q.options.length : 0;
+                let idx = OPTION_KEYS.indexOf(k);
+                if (idx < 0) idx = ['1', '2', '3', '4'].indexOf(k);
+                if (idx >= 0 && idx < optionCount) {
+                    e.preventDefault();
+                    answerQuestion(idx);
+                    return;
+                }
+                if (e.key === ' ' || e.key === 'Enter') {
+                    e.preventDefault();
+                    if (answered) nextQuestion();
+                    return;
+                }
+            } else {
+                if (e.key === ' ' || e.key === 'Enter') {
+                    e.preventDefault();
+                    if (!revealed) reveal();
+                    else nextQuestion();
+                    return;
+                }
+                if (k === '1') { grade(false); return; }
+                if (k === '2') { grade(true); return; }
+            }
+
+            if (e.key === 'ArrowLeft') {
                 e.preventDefault();
                 skip();
             } else if (e.key === 'Escape') {
@@ -632,26 +959,28 @@
             }
         });
 
-        // touch: tap to reveal, swipe left/right to grade once revealed
+        // touch: swipe once a card is answered/revealed to move on
         let touchStartX = null;
-        flashcard.addEventListener('touchstart', (e) => {
+        document.addEventListener('touchstart', (e) => {
             touchStartX = e.changedTouches[0].clientX;
         }, { passive: true });
-        flashcard.addEventListener('touchend', (e) => {
+        document.addEventListener('touchend', (e) => {
             if (touchStartX === null) return;
             const dx = e.changedTouches[0].clientX - touchStartX;
             touchStartX = null;
-            if (!revealed) return; // tap handled by click
-            if (dx > 50) grade(true);
-            else if (dx < -50) grade(false);
+            if (!finished && Math.abs(dx) > 60 && (answered || revealed)) nextQuestion();
         }, { passive: true });
 
-        // --- boot ---
+        /* ---------- boot ---------- */
+
         (async function init() {
             const urlParams = new URLSearchParams(window.location.search);
             const selectedLevel = urlParams.get('level') || 'N5';
             customSetId = urlParams.get('customSet');
             isCustomMode = !!customSetId;
+            style = urlParams.get('style') === 'flip' ? 'flip' : 'mcq';
+            ask = urlParams.get('ask') || 'mixed';
+            if (!['meaning', 'word', 'mixed'].includes(ask)) ask = 'mixed';
             frontMode = urlParams.get('front') || 'word';
             if (!['word', 'meaning', 'mixed'].includes(frontMode)) frontMode = 'word';
 
@@ -670,6 +999,7 @@
             }
 
             const requestedLength = parseInt(urlParams.get('length')) || 20;
+            let deck = [];
 
             if (isCustomMode) {
                 document.getElementById('page-title').textContent =
@@ -681,11 +1011,9 @@
                     showEmptyState('This custom set has no words yet.', 'customsets.html', 'Manage Custom Sets');
                     return;
                 }
-                const matched = customSetInfo.words
+                deck = shuffleArray(customSetInfo.words
                     .map(w => questionData.find(q => q.word === w))
-                    .filter(Boolean);
-                sessionDeck = shuffleArray(matched);
-                if (urlParams.get('length')) sessionDeck = sessionDeck.slice(0, requestedLength);
+                    .filter(Boolean));
             } else {
                 const difficulty = urlParams.get('difficulty') || 'hard';
 
@@ -711,8 +1039,8 @@
                     if (quizDeck.length === 0) quizDeck = questionData;
                 }
 
-                // Adaptive selection — keyed by the full word, matching recordAttempt storage
-                let weightedDeck = quizDeck.map(wordObj => {
+                // Adaptive ordering — keyed by the full word, matching recordAttempt storage
+                const weightedDeck = quizDeck.map(wordObj => {
                     let weight = 1;
                     const wordSrsData = tracker.data[wordObj.word];
                     const correctCount = wordSrsData ? (wordSrsData.correctCount || 0) : 0;
@@ -720,7 +1048,7 @@
                     const total = correctCount + wrongCount;
 
                     if (total >= 10 && (correctCount / total) >= 0.8) {
-                        // remembered — base weight only
+                        weight = 1;
                     } else {
                         weight += Math.max(0, 10 - total);
                         if (total >= 10 && (correctCount / total) < 0.8) weight += 2;
@@ -729,12 +1057,12 @@
                 });
 
                 const maxWords = Math.min(requestedLength, weightedDeck.length);
-                while (sessionDeck.length < maxWords && weightedDeck.length > 0) {
+                while (deck.length < maxWords && weightedDeck.length > 0) {
                     const totalWeight = weightedDeck.reduce((sum, item) => sum + item.weight, 0);
                     let picked = false;
                     if (totalWeight <= 0) {
                         const randomIndex = Math.floor(Math.random() * weightedDeck.length);
-                        sessionDeck.push(weightedDeck[randomIndex].wordObj);
+                        deck.push(weightedDeck[randomIndex].wordObj);
                         weightedDeck.splice(randomIndex, 1);
                         continue;
                     }
@@ -743,27 +1071,64 @@
                     for (let i = 0; i < weightedDeck.length; i++) {
                         weightSum += weightedDeck[i].weight;
                         if (randomNum <= weightSum) {
-                            sessionDeck.push(weightedDeck[i].wordObj);
+                            deck.push(weightedDeck[i].wordObj);
                             weightedDeck.splice(i, 1);
                             picked = true;
                             break;
                         }
                     }
                     if (!picked && weightedDeck.length > 0) {
-                        sessionDeck.push(weightedDeck[weightedDeck.length - 1].wordObj);
+                        deck.push(weightedDeck[weightedDeck.length - 1].wordObj);
                         weightedDeck.splice(weightedDeck.length - 1, 1);
                     }
                 }
             }
 
-            totalEl.textContent = sessionDeck.length;
-
-            if (sessionDeck.length === 0) {
+            if (deck.length === 0) {
                 showEmptyState('No cards match your selection.', '../index.html', 'Return Home');
                 return;
             }
 
-            renderCard();
+            if (style === 'flip') {
+                flashcard.classList.add('flip-mode');
+                flashcard.innerHTML = '<div class="face face-front" id="faceFront"></div>' +
+                    '<div class="face face-back" id="faceBack"></div>';
+                faceFrontEl = document.getElementById('faceFront');
+                faceBackEl = document.getElementById('faceBack');
+                sessionDeck = deck;
+                totalEl.textContent = sessionDeck.length;
+                renderFlipCard();
+                return;
+            }
+
+            // distractor pools for A/B/C/D (built from every loaded word)
+            const meaningPool = [];
+            const wordPool = [];
+            const seenMeanings = new Set();
+            const seenWords = new Set();
+            questionData.forEach(q => {
+                const m = truncate(q.meaning, 60);
+                if (m && !seenMeanings.has(m)) {
+                    seenMeanings.add(m);
+                    meaningPool.push({ text: m, level: q.level, category: q.category });
+                }
+                if (q.word && !seenWords.has(q.word)) {
+                    seenWords.add(q.word);
+                    wordPool.push({ text: q.word, level: q.level, category: q.category });
+                }
+            });
+
+            const types = ask === 'mixed' ? ['meaning', 'word'] : [ask];
+            const cap = deck.length * types.length;
+            const questionCount = Math.max(1, Math.min(requestedLength, cap));
+            questions = buildQuestions(deck, questionCount, types, meaningPool, wordPool);
+
+            if (questions.length === 0) {
+                showEmptyState('Not enough words to build answer options.', '../index.html', 'Return Home');
+                return;
+            }
+            totalEl.textContent = questions.length;
+            renderQuestion();
         })();
     </script>
 </body>
