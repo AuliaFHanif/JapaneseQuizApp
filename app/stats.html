@@ -264,6 +264,10 @@ button:hover, .btn:hover {
     <script src="KanjiBank.js"></script>
     <script src="dataManager.js"></script>
     <script>
+        (async function () {
+        // Question data lives in lazy-loaded chunks now — load them before computing stats.
+        await dataManager.loadAllQuestionData();
+
         const storageKey = 'kanji_srs_data';
         const rawData = localStorage.getItem(storageKey);
         const data = rawData ? JSON.parse(rawData) : {};
@@ -434,6 +438,7 @@ button:hover, .btn:hover {
                 location.reload();
             }
         });
+        })();
     </script>
 </body>
 </html>
