@@ -323,7 +323,7 @@ button:hover, .btn:hover {
             
             const item = {
                 kanji: word,
-                href: `worddetail.html?word=${word}`,
+                href: `worddetail.html?word=${encodeURIComponent(word)}`,
                 className: `kanji-box ${isRemembered ? 'remembered' : 'learning'}` + (word.length > 1 ? ' wide' : ''),
                 title: `${word} - ${wordMeaning} (Total: ${total}, Acc: ${acc}%, ${SRS.dueLabel(srsRec)})`
             };
@@ -342,7 +342,7 @@ button:hover, .btn:hover {
             if (!encounteredWords.has(q.word)) {
                 neverData.push({
                     kanji: q.word,
-                    href: `worddetail.html?word=${q.word}`,
+                    href: `worddetail.html?word=${encodeURIComponent(q.word)}`,
                     className: 'kanji-box never' + (q.word.length > 1 ? ' wide' : ''),
                     title: `${q.word} - ${q.meaning} (Not encountered yet)`
                 });

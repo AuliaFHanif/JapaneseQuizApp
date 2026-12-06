@@ -670,7 +670,11 @@
             const out = [];
             for (let i = 0; out.length < count && i < count * 3 + 20; i++) {
                 const wordObj = deck[i % deck.length];
-                const type = types.length === 1 ? types[0] : types[i % types.length];
+                // Pair the direction with the word explicitly. `i % types.length` alone repeats
+                // a (word, direction) pair whenever deck.length is even: with 10 cards, i=0 and
+                // i=10 were the same word asked the same way.
+                const lap = Math.floor(i / deck.length);
+                const type = types.length === 1 ? types[0] : types[(lap + i) % types.length];
 
                 let correctText, candidates, isJp;
                 if (type === 'meaning') {
@@ -780,7 +784,7 @@
             faceBackEl.innerHTML = detailHtml(q, false);
             progressLine.textContent = (currentIndex + 1) + ' / ' + sessionDeck.length +
                 (currentDirection === 'word' ? '  ·  Kanji \u2192 Reading + Meaning' : '  ·  Meaning \u2192 Kanji');
-            keyHints.innerHTML = 'Space to flip &middot; 1 Missed &middot; 2 Got it &middot; &larr; Skip';
+            keyHints.innerHTML = 'Space to flip &middot; 1 Missed &middot; 2 Got it &middot; Space / &larr; skip once revealed';
         }
 
         // includeClue=false for the flip back face: the clue is a pre-answer hint and has no
@@ -833,7 +837,7 @@
                 '<div style="margin-top:12px;">' + detailHtml(q.wordObj) + '</div>';
             detail.classList.add('show');
             nextRow.classList.add('show');
-            keyHints.innerHTML = 'Space / Enter next &middot; &larr; skip';
+            keyHints.innerHTML = 'Space / Enter next';
             document.getElementById('nextBtn').focus();
         }
 
@@ -842,7 +846,7 @@
             revealed = true;
             flashcard.classList.add('revealed');
             gradeRow.classList.add('show');
-            keyHints.innerHTML = '1 Missed &middot; 2 Got it &middot; &larr; Skip';
+            keyHints.innerHTML = '1 Missed &middot; 2 Got it &middot; Space / &larr; skip';
         }
 
         function grade(isCorrect) {
@@ -1004,23 +1008,33 @@
                     if (answered) nextQuestion();
                     return;
                 }
+                if (e.key === 'ArrowLeft' || k === 's') {
+                    if (!answered) { e.preventDefault(); skip(); }
+                    return;
+                }
             } else {
                 if (e.key === ' ' || e.key === 'Enter') {
                     e.preventDefault();
+                    // Before: this called nextQuestion() on a revealed card, so the card
+                    // vanished without being graded OR logged -- it still counted toward the
+                    // total but never appeared in the summary. Now it is an explicit skip.
                     if (!revealed) reveal();
-                    else nextQuestion();
+                    else skip();
                     return;
                 }
-                if (k === '1' || e.key === 'ArrowLeft') {
-                    if (revealed) { grade(false); return; }
+                if (e.key === 'ArrowLeft' || k === 's') {
+                    e.preventDefault();
+                    skip();
+                    return;
                 }
-                if (k === '2' || e.key === 'ArrowRight') {
-                    if (revealed) { grade(true); return; }
-                }
+                if (k === '1') { grade(false); return; }
+                if (k === '2') { grade(true); return; }
             }
 
             if (e.key === 'Escape') {
-                window.location.href = isCustomMode ? 'customsets.html' : '../index.html';
+                if (confirm('Leave this session? Cards you have already answered are saved.')) {
+                    window.location.href = isCustomMode ? 'customsets.html' : '../index.html';
+                }
             }
         });
 
@@ -1068,9 +1082,13 @@
                     showEmptyState('This custom set has no words yet.', 'customsets.html', 'Manage Custom Sets');
                     return;
                 }
-                baseDeck = shuffleArray(customSetInfo.words
+                // Honour ?length= in custom mode too: a 100-word set should not silently become
+                // the whole deck when the caller asked for a shorter run.
+                const customLength = parseInt(urlParams.get('length')) || 0;
+                const ordered = shuffleArray(customSetInfo.words
                     .map(w => questionData.find(q => q.word === w))
                     .filter(Boolean));
+                baseDeck = customLength > 0 ? ordered.slice(0, customLength) : ordered;
             } else {
                 const difficulty = urlParams.get('difficulty') || 'hard';
                 let selectedCategories = urlParams.getAll('category');
