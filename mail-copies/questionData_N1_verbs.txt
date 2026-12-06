@@ -577,6 +577,24 @@ window.questionData_N1_verbs = [
     ]
   },
   {
+    "word": "内蔵",
+    "meaning": "internal (e.g. disk); built-in; equipped (with)",
+    "level": "N1",
+    "category": "verb",
+    "parts": [
+      {
+        "kanji": "内蔵",
+        "reading": "ないぞう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ないぞう",
+      "うちくら"
+    ]
+  },
+  {
     "word": "冴える",
     "meaning": "to be clear (of a sight, sound, colour, etc.); to be bright; to be vivid; to be crisp",
     "level": "N1",

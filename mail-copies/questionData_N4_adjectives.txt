@@ -51,23 +51,6 @@ window.questionData_N4_adjectives = [
     ]
   },
   {
-    "word": "両方",
-    "meaning": "both; both sides; both parties",
-    "level": "N4",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "両方",
-        "reading": "りょうほう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
-    "readings": [
-      "りょうほう"
-    ]
-  },
-  {
     "word": "中々",
     "meaning": "very; considerably; easily; readily; fairly; quite",
     "level": "N4",
@@ -99,41 +82,6 @@ window.questionData_N4_adjectives = [
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ひさしぶり"
-    ]
-  },
-  {
-    "word": "代わり",
-    "meaning": "substitute; replacement; substituting; replacing",
-    "level": "N4",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "代わり",
-        "reading": "かわり"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "かわり",
-      "がわり"
-    ]
-  },
-  {
-    "word": "倍",
-    "meaning": "double; twice (as much)",
-    "level": "N4",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "倍",
-        "reading": "ばい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
-    "readings": [
-      "ばい"
     ]
   },
   {
@@ -239,23 +187,6 @@ window.questionData_N4_adjectives = [
     ]
   },
   {
-    "word": "国際",
-    "meaning": "international",
-    "level": "N4",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "国際",
-        "reading": "こくさい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
-    "readings": [
-      "こくさい"
-    ]
-  },
-  {
     "word": "変",
     "meaning": "strange; odd; peculiar; weird; curious; eccentric",
     "level": "N4",
@@ -304,40 +235,6 @@ window.questionData_N4_adjectives = [
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "しつれい"
-    ]
-  },
-  {
-    "word": "女性",
-    "meaning": "woman; female",
-    "level": "N4",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "女性",
-        "reading": "じょせい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
-    "readings": [
-      "じょせい"
-    ]
-  },
-  {
-    "word": "季節",
-    "meaning": "season; time of year",
-    "level": "N4",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "季節",
-        "reading": "きせつ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
-    "readings": [
-      "きせつ"
     ]
   },
   {
@@ -479,23 +376,6 @@ window.questionData_N4_adjectives = [
     ]
   },
   {
-    "word": "急行",
-    "meaning": "hurrying (to somewhere); rushing; hastening",
-    "level": "N4",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "急行",
-        "reading": "きゅうこう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
-    "readings": [
-      "きゅうこう"
-    ]
-  },
-  {
     "word": "恥ずかしい",
     "meaning": "embarrassing; embarrassed; ashamed; humiliated; shy",
     "level": "N4",
@@ -530,23 +410,6 @@ window.questionData_N4_adjectives = [
     ]
   },
   {
-    "word": "昔",
-    "meaning": "the old days; the past; former times; a long time ago",
-    "level": "N4",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "昔",
-        "reading": "むかし"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "むかし"
-    ]
-  },
-  {
     "word": "普通",
     "meaning": "normal; ordinary; regular; usual; common; average",
     "level": "N4",
@@ -561,40 +424,6 @@ window.questionData_N4_adjectives = [
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ふつう"
-    ]
-  },
-  {
-    "word": "最初",
-    "meaning": "beginning; outset; first; onset",
-    "level": "N4",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "最初",
-        "reading": "さいしょ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "さいしょ"
-    ]
-  },
-  {
-    "word": "最近",
-    "meaning": "recently; lately; these days; nowadays; right now",
-    "level": "N4",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "最近",
-        "reading": "さいきん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
-    "readings": [
-      "さいきん"
     ]
   },
   {
@@ -683,23 +512,6 @@ window.questionData_N4_adjectives = [
     ]
   },
   {
-    "word": "海岸",
-    "meaning": "coast; beach",
-    "level": "N4",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "海岸",
-        "reading": "かいがん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
-    "readings": [
-      "かいがん"
-    ]
-  },
-  {
     "word": "深い",
     "meaning": "deep",
     "level": "N4",
@@ -782,40 +594,6 @@ window.questionData_N4_adjectives = [
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "めずらしい"
-    ]
-  },
-  {
-    "word": "男性",
-    "meaning": "man; male",
-    "level": "N4",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "男性",
-        "reading": "だんせい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
-    "readings": [
-      "だんせい"
-    ]
-  },
-  {
-    "word": "留守",
-    "meaning": "absence; being away from home",
-    "level": "N4",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "留守",
-        "reading": "るす"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
-    "readings": [
-      "るす"
     ]
   },
   {
@@ -1021,40 +799,6 @@ window.questionData_N4_adjectives = [
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "しんせつ"
-    ]
-  },
-  {
-    "word": "近所",
-    "meaning": "neighbourhood; neighborhood; vicinity",
-    "level": "N4",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "近所",
-        "reading": "きんじょ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
-    "readings": [
-      "きんじょ"
-    ]
-  },
-  {
-    "word": "遠く",
-    "meaning": "far away; distant place; a (great) distance; a long way off; afar",
-    "level": "N4",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "遠く",
-        "reading": "とおく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "とおく"
     ]
   },
   {

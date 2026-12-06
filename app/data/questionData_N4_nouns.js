@@ -360,6 +360,23 @@ window.questionData_N4_nouns = [
     ]
   },
   {
+    "word": "両方",
+    "meaning": "both; both sides; both parties",
+    "level": "N4",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "両方",
+        "reading": "りょうほう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "りょうほう"
+    ]
+  },
+  {
     "word": "中学校",
     "meaning": "junior high school; middle school; lower secondary school",
     "level": "N4",
@@ -622,6 +639,24 @@ window.questionData_N4_nouns = [
     ]
   },
   {
+    "word": "代わり",
+    "meaning": "substitute; replacement; substituting; replacing",
+    "level": "N4",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "代わり",
+        "reading": "かわり"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "かわり",
+      "がわり"
+    ]
+  },
+  {
     "word": "以上",
     "meaning": "not less than ...; ... and over; ... and above; ... and upwards; ... or more",
     "level": "N4",
@@ -790,6 +825,23 @@ window.questionData_N4_nouns = [
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "じゅうしょ"
+    ]
+  },
+  {
+    "word": "倍",
+    "meaning": "double; twice (as much)",
+    "level": "N4",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "倍",
+        "reading": "ばい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ばい"
     ]
   },
   {
@@ -1313,6 +1365,23 @@ window.questionData_N4_nouns = [
     ]
   },
   {
+    "word": "国際",
+    "meaning": "international",
+    "level": "N4",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "国際",
+        "reading": "こくさい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "こくさい"
+    ]
+  },
+  {
     "word": "地理",
     "meaning": "geography",
     "level": "N4",
@@ -1559,6 +1628,23 @@ window.questionData_N4_nouns = [
     ]
   },
   {
+    "word": "女性",
+    "meaning": "woman; female",
+    "level": "N4",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "女性",
+        "reading": "じょせい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "じょせい"
+    ]
+  },
+  {
     "word": "妻",
     "meaning": "wife",
     "level": "N4",
@@ -1629,6 +1715,23 @@ window.questionData_N4_nouns = [
       "じ",
       "あざ",
       "あざな"
+    ]
+  },
+  {
+    "word": "季節",
+    "meaning": "season; time of year",
+    "level": "N4",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "季節",
+        "reading": "きせつ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "きせつ"
     ]
   },
   {
@@ -2047,6 +2150,23 @@ window.questionData_N4_nouns = [
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "わすれもの"
+    ]
+  },
+  {
+    "word": "急行",
+    "meaning": "hurrying (to somewhere); rushing; hastening",
+    "level": "N4",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "急行",
+        "reading": "きゅうこう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "きゅうこう"
     ]
   },
   {
@@ -2486,6 +2606,23 @@ window.questionData_N4_nouns = [
     ]
   },
   {
+    "word": "昔",
+    "meaning": "the old days; the past; former times; a long time ago",
+    "level": "N4",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "昔",
+        "reading": "むかし"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "むかし"
+    ]
+  },
+  {
     "word": "星",
     "meaning": "star",
     "level": "N4",
@@ -2589,6 +2726,23 @@ window.questionData_N4_nouns = [
     ]
   },
   {
+    "word": "最初",
+    "meaning": "beginning; outset; first; onset",
+    "level": "N4",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "最初",
+        "reading": "さいしょ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "さいしょ"
+    ]
+  },
+  {
     "word": "最後",
     "meaning": "end; conclusion",
     "level": "N4",
@@ -2603,6 +2757,23 @@ window.questionData_N4_nouns = [
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "さいご"
+    ]
+  },
+  {
+    "word": "最近",
+    "meaning": "recently; lately; these days; nowadays; right now",
+    "level": "N4",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "最近",
+        "reading": "さいきん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "さいきん"
     ]
   },
   {
@@ -3021,6 +3192,23 @@ window.questionData_N4_nouns = [
     ]
   },
   {
+    "word": "海岸",
+    "meaning": "coast; beach",
+    "level": "N4",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "海岸",
+        "reading": "かいがん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "かいがん"
+    ]
+  },
+  {
     "word": "消しゴム",
     "meaning": "eraser; rubber",
     "level": "N4",
@@ -3337,6 +3525,23 @@ window.questionData_N4_nouns = [
     ]
   },
   {
+    "word": "男性",
+    "meaning": "man; male",
+    "level": "N4",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "男性",
+        "reading": "だんせい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "だんせい"
+    ]
+  },
+  {
     "word": "町",
     "meaning": "town; block; neighbourhood; neighborhood",
     "level": "N4",
@@ -3352,6 +3557,23 @@ window.questionData_N4_nouns = [
     "readings": [
       "まち",
       "ちょう"
+    ]
+  },
+  {
+    "word": "留守",
+    "meaning": "absence; being away from home",
+    "level": "N4",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "留守",
+        "reading": "るす"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "るす"
     ]
   },
   {
@@ -4519,6 +4741,23 @@ window.questionData_N4_nouns = [
     ]
   },
   {
+    "word": "近所",
+    "meaning": "neighbourhood; neighborhood; vicinity",
+    "level": "N4",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "近所",
+        "reading": "きんじょ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "きんじょ"
+    ]
+  },
+  {
     "word": "返事",
     "meaning": "reply; answer; response",
     "level": "N4",
@@ -4654,6 +4893,23 @@ window.questionData_N4_nouns = [
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "どうぐ"
+    ]
+  },
+  {
+    "word": "遠く",
+    "meaning": "far away; distant place; a (great) distance; a long way off; afar",
+    "level": "N4",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "遠く",
+        "reading": "とおく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "とおく"
     ]
   },
   {

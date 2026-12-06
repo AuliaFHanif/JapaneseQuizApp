@@ -13,11 +13,12 @@ Repair rules — deterministic evidence only, never a model flag:
 
 Emit writes the app's exact format:
     window.questionData_N5_nouns = [ ... ];     (2-space JSON, ensure_ascii=False)
-plus a byte-identical .txt twin per chunk, a frozen dataset.v1.jsonl and its hash.
+and a frozen dataset.v1.jsonl and its hash.  Mail-safe copies live in mail-copies/ and
+must be regenerated separately with tools/sync_mail_copies.py --write.
 
 Usage:
     python tools/gen/emit.py            # dry run, reports only
-    python tools/gen/emit.py --write    # rewrite app/data/*.js|txt
+    python tools/gen/emit.py --write    # rewrite app/data/*.js only
 """
 from __future__ import annotations
 
@@ -185,12 +186,14 @@ def main() -> None:
                 stats["parts_collapsed"] += 1
                 review.append({"word": word, "kind": "parts_unreconcilable", "level": rec["level"]})
 
+        meaning = (src.get("meaning") or rec["meaning"])
+        category = (src.get("category") or rec["category"])
         row = {
             "word": word,
             "reading": reading,
-            "meaning": rec["meaning"],
+            "meaning": meaning,
             "level": rec["level"],
-            "category": rec["category"],
+            "category": category,
             "parts": parts,
             "clue": rec["clue"],
             "difficulty": difficulty_for(word, parts, rec["clue"]),
@@ -293,7 +296,6 @@ def main() -> None:
         text = f"window.questionData_{chunk} = {body};\n"
         js = DATA_DIR / f"questionData_{chunk}.js"
         js.write_text(text, encoding="utf-8")
-        (DATA_DIR / f"questionData_{chunk}.txt").write_text(text, encoding="utf-8")
         written.append((chunk, len(entries)))
 
     frozen = OUT_DIR / "dataset.v1.jsonl"
@@ -307,6 +309,7 @@ def main() -> None:
         print(f"    {chunk:18} {n:5} entries")
     print(f"  total entries: {sum(n for _, n in written)}")
     print(f"  dataset hash: sha256:{digest}")
+    print("  reminder: regenerate mail-copies/ with tools/sync_mail_copies.py --write")
 
 
 if __name__ == "__main__":

@@ -41,10 +41,14 @@ LEVEL_FILES = {1: "n1.csv", 2: "n2.csv", 3: "n3.csv", 4: "n4.csv", 5: "n5.csv"}
 # hundreds of words (the LLM audit flagged 下痢, 下調べ, 一息, 一気, 一括 as "noun, not
 # verb"). So: adjectives first, then true conjugating verbs, then nouns, and only then
 # the suru/vi/vt tags for verbs that carry no noun tag at all.
+# JMdict's adj-no means 'takes の' (for example noun-like forms in the の pattern), not
+# that the entry is itself an adjective.  A noun tag plus adj-no is therefore a noun;
+# adj-no-only is the fallback adjective category below so it remains in the dataset
+# rather than being dropped, while adj-i/adj-na still win over noun tags.
 NOUN_TAGS = {"n", "n-adv", "n-suf", "n-pref", "n-t", "pn", "num", "ctr"}
 TRUE_VERB_TAGS = {"v1", "v2", "v4", "v5", "vz", "vr", "vk", "vn", "v-unspec", "vs-i", "vs-s", "aux-v"}
 SURU_TAGS = {"vs", "vi", "vt"}
-ADJ_TAGS = {"adj-i", "adj-na", "adj-no", "adj-pn", "adj-t", "adj-f", "adj-ku", "adj-shiku"}
+ADJ_TAGS = {"adj-i", "adj-na", "adj-pn", "adj-t", "adj-f", "adj-ku", "adj-shiku"}
 
 KANA_RE = re.compile(r"^[\u3040-\u309f\u30a0-\u30ff\u30fc]+$")
 KANJI_RE = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff]")
@@ -81,14 +85,18 @@ def pos_codes(pos_field: str) -> list[str]:
 
 def category_for(codes: list[str]) -> str | None:
     s = set(codes)
-    if s & ADJ_TAGS:
+    if s & {"adj-i", "adj-na"}:
         return "adjective"
     if s & TRUE_VERB_TAGS:
         return "verb"
     if s & NOUN_TAGS:
         return "noun"          # suru-nouns (n + vs/vt) are nouns, not verbs
+    if s & ADJ_TAGS:
+        return "adjective"
     if s & SURU_TAGS:
         return "verb"          # suru/transitive verb listed with no noun tag
+    if s & {"adj-no"}:
+        return "adjective"     # adj-no-only is accepted but is not a noun-tagged adjective
     return None
 
 

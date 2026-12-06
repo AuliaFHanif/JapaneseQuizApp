@@ -136,7 +136,11 @@ check('.gitignore lists Python cache entries',
     gitignore.split(/\r?\n/).includes('tools/gen/__pycache__/') && gitignore.split(/\r?\n/).includes('*.pyc'),
     '.gitignore');
 
-// 6: every mail-safe text copy must remain byte-identical to its source
+// 6: app/data is JS-only; mail-safe copies belong in mail-copies/
+const dataTxt = fs.readdirSync(path.join(app, 'data')).filter(name => name.endsWith('.txt'));
+check('app/data contains no .txt files', dataTxt.length === 0,
+    dataTxt.length ? dataTxt.join(', ') : 'app/data/*.txt absent');
+
 const mailDir = path.join(root, 'mail-copies');
 const mailPairs = fs.readdirSync(path.join(app, 'data'))
     .filter(name => /^questionData_.+\.js$/.test(name))

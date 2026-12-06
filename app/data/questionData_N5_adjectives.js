@@ -89,23 +89,6 @@ window.questionData_N5_adjectives = [
     ]
   },
   {
-    "word": "余り",
-    "meaning": "remainder; remnant; rest; balance; surplus; remains (of a meal)",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "余り",
-        "reading": "あまり"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "あまり"
-    ]
-  },
-  {
     "word": "便利",
     "meaning": "convenient; handy; useful",
     "level": "N5",
@@ -137,23 +120,6 @@ window.questionData_N5_adjectives = [
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "げんき"
-    ]
-  },
-  {
-    "word": "全部",
-    "meaning": "all; entire; whole; altogether",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "全部",
-        "reading": "ぜんぶ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "ぜんぶ"
     ]
   },
   {
@@ -259,23 +225,6 @@ window.questionData_N5_adjectives = [
     ]
   },
   {
-    "word": "右",
-    "meaning": "right; right-hand side",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "右",
-        "reading": "みぎ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "みぎ"
-    ]
-  },
-  {
     "word": "同じ",
     "meaning": "same; identical; equal; alike; equivalent",
     "level": "N5",
@@ -290,23 +239,6 @@ window.questionData_N5_adjectives = [
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "おなじ"
-    ]
-  },
-  {
-    "word": "外国",
-    "meaning": "foreign country",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "外国",
-        "reading": "がいこく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
-    "readings": [
-      "がいこく"
     ]
   },
   {
@@ -568,24 +500,6 @@ window.questionData_N5_adjectives = [
     ]
   },
   {
-    "word": "左",
-    "meaning": "left; left-hand side",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "左",
-        "reading": "ひだり"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading",
-    "readings": [
-      "ひだり",
-      "さ"
-    ]
-  },
-  {
     "word": "広い",
     "meaning": "spacious; vast; wide",
     "level": "N5",
@@ -635,23 +549,6 @@ window.questionData_N5_adjectives = [
     "readings": [
       "つよい",
       "こわい"
-    ]
-  },
-  {
-    "word": "後ろ",
-    "meaning": "back; behind; rear",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "後ろ",
-        "reading": "うしろ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading",
-    "readings": [
-      "うしろ"
     ]
   },
   {
@@ -775,23 +672,6 @@ window.questionData_N5_adjectives = [
     ]
   },
   {
-    "word": "晴れ",
-    "meaning": "clear weather; fine weather",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "晴れ",
-        "reading": "はれ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "はれ"
-    ]
-  },
-  {
     "word": "暑い",
     "meaning": "hot; warm; sultry; heated",
     "level": "N5",
@@ -874,24 +754,6 @@ window.questionData_N5_adjectives = [
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "たのしい"
-    ]
-  },
-  {
-    "word": "次",
-    "meaning": "next; following; subsequent",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "次",
-        "reading": "つぎ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "つぎ",
-      "じ"
     ]
   },
   {
@@ -1136,23 +998,6 @@ window.questionData_N5_adjectives = [
     ]
   },
   {
-    "word": "緑",
-    "meaning": "green",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "緑",
-        "reading": "みどり"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "みどり"
-    ]
-  },
-  {
     "word": "美味しい",
     "meaning": "good(-tasting); nice; delicious; tasty",
     "level": "N5",
@@ -1204,23 +1049,6 @@ window.questionData_N5_adjectives = [
     ]
   },
   {
-    "word": "茶色",
-    "meaning": "brown; light brown; tawny",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "茶色",
-        "reading": "ちゃいろ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "ちゃいろ"
-    ]
-  },
-  {
     "word": "薄い",
     "meaning": "thin (of an object)",
     "level": "N5",
@@ -1235,40 +1063,6 @@ window.questionData_N5_adjectives = [
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "うすい"
-    ]
-  },
-  {
-    "word": "質問",
-    "meaning": "question; inquiry; enquiry",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "質問",
-        "reading": "しつもん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
-    "readings": [
-      "しつもん"
-    ]
-  },
-  {
-    "word": "赤",
-    "meaning": "red; crimson; scarlet",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "赤",
-        "reading": "あか"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "あか"
     ]
   },
   {
@@ -1320,23 +1114,6 @@ window.questionData_N5_adjectives = [
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ちかい"
-    ]
-  },
-  {
-    "word": "近く",
-    "meaning": "near; neighbourhood; neighborhood; vicinity",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "近く",
-        "reading": "ちかく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "ちかく"
     ]
   },
   {
@@ -1425,23 +1202,6 @@ window.questionData_N5_adjectives = [
     ]
   },
   {
-    "word": "隣",
-    "meaning": "next (to); adjoining; adjacent",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "隣",
-        "reading": "となり"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "となり"
-    ]
-  },
-  {
     "word": "難しい",
     "meaning": "difficult; hard; troublesome; complicated; serious (disease, problem, etc.)",
     "level": "N5",
@@ -1456,23 +1216,6 @@ window.questionData_N5_adjectives = [
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "むずかしい"
-    ]
-  },
-  {
-    "word": "青",
-    "meaning": "blue; azure",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "青",
-        "reading": "あお"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "あお"
     ]
   },
   {
@@ -1575,23 +1318,6 @@ window.questionData_N5_adjectives = [
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "きいろい"
-    ]
-  },
-  {
-    "word": "黒",
-    "meaning": "black",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "黒",
-        "reading": "くろ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "くろ"
     ]
   },
   {

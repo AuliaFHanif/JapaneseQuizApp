@@ -985,6 +985,23 @@ window.questionData_N5_nouns = [
     ]
   },
   {
+    "word": "余り",
+    "meaning": "remainder; remnant; rest; balance; surplus; remains (of a meal)",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "余り",
+        "reading": "あまり"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "あまり"
+    ]
+  },
+  {
     "word": "作文",
     "meaning": "writing (an essay, prose, etc.); composition; writing (poetry); composing",
     "level": "N5",
@@ -1159,6 +1176,23 @@ window.questionData_N5_nouns = [
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "いりぐち"
+    ]
+  },
+  {
+    "word": "全部",
+    "meaning": "all; entire; whole; altogether",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "全部",
+        "reading": "ぜんぶ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "ぜんぶ"
     ]
   },
   {
@@ -1734,6 +1768,23 @@ window.questionData_N5_nouns = [
     ]
   },
   {
+    "word": "右",
+    "meaning": "right; right-hand side",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "右",
+        "reading": "みぎ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "みぎ"
+    ]
+  },
+  {
     "word": "名前",
     "meaning": "name",
     "level": "N5",
@@ -2024,6 +2075,23 @@ window.questionData_N5_nouns = [
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ゆうはん"
+    ]
+  },
+  {
+    "word": "外国",
+    "meaning": "foreign country",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "外国",
+        "reading": "がいこく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "がいこく"
     ]
   },
   {
@@ -2362,6 +2430,24 @@ window.questionData_N5_nouns = [
     ]
   },
   {
+    "word": "左",
+    "meaning": "left; left-hand side",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "左",
+        "reading": "ひだり"
+      }
+    ],
+    "difficulty": "hard",
+    "clue": "Special or Irregular reading",
+    "readings": [
+      "ひだり",
+      "さ"
+    ]
+  },
+  {
     "word": "帽子",
     "meaning": "hat; cap",
     "level": "N5",
@@ -2501,6 +2587,23 @@ window.questionData_N5_nouns = [
       "おとうと",
       "おと",
       "おとと"
+    ]
+  },
+  {
+    "word": "後ろ",
+    "meaning": "back; behind; rear",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "後ろ",
+        "reading": "うしろ"
+      }
+    ],
+    "difficulty": "hard",
+    "clue": "Special or Irregular reading",
+    "readings": [
+      "うしろ"
     ]
   },
   {
@@ -2935,6 +3038,23 @@ window.questionData_N5_nouns = [
     ]
   },
   {
+    "word": "晴れ",
+    "meaning": "clear weather; fine weather",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "晴れ",
+        "reading": "はれ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "はれ"
+    ]
+  },
+  {
     "word": "暇",
     "meaning": "spare time; free time; leisure",
     "level": "N5",
@@ -3297,6 +3417,24 @@ window.questionData_N5_nouns = [
     "readings": [
       "はし",
       "きょう"
+    ]
+  },
+  {
+    "word": "次",
+    "meaning": "next; following; subsequent",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "次",
+        "reading": "つぎ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "つぎ",
+      "じ"
     ]
   },
   {
@@ -4116,6 +4254,23 @@ window.questionData_N5_nouns = [
     ]
   },
   {
+    "word": "緑",
+    "meaning": "green",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "緑",
+        "reading": "みどり"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "みどり"
+    ]
+  },
+  {
     "word": "練習",
     "meaning": "practice; training; drill; (an) exercise; workout",
     "level": "N5",
@@ -4321,6 +4476,23 @@ window.questionData_N5_nouns = [
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ちゃわん"
+    ]
+  },
+  {
+    "word": "茶色",
+    "meaning": "brown; light brown; tawny",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "茶色",
+        "reading": "ちゃいろ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "ちゃいろ"
     ]
   },
   {
@@ -4552,6 +4724,40 @@ window.questionData_N5_nouns = [
     ]
   },
   {
+    "word": "質問",
+    "meaning": "question; inquiry; enquiry",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "質問",
+        "reading": "しつもん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "しつもん"
+    ]
+  },
+  {
+    "word": "赤",
+    "meaning": "red; crimson; scarlet",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "赤",
+        "reading": "あか"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "あか"
+    ]
+  },
+  {
     "word": "辞書",
     "meaning": "dictionary; lexicon",
     "level": "N5",
@@ -4585,6 +4791,23 @@ window.questionData_N5_nouns = [
       "へん",
       "へ",
       "ほとり"
+    ]
+  },
+  {
+    "word": "近く",
+    "meaning": "near; neighbourhood; neighborhood; vicinity",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "近く",
+        "reading": "ちかく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "ちかく"
     ]
   },
   {
@@ -4794,6 +5017,23 @@ window.questionData_N5_nouns = [
     ]
   },
   {
+    "word": "隣",
+    "meaning": "next (to); adjoining; adjacent",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "隣",
+        "reading": "となり"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "となり"
+    ]
+  },
+  {
     "word": "雑誌",
     "meaning": "magazine; journal; periodical",
     "level": "N5",
@@ -4910,6 +5150,23 @@ window.questionData_N5_nouns = [
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "でんしゃ"
+    ]
+  },
+  {
+    "word": "青",
+    "meaning": "blue; azure",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "青",
+        "reading": "あお"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "あお"
     ]
   },
   {
@@ -5142,6 +5399,23 @@ window.questionData_N5_nouns = [
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "とりにく"
+    ]
+  },
+  {
+    "word": "黒",
+    "meaning": "black",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "黒",
+        "reading": "くろ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "くろ"
     ]
   },
   {
