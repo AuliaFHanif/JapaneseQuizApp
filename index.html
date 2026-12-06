@@ -39,7 +39,7 @@
 
         .container {
             width: 100%;
-            max-width: 400px;
+            max-width: 520px;
             padding: 40px;
             text-align: center;
         }
@@ -81,6 +81,7 @@
 
         .radio-btn {
             flex: 1;
+            display: flex;
             position: relative;
             cursor: pointer;
             margin-bottom: 0;
@@ -95,14 +96,18 @@
         }
 
         .radio-btn span {
-            display: block;
-            padding: 10px 0;
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 6px;
             text-align: center;
             border: 1px solid var(--border-sepia);
             border-radius: 6px;
             color: var(--text-light);
             transition: all 0.2s ease;
-            font-size: 0.95rem;
+            font-size: 0.9rem;
+            line-height: 1.3;
         }
 
         .radio-btn input:checked~span {
@@ -280,7 +285,39 @@
                 </div>
             </div>
 
-            <button type="submit">Start Quiz</button>
+            <div class="form-group" id="flashcard-style-group" style="display: none;">
+                <label>Flashcard Style</label>
+                <div class="radio-group">
+                    <label class="radio-btn">
+                        <input type="radio" name="style" value="flip" checked>
+                        <span>Flip Card</span>
+                    </label>
+                    <label class="radio-btn">
+                        <input type="radio" name="style" value="mcq">
+                        <span>Multiple Choice</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-group" id="flashcard-front-group" style="display: none;">
+                <label>Practice Direction</label>
+                <div class="radio-group">
+                    <label class="radio-btn">
+                        <input type="radio" name="front" value="word" checked>
+                        <span>日 &rarr; En</span>
+                    </label>
+                    <label class="radio-btn">
+                        <input type="radio" name="front" value="meaning">
+                        <span>En &rarr; 日</span>
+                    </label>
+                    <label class="radio-btn">
+                        <input type="radio" name="front" value="mixed">
+                        <span>Mixed</span>
+                    </label>
+                </div>
+            </div>
+
+            <button type="submit" id="submit-btn">Start Quiz</button>
             <div class="secondary-actions">
                 <a href="app/dictionary.html" class="secondary-btn">Dictionary</a>
                 <a href="app/customsets.html" class="secondary-btn">Custom Sets</a>
@@ -289,9 +326,31 @@
         </form>
     </div>
 
-    <script src="app/QuestionBank.js"></script>
+    <script src="app/dataManager.js"></script>
     <script>
         const form = document.getElementById('start-form');
+        const submitBtn = document.getElementById('submit-btn');
+        const flashcardStyleGroup = document.getElementById('flashcard-style-group');
+        const flashcardFrontGroup = document.getElementById('flashcard-front-group');
+
+        function updateModeUI() {
+            const mode = document.querySelector('input[name="mode"]:checked').value;
+            const isFlash = mode === 'flashcards';
+            flashcardStyleGroup.style.display = isFlash ? 'flex' : 'none';
+            flashcardFrontGroup.style.display = isFlash ? 'flex' : 'none';
+
+            if (mode === 'meaning') {
+                submitBtn.textContent = 'Start Meaning Quiz';
+            } else if (mode === 'flashcards') {
+                submitBtn.textContent = 'Start Flashcards';
+            } else {
+                submitBtn.textContent = 'Start Reading Quiz';
+            }
+        }
+
+        const modeInputs = document.querySelectorAll('input[name="mode"]');
+        modeInputs.forEach(input => input.addEventListener('change', updateModeUI));
+
         form.addEventListener('submit', function (e) {
             const mode = document.querySelector('input[name="mode"]:checked').value;
             if (mode === 'meaning') {
@@ -303,29 +362,38 @@
             }
         });
 
-        // Update difficulty counts
-        function updateDifficultyCounts() {
+        // Update difficulty counts dynamically via dataManager
+        async function updateDifficultyCounts() {
             const level = document.querySelector('input[name="level"]:checked').value;
-            let easyCount = 0;
-            let mediumCount = 0;
-            let hardCount = 0;
+            document.getElementById('diff-easy-label').innerText = 'Easy\n(...)';
+            document.getElementById('diff-medium-label').innerText = 'Medium\n(...)';
+            document.getElementById('diff-hard-label').innerText = 'Hard\n(...)';
 
-            if (typeof questionData !== 'undefined') {
-                for (let word of questionData) {
-                    if (word.level === level) {
-                        if (word.difficulty === 'easy') easyCount++;
-                        else if (word.difficulty === 'medium') mediumCount++;
-                        else if (word.difficulty === 'hard') hardCount++;
+            try {
+                await dataManager.loadQuestionDataByLevel(level);
+                let easyCount = 0;
+                let mediumCount = 0;
+                let hardCount = 0;
+
+                if (typeof questionData !== 'undefined') {
+                    for (let word of questionData) {
+                        if (word.level === level) {
+                            if (word.difficulty === 'easy') easyCount++;
+                            else if (word.difficulty === 'medium') mediumCount++;
+                            else if (word.difficulty === 'hard') hardCount++;
+                        }
                     }
                 }
+
+                let cumulativeMediumCount = easyCount + mediumCount;
+                let cumulativeHardCount = easyCount + mediumCount + hardCount;
+
+                document.getElementById('diff-easy-label').innerText = `Easy\n(${easyCount})`;
+                document.getElementById('diff-medium-label').innerText = `Medium\n(${cumulativeMediumCount})`;
+                document.getElementById('diff-hard-label').innerText = `Hard\n(${cumulativeHardCount})`;
+            } catch (err) {
+                console.error('Failed to load level data for count update', err);
             }
-
-            let cumulativeMediumCount = easyCount + mediumCount;
-            let cumulativeHardCount = easyCount + mediumCount + hardCount;
-
-            document.getElementById('diff-easy-label').innerText = `Easy\n(${easyCount})`;
-            document.getElementById('diff-medium-label').innerText = `Medium\n(${cumulativeMediumCount})`;
-            document.getElementById('diff-hard-label').innerText = `Hard\n(${cumulativeHardCount})`;
         }
 
         const levelInputs = document.querySelectorAll('input[name="level"]');
@@ -333,7 +401,8 @@
             input.addEventListener('change', updateDifficultyCounts);
         });
 
-        // Initial update
+        // Initial setup
+        updateModeUI();
         updateDifficultyCounts();
     </script>
 </body>
