@@ -11,7 +11,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "あげる"
+    ]
   },
   {
     "word": "並ぶ",
@@ -25,7 +28,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "ならぶ"
+    ]
   },
   {
     "word": "並べる",
@@ -39,7 +45,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "ならべる"
+    ]
   },
   {
     "word": "乗る",
@@ -53,7 +62,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "のる"
+    ]
   },
   {
     "word": "休む",
@@ -67,7 +79,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "やすむ"
+    ]
   },
   {
     "word": "会う",
@@ -81,7 +96,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "あう"
+    ]
   },
   {
     "word": "住む",
@@ -95,7 +113,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "すむ"
+    ]
   },
   {
     "word": "作る",
@@ -109,7 +130,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "つくる"
+    ]
   },
   {
     "word": "使う",
@@ -123,7 +147,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "つかう"
+    ]
   },
   {
     "word": "借りる",
@@ -137,7 +164,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "かりる"
+    ]
   },
   {
     "word": "働く",
@@ -151,7 +181,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "はたらく"
+    ]
   },
   {
     "word": "入る",
@@ -165,7 +198,11 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "はいる",
+      "いる"
+    ]
   },
   {
     "word": "入れる",
@@ -179,7 +216,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "いれる"
+    ]
   },
   {
     "word": "出かける",
@@ -193,7 +233,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "でかける"
+    ]
   },
   {
     "word": "出す",
@@ -207,7 +250,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "だす"
+    ]
   },
   {
     "word": "出る",
@@ -221,7 +267,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "でる"
+    ]
   },
   {
     "word": "分かる",
@@ -235,7 +284,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "わかる"
+    ]
   },
   {
     "word": "切る",
@@ -249,7 +301,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "きる"
+    ]
   },
   {
     "word": "勤める",
@@ -263,7 +318,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "つとめる"
+    ]
   },
   {
     "word": "取る",
@@ -277,7 +335,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "とる"
+    ]
   },
   {
     "word": "吸う",
@@ -291,7 +352,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "すう"
+    ]
   },
   {
     "word": "吹く",
@@ -305,7 +369,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "ふく"
+    ]
   },
   {
     "word": "呼ぶ",
@@ -319,7 +386,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "よぶ"
+    ]
   },
   {
     "word": "咲く",
@@ -333,7 +403,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "さく"
+    ]
   },
   {
     "word": "困る",
@@ -347,7 +420,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "こまる"
+    ]
   },
   {
     "word": "売る",
@@ -361,7 +437,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "うる"
+    ]
   },
   {
     "word": "始まる",
@@ -375,7 +454,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "はじまる"
+    ]
   },
   {
     "word": "寝る",
@@ -389,7 +471,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "ねる"
+    ]
   },
   {
     "word": "居る",
@@ -403,7 +488,11 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "いる",
+      "おる"
+    ]
   },
   {
     "word": "差す",
@@ -417,7 +506,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Special or Irregular reading"
+    "clue": "Special or Irregular reading",
+    "readings": [
+      "さす"
+    ]
   },
   {
     "word": "帰る",
@@ -431,7 +523,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Special or Irregular reading"
+    "clue": "Special or Irregular reading",
+    "readings": [
+      "かえる"
+    ]
   },
   {
     "word": "座る",
@@ -445,7 +540,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Special or Irregular reading"
+    "clue": "Special or Irregular reading",
+    "readings": [
+      "すわる"
+    ]
   },
   {
     "word": "引く",
@@ -459,7 +557,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Special or Irregular reading"
+    "clue": "Special or Irregular reading",
+    "readings": [
+      "ひく"
+    ]
   },
   {
     "word": "待つ",
@@ -473,7 +574,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Special or Irregular reading"
+    "clue": "Special or Irregular reading",
+    "readings": [
+      "まつ"
+    ]
   },
   {
     "word": "忘れる",
@@ -487,7 +591,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Special or Irregular reading"
+    "clue": "Special or Irregular reading",
+    "readings": [
+      "わすれる"
+    ]
   },
   {
     "word": "押す",
@@ -501,7 +608,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "おす"
+    ]
   },
   {
     "word": "持つ",
@@ -515,7 +625,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "もつ"
+    ]
   },
   {
     "word": "掛ける",
@@ -529,7 +642,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "かける"
+    ]
   },
   {
     "word": "撮る",
@@ -543,7 +659,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "とる"
+    ]
   },
   {
     "word": "教える",
@@ -557,7 +676,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "おしえる"
+    ]
   },
   {
     "word": "晴れる",
@@ -571,7 +693,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "はれる"
+    ]
   },
   {
     "word": "曇る",
@@ -585,7 +710,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "くもる"
+    ]
   },
   {
     "word": "曲る",
@@ -599,7 +727,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "まがる"
+    ]
   },
   {
     "word": "書く",
@@ -613,7 +744,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "かく"
+    ]
   },
   {
     "word": "有る",
@@ -627,7 +761,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Special or Irregular reading"
+    "clue": "Special or Irregular reading",
+    "readings": [
+      "ある"
+    ]
   },
   {
     "word": "歌う",
@@ -641,7 +778,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "うたう"
+    ]
   },
   {
     "word": "止まる",
@@ -655,7 +795,12 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "とまる",
+      "とどまる",
+      "やまる"
+    ]
   },
   {
     "word": "歩く",
@@ -669,7 +814,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "あるく"
+    ]
   },
   {
     "word": "死ぬ",
@@ -683,7 +831,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "しぬ"
+    ]
   },
   {
     "word": "泳ぐ",
@@ -697,7 +848,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "およぐ"
+    ]
   },
   {
     "word": "洗う",
@@ -711,7 +865,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "あらう"
+    ]
   },
   {
     "word": "浴びる",
@@ -725,7 +882,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "あびる"
+    ]
   },
   {
     "word": "消える",
@@ -739,7 +899,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "きえる"
+    ]
   },
   {
     "word": "消す",
@@ -753,7 +916,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "けす"
+    ]
   },
   {
     "word": "渡す",
@@ -767,7 +933,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "わたす"
+    ]
   },
   {
     "word": "渡る",
@@ -781,7 +950,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "わたる"
+    ]
   },
   {
     "word": "無くす",
@@ -795,7 +967,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "なくす"
+    ]
   },
   {
     "word": "生まれる",
@@ -809,7 +984,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "うまれる"
+    ]
   },
   {
     "word": "疲れる",
@@ -823,7 +1001,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "つかれる"
+    ]
   },
   {
     "word": "登る",
@@ -837,7 +1018,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "のぼる"
+    ]
   },
   {
     "word": "着く",
@@ -851,7 +1035,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "つく"
+    ]
   },
   {
     "word": "着る",
@@ -865,7 +1052,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "きる"
+    ]
   },
   {
     "word": "知る",
@@ -879,7 +1069,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "しる"
+    ]
   },
   {
     "word": "磨く",
@@ -893,7 +1086,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "みがく"
+    ]
   },
   {
     "word": "立つ",
@@ -907,7 +1103,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "たつ"
+    ]
   },
   {
     "word": "答える",
@@ -921,7 +1120,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "こたえる"
+    ]
   },
   {
     "word": "終る",
@@ -935,7 +1137,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "おわる"
+    ]
   },
   {
     "word": "締める",
@@ -949,7 +1154,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "しめる"
+    ]
   },
   {
     "word": "置く",
@@ -963,7 +1171,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "おく"
+    ]
   },
   {
     "word": "習う",
@@ -977,7 +1188,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "ならう"
+    ]
   },
   {
     "word": "聞く",
@@ -991,7 +1205,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "きく"
+    ]
   },
   {
     "word": "脱ぐ",
@@ -1005,7 +1222,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "ぬぐ"
+    ]
   },
   {
     "word": "行く",
@@ -1019,7 +1239,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "いく"
+    ]
   },
   {
     "word": "要る",
@@ -1033,7 +1256,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "いる"
+    ]
   },
   {
     "word": "見せる",
@@ -1047,7 +1273,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "みせる"
+    ]
   },
   {
     "word": "見る",
@@ -1061,7 +1290,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "みる"
+    ]
   },
   {
     "word": "覚える",
@@ -1075,7 +1307,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "おぼえる"
+    ]
   },
   {
     "word": "言う",
@@ -1089,7 +1324,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "いう"
+    ]
   },
   {
     "word": "話す",
@@ -1103,7 +1341,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "はなす"
+    ]
   },
   {
     "word": "読む",
@@ -1117,7 +1358,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "よむ"
+    ]
   },
   {
     "word": "買う",
@@ -1131,7 +1375,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "かう"
+    ]
   },
   {
     "word": "貸す",
@@ -1145,7 +1392,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "かす"
+    ]
   },
   {
     "word": "貼る",
@@ -1159,7 +1409,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "はる"
+    ]
   },
   {
     "word": "走る",
@@ -1173,7 +1426,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "はしる"
+    ]
   },
   {
     "word": "起きる",
@@ -1187,7 +1443,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "おきる"
+    ]
   },
   {
     "word": "返す",
@@ -1201,7 +1460,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "かえす"
+    ]
   },
   {
     "word": "遊ぶ",
@@ -1215,7 +1477,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "あそぶ"
+    ]
   },
   {
     "word": "違う",
@@ -1229,7 +1494,11 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Special or Irregular reading"
+    "clue": "Special or Irregular reading",
+    "readings": [
+      "ちがう",
+      "たがう"
+    ]
   },
   {
     "word": "閉まる",
@@ -1243,7 +1512,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "しまる"
+    ]
   },
   {
     "word": "閉める",
@@ -1257,7 +1529,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "しめる"
+    ]
   },
   {
     "word": "開ける",
@@ -1271,7 +1546,12 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "あける",
+      "はだける",
+      "ひらける"
+    ]
   },
   {
     "word": "降りる",
@@ -1285,7 +1565,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "おりる"
+    ]
   },
   {
     "word": "降る",
@@ -1299,7 +1582,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "ふる"
+    ]
   },
   {
     "word": "頼む",
@@ -1313,7 +1599,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "たのむ"
+    ]
   },
   {
     "word": "飛ぶ",
@@ -1327,7 +1616,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "とぶ"
+    ]
   },
   {
     "word": "食べる",
@@ -1341,7 +1633,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "たべる"
+    ]
   },
   {
     "word": "飲む",
@@ -1355,7 +1650,10 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "のむ"
+    ]
   },
   {
     "word": "鳴く",
@@ -1369,6 +1667,9 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "なく"
+    ]
   }
 ];

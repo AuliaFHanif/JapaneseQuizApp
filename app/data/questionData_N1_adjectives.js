@@ -15,7 +15,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Mixed reading (Jūbako / Yutō)"
+    "clue": "Mixed reading (Jūbako / Yutō)",
+    "readings": [
+      "いいかげん"
+    ]
   },
   {
     "word": "つかの間",
@@ -29,7 +32,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "つかのま"
+    ]
   },
   {
     "word": "一切",
@@ -43,7 +49,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "いっさい"
+    ]
   },
   {
     "word": "一律",
@@ -57,7 +66,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "いちりつ"
+    ]
   },
   {
     "word": "一様",
@@ -71,7 +83,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "いちよう"
+    ]
   },
   {
     "word": "一連",
@@ -85,7 +100,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "いちれん"
+    ]
   },
   {
     "word": "万能",
@@ -99,7 +117,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ばんのう"
+    ]
   },
   {
     "word": "上位",
@@ -113,7 +134,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "じょうい"
+    ]
   },
   {
     "word": "上昇",
@@ -127,7 +151,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "じょうしょう"
+    ]
   },
   {
     "word": "不可欠",
@@ -141,7 +168,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ふかけつ"
+    ]
   },
   {
     "word": "不吉",
@@ -155,7 +185,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ふきつ"
+    ]
   },
   {
     "word": "不在",
@@ -169,7 +202,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ふざい"
+    ]
   },
   {
     "word": "不審",
@@ -183,7 +219,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ふしん"
+    ]
   },
   {
     "word": "不当",
@@ -197,7 +236,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ふとう"
+    ]
   },
   {
     "word": "不意",
@@ -211,7 +253,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ふい"
+    ]
   },
   {
     "word": "不振",
@@ -225,7 +270,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ふしん"
+    ]
   },
   {
     "word": "不明",
@@ -239,7 +287,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ふめい"
+    ]
   },
   {
     "word": "不景気",
@@ -253,7 +304,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Mixed reading (Jūbako / Yutō)"
+    "clue": "Mixed reading (Jūbako / Yutō)",
+    "readings": [
+      "ふけいき"
+    ]
   },
   {
     "word": "不服",
@@ -267,7 +321,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ふふく"
+    ]
   },
   {
     "word": "不良",
@@ -281,7 +338,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ふりょう"
+    ]
   },
   {
     "word": "不評",
@@ -295,7 +355,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ふひょう"
+    ]
   },
   {
     "word": "不調",
@@ -309,7 +372,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ふちょう"
+    ]
   },
   {
     "word": "不順",
@@ -323,7 +389,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ふじゅん"
+    ]
   },
   {
     "word": "丸々",
@@ -337,7 +406,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "まるまる"
+    ]
   },
   {
     "word": "主",
@@ -351,7 +423,12 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "おも",
+      "あるじ",
+      "しゅ"
+    ]
   },
   {
     "word": "久しい",
@@ -365,7 +442,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "ひさしい"
+    ]
   },
   {
     "word": "乏しい",
@@ -379,7 +459,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "とぼしい"
+    ]
   },
   {
     "word": "予て",
@@ -393,7 +476,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "かねて"
+    ]
   },
   {
     "word": "事前",
@@ -407,7 +493,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "じぜん"
+    ]
   },
   {
     "word": "交互",
@@ -421,7 +510,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "こうご"
+    ]
   },
   {
     "word": "人柄",
@@ -435,7 +527,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "ひとがら"
+    ]
   },
   {
     "word": "他方",
@@ -449,7 +544,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "たほう"
+    ]
   },
   {
     "word": "代用",
@@ -463,7 +561,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "だいよう"
+    ]
   },
   {
     "word": "任命",
@@ -477,7 +578,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "にんめい"
+    ]
   },
   {
     "word": "伝説",
@@ -491,7 +595,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "でんせつ"
+    ]
   },
   {
     "word": "何気ない",
@@ -505,7 +612,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "なにげない"
+    ]
   },
   {
     "word": "余暇",
@@ -519,7 +629,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "よか"
+    ]
   },
   {
     "word": "余程",
@@ -533,7 +646,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "よほど"
+    ]
   },
   {
     "word": "促進",
@@ -547,7 +663,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "そくしん"
+    ]
   },
   {
     "word": "個別",
@@ -561,7 +680,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "こべつ"
+    ]
   },
   {
     "word": "倹約",
@@ -575,7 +697,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "けんやく"
+    ]
   },
   {
     "word": "健やか",
@@ -589,7 +714,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "すこやか"
+    ]
   },
   {
     "word": "健全",
@@ -603,7 +731,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "けんぜん"
+    ]
   },
   {
     "word": "健在",
@@ -617,7 +748,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "けんざい"
+    ]
   },
   {
     "word": "偽造",
@@ -631,7 +765,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ぎぞう"
+    ]
   },
   {
     "word": "傍ら",
@@ -645,7 +782,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "かたわら"
+    ]
   },
   {
     "word": "優位",
@@ -659,7 +799,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ゆうい"
+    ]
   },
   {
     "word": "優先",
@@ -673,7 +816,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ゆうせん"
+    ]
   },
   {
     "word": "優勢",
@@ -687,7 +833,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ゆうせい"
+    ]
   },
   {
     "word": "優美",
@@ -701,7 +850,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ゆうび"
+    ]
   },
   {
     "word": "先天的",
@@ -715,7 +867,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "せんてんてき"
+    ]
   },
   {
     "word": "全盛",
@@ -729,7 +884,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ぜんせい"
+    ]
   },
   {
     "word": "公然",
@@ -743,7 +901,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "こうぜん"
+    ]
   },
   {
     "word": "公認",
@@ -757,7 +918,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "こうにん"
+    ]
   },
   {
     "word": "共働き",
@@ -771,7 +935,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "ともばたらき"
+    ]
   },
   {
     "word": "共稼ぎ",
@@ -785,7 +952,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "ともかせぎ"
+    ]
   },
   {
     "word": "兼用",
@@ -799,7 +969,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "けんよう"
+    ]
   },
   {
     "word": "内心",
@@ -813,7 +986,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ないしん"
+    ]
   },
   {
     "word": "内緒",
@@ -827,7 +1003,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ないしょ"
+    ]
   },
   {
     "word": "内蔵",
@@ -841,7 +1020,11 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ないぞう",
+      "うちくら"
+    ]
   },
   {
     "word": "内部",
@@ -855,7 +1038,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ないぶ"
+    ]
   },
   {
     "word": "内陸",
@@ -869,7 +1055,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ないりく"
+    ]
   },
   {
     "word": "円満",
@@ -883,7 +1072,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "えんまん"
+    ]
   },
   {
     "word": "円滑",
@@ -897,7 +1089,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "えんかつ"
+    ]
   },
   {
     "word": "再現",
@@ -911,7 +1106,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "さいげん"
+    ]
   },
   {
     "word": "冷淡",
@@ -925,7 +1123,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "れいたん"
+    ]
   },
   {
     "word": "冷酷",
@@ -939,7 +1140,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "れいこく"
+    ]
   },
   {
     "word": "几帳面",
@@ -953,7 +1157,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "きちょうめん"
+    ]
   },
   {
     "word": "凶作",
@@ -967,7 +1174,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "きょうさく"
+    ]
   },
   {
     "word": "分担",
@@ -981,7 +1191,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ぶんたん"
+    ]
   },
   {
     "word": "切ない",
@@ -995,7 +1208,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Mixed reading (Jūbako / Yutō)"
+    "clue": "Mixed reading (Jūbako / Yutō)",
+    "readings": [
+      "せつない"
+    ]
   },
   {
     "word": "切実",
@@ -1009,7 +1225,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "せつじつ"
+    ]
   },
   {
     "word": "勇敢",
@@ -1023,7 +1242,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ゆうかん"
+    ]
   },
   {
     "word": "動的",
@@ -1037,7 +1259,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "どうてき"
+    ]
   },
   {
     "word": "勝手",
@@ -1051,7 +1276,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "かって"
+    ]
   },
   {
     "word": "勤勉",
@@ -1065,7 +1293,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "きんべん"
+    ]
   },
   {
     "word": "勧告",
@@ -1079,7 +1310,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "かんこく"
+    ]
   },
   {
     "word": "半端",
@@ -1093,7 +1327,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "はんぱ"
+    ]
   },
   {
     "word": "卑しい",
@@ -1107,7 +1344,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "いやしい"
+    ]
   },
   {
     "word": "単一",
@@ -1121,7 +1361,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "たんいつ"
+    ]
   },
   {
     "word": "単独",
@@ -1135,7 +1378,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "たんどく"
+    ]
   },
   {
     "word": "単調",
@@ -1149,7 +1395,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "たんちょう"
+    ]
   },
   {
     "word": "原作",
@@ -1163,7 +1412,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "げんさく"
+    ]
   },
   {
     "word": "原型",
@@ -1177,7 +1429,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "げんけい"
+    ]
   },
   {
     "word": "厳か",
@@ -1191,7 +1446,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Mixed reading (Jūbako / Yutō)"
+    "clue": "Mixed reading (Jūbako / Yutō)",
+    "readings": [
+      "おごそか"
+    ]
   },
   {
     "word": "厳密",
@@ -1205,7 +1463,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "げんみつ"
+    ]
   },
   {
     "word": "受身",
@@ -1219,7 +1480,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "うけみ"
+    ]
   },
   {
     "word": "口述",
@@ -1233,7 +1497,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "こうじゅつ"
+    ]
   },
   {
     "word": "口頭",
@@ -1247,7 +1514,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "こうとう"
+    ]
   },
   {
     "word": "古代",
@@ -1261,7 +1531,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "こだい"
+    ]
   },
   {
     "word": "台無し",
@@ -1275,7 +1548,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "だいなし"
+    ]
   },
   {
     "word": "各種",
@@ -1289,7 +1565,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "かくしゅ"
+    ]
   },
   {
     "word": "合成",
@@ -1303,7 +1582,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ごうせい"
+    ]
   },
   {
     "word": "合間",
@@ -1317,7 +1599,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "あいま"
+    ]
   },
   {
     "word": "同い年",
@@ -1335,7 +1620,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "おないどし"
+    ]
   },
   {
     "word": "同封",
@@ -1349,7 +1637,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "どうふう"
+    ]
   },
   {
     "word": "同等",
@@ -1363,7 +1654,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "どうとう"
+    ]
   },
   {
     "word": "名誉",
@@ -1377,7 +1671,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "めいよ"
+    ]
   },
   {
     "word": "名高い",
@@ -1391,7 +1688,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Mixed reading (Jūbako / Yutō)"
+    "clue": "Mixed reading (Jūbako / Yutō)",
+    "readings": [
+      "なだかい"
+    ]
   },
   {
     "word": "呆気ない",
@@ -1405,7 +1705,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Mixed reading (Jūbako / Yutō)"
+    "clue": "Mixed reading (Jūbako / Yutō)",
+    "readings": [
+      "あっけない"
+    ]
   },
   {
     "word": "呆然",
@@ -1419,7 +1722,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ぼうぜん"
+    ]
   },
   {
     "word": "味わい",
@@ -1433,7 +1739,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "あじわい"
+    ]
   },
   {
     "word": "和やか",
@@ -1447,7 +1756,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "なごやか"
+    ]
   },
   {
     "word": "善良",
@@ -1461,7 +1773,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ぜんりょう"
+    ]
   },
   {
     "word": "回覧",
@@ -1475,7 +1790,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "かいらん"
+    ]
   },
   {
     "word": "固有",
@@ -1489,7 +1807,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "こゆう"
+    ]
   },
   {
     "word": "国定",
@@ -1503,7 +1824,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "こくてい"
+    ]
   },
   {
     "word": "国有",
@@ -1517,7 +1841,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "こくゆう"
+    ]
   },
   {
     "word": "国産",
@@ -1531,7 +1858,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "こくさん"
+    ]
   },
   {
     "word": "基金",
@@ -1545,7 +1875,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ききん"
+    ]
   },
   {
     "word": "堂々",
@@ -1559,7 +1892,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "どうどう"
+    ]
   },
   {
     "word": "増し",
@@ -1573,7 +1909,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "まし"
+    ]
   },
   {
     "word": "壮大",
@@ -1587,7 +1926,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "そうだい"
+    ]
   },
   {
     "word": "外来",
@@ -1601,7 +1943,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "がいらい"
+    ]
   },
   {
     "word": "多忙",
@@ -1615,7 +1960,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "たぼう"
+    ]
   },
   {
     "word": "多様",
@@ -1629,7 +1977,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "たよう"
+    ]
   },
   {
     "word": "大幅",
@@ -1643,7 +1994,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "おおはば"
+    ]
   },
   {
     "word": "大方",
@@ -1657,7 +2011,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "おおかた"
+    ]
   },
   {
     "word": "大柄",
@@ -1671,7 +2028,11 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "おおへい",
+      "おおがら"
+    ]
   },
   {
     "word": "大水",
@@ -1685,7 +2046,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "おおみず"
+    ]
   },
   {
     "word": "大胆",
@@ -1699,7 +2063,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "だいたん"
+    ]
   },
   {
     "word": "大衆",
@@ -1713,7 +2080,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "たいしゅう"
+    ]
   },
   {
     "word": "大部",
@@ -1727,7 +2097,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "たいぶ"
+    ]
   },
   {
     "word": "好ましい",
@@ -1741,7 +2114,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "このましい"
+    ]
   },
   {
     "word": "好評",
@@ -1755,7 +2131,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "こうひょう"
+    ]
   },
   {
     "word": "好調",
@@ -1769,7 +2148,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "こうちょう"
+    ]
   },
   {
     "word": "婉曲",
@@ -1783,7 +2165,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "えんきょく"
+    ]
   },
   {
     "word": "孤児",
@@ -1797,7 +2182,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "こじ"
+    ]
   },
   {
     "word": "孤独",
@@ -1811,7 +2199,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "こどく"
+    ]
   },
   {
     "word": "守備",
@@ -1825,7 +2216,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "しゅび"
+    ]
   },
   {
     "word": "安っぽい",
@@ -1839,7 +2233,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "やすっぽい"
+    ]
   },
   {
     "word": "安静",
@@ -1853,7 +2250,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "あんせい"
+    ]
   },
   {
     "word": "客観",
@@ -1867,7 +2267,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "きゃっかん"
+    ]
   },
   {
     "word": "密か",
@@ -1881,7 +2284,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ひそか"
+    ]
   },
   {
     "word": "密接",
@@ -1895,7 +2301,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "みっせつ"
+    ]
   },
   {
     "word": "寛容",
@@ -1909,7 +2318,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "かんよう"
+    ]
   },
   {
     "word": "対等",
@@ -1923,7 +2335,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "たいとう"
+    ]
   },
   {
     "word": "封建",
@@ -1937,7 +2352,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ほうけん"
+    ]
   },
   {
     "word": "専ら",
@@ -1951,7 +2369,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "もっぱら"
+    ]
   },
   {
     "word": "専用",
@@ -1965,7 +2386,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "せんよう"
+    ]
   },
   {
     "word": "尊い",
@@ -1979,7 +2403,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "とうとい"
+    ]
   },
   {
     "word": "小柄",
@@ -1993,7 +2420,12 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "こがら",
+      "こづか",
+      "しょうへい"
+    ]
   },
   {
     "word": "左利き",
@@ -2007,7 +2439,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "ひだりきき"
+    ]
   },
   {
     "word": "巧み",
@@ -2021,7 +2456,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "たくみ"
+    ]
   },
   {
     "word": "巧妙",
@@ -2035,7 +2473,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "こうみょう"
+    ]
   },
   {
     "word": "平たい",
@@ -2049,7 +2490,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Mixed reading (Jūbako / Yutō)"
+    "clue": "Mixed reading (Jūbako / Yutō)",
+    "readings": [
+      "ひらたい"
+    ]
   },
   {
     "word": "平常",
@@ -2063,7 +2507,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "へいじょう"
+    ]
   },
   {
     "word": "年長",
@@ -2077,7 +2524,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Mixed reading (Jūbako / Yutō)"
+    "clue": "Mixed reading (Jūbako / Yutō)",
+    "readings": [
+      "ねんちょう"
+    ]
   },
   {
     "word": "幹線",
@@ -2091,7 +2541,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "かんせん"
+    ]
   },
   {
     "word": "幾多",
@@ -2105,7 +2558,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "いくた"
+    ]
   },
   {
     "word": "座標",
@@ -2119,7 +2575,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ざひょう"
+    ]
   },
   {
     "word": "弁論",
@@ -2133,7 +2592,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "べんろん"
+    ]
   },
   {
     "word": "強烈",
@@ -2147,7 +2609,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "きょうれつ"
+    ]
   },
   {
     "word": "強硬",
@@ -2161,7 +2626,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "きょうこう"
+    ]
   },
   {
     "word": "待ち遠しい",
@@ -2179,7 +2647,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Mixed reading (Jūbako / Yutō)"
+    "clue": "Mixed reading (Jūbako / Yutō)",
+    "readings": [
+      "まちどおしい"
+    ]
   },
   {
     "word": "徒歩",
@@ -2193,7 +2664,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "とほ"
+    ]
   },
   {
     "word": "微か",
@@ -2207,7 +2681,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "かすか"
+    ]
   },
   {
     "word": "微量",
@@ -2221,7 +2698,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "びりょう"
+    ]
   },
   {
     "word": "心強い",
@@ -2235,7 +2715,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "こころづよい"
+    ]
   },
   {
     "word": "心細い",
@@ -2249,7 +2732,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "hard",
-    "clue": "Special or Irregular reading"
+    "clue": "Special or Irregular reading",
+    "readings": [
+      "こころぼそい"
+    ]
   },
   {
     "word": "必修",
@@ -2263,7 +2749,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ひっしゅう"
+    ]
   },
   {
     "word": "必然",
@@ -2277,7 +2766,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ひつぜん"
+    ]
   },
   {
     "word": "応急",
@@ -2291,7 +2783,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "おうきゅう"
+    ]
   },
   {
     "word": "快い",
@@ -2305,7 +2800,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "hard",
-    "clue": "Special or Irregular reading"
+    "clue": "Special or Irregular reading",
+    "readings": [
+      "こころよい"
+    ]
   },
   {
     "word": "念願",
@@ -2319,7 +2817,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ねんがん"
+    ]
   },
   {
     "word": "思考",
@@ -2333,7 +2834,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "しこう"
+    ]
   },
   {
     "word": "怠慢",
@@ -2347,7 +2851,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "たいまん"
+    ]
   },
   {
     "word": "恋愛",
@@ -2361,7 +2868,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "れんあい"
+    ]
   },
   {
     "word": "悩ましい",
@@ -2375,7 +2885,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "なやましい"
+    ]
   },
   {
     "word": "悲惨",
@@ -2389,7 +2902,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ひさん"
+    ]
   },
   {
     "word": "情深い",
@@ -2403,7 +2919,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "なさけぶかい"
+    ]
   },
   {
     "word": "情無い",
@@ -2417,7 +2936,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "なさけない"
+    ]
   },
   {
     "word": "情緒",
@@ -2431,7 +2953,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "じょうちょ"
+    ]
   },
   {
     "word": "愚か",
@@ -2445,7 +2970,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "おろか"
+    ]
   },
   {
     "word": "感無量",
@@ -2459,7 +2987,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "かんむりょう"
+    ]
   },
   {
     "word": "憂鬱",
@@ -2473,7 +3004,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ゆううつ"
+    ]
   },
   {
     "word": "憧れ",
@@ -2487,7 +3021,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "あこがれ"
+    ]
   },
   {
     "word": "戦術",
@@ -2501,7 +3038,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "せんじゅつ"
+    ]
   },
   {
     "word": "所定",
@@ -2515,7 +3055,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "しょてい"
+    ]
   },
   {
     "word": "所属",
@@ -2529,7 +3072,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "しょぞく"
+    ]
   },
   {
     "word": "手回し",
@@ -2543,7 +3089,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "てまわし"
+    ]
   },
   {
     "word": "手軽",
@@ -2557,7 +3106,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "てがる"
+    ]
   },
   {
     "word": "手近",
@@ -2571,7 +3123,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "てぢか"
+    ]
   },
   {
     "word": "抗議",
@@ -2585,7 +3140,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "こうぎ"
+    ]
   },
   {
     "word": "折衷",
@@ -2599,7 +3157,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "せっちゅう"
+    ]
   },
   {
     "word": "推測",
@@ -2613,7 +3174,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "すいそく"
+    ]
   },
   {
     "word": "揃い",
@@ -2627,7 +3191,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "そろい"
+    ]
   },
   {
     "word": "改訂",
@@ -2641,7 +3208,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "かいてい"
+    ]
   },
   {
     "word": "敏感",
@@ -2655,7 +3225,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "びんかん"
+    ]
   },
   {
     "word": "整然",
@@ -2669,7 +3242,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "せいぜん"
+    ]
   },
   {
     "word": "断然",
@@ -2683,7 +3259,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "だんぜん"
+    ]
   },
   {
     "word": "新婚",
@@ -2697,7 +3276,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "しんこん"
+    ]
   },
   {
     "word": "新築",
@@ -2711,7 +3293,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "しんちく"
+    ]
   },
   {
     "word": "既婚",
@@ -2725,7 +3310,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "きこん"
+    ]
   },
   {
     "word": "早急",
@@ -2739,7 +3327,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "そうきゅう"
+    ]
   },
   {
     "word": "昆虫",
@@ -2753,7 +3344,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "こんちゅう"
+    ]
   },
   {
     "word": "明朗",
@@ -2767,7 +3361,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "めいろう"
+    ]
   },
   {
     "word": "明白",
@@ -2781,7 +3378,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "めいはく"
+    ]
   },
   {
     "word": "明瞭",
@@ -2795,7 +3395,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "めいりょう"
+    ]
   },
   {
     "word": "映写",
@@ -2809,7 +3412,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "えいしゃ"
+    ]
   },
   {
     "word": "普遍",
@@ -2823,7 +3429,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ふへん"
+    ]
   },
   {
     "word": "最善",
@@ -2837,7 +3446,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "さいぜん"
+    ]
   },
   {
     "word": "有力",
@@ -2851,7 +3463,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ゆうりょく"
+    ]
   },
   {
     "word": "有望",
@@ -2865,7 +3480,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ゆうぼう"
+    ]
   },
   {
     "word": "有益",
@@ -2879,7 +3497,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ゆうえき"
+    ]
   },
   {
     "word": "望ましい",
@@ -2893,7 +3514,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "のぞましい"
+    ]
   },
   {
     "word": "期末",
@@ -2907,7 +3531,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "きまつ"
+    ]
   },
   {
     "word": "未婚",
@@ -2921,7 +3548,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "みこん"
+    ]
   },
   {
     "word": "未定",
@@ -2935,7 +3565,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "みてい"
+    ]
   },
   {
     "word": "未熟",
@@ -2949,7 +3582,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "みじゅく"
+    ]
   },
   {
     "word": "未知",
@@ -2963,7 +3599,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "みち"
+    ]
   },
   {
     "word": "未練",
@@ -2977,7 +3616,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "みれん"
+    ]
   },
   {
     "word": "未開",
@@ -2991,7 +3633,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "みかい"
+    ]
   },
   {
     "word": "本場",
@@ -3005,7 +3650,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ほんば"
+    ]
   },
   {
     "word": "本格",
@@ -3019,7 +3667,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ほんかく"
+    ]
   },
   {
     "word": "本気",
@@ -3033,7 +3684,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ほんき"
+    ]
   },
   {
     "word": "本能",
@@ -3047,7 +3701,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ほんのう"
+    ]
   },
   {
     "word": "本質",
@@ -3061,7 +3718,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ほんしつ"
+    ]
   },
   {
     "word": "来る",
@@ -3075,7 +3735,11 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "きたる",
+      "くる"
+    ]
   },
   {
     "word": "柔軟",
@@ -3089,7 +3753,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "じゅうなん"
+    ]
   },
   {
     "word": "極端",
@@ -3103,7 +3770,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "きょくたん"
+    ]
   },
   {
     "word": "模倣",
@@ -3117,7 +3787,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "もほう"
+    ]
   },
   {
     "word": "模型",
@@ -3131,7 +3804,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "もけい"
+    ]
   },
   {
     "word": "権力",
@@ -3145,7 +3821,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "けんりょく"
+    ]
   },
   {
     "word": "欲深い",
@@ -3159,7 +3838,11 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Mixed reading (Jūbako / Yutō)"
+    "clue": "Mixed reading (Jūbako / Yutō)",
+    "readings": [
+      "よくぶかい",
+      "よくふかい"
+    ]
   },
   {
     "word": "正常",
@@ -3173,7 +3856,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "せいじょう"
+    ]
   },
   {
     "word": "正当",
@@ -3187,7 +3873,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "せいとう"
+    ]
   },
   {
     "word": "残酷",
@@ -3201,7 +3890,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ざんこく"
+    ]
   },
   {
     "word": "民族",
@@ -3215,7 +3907,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "みんぞく"
+    ]
   },
   {
     "word": "気軽",
@@ -3229,7 +3924,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "きがる"
+    ]
   },
   {
     "word": "気障",
@@ -3243,7 +3941,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "きざ"
+    ]
   },
   {
     "word": "決算",
@@ -3257,7 +3958,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "けっさん"
+    ]
   },
   {
     "word": "沿線",
@@ -3271,7 +3975,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "えんせん"
+    ]
   },
   {
     "word": "洋風",
@@ -3285,7 +3992,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ようふう"
+    ]
   },
   {
     "word": "活発",
@@ -3299,7 +4009,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "かっぱつ"
+    ]
   },
   {
     "word": "浅ましい",
@@ -3313,7 +4026,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "あさましい"
+    ]
   },
   {
     "word": "浪費",
@@ -3327,7 +4043,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ろうひ"
+    ]
   },
   {
     "word": "浮気",
@@ -3341,7 +4060,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "うわき"
+    ]
   },
   {
     "word": "淑やか",
@@ -3355,7 +4077,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "しとやか"
+    ]
   },
   {
     "word": "混血",
@@ -3369,7 +4094,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "こんけつ"
+    ]
   },
   {
     "word": "清らか",
@@ -3383,7 +4111,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "きよらか"
+    ]
   },
   {
     "word": "清純",
@@ -3397,7 +4128,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "せいじゅん"
+    ]
   },
   {
     "word": "温和",
@@ -3411,7 +4145,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "おんわ"
+    ]
   },
   {
     "word": "満場",
@@ -3425,7 +4162,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "まんじょう"
+    ]
   },
   {
     "word": "満月",
@@ -3439,7 +4179,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "まんげつ"
+    ]
   },
   {
     "word": "滑らか",
@@ -3453,7 +4196,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "なめらか"
+    ]
   },
   {
     "word": "滑稽",
@@ -3467,7 +4213,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "こっけい"
+    ]
   },
   {
     "word": "漠然",
@@ -3481,7 +4230,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ばくぜん"
+    ]
   },
   {
     "word": "激励",
@@ -3495,7 +4247,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "げきれい"
+    ]
   },
   {
     "word": "無効",
@@ -3509,7 +4264,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "むこう"
+    ]
   },
   {
     "word": "無口",
@@ -3523,7 +4281,11 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "むくち",
+      "むこう"
+    ]
   },
   {
     "word": "無念",
@@ -3537,7 +4299,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "むねん"
+    ]
   },
   {
     "word": "無意味",
@@ -3551,7 +4316,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "むいみ"
+    ]
   },
   {
     "word": "無用",
@@ -3565,7 +4333,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "むよう"
+    ]
   },
   {
     "word": "無知",
@@ -3579,7 +4350,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "むち"
+    ]
   },
   {
     "word": "無礼",
@@ -3593,7 +4367,11 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ぶれい",
+      "なめ"
+    ]
   },
   {
     "word": "無能",
@@ -3607,7 +4385,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "むのう"
+    ]
   },
   {
     "word": "無茶",
@@ -3621,7 +4402,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "むちゃ"
+    ]
   },
   {
     "word": "無茶苦茶",
@@ -3635,7 +4419,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "むちゃくちゃ"
+    ]
   },
   {
     "word": "無言",
@@ -3649,7 +4436,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "むごん"
+    ]
   },
   {
     "word": "無邪気",
@@ -3663,7 +4453,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "むじゃき"
+    ]
   },
   {
     "word": "無難",
@@ -3677,7 +4470,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ぶなん"
+    ]
   },
   {
     "word": "煙たい",
@@ -3691,7 +4487,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Mixed reading (Jūbako / Yutō)"
+    "clue": "Mixed reading (Jūbako / Yutō)",
+    "readings": [
+      "けむたい"
+    ]
   },
   {
     "word": "煩わしい",
@@ -3705,7 +4504,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Mixed reading (Jūbako / Yutō)"
+    "clue": "Mixed reading (Jūbako / Yutō)",
+    "readings": [
+      "わずらわしい"
+    ]
   },
   {
     "word": "片言",
@@ -3719,7 +4521,11 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "かたこと",
+      "へんげん"
+    ]
   },
   {
     "word": "牧師",
@@ -3733,7 +4539,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ぼくし"
+    ]
   },
   {
     "word": "物好き",
@@ -3747,7 +4556,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Mixed reading (Jūbako / Yutō)"
+    "clue": "Mixed reading (Jūbako / Yutō)",
+    "readings": [
+      "ものずき"
+    ]
   },
   {
     "word": "物足りない",
@@ -3761,7 +4573,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "ものたりない"
+    ]
   },
   {
     "word": "特有",
@@ -3775,7 +4590,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "とくゆう"
+    ]
   },
   {
     "word": "特権",
@@ -3789,7 +4607,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "とっけん"
+    ]
   },
   {
     "word": "独自",
@@ -3803,7 +4624,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "どくじ"
+    ]
   },
   {
     "word": "猛烈",
@@ -3817,7 +4641,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "もうれつ"
+    ]
   },
   {
     "word": "獲得",
@@ -3831,7 +4658,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "かくとく"
+    ]
   },
   {
     "word": "現行",
@@ -3845,7 +4675,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "げんこう"
+    ]
   },
   {
     "word": "球根",
@@ -3859,7 +4692,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "きゅうこん"
+    ]
   },
   {
     "word": "甘口",
@@ -3873,7 +4709,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "あまくち"
+    ]
   },
   {
     "word": "生まれつき",
@@ -3887,7 +4726,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "うまれつき"
+    ]
   },
   {
     "word": "生温い",
@@ -3901,7 +4743,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "なまぬるい"
+    ]
   },
   {
     "word": "生真面目",
@@ -3915,7 +4760,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "きまじめ"
+    ]
   },
   {
     "word": "生臭い",
@@ -3929,7 +4777,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "なまぐさい"
+    ]
   },
   {
     "word": "生身",
@@ -3943,7 +4794,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "なまみ"
+    ]
   },
   {
     "word": "産後",
@@ -3957,7 +4811,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "さんご"
+    ]
   },
   {
     "word": "異性",
@@ -3971,7 +4828,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "いせい"
+    ]
   },
   {
     "word": "疑惑",
@@ -3985,7 +4845,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ぎわく"
+    ]
   },
   {
     "word": "痛切",
@@ -3999,7 +4862,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "つうせつ"
+    ]
   },
   {
     "word": "盛大",
@@ -4013,7 +4879,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "せいだい"
+    ]
   },
   {
     "word": "目覚しい",
@@ -4027,7 +4896,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Mixed reading (Jūbako / Yutō)"
+    "clue": "Mixed reading (Jūbako / Yutō)",
+    "readings": [
+      "めざましい"
+    ]
   },
   {
     "word": "直面",
@@ -4041,7 +4913,11 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ひためん",
+      "ちょくめん"
+    ]
   },
   {
     "word": "相応",
@@ -4055,7 +4931,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "そうおう"
+    ]
   },
   {
     "word": "真ん丸い",
@@ -4073,7 +4952,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "まんまるい"
+    ]
   },
   {
     "word": "真ん円い",
@@ -4091,7 +4973,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "まんまるい"
+    ]
   },
   {
     "word": "真ん前",
@@ -4109,7 +4994,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "まんまえ"
+    ]
   },
   {
     "word": "真上",
@@ -4123,7 +5011,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "まうえ"
+    ]
   },
   {
     "word": "真下",
@@ -4137,7 +5028,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "ました"
+    ]
   },
   {
     "word": "真実",
@@ -4151,7 +5045,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "しんじつ"
+    ]
   },
   {
     "word": "真心",
@@ -4165,7 +5062,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "まごころ"
+    ]
   },
   {
     "word": "眠たい",
@@ -4179,7 +5079,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "ねむたい"
+    ]
   },
   {
     "word": "眼球",
@@ -4193,7 +5096,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "がんきゅう"
+    ]
   },
   {
     "word": "眼科",
@@ -4207,7 +5113,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "がんか"
+    ]
   },
   {
     "word": "着色",
@@ -4221,7 +5130,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ちゃくしょく"
+    ]
   },
   {
     "word": "知的",
@@ -4235,7 +5147,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ちてき"
+    ]
   },
   {
     "word": "短気",
@@ -4249,7 +5164,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "たんき"
+    ]
   },
   {
     "word": "短波",
@@ -4263,7 +5181,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "たんぱ"
+    ]
   },
   {
     "word": "砂利",
@@ -4277,7 +5198,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "じゃり"
+    ]
   },
   {
     "word": "社交",
@@ -4291,7 +5215,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "しゃこう"
+    ]
   },
   {
     "word": "祝賀",
@@ -4305,7 +5232,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "しゅくが"
+    ]
   },
   {
     "word": "神秘",
@@ -4319,7 +5249,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "しんぴ"
+    ]
   },
   {
     "word": "神聖",
@@ -4333,7 +5266,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "しんせい"
+    ]
   },
   {
     "word": "私有",
@@ -4347,7 +5283,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "しゆう"
+    ]
   },
   {
     "word": "秘書",
@@ -4361,7 +5300,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ひしょ"
+    ]
   },
   {
     "word": "種々",
@@ -4375,7 +5317,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "しゅじゅ"
+    ]
   },
   {
     "word": "究極",
@@ -4389,7 +5334,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "きゅうきょく"
+    ]
   },
   {
     "word": "空しい",
@@ -4403,7 +5351,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "むなしい"
+    ]
   },
   {
     "word": "空腹",
@@ -4417,7 +5368,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "くうふく"
+    ]
   },
   {
     "word": "突如",
@@ -4431,7 +5385,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "とつじょ"
+    ]
   },
   {
     "word": "窒息",
@@ -4445,7 +5402,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ちっそく"
+    ]
   },
   {
     "word": "窮屈",
@@ -4459,7 +5419,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "きゅうくつ"
+    ]
   },
   {
     "word": "立体",
@@ -4473,7 +5436,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "りったい"
+    ]
   },
   {
     "word": "簡易",
@@ -4487,7 +5453,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "かんい"
+    ]
   },
   {
     "word": "簡潔",
@@ -4501,7 +5470,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "かんけつ"
+    ]
   },
   {
     "word": "簡素",
@@ -4515,7 +5487,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "かんそ"
+    ]
   },
   {
     "word": "粉々",
@@ -4529,7 +5504,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "こなごな"
+    ]
   },
   {
     "word": "粉末",
@@ -4543,7 +5521,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ふんまつ"
+    ]
   },
   {
     "word": "粋",
@@ -4557,7 +5538,11 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "いき",
+      "すい"
+    ]
   },
   {
     "word": "精密",
@@ -4571,7 +5556,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "せいみつ"
+    ]
   },
   {
     "word": "紛らわしい",
@@ -4585,7 +5573,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "まぎらわしい"
+    ]
   },
   {
     "word": "素っ気無い",
@@ -4603,7 +5594,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "そっけない"
+    ]
   },
   {
     "word": "素早い",
@@ -4617,7 +5611,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "すばやい"
+    ]
   },
   {
     "word": "素朴",
@@ -4631,7 +5628,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "そぼく"
+    ]
   },
   {
     "word": "細やか",
@@ -4645,7 +5645,11 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "ささやか",
+      "こまやか"
+    ]
   },
   {
     "word": "絶版",
@@ -4659,7 +5663,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ぜっぱん"
+    ]
   },
   {
     "word": "緊急",
@@ -4673,7 +5680,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "きんきゅう"
+    ]
   },
   {
     "word": "緩やか",
@@ -4687,7 +5697,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "ゆるやか"
+    ]
   },
   {
     "word": "義理",
@@ -4701,7 +5714,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "ぎり"
+    ]
   },
   {
     "word": "老衰",
@@ -4715,7 +5731,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ろうすい"
+    ]
   },
   {
     "word": "考古学",
@@ -4729,7 +5748,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "こうこがく"
+    ]
   },
   {
     "word": "肝心",
@@ -4743,7 +5765,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "かんじん"
+    ]
   },
   {
     "word": "背後",
@@ -4757,7 +5782,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "はいご"
+    ]
   },
   {
     "word": "脆い",
@@ -4771,7 +5799,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "もろい"
+    ]
   },
   {
     "word": "臆病",
@@ -4785,7 +5816,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "おくびょう"
+    ]
   },
   {
     "word": "自在",
@@ -4799,7 +5833,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "じざい"
+    ]
   },
   {
     "word": "自立",
@@ -4813,7 +5850,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "じりつ"
+    ]
   },
   {
     "word": "良し",
@@ -4827,7 +5867,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "よし"
+    ]
   },
   {
     "word": "良好",
@@ -4841,7 +5884,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "りょうこう"
+    ]
   },
   {
     "word": "良質",
@@ -4855,7 +5901,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "りょうしつ"
+    ]
   },
   {
     "word": "若干",
@@ -4869,7 +5918,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "じゃっかん"
+    ]
   },
   {
     "word": "荒っぽい",
@@ -4883,7 +5935,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "あらっぽい"
+    ]
   },
   {
     "word": "華々しい",
@@ -4897,7 +5952,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "はなばなしい"
+    ]
   },
   {
     "word": "華やか",
@@ -4911,7 +5969,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "はなやか"
+    ]
   },
   {
     "word": "華奢",
@@ -4925,7 +5986,11 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "きゃしゃ",
+      "かしゃ"
+    ]
   },
   {
     "word": "著しい",
@@ -4939,7 +6004,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "いちじるしい"
+    ]
   },
   {
     "word": "著名",
@@ -4953,7 +6021,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ちょめい"
+    ]
   },
   {
     "word": "薄弱",
@@ -4967,7 +6038,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "はくじゃく"
+    ]
   },
   {
     "word": "装飾",
@@ -4981,7 +6055,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "そうしょく"
+    ]
   },
   {
     "word": "補足",
@@ -4995,7 +6072,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ほそく"
+    ]
   },
   {
     "word": "裸足",
@@ -5009,7 +6089,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "はだし"
+    ]
   },
   {
     "word": "製鉄",
@@ -5023,7 +6106,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "せいてつ"
+    ]
   },
   {
     "word": "複合",
@@ -5037,7 +6123,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ふくごう"
+    ]
   },
   {
     "word": "要因",
@@ -5051,7 +6140,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "よういん"
+    ]
   },
   {
     "word": "覆面",
@@ -5065,7 +6157,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ふくめん"
+    ]
   },
   {
     "word": "見苦しい",
@@ -5079,7 +6174,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "みぐるしい"
+    ]
   },
   {
     "word": "訂正",
@@ -5093,7 +6191,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ていせい"
+    ]
   },
   {
     "word": "誠実",
@@ -5107,7 +6208,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "せいじつ"
+    ]
   },
   {
     "word": "課外",
@@ -5121,7 +6225,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "かがい"
+    ]
   },
   {
     "word": "調停",
@@ -5135,7 +6242,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ちょうてい"
+    ]
   },
   {
     "word": "調和",
@@ -5149,7 +6259,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ちょうわ"
+    ]
   },
   {
     "word": "譲歩",
@@ -5163,7 +6276,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "じょうほ"
+    ]
   },
   {
     "word": "貧乏",
@@ -5177,7 +6293,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "びんぼう"
+    ]
   },
   {
     "word": "貧困",
@@ -5191,7 +6310,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ひんこん"
+    ]
   },
   {
     "word": "貧弱",
@@ -5205,7 +6327,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ひんじゃく"
+    ]
   },
   {
     "word": "貴い",
@@ -5219,7 +6344,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Mixed reading (Jūbako / Yutō)"
+    "clue": "Mixed reading (Jūbako / Yutō)",
+    "readings": [
+      "とうとい"
+    ]
   },
   {
     "word": "貴族",
@@ -5233,7 +6361,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "きぞく"
+    ]
   },
   {
     "word": "賢明",
@@ -5247,7 +6378,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "けんめい"
+    ]
   },
   {
     "word": "質素",
@@ -5261,7 +6395,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "しっそ"
+    ]
   },
   {
     "word": "購読",
@@ -5275,7 +6412,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "こうどく"
+    ]
   },
   {
     "word": "身の回り",
@@ -5293,7 +6433,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "みのまわり"
+    ]
   },
   {
     "word": "身近",
@@ -5307,7 +6450,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "みぢか"
+    ]
   },
   {
     "word": "転換",
@@ -5321,7 +6467,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "てんかん"
+    ]
   },
   {
     "word": "軽快",
@@ -5335,7 +6484,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "けいかい"
+    ]
   },
   {
     "word": "軽率",
@@ -5349,7 +6501,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "けいそつ"
+    ]
   },
   {
     "word": "迅速",
@@ -5363,7 +6518,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "じんそく"
+    ]
   },
   {
     "word": "近眼",
@@ -5377,7 +6535,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "きんがん"
+    ]
   },
   {
     "word": "追跡",
@@ -5391,7 +6552,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ついせき"
+    ]
   },
   {
     "word": "逃走",
@@ -5405,7 +6569,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "とうそう"
+    ]
   },
   {
     "word": "通常",
@@ -5419,7 +6586,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "つうじょう"
+    ]
   },
   {
     "word": "連日",
@@ -5433,7 +6603,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "れんじつ"
+    ]
   },
   {
     "word": "遊牧",
@@ -5447,7 +6620,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ゆうぼく"
+    ]
   },
   {
     "word": "運命",
@@ -5461,7 +6637,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "うんめい"
+    ]
   },
   {
     "word": "過労",
@@ -5475,7 +6654,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "かろう"
+    ]
   },
   {
     "word": "過密",
@@ -5489,7 +6671,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "かみつ"
+    ]
   },
   {
     "word": "過疎",
@@ -5503,7 +6688,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "かそ"
+    ]
   },
   {
     "word": "達者",
@@ -5517,7 +6705,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "たっしゃ"
+    ]
   },
   {
     "word": "遥か",
@@ -5531,7 +6722,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "はるか"
+    ]
   },
   {
     "word": "適宜",
@@ -5545,7 +6739,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "てきぎ"
+    ]
   },
   {
     "word": "部門",
@@ -5559,7 +6756,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ぶもん"
+    ]
   },
   {
     "word": "配分",
@@ -5573,7 +6773,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "はいぶん"
+    ]
   },
   {
     "word": "配布",
@@ -5587,7 +6790,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "はいふ"
+    ]
   },
   {
     "word": "重宝",
@@ -5601,7 +6807,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ちょうほう"
+    ]
   },
   {
     "word": "重複",
@@ -5615,7 +6824,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ちょうふく"
+    ]
   },
   {
     "word": "野外",
@@ -5629,7 +6841,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "やがい"
+    ]
   },
   {
     "word": "野生",
@@ -5643,7 +6858,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "やせい"
+    ]
   },
   {
     "word": "鈍感",
@@ -5657,7 +6875,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "どんかん"
+    ]
   },
   {
     "word": "長官",
@@ -5671,7 +6892,11 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "かみ",
+      "ちょうかん"
+    ]
   },
   {
     "word": "長編",
@@ -5685,7 +6910,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ちょうへん"
+    ]
   },
   {
     "word": "閉口",
@@ -5699,7 +6927,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "へいこう"
+    ]
   },
   {
     "word": "闇",
@@ -5713,7 +6944,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "やみ"
+    ]
   },
   {
     "word": "限定",
@@ -5727,7 +6961,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "げんてい"
+    ]
   },
   {
     "word": "陰気",
@@ -5741,7 +6978,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "いんき"
+    ]
   },
   {
     "word": "隔週",
@@ -5755,7 +6995,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "かくしゅう"
+    ]
   },
   {
     "word": "雄",
@@ -5769,7 +7012,12 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "おす",
+      "お",
+      "ゆう"
+    ]
   },
   {
     "word": "雌",
@@ -5783,7 +7031,11 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "めす",
+      "め"
+    ]
   },
   {
     "word": "雑",
@@ -5797,7 +7049,11 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "ざつ",
+      "ぞう"
+    ]
   },
   {
     "word": "露骨",
@@ -5811,7 +7067,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ろこつ"
+    ]
   },
   {
     "word": "静的",
@@ -5825,7 +7084,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "せいてき"
+    ]
   },
   {
     "word": "頑丈",
@@ -5839,7 +7101,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "がんじょう"
+    ]
   },
   {
     "word": "頑固",
@@ -5853,7 +7118,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "がんこ"
+    ]
   },
   {
     "word": "領地",
@@ -5867,7 +7135,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "りょうち"
+    ]
   },
   {
     "word": "頻繁",
@@ -5881,7 +7152,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "ひんぱん"
+    ]
   },
   {
     "word": "類似",
@@ -5895,7 +7169,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "るいじ"
+    ]
   },
   {
     "word": "馴々しい",
@@ -5909,7 +7186,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "なれなれしい"
+    ]
   },
   {
     "word": "驚異",
@@ -5923,7 +7203,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "きょうい"
+    ]
   },
   {
     "word": "高尚",
@@ -5937,7 +7220,10 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Onyomi (Chinese reading)",
+    "readings": [
+      "こうしょう"
+    ]
   },
   {
     "word": "鮮やか",
@@ -5951,6 +7237,9 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Kunyomi (Japanese reading)",
+    "readings": [
+      "あざやか"
+    ]
   }
 ];

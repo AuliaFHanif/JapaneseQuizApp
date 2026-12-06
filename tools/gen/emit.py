@@ -37,7 +37,7 @@ OUT_DIR = GEN_DIR / "out"
 DATA_DIR = REPO / "app" / "data"
 sys.path.insert(0, str(GEN_DIR))
 
-from generate import build_parts, chunk_deterministic  # noqa: E402
+from generate import build_parts, chunk_deterministic, KANJI_RE  # noqa: E402
 from validate import check                             # noqa: E402
 
 CLUE_LABEL = {
@@ -84,6 +84,21 @@ def load_legacy() -> dict[str, dict]:
     return legacy
 
 
+def load_dict_readings() -> dict[str, set[str]]:
+    """Every reading the dictionary attests for each word (for alternates)."""
+    out: dict[str, set[str]] = {}
+    paths = sorted(glob.glob(str(OUT_DIR / "dict_part_*.json"))) + [str(OUT_DIR / "dict.json")]
+    for path in paths:
+        if not Path(path).exists():
+            continue
+        for e in json.loads(Path(path).read_text(encoding="utf-8")):
+            w = (e.get("kanji") or "").strip()
+            r = (e.get("reading") or "").strip()
+            if w and r:
+                out.setdefault(w, set()).add(r)
+    return out
+
+
 def backup_legacy() -> Path:
     dest = OUT_DIR / "legacy_backup"
     dest.mkdir(parents=True, exist_ok=True)
@@ -102,9 +117,11 @@ def main() -> None:
     generated = load_jsonl(OUT_DIR / "generated.jsonl")
     wordlist = {r["word"]: r for r in load_jsonl(OUT_DIR / "wordlist.jsonl")}
     legacy = load_legacy()
+    dict_readings = load_dict_readings()
     stats = Counter()
     review: list[dict] = []
     repaired: list[dict] = []
+    alternate_pairs: list[dict] = []
 
     rows: list[dict] = []
     for rec in generated:
@@ -157,6 +174,25 @@ def main() -> None:
             "difficulty": rec["difficulty"],
             "split_source": rec.get("split_source"),
         }
+        # --- alternate readings: dictionary readings that ALSO distribute over this word
+        alternates: list[str] = []
+        for cand in sorted(dict_readings.get(word, set())):
+            if cand == reading or KANJI_RE.search(cand):
+                continue
+            if build_parts(word, cand, chunk_deterministic(word)) is None:
+                continue          # cannot be spread across the same chunks -> different word
+            alternates.append(cand)
+        csv_alt = src.get("reading_alt") or ""
+        if csv_alt and csv_alt != reading and not KANJI_RE.search(csv_alt) and csv_alt not in alternates:
+            if build_parts(word, csv_alt, chunk_deterministic(word)) is not None:
+                alternates.insert(0, csv_alt)      # the JLPT list's own alternate leads
+        alternates = alternates[:2]                # border cases: keep it tight for now
+        row["readings"] = [reading] + alternates
+        if alternates:
+            stats["rows_with_alternates"] += 1
+            alternate_pairs.append({"word": word, "level": f"N{row['level']}",
+                                    "primary": reading, "alternates": alternates})
+
         errors = check(row)
         if errors:
             stats["validation_errors"] += 1
@@ -196,6 +232,11 @@ def main() -> None:
         json.dumps(disagreements, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"  reading review: {len(disagreements)} words -> {OUT_DIR / 'reading_review.json'}")
 
+    (OUT_DIR / "alternate_readings.json").write_text(
+        json.dumps(alternate_pairs, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"  words accepting an alternate reading: {len(alternate_pairs)} "
+          f"-> {OUT_DIR / 'alternate_readings.json'} (review the border cases)")
+
     if not args.write:
         print("\ndry run — pass --write to rewrite app/data/*")
         return
@@ -213,6 +254,7 @@ def main() -> None:
             "parts": [{"kanji": p["kanji"], "reading": p["reading"]} for p in r["parts"]],
             "difficulty": r["difficulty"],
             "clue": CLUE_LABEL[r["clue"]],
+            "readings": r["readings"],
         })
 
     written = []

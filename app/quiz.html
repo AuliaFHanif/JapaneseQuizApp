@@ -578,18 +578,39 @@
                 isAnimating = false;
             }
 
-            function evaluateAnswer(userAnswer, parts) {
-                const expectedFullAnswer = parts.map(p => p.reading).join('');
+            // Katakana readings (主体 = チュチェ) must compare equal to their hiragana form,
+            // and user input arrives as hiragana, so both sides are normalised first.
+            function toHiragana(str) {
+                return (str || '').normalize('NFC').replace(/[\u30a1-\u30f6]/g, ch =>
+                    String.fromCharCode(ch.charCodeAt(0) - 0x60));
+            }
+            function normalizeReading(str) {
+                return toHiragana(str).replace(/\s/g, '');
+            }
 
-                // Normalize: strip whitespace, normalize unicode (NFC handles composed/decomposed chars)
-                const normalizedUser = userAnswer.normalize('NFC').replace(/\s/g, '');
-                const normalizedExpected = expectedFullAnswer.normalize('NFC');
+            function evaluateAnswer(userAnswer, parts, readings) {
+                const primaryExpected = parts.map(p => p.reading).join('');
+                const normalizedUser = normalizeReading(userAnswer);
+                const normalizedExpected = normalizeReading(primaryExpected);
 
-                // Fast path: exact match
+                // Fast path: exact match on the primary reading
                 if (normalizedUser === normalizedExpected) {
                     return {
                         results: parts.map(p => ({ kanji: p.kanji, reading: p.reading, isCorrect: true })),
-                        isFullyCorrect: true
+                        isFullyCorrect: true,
+                        matchedReading: primaryExpected
+                    };
+                }
+
+                // Alternative readings the word legitimately has (readings[1..]): 後 = あと / ご / のち
+                const alternates = Array.isArray(readings) ? readings.slice(1) : [];
+                const altMatch = alternates.find(r => normalizeReading(r) === normalizedUser);
+                if (altMatch) {
+                    return {
+                        results: parts.map(p => ({ kanji: p.kanji, reading: p.reading, isCorrect: true })),
+                        isFullyCorrect: true,
+                        matchedReading: altMatch,
+                        isAlternate: true
                     };
                 }
 
@@ -598,7 +619,7 @@
                 let allPartsCorrect = true;
 
                 for (let part of parts) {
-                    const reading = part.reading.normalize('NFC');
+                    const reading = normalizeReading(part.reading);
 
                     if (cursor + reading.length <= normalizedUser.length &&
                         normalizedUser.substring(cursor, cursor + reading.length) === reading) {
@@ -616,7 +637,7 @@
                     results = results.map(r => ({ ...r, isCorrect: false }));
                 }
 
-                return { results, isFullyCorrect: allPartsCorrect };
+                return { results, isFullyCorrect: allPartsCorrect, matchedReading: null };
             }
 
             function finishQuiz() {
@@ -704,6 +725,9 @@
                 sessionLog.push({ word: currentWordData.word, answer: userAnswer });
 
                 let feedbackHtml = `<div style="text-align: center; margin-bottom: 10px; font-weight: bold; font-size: 1.2rem; color: var(--text-sepia);">${currentWordData.meaning}</div>`;
+                if (evalObj.isAlternate) {
+                    feedbackHtml += `<div style="text-align: center; font-size: 0.85rem; color: var(--success); margin: -4px 0 8px;">&#10003; accepted alternate reading: ${evalObj.matchedReading}</div>`;
+                }
 
                 // Record attempt for the full word — skipped entirely in custom-set mode,
                 // since custom set practice does not count toward SRS stats.
@@ -744,7 +768,7 @@
                 if (!userAnswer) return;
 
                 const hiraganaAnswer = convertToHiragana(userAnswer);
-                const evaluation = evaluateAnswer(hiraganaAnswer, currentWordData.parts);
+                const evaluation = evaluateAnswer(hiraganaAnswer, currentWordData.parts, currentWordData.readings);
                 showFeedback(evaluation, hiraganaAnswer);
             });
 
