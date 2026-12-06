@@ -40,15 +40,15 @@
         .container {
             width: 100%;
             max-width: 520px;
-            padding: 40px;
+            padding: 24px;
             text-align: center;
         }
 
         h1 {
             font-family: var(--font-jp);
-            font-size: 4rem;
+            font-size: 2.75rem;
             font-weight: 400;
-            margin-bottom: 50px;
+            margin-bottom: 24px;
             color: var(--text-sepia);
             animation: softFadeIn 0.8s ease-out;
         }
@@ -56,7 +56,7 @@
         form {
             display: flex;
             flex-direction: column;
-            gap: 35px;
+            gap: 16px;
         }
 
         .form-group {
@@ -66,9 +66,9 @@
         }
 
         .form-group>label {
-            font-size: 0.85rem;
+            font-size: 0.78rem;
             color: var(--text-light);
-            margin-bottom: 12px;
+            margin-bottom: 8px;
             text-transform: uppercase;
             letter-spacing: 0.05em;
         }
@@ -100,7 +100,7 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            padding: 10px 6px;
+            padding: 8px 6px;
             text-align: center;
             border: 1px solid var(--border-sepia);
             border-radius: 6px;
@@ -122,9 +122,9 @@
         }
 
         button[type="submit"] {
-            margin-top: 10px;
-            padding: 15px;
-            font-size: 1.1rem;
+            margin-top: 6px;
+            padding: 13px;
+            font-size: 1.05rem;
             font-family: var(--font-system);
             background: var(--text-sepia);
             color: var(--bg-sepia);
@@ -132,6 +132,11 @@
             border-radius: 8px;
             cursor: pointer;
             transition: transform 0.2s ease, background 0.2s ease;
+            /* Stay reachable: the form is taller than a laptop viewport, so pin the CTA. */
+            position: sticky;
+            bottom: 12px;
+            z-index: 10;
+            box-shadow: 0 8px 20px rgba(74, 63, 53, 0.18);
         }
 
         button[type="submit"]:hover {
@@ -142,7 +147,7 @@
         .secondary-actions {
             display: flex;
             gap: 15px;
-            margin-top: -15px;
+            margin-top: -4px;
         }
 
         .secondary-btn {

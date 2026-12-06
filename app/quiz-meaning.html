@@ -88,12 +88,14 @@
             font-family: var(--font-jp);
             font-size: clamp(4rem, 20vw, 8.5rem);
             font-weight: 400;
-            line-height: 1.2;
+            line-height: 1.15;
             color: var(--text-sepia);
             animation: softFadeIn 0.8s ease-out;
             letter-spacing: 0.05em;
             text-align: center;
-            white-space: nowrap;
+            /* long compounds (問い合わせる) must wrap, not push the card sideways */
+            overflow-wrap: anywhere;
+            word-break: break-word;
         }
 
         .input-section {
@@ -242,6 +244,34 @@
             width: 100%;
             margin-top: 14px;
         }
+
+        .feedback-actions {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+            margin-top: 16px;
+        }
+
+        .feedback-actions .btn {
+            padding: 10px 22px;
+            font-size: 1rem;
+        }
+
+        .auto-advance {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.82rem;
+            color: var(--text-light);
+            cursor: pointer;
+        }
+
+        .auto-advance input {
+            accent-color: var(--text-sepia);
+            cursor: pointer;
+        }
     </style>
 </head>
 
@@ -255,7 +285,7 @@
                     onmouseout="this.style.color='var(--text-light)'">&larr;</a>
                 <h1 id="page-title">Kanji</h1>
             </div>
-            <div class="score-board"><span id="score">0</span> / <span id="total-questions">0</span> correct</div>
+            <div class="score-board"><span id="question-progress">Question 1</span> &middot; <span id="score">0</span> / <span id="total-questions">0</span> correct</div>
         </header>
 
         <div id="customSetBanner" class="custom-set-banner">Custom set practice &mdash; results are not saved to your
@@ -570,6 +600,11 @@
             let score = 0;
             let isAnimating = false;
             let sessionLog = [];
+            let awaitingNext = false;          // feedback is on screen, waiting for the user
+            let autoAdvanceTimer = null;
+            let autoAdvance = (function () {   // opt-in speed drilling, remembered across sessions
+                try { return localStorage.getItem('kanji_auto_advance') === '1'; } catch (_) { return false; }
+            })();
 
             const kanjiElement = document.getElementById('kanji-character');
             const form = document.getElementById('quiz-form');
@@ -589,6 +624,7 @@
             const totalQuestionsElement = document.getElementById('total-questions');
             const clueBtn = document.getElementById('clue-btn');
             const clueDisplay = document.getElementById('clue-display');
+            const questionProgressElement = document.getElementById('question-progress');
 
             if (clueBtn) {
                 clueBtn.addEventListener('click', () => {
@@ -624,6 +660,19 @@
                 currentWordData = sessionDeck[currentQuestionIndex];
                 kanjiElement.textContent = currentWordData.word;
 
+                // Header progress: the score alone never told you how far through the set you were.
+                if (questionProgressElement) {
+                    questionProgressElement.textContent =
+                        'Question ' + (currentQuestionIndex + 1) + ' of ' + sessionDeck.length;
+                }
+
+                // Long compounds shrink instead of overflowing the card (問い合わせる, 6 chars).
+                const wordLength = currentWordData.word.length;
+                kanjiElement.style.fontSize = wordLength <= 2 ? '' :
+                    wordLength === 3 ? 'clamp(3rem, 14vw, 6rem)' :
+                    wordLength === 4 ? 'clamp(2.5rem, 10vw, 4.5rem)' :
+                    'clamp(2rem, 8vw, 3.5rem)';
+
                 kanjiElement.style.animation = 'none';
                 kanjiElement.offsetHeight;
                 kanjiElement.style.animation = null;
@@ -643,6 +692,7 @@
                 meaningInput.value = '';
                 input.focus();
                 isAnimating = false;
+                awaitingNext = false;
             }
 
             function toHiragana(str) {
@@ -846,14 +896,48 @@
                     score++;
                 }
                 scoreElement.textContent = score;
-                feedback.innerHTML = feedbackHtml;
 
                 currentQuestionIndex++;
 
-                setTimeout(() => {
-                    feedback.className = 'feedback';
-                    setTimeout(() => loadNewWord(), 300);
-                }, 2500); // give them time to read the partial feedback
+                // Self-paced: the breakdown stays on screen until the learner asks for the next
+                // word. Auto-advance is still available, but only as a deliberate opt-in.
+                feedbackHtml += '<div class="feedback-actions">' +
+                    '<button type="button" id="next-btn" class="btn btn-primary">Next (Enter) &rarr;</button>' +
+                    '<label class="auto-advance"><input type="checkbox" id="auto-advance"' +
+                    (autoAdvance ? ' checked' : '') + '> Auto-advance</label>' +
+                    '</div>';
+                feedback.innerHTML = feedbackHtml;
+
+                awaitingNext = true;
+
+                const nextBtn = document.getElementById('next-btn');
+                if (nextBtn) {
+                    nextBtn.addEventListener('click', advance);
+                    nextBtn.focus();
+                }
+                const autoCb = document.getElementById('auto-advance');
+                if (autoCb) {
+                    autoCb.addEventListener('change', (e) => {
+                        autoAdvance = e.target.checked;
+                        try { localStorage.setItem('kanji_auto_advance', autoAdvance ? '1' : '0'); } catch (_) {}
+                        clearTimeout(autoAdvanceTimer);
+                        if (autoAdvance) scheduleAutoAdvance();
+                    });
+                }
+                if (autoAdvance) scheduleAutoAdvance();
+            }
+
+            function scheduleAutoAdvance() {
+                clearTimeout(autoAdvanceTimer);
+                autoAdvanceTimer = setTimeout(advance, 2500);
+            }
+
+            function advance() {
+                if (!awaitingNext) return;
+                awaitingNext = false;
+                clearTimeout(autoAdvanceTimer);
+                feedback.className = 'feedback';
+                setTimeout(() => loadNewWord(), 300);
             }
 
             form.addEventListener('submit', (e) => {
@@ -880,6 +964,15 @@
                 const hiraganaAnswer = convertToHiragana(userAnswer);
                 const evaluation = evaluateAnswer(hiraganaAnswer, userMeaning, currentWordData.parts, currentWordData.readings);
                 showFeedback(evaluation, hiraganaAnswer, userMeaning);
+            });
+
+            // Enter moves past the feedback — both inputs are disabled there, so the form
+            // submit path cannot fire. Guarded by awaitingNext so it cannot double-advance.
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' && awaitingNext) {
+                    e.preventDefault();
+                    advance();
+                }
             });
 
             loadNewWord();
