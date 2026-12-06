@@ -47,7 +47,12 @@ JapaneseQuizApp/
 ├── tools/
 │   └── gen/              # Deterministic data generation and test pipeline
 ├── mail-copies/
-│   └── *.txt             # 16 mail-safe copies of the app data banks
+│   ├── index.html.txt      # 30-file mirror: root README and app files below
+│   ├── README.md.txt
+│   └── app/
+│       ├── *.html.txt
+│       ├── *.js.txt
+│       └── data/*.js.txt
 └── app/
     ├── dictionary.html   # Vocabulary dictionary and search
     ├── kanjidetail.html  # Detailed view for individual Kanji characters
@@ -62,11 +67,12 @@ JapaneseQuizApp/
 
 ### Why the mail copies live in `mail-copies/`
 
-**Do not delete the `.txt` files.** `mail-copies/` contains 15 `questionData_<LEVEL>_<CATEGORY>.txt`
-files and `KanjiBank.txt`, each a byte-identical copy of its canonical source in `app/data/*.js`
-or `app/KanjiBank.js`. Mail providers reject `.js` attachments, so these copies are the transferable
-form. Nothing in the app loads them — they are for people, not for code — so "referenced by no
-code" is expected and is **not** a reason to remove them. Verify with `python3 tools/sync_mail_copies.py --check`.
+**Do not delete the `.txt` files or this folder.** `mail-copies/` is a complete mail-safe mirror of the
+entire shipped app: 30 `<original filename>.txt` copies covering `index.html`, `README.md`, every `app/*.html`
+and `app/*.js`, and every `app/data/*.js` file. Mail providers reject `.js` attachments and often reject
+`.html`, so the copies let a recipient strip the final `.txt` extension and reconstruct the app. See
+`mail-copies/README.md` for use instructions. Verify with `python3 tools/sync_mail_copies.py --check`;
+regenerate with `python3 tools/sync_mail_copies.py --write`.
 
 ---
 

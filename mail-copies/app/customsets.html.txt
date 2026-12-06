@@ -1,0 +1,1365 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Sets - Kanji Quiz</title>
+
+    <style>
+        :root {
+            --bg-sepia: #f9f6f0;
+            --surface-sepia: #fdfbf7;
+            --surface-hover: #f4efe6;
+            --text-sepia: #4a3f35;
+            --text-light: #8c7e71;
+            --text-muted: #b0a498;
+            --border-sepia: #dcd3c6;
+            --border-light: #ece5da;
+            --accent: #b25d38;
+            --accent-soft: rgba(178, 93, 56, 0.1);
+            --error: #b25d38;
+            --success: #5b7a5b;
+            --success-soft: rgba(91, 122, 91, 0.12);
+            --font-jp: "Hiragino Mincho ProN", "Hiragino Mincho Pro", "Yu Mincho", "MS PMincho", serif;
+            --font-system: -apple-system, BlinkMacSystemFont, "San Francisco", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            --shadow-subtle: 0 4px 16px rgba(74, 63, 53, 0.06);
+            --shadow-modal: 0 16px 40px rgba(74, 63, 53, 0.18);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-system);
+            -webkit-font-smoothing: antialiased;
+            background-color: var(--bg-sepia);
+            color: var(--text-sepia);
+            padding: 40px 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        h1 {
+            font-family: var(--font-jp);
+            font-size: 2.4rem;
+            font-weight: 400;
+            letter-spacing: -0.01em;
+        }
+
+        .subtitle {
+            color: var(--text-light);
+            margin-bottom: 32px;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        .header-actions {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+        }
+
+        /* Buttons */
+        .btn {
+            padding: 10px 18px;
+            font-size: 0.92rem;
+            font-family: var(--font-system);
+            font-weight: 500;
+            color: var(--text-sepia);
+            background: transparent;
+            border: 1px solid var(--border-sepia);
+            border-radius: 8px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            user-select: none;
+        }
+
+        .btn:hover {
+            background: rgba(0, 0, 0, 0.03);
+            border-color: var(--text-sepia);
+        }
+
+        .btn.primary {
+            background: var(--text-sepia);
+            color: var(--bg-sepia);
+            border-color: var(--text-sepia);
+        }
+
+        .btn.primary:hover {
+            background: var(--accent);
+            border-color: var(--accent);
+            transform: translateY(-1px);
+        }
+
+        .btn.small {
+            padding: 6px 12px;
+            font-size: 0.82rem;
+            border-radius: 6px;
+        }
+
+        .btn.danger {
+            color: var(--error);
+            border-color: var(--border-sepia);
+        }
+
+        .btn.danger:hover {
+            border-color: var(--error);
+            background: rgba(178, 93, 56, 0.06);
+        }
+
+        /* Set Cards */
+        .set-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            margin-bottom: 50px;
+        }
+
+        .set-card {
+            background: var(--surface-sepia);
+            border: 1px solid var(--border-sepia);
+            border-radius: 12px;
+            padding: 22px 24px;
+            box-shadow: var(--shadow-subtle);
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .set-card:hover {
+            border-color: #c8bcad;
+        }
+
+        .set-card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 14px;
+            margin-bottom: 14px;
+            flex-wrap: wrap;
+        }
+
+        .set-title-row {
+            display: flex;
+            align-items: baseline;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .set-name {
+            font-family: var(--font-jp);
+            font-size: 1.4rem;
+            font-weight: 500;
+            color: var(--text-sepia);
+        }
+
+        .set-badge {
+            display: inline-flex;
+            align-items: center;
+            padding: 3px 9px;
+            border-radius: 999px;
+            font-size: 0.78rem;
+            font-weight: 600;
+            letter-spacing: 0.02em;
+            background: rgba(0, 0, 0, 0.05);
+            color: var(--text-light);
+        }
+
+        .set-previews {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 18px;
+            min-height: 28px;
+            align-items: center;
+        }
+
+        .preview-kanji {
+            font-family: var(--font-jp);
+            font-size: 0.95rem;
+            padding: 3px 9px;
+            background: rgba(0, 0, 0, 0.02);
+            border: 1px solid var(--border-sepia);
+            border-radius: 6px;
+            color: var(--text-sepia);
+        }
+
+        .preview-empty {
+            font-size: 0.85rem;
+            color: var(--text-light);
+            font-style: italic;
+        }
+
+        .set-card-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 14px;
+            border-top: 1px solid var(--border-light);
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .practice-group {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .manage-group {
+            display: flex;
+            gap: 8px;
+        }
+
+        /* Practice split / action buttons */
+        .practice-btn {
+            background: var(--text-sepia);
+            color: var(--bg-sepia);
+            border: 1px solid var(--text-sepia);
+        }
+
+        .practice-btn:hover {
+            background: var(--accent);
+            border-color: var(--accent);
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 60px 24px;
+            background: var(--surface-sepia);
+            border: 1px dashed var(--border-sepia);
+            border-radius: 14px;
+            color: var(--text-light);
+        }
+
+        .empty-state h3 {
+            font-family: var(--font-jp);
+            font-size: 1.5rem;
+            color: var(--text-sepia);
+            margin-bottom: 8px;
+            font-weight: 400;
+        }
+
+        .empty-state p {
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+
+        /* Rename Input Inline */
+        .rename-input {
+            font-family: var(--font-jp);
+            font-size: 1.3rem;
+            font-weight: 500;
+            color: var(--text-sepia);
+            background: transparent;
+            border: 1px solid var(--text-sepia);
+            border-radius: 6px;
+            padding: 2px 8px;
+            outline: none;
+            max-width: 320px;
+        }
+
+        /* Studio / Modal Overlay */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(74, 63, 53, 0.4);
+            backdrop-filter: blur(4px);
+            -webkit-backdrop-filter: blur(4px);
+            display: none;
+            place-items: center;
+            z-index: 1000;
+            padding: 20px;
+            animation: fadeIn 0.2s ease-out;
+        }
+
+        .modal-overlay.active {
+            display: grid;
+        }
+
+        .studio-card {
+            background: var(--bg-sepia);
+            border: 1px solid var(--border-sepia);
+            border-radius: 16px;
+            box-shadow: var(--shadow-modal);
+            width: 100%;
+            max-width: 900px;
+            height: 90vh;
+            max-height: 820px;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            animation: slideUp 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .studio-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 24px;
+            border-bottom: 1px solid var(--border-sepia);
+            background: var(--surface-sepia);
+            gap: 16px;
+        }
+
+        .studio-title-box {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex: 1;
+        }
+
+        .studio-title-input {
+            font-family: var(--font-jp);
+            font-size: 1.5rem;
+            color: var(--text-sepia);
+            background: transparent;
+            border: none;
+            border-bottom: 1px dashed var(--border-sepia);
+            padding: 4px 6px;
+            outline: none;
+            width: 100%;
+            max-width: 360px;
+            transition: border-color 0.2s ease;
+        }
+
+        .studio-title-input:focus {
+            border-bottom-color: var(--text-sepia);
+        }
+
+        .studio-body {
+            display: flex;
+            flex: 1;
+            overflow: hidden;
+        }
+
+        @media (max-width: 768px) {
+            .studio-body {
+                flex-direction: column;
+            }
+            .studio-card {
+                height: 96vh;
+            }
+        }
+
+        .studio-pane {
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .studio-pane.left {
+            flex: 1.25;
+            border-right: 1px solid var(--border-sepia);
+            background: var(--bg-sepia);
+        }
+
+        .studio-pane.right {
+            flex: 0.95;
+            background: var(--surface-sepia);
+        }
+
+        /* Studio Tabs */
+        .studio-tabs {
+            display: flex;
+            border-bottom: 1px solid var(--border-sepia);
+            background: var(--surface-sepia);
+        }
+
+        .studio-tab {
+            flex: 1;
+            padding: 12px 16px;
+            text-align: center;
+            font-size: 0.88rem;
+            font-weight: 500;
+            color: var(--text-light);
+            cursor: pointer;
+            border-bottom: 2px solid transparent;
+            transition: all 0.2s ease;
+        }
+
+        .studio-tab:hover {
+            color: var(--text-sepia);
+        }
+
+        .studio-tab.active {
+            color: var(--text-sepia);
+            border-bottom-color: var(--accent);
+            background: var(--bg-sepia);
+        }
+
+        /* Search & Filters */
+        .search-container {
+            padding: 16px 20px 10px;
+        }
+
+        .search-box {
+            position: relative;
+            margin-bottom: 10px;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 11px 16px;
+            padding-right: 36px;
+            font-size: 0.95rem;
+            font-family: var(--font-system);
+            border: 1px solid var(--border-sepia);
+            border-radius: 8px;
+            background: var(--surface-sepia);
+            color: var(--text-sepia);
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        .search-box input:focus {
+            border-color: var(--text-sepia);
+        }
+
+        .search-clear {
+            position: absolute;
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            border: none;
+            background: transparent;
+            color: var(--text-light);
+            cursor: pointer;
+            font-size: 1.1rem;
+            padding: 4px;
+            display: none;
+        }
+
+        .search-clear.visible {
+            display: block;
+        }
+
+        /* Filter Pills */
+        .filter-row {
+            display: flex;
+            gap: 6px;
+            overflow-x: auto;
+            padding-bottom: 6px;
+            scrollbar-width: thin;
+        }
+
+        .filter-pill {
+            padding: 4px 10px;
+            border-radius: 999px;
+            border: 1px solid var(--border-sepia);
+            font-size: 0.76rem;
+            font-weight: 500;
+            color: var(--text-light);
+            background: transparent;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: all 0.15s ease;
+        }
+
+        .filter-pill:hover {
+            border-color: var(--text-sepia);
+            color: var(--text-sepia);
+        }
+
+        .filter-pill.active {
+            background: var(--text-sepia);
+            color: var(--bg-sepia);
+            border-color: var(--text-sepia);
+        }
+
+        /* Word List Scrollboxes */
+        .word-scroll-list {
+            flex: 1;
+            overflow-y: auto;
+            padding: 8px 16px 20px;
+        }
+
+        .word-item-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 14px;
+            background: var(--surface-sepia);
+            border: 1px solid var(--border-sepia);
+            border-radius: 8px;
+            margin-bottom: 8px;
+            gap: 12px;
+            transition: transform 0.15s ease, border-color 0.15s ease;
+        }
+
+        .word-item-row:hover {
+            border-color: #c8bcad;
+        }
+
+        .word-info-main {
+            display: flex;
+            align-items: baseline;
+            gap: 10px;
+            flex-wrap: wrap;
+            flex: 1;
+        }
+
+        .word-kanji-text {
+            font-family: var(--font-jp);
+            font-size: 1.25rem;
+            color: var(--text-sepia);
+            font-weight: 500;
+            min-width: 65px;
+        }
+
+        .word-reading-text {
+            font-family: var(--font-jp);
+            font-size: 0.95rem;
+            color: var(--accent);
+        }
+
+        .word-meaning-text {
+            font-size: 0.88rem;
+            color: var(--text-light);
+            flex: 1 1 100%;
+            margin-top: 2px;
+            line-height: 1.3;
+        }
+
+        .word-tag-badge {
+            font-size: 0.72rem;
+            padding: 2px 6px;
+            border-radius: 4px;
+            border: 1px solid var(--border-sepia);
+            color: var(--text-light);
+            text-transform: uppercase;
+        }
+
+        /* Word Actions */
+        .add-toggle-btn {
+            padding: 6px 12px;
+            font-size: 0.82rem;
+            font-weight: 500;
+            border-radius: 6px;
+            cursor: pointer;
+            border: 1px solid var(--border-sepia);
+            background: transparent;
+            color: var(--text-sepia);
+            transition: all 0.15s ease;
+            white-space: nowrap;
+        }
+
+        .add-toggle-btn:hover {
+            background: var(--text-sepia);
+            color: var(--bg-sepia);
+            border-color: var(--text-sepia);
+        }
+
+        .add-toggle-btn.added {
+            background: var(--success-soft);
+            border-color: var(--success);
+            color: var(--success);
+        }
+
+        .add-toggle-btn.added:hover {
+            background: rgba(178, 93, 56, 0.1);
+            border-color: var(--error);
+            color: var(--error);
+        }
+
+        /* Right Pane: Selected Words */
+        .pane-header-right {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 20px 10px;
+        }
+
+        .pane-header-right h3 {
+            font-size: 0.95rem;
+            color: var(--text-sepia);
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .clear-all-btn {
+            font-size: 0.8rem;
+            color: var(--text-light);
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            text-decoration: underline;
+        }
+
+        .clear-all-btn:hover {
+            color: var(--error);
+        }
+
+        /* Bulk Add View */
+        .bulk-add-container {
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            flex: 1;
+        }
+
+        .bulk-add-help {
+            font-size: 0.88rem;
+            color: var(--text-light);
+            line-height: 1.5;
+        }
+
+        .bulk-textarea {
+            width: 100%;
+            flex: 1;
+            min-height: 200px;
+            padding: 14px;
+            font-family: var(--font-jp), var(--font-system);
+            font-size: 1rem;
+            line-height: 1.6;
+            border: 1px solid var(--border-sepia);
+            border-radius: 8px;
+            background: var(--surface-sepia);
+            color: var(--text-sepia);
+            outline: none;
+            resize: none;
+        }
+
+        .bulk-textarea:focus {
+            border-color: var(--text-sepia);
+        }
+
+        .bulk-action-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .bulk-report {
+            font-size: 0.85rem;
+            color: var(--text-light);
+        }
+
+        /* Toast notification */
+        .toast {
+            position: fixed;
+            bottom: 28px;
+            left: 50%;
+            transform: translateX(-50%) translateY(20px);
+            background: var(--text-sepia);
+            color: var(--bg-sepia);
+            padding: 10px 22px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            opacity: 0;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+            transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+            pointer-events: none;
+            z-index: 2000;
+        }
+
+        .toast.show {
+            opacity: 1;
+            transform: translateX(-50%) translateY(0);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(16px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Custom Sets</h1>
+            <div class="header-actions">
+                <button class="btn primary" id="openCreateModalBtn">
+                    <span style="font-size: 1.1rem; line-height: 0;">+</span> New Set
+                </button>
+                <a href="../index.html" class="btn">Return Home</a>
+            </div>
+        </header>
+        <p class="subtitle">Curate personalized word decks for targeted practice. Custom set sessions are tailored for focused study and do not alter your main SRS stats.</p>
+
+        <div id="setList" class="set-list">
+            <!-- Rendered by JS -->
+        </div>
+    </div>
+
+    <!-- Set Studio / Modal -->
+    <div class="modal-overlay" id="studioModal">
+        <div class="studio-card">
+            <div class="studio-header">
+                <div class="studio-title-box">
+                    <input type="text" id="studioTitleInput" class="studio-title-input" placeholder="Untitled Set" maxlength="60" autocomplete="off">
+                    <span class="set-badge" id="studioWordCountBadge">0 words</span>
+                </div>
+                <div style="display: flex; gap: 8px;">
+                    <button class="btn primary small" id="studioDoneBtn">Done & Save</button>
+                </div>
+            </div>
+
+            <div class="studio-body">
+                <!-- Left Pane: Discovery & Add -->
+                <div class="studio-pane left">
+                    <div class="studio-tabs">
+                        <div class="studio-tab active" id="tabSearchBtn" onclick="switchStudioTab('search')">Search & Browse</div>
+                        <div class="studio-tab" id="tabBulkBtn" onclick="switchStudioTab('bulk')">Bulk Add</div>
+                    </div>
+
+                    <!-- Search View -->
+                    <div id="searchTabContent" style="display: flex; flex-direction: column; flex: 1; overflow: hidden;">
+                        <div class="search-container">
+                            <div class="search-box">
+                                <input type="text" id="studioSearchInput" placeholder="Search by kanji, hiragana, or meaning..." autocomplete="off">
+                                <button class="search-clear" id="searchClearBtn">&times;</button>
+                            </div>
+                            <div class="filter-row" id="levelFilters">
+                                <button class="filter-pill active" data-filter-level="all">All Levels</button>
+                                <button class="filter-pill" data-filter-level="N5">N5</button>
+                                <button class="filter-pill" data-filter-level="N4">N4</button>
+                                <button class="filter-pill" data-filter-level="N3">N3</button>
+                                <button class="filter-pill" data-filter-level="N2">N2</button>
+                                <button class="filter-pill" data-filter-level="N1">N1</button>
+                            </div>
+                            <div class="filter-row" id="catFilters" style="margin-top: 4px;">
+                                <button class="filter-pill active" data-filter-cat="all">All Words</button>
+                                <button class="filter-pill" data-filter-cat="noun">Nouns</button>
+                                <button class="filter-pill" data-filter-cat="verb">Verbs</button>
+                                <button class="filter-pill" data-filter-cat="adjective">Adjectives</button>
+                            </div>
+                        </div>
+
+                        <div class="word-scroll-list" id="searchResultsBox">
+                            <!-- Populated by JS -->
+                        </div>
+                    </div>
+
+                    <!-- Bulk Add View -->
+                    <div id="bulkTabContent" class="bulk-add-container" style="display: none;">
+                        <p class="bulk-add-help">
+                            Paste vocabulary words or kanji characters separated by commas, spaces, or line breaks (e.g. from textbooks or notes). Matches from the dictionary will be added to this set.
+                        </p>
+                        <textarea id="bulkInput" class="bulk-textarea" placeholder="e.g. 学生, 先生, 勉強, 食べる, 飲む"></textarea>
+                        <div class="bulk-action-row">
+                            <span class="bulk-report" id="bulkReport"></span>
+                            <button class="btn primary small" id="bulkAddBtn">Parse & Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Pane: Current Words in Set -->
+                <div class="studio-pane right">
+                    <div class="pane-header-right">
+                        <h3>Words in Set (<span id="trayCount">0</span>)</h3>
+                        <button class="clear-all-btn" id="clearSetBtn">Clear all</button>
+                    </div>
+                    <div class="word-scroll-list" id="setTrayList">
+                        <!-- Populated by JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="storage.js"></script>
+    <script src="KanjiBank.js"></script>
+    <script src="dataManager.js"></script>
+    <script src="customSetManager.js"></script>
+    <script>
+        let allWords = []; // { word, meaning, reading, level, category, searchStr }
+        let wordLookup = new Map(); // word -> object
+        let activeSetId = null;
+        let selectedLevel = 'all';
+        let selectedCat = 'all';
+        let currentTab = 'search';
+
+        const setListEl = document.getElementById('setList');
+        const studioModal = document.getElementById('studioModal');
+        const studioTitleInput = document.getElementById('studioTitleInput');
+        const studioWordCountBadge = document.getElementById('studioWordCountBadge');
+        const studioSearchInput = document.getElementById('studioSearchInput');
+        const searchClearBtn = document.getElementById('searchClearBtn');
+        const searchResultsBox = document.getElementById('searchResultsBox');
+        const setTrayList = document.getElementById('setTrayList');
+        const trayCount = document.getElementById('trayCount');
+        const toastEl = document.getElementById('toast');
+
+        function showToast(msg) {
+            toastEl.textContent = msg;
+            toastEl.classList.add('show');
+            clearTimeout(showToast._t);
+            showToast._t = setTimeout(() => toastEl.classList.remove('show'), 1800);
+        }
+
+        function escapeHtml(str) {
+            const div = document.createElement('div');
+            div.textContent = str == null ? '' : str;
+            return div.innerHTML;
+        }
+
+        /* ------------------- Dashboard Rendering ------------------- */
+        function renderSetList() {
+            const setsResult = StorageUtils.parse('kanji_custom_sets', []);
+            const sets = customSetManager.getAllSets();
+            const notice = setsResult.corrupt ? '<p style="margin: 12px 0; color: var(--text-light); font-size: 0.9rem;">Could not read your saved custom sets - starting from empty. Your previous data has not been deleted. (kanji_custom_sets)</p>' : '';
+
+            if (sets.length === 0) {
+                setListEl.innerHTML = notice + `
+                    <div class="empty-state">
+                        <h3>No Custom Sets Yet</h3>
+                        <p>Build your own study lists for JLPT vocabulary, textbook chapters, or tricky kanji.</p>
+                        <button class="btn primary" onclick="openStudioForNew()">Create Your First Set</button>
+                    </div>
+                `;
+                return;
+            }
+
+            setListEl.innerHTML = notice;
+            sets.forEach(set => {
+                const card = document.createElement('div');
+                card.className = 'set-card';
+                card.setAttribute('data-set-id', set.id);
+                const count = set.words.length;
+                const canPractice = count > 0;
+                const practiceDisabledAttr = canPractice ? '' : 'style="opacity:0.4;pointer-events:none;" aria-disabled="true" title="Add words to this set first"';
+
+                // Kanji previews
+                let previewsHtml = '';
+                if (count === 0) {
+                    previewsHtml = '<span class="preview-empty">No words added yet &mdash; click "Edit Words" to build this set.</span>';
+                } else {
+                    const sample = set.words.slice(0, 7);
+                    sample.forEach(w => {
+                        previewsHtml += `<span class="preview-kanji">${escapeHtml(w)}</span>`;
+                    });
+                    if (count > 7) {
+                        previewsHtml += `<span class="set-badge">+${count - 7} more</span>`;
+                    }
+                }
+
+                card.innerHTML = `
+                    <div class="set-card-header">
+                        <div class="set-title-row">
+                            <span class="set-name" data-title-id="${set.id}">${escapeHtml(set.name)}</span>
+                            <span class="set-badge">${count} word${count === 1 ? '' : 's'}</span>
+                        </div>
+                        <div class="manage-group">
+                            <button class="btn small" data-rename="${set.id}" title="Rename set">Rename</button>
+                            <button class="btn small" data-edit="${set.id}" title="Add or remove words">Edit Words</button>
+                            <button class="btn small danger" data-delete="${set.id}" title="Delete set">Delete</button>
+                        </div>
+                    </div>
+
+                    <div class="set-previews">
+                        ${previewsHtml}
+                    </div>
+
+                    <div class="set-card-bottom">
+                        <div class="practice-group">
+                            <a class="btn small practice-btn" ${practiceDisabledAttr} href="quiz.html?customSet=${encodeURIComponent(set.id)}">Practice Readings</a>
+                            <a class="btn small practice-btn" ${practiceDisabledAttr} href="quiz-meaning.html?customSet=${encodeURIComponent(set.id)}">Readings + Meaning</a>
+                            <a class="btn small" ${practiceDisabledAttr} title="Flip cards" href="flashcards.html?customSet=${encodeURIComponent(set.id)}&style=flip&front=word">Flip</a>
+                            <a class="btn small" ${practiceDisabledAttr} title="Multiple choice" href="flashcards.html?customSet=${encodeURIComponent(set.id)}&style=mcq&front=word">MCQ</a>
+                        </div>
+                        <span style="font-size:0.8rem;color:var(--text-light);">Custom Deck</span>
+                    </div>
+                `;
+                setListEl.appendChild(card);
+            });
+
+            // Bind actions
+            setListEl.querySelectorAll('[data-rename]').forEach(btn => {
+                btn.addEventListener('click', () => startInlineRename(btn.getAttribute('data-rename')));
+            });
+            setListEl.querySelectorAll('[data-edit]').forEach(btn => {
+                btn.addEventListener('click', () => openStudio(btn.getAttribute('data-edit')));
+            });
+            setListEl.querySelectorAll('[data-delete]').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const id = btn.getAttribute('data-delete');
+                    const set = customSetManager.getSet(id);
+                    if (set && confirm(`Delete "${set.name}"? This cannot be undone.`)) {
+                        customSetManager.deleteSet(id);
+                        renderSetList();
+                        showToast(`Deleted "${set.name}"`);
+                    }
+                });
+            });
+        }
+
+        function startInlineRename(id) {
+            const set = customSetManager.getSet(id);
+            if (!set) return;
+            const card = setListEl.querySelector(`.set-card[data-set-id="${id}"]`);
+            if (!card) return;
+
+            const nameEl = card.querySelector(`[data-title-id="${id}"]`);
+            const input = document.createElement('input');
+            input.type = 'text';
+            input.className = 'rename-input';
+            input.value = set.name;
+            input.maxLength = 60;
+            nameEl.replaceWith(input);
+            input.focus();
+            input.select();
+
+            let finished = false;
+            function commit() {
+                if (finished) return;
+                finished = true;
+                const val = input.value.trim();
+                if (val && val !== set.name) {
+                    customSetManager.renameSet(id, val);
+                    showToast(`Renamed to "${val}"`);
+                }
+                renderSetList();
+            }
+            function cancel() {
+                if (finished) return;
+                finished = true;
+                renderSetList();
+            }
+
+            input.addEventListener('keydown', (e) => {
+                if (e.isComposing || e.keyCode === 229) return;
+                if (e.key === 'Enter') commit();
+                else if (e.key === 'Escape') cancel();
+            });
+            input.addEventListener('compositionstart', () => { input.composing = true; });
+            input.addEventListener('compositionend', () => { input.composing = false; });
+            input.addEventListener('blur', commit);
+        }
+
+        /* ------------------- Studio / Modal Flow ------------------- */
+        // A new set is persisted by createSet, but it is DISCARDED again on close if it never
+        // received a word. Before this, "+ New Set" followed by Esc (or a backdrop click) left
+        // an empty "Untitled Set" behind.
+        let pendingNewSetId = null;
+
+        function openStudioForNew() {
+            const set = customSetManager.createSet('Untitled Set');
+            pendingNewSetId = set.id;
+            openStudio(set.id, true);
+        }
+
+        document.getElementById('openCreateModalBtn').addEventListener('click', openStudioForNew);
+
+        function openStudio(id, isNew = false) {
+            activeSetId = id;
+            const set = customSetManager.getSet(id);
+            if (!set) return;
+
+            studioTitleInput.value = set.name;
+            updateStudioWordCount();
+            studioModal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+
+            if (isNew) {
+                studioTitleInput.focus();
+                studioTitleInput.select();
+            }
+
+            // Reset search & filters
+            studioSearchInput.value = '';
+            searchClearBtn.classList.remove('visible');
+            selectedLevel = 'all';
+            selectedCat = 'all';
+            updateFilterPillStates();
+
+            switchStudioTab('search');
+            renderSearchResults();
+            renderSetTray();
+        }
+
+        function closeStudio() {
+            if (activeSetId) {
+                const title = studioTitleInput.value.trim();
+                if (title) {
+                    customSetManager.renameSet(activeSetId, title);
+                }
+                // Discard a set that was created in this session and never got a word.
+                if (pendingNewSetId === activeSetId) {
+                    const created = customSetManager.getSet(activeSetId);
+                    if (!created || created.words.length === 0) {
+                        customSetManager.deleteSet(activeSetId);
+                        showToast('Discarded the empty set');
+                    }
+                    pendingNewSetId = null;
+                }
+            }
+            activeSetId = null;
+            studioModal.classList.remove('active');
+            document.body.style.overflow = '';
+            renderSetList();
+        }
+
+        document.getElementById('studioDoneBtn').addEventListener('click', closeStudio);
+        studioModal.addEventListener('click', (e) => {
+            if (e.target === studioModal) closeStudio();
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && studioModal.classList.contains('active')) {
+                closeStudio();
+            }
+        });
+
+        studioTitleInput.addEventListener('compositionstart', () => { studioTitleInput.composing = true; });
+        studioTitleInput.addEventListener('compositionend', () => { studioTitleInput.composing = false; });
+        studioSearchInput.addEventListener('compositionstart', () => { studioSearchInput.composing = true; });
+        studioSearchInput.addEventListener('compositionend', () => { studioSearchInput.composing = false; });
+        studioTitleInput.addEventListener('change', () => {
+            if (activeSetId) {
+                const val = studioTitleInput.value.trim();
+                if (val) customSetManager.renameSet(activeSetId, val);
+            }
+        });
+
+        function updateStudioWordCount() {
+            const set = customSetManager.getSet(activeSetId);
+            const count = set ? set.words.length : 0;
+            studioWordCountBadge.textContent = `${count} word${count === 1 ? '' : 's'}`;
+            trayCount.textContent = count;
+        }
+
+        /* ------------------- Tab Switching ------------------- */
+        window.switchStudioTab = function (tab) {
+            currentTab = tab;
+            const tabSearchBtn = document.getElementById('tabSearchBtn');
+            const tabBulkBtn = document.getElementById('tabBulkBtn');
+            const searchContent = document.getElementById('searchTabContent');
+            const bulkContent = document.getElementById('bulkTabContent');
+
+            if (tab === 'search') {
+                tabSearchBtn.classList.add('active');
+                tabBulkBtn.classList.remove('active');
+                searchContent.style.display = 'flex';
+                bulkContent.style.display = 'none';
+                renderSearchResults();
+            } else {
+                tabSearchBtn.classList.remove('active');
+                tabBulkBtn.classList.add('active');
+                searchContent.style.display = 'none';
+                bulkContent.style.display = 'flex';
+                document.getElementById('bulkInput').focus();
+            }
+        };
+
+        /* ------------------- Search & Filter Logic ------------------- */
+        function updateFilterPillStates() {
+            document.querySelectorAll('[data-filter-level]').forEach(btn => {
+                btn.classList.toggle('active', btn.getAttribute('data-filter-level') === selectedLevel);
+            });
+            document.querySelectorAll('[data-filter-cat]').forEach(btn => {
+                btn.classList.toggle('active', btn.getAttribute('data-filter-cat') === selectedCat);
+            });
+        }
+
+        document.querySelectorAll('[data-filter-level]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                selectedLevel = btn.getAttribute('data-filter-level');
+                updateFilterPillStates();
+                renderSearchResults();
+            });
+        });
+
+        document.querySelectorAll('[data-filter-cat]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                selectedCat = btn.getAttribute('data-filter-cat');
+                updateFilterPillStates();
+                renderSearchResults();
+            });
+        });
+
+        studioSearchInput.addEventListener('input', () => {
+            const val = studioSearchInput.value;
+            searchClearBtn.classList.toggle('visible', val.length > 0);
+            renderSearchResults();
+        });
+
+        searchClearBtn.addEventListener('click', () => {
+            studioSearchInput.value = '';
+            searchClearBtn.classList.remove('visible');
+            studioSearchInput.focus();
+            renderSearchResults();
+        });
+
+        function renderSearchResults() {
+            const set = customSetManager.getSet(activeSetId);
+            if (!set) return;
+
+            const term = studioSearchInput.value.trim().toLowerCase();
+            let matches = allWords;
+
+            // Apply level filter
+            if (selectedLevel !== 'all') {
+                matches = matches.filter(w => w.level === selectedLevel);
+            }
+
+            // Apply category filter
+            if (selectedCat !== 'all') {
+                matches = matches.filter(w => w.category === selectedCat);
+            }
+
+            // Apply text query with intelligent relevance ranking
+            if (term) {
+                const exactMatches = [];
+                const startsMatches = [];
+                const wordBoundaryMatches = [];
+                const otherMatches = [];
+
+                // regex for whole word English matching
+                const escapedTerm = term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+                const wordBoundaryRegex = new RegExp(`\\b${escapedTerm}\\b`, 'i');
+
+                for (let i = 0; i < matches.length; i++) {
+                    const item = matches[i];
+                    if (item.word.toLowerCase() === term) {
+                        exactMatches.push(item);
+                    } else if (item.reading.toLowerCase().startsWith(term) || item.word.toLowerCase().startsWith(term)) {
+                        startsMatches.push(item);
+                    } else if (wordBoundaryRegex.test(item.meaning)) {
+                        wordBoundaryMatches.push(item);
+                    } else if (item.searchStr.includes(term)) {
+                        otherMatches.push(item);
+                    }
+                }
+
+                matches = exactMatches.concat(startsMatches, wordBoundaryMatches, otherMatches);
+            }
+
+            const displayList = matches.slice(0, 60);
+
+            if (displayList.length === 0) {
+                searchResultsBox.innerHTML = `
+                    <div style="text-align:center; padding: 40px 16px; color: var(--text-light);">
+                        No vocabulary matches found for current query/filters.
+                    </div>
+                `;
+                return;
+            }
+
+            searchResultsBox.innerHTML = '';
+            displayList.forEach(w => {
+                const alreadyIn = set.words.includes(w.word);
+                const row = document.createElement('div');
+                row.className = 'word-item-row';
+                row.innerHTML = `
+                    <div class="word-info-main">
+                        <span class="word-kanji-text">${escapeHtml(w.word)}</span>
+                        <span class="word-reading-text">${escapeHtml(w.reading)}</span>
+                        <span class="word-tag-badge">${escapeHtml(w.level)}</span>
+                        <span class="word-meaning-text">${escapeHtml(w.meaning)}</span>
+                    </div>
+                    <button type="button" class="add-toggle-btn ${alreadyIn ? 'added' : ''}" data-word="${escapeHtml(w.word)}">
+                        ${alreadyIn ? '✓ Added' : '+ Add'}
+                    </button>
+                `;
+                searchResultsBox.appendChild(row);
+            });
+
+            searchResultsBox.querySelectorAll('.add-toggle-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const word = btn.getAttribute('data-word');
+                    const currSet = customSetManager.getSet(activeSetId);
+                    if (!currSet) return;
+
+                    if (currSet.words.includes(word)) {
+                        customSetManager.removeWordFromSet(activeSetId, word);
+                        btn.classList.remove('added');
+                        btn.textContent = '+ Add';
+                        showToast(`Removed "${word}"`);
+                    } else {
+                        customSetManager.addWordToSet(activeSetId, word);
+                        btn.classList.add('added');
+                        btn.textContent = '✓ Added';
+                        showToast(`Added "${word}"`);
+                    }
+                    updateStudioWordCount();
+                    renderSetTray();
+                });
+            });
+
+            // The list is capped for rendering; say so instead of pretending it is everything.
+            if (matches.length > displayList.length) {
+                const note = document.createElement('div');
+                note.style.cssText = 'text-align:center; padding:12px 16px; font-size:0.82rem; color:var(--text-light);';
+                note.textContent = 'Showing ' + displayList.length + ' of ' + matches.length +
+                    ' matches — refine the search or filters to narrow it down.';
+                searchResultsBox.appendChild(note);
+            }
+        }
+
+        /* ------------------- Set Tray (Right Pane) ------------------- */
+        function renderSetTray() {
+            const set = customSetManager.getSet(activeSetId);
+            if (!set) return;
+
+            if (set.words.length === 0) {
+                setTrayList.innerHTML = `
+                    <div style="text-align:center; padding: 50px 16px; color: var(--text-light); font-size: 0.9rem;">
+                        This set has no words yet.<br>Click <strong>+ Add</strong> on words from the search panel, or paste vocabulary in the <strong>Bulk Add</strong> tab.
+                    </div>
+                `;
+                return;
+            }
+
+            setTrayList.innerHTML = '';
+            set.words.forEach(word => {
+                const info = wordLookup.get(word);
+                const row = document.createElement('div');
+                row.className = 'word-item-row';
+                row.innerHTML = `
+                    <div class="word-info-main">
+                        <span class="word-kanji-text">${escapeHtml(word)}</span>
+                        <span class="word-reading-text">${info ? escapeHtml(info.reading) : ''}</span>
+                        <span class="word-meaning-text">${info ? escapeHtml(info.meaning) : ''}</span>
+                    </div>
+                    <button type="button" class="btn small danger" data-tray-remove="${escapeHtml(word)}" title="Remove word" style="padding: 4px 8px; font-size: 0.8rem;">
+                        &times;
+                    </button>
+                `;
+                setTrayList.appendChild(row);
+            });
+
+            setTrayList.querySelectorAll('[data-tray-remove]').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const word = btn.getAttribute('data-tray-remove');
+                    customSetManager.removeWordFromSet(activeSetId, word);
+                    updateStudioWordCount();
+                    renderSetTray();
+                    renderSearchResults();
+                    showToast(`Removed "${word}"`);
+                });
+            });
+        }
+
+        document.getElementById('clearSetBtn').addEventListener('click', () => {
+            const set = customSetManager.getSet(activeSetId);
+            if (!set || set.words.length === 0) return;
+            if (confirm(`Remove all ${set.words.length} words from this set?`)) {
+                customSetManager.clearSet(activeSetId);
+                updateStudioWordCount();
+                renderSetTray();
+                renderSearchResults();
+                showToast('Cleared all words');
+            }
+        });
+
+        /* ------------------- Bulk Add Implementation ------------------- */
+        document.getElementById('bulkAddBtn').addEventListener('click', () => {
+            const input = document.getElementById('bulkInput').value;
+            const reportEl = document.getElementById('bulkReport');
+            if (!input.trim()) {
+                reportEl.textContent = 'Please paste some words or kanji first.';
+                return;
+            }
+
+            // Split by comma, tab, space, newline, semicolon, Japanese comma/ideographic space
+            const rawTokens = input.split(/[\s,;、\n\r　]+/).map(s => s.trim()).filter(Boolean);
+            if (rawTokens.length === 0) {
+                reportEl.textContent = 'No tokens detected.';
+                return;
+            }
+
+            const matchedWords = [];
+            const notFound = [];
+
+            rawTokens.forEach(token => {
+                // Check if exact match in lookup
+                if (wordLookup.has(token)) {
+                    matchedWords.push(token);
+                } else {
+                    // Check if token matches by reading
+                    const found = allWords.find(w => w.reading === token || w.word === token);
+                    if (found) {
+                        matchedWords.push(found.word);
+                    } else {
+                        notFound.push(token);
+                    }
+                }
+            });
+
+            if (matchedWords.length === 0) {
+                reportEl.textContent = `No matching words found in database (${notFound.length} unrecognized).`;
+                return;
+            }
+
+            const addedCount = customSetManager.addWordsToSet(activeSetId, matchedWords);
+            document.getElementById('bulkInput').value = '';
+            updateStudioWordCount();
+            renderSetTray();
+            showToast(`Added ${addedCount} word${addedCount === 1 ? '' : 's'}!`);
+
+            reportEl.textContent = `Successfully matched ${matchedWords.length} words (${addedCount} new added).${notFound.length > 0 ? ` Unrecognized: ${notFound.slice(0, 5).join(', ')}${notFound.length > 5 ? '...' : ''}` : ''}`;
+        });
+
+        /* ------------------- Initialization ------------------- */
+        (async function init() {
+            setListEl.innerHTML = '<div style="text-align:center; padding: 40px; color: var(--text-light);">Loading vocabulary lexicon...</div>';
+            await dataManager.loadAllQuestionData();
+
+            allWords = questionData.map(q => {
+                const word = q.word;
+                const meaning = q.meaning || '';
+                const reading = q.parts ? q.parts.map(p => p.reading).join('') : '';
+                const level = q.level || 'N5';
+                const category = q.category || 'noun';
+                const obj = {
+                    word,
+                    meaning,
+                    reading,
+                    level,
+                    category,
+                    searchStr: `${word} ${meaning} ${reading}`.toLowerCase()
+                };
+                wordLookup.set(word, obj);
+                return obj;
+            });
+
+            renderSetList();
+
+            // Deep-linking: customsets.html?manage=<id>
+            const urlParams = new URLSearchParams(window.location.search);
+            const manageId = urlParams.get('manage');
+            if (manageId && customSetManager.getSet(manageId)) {
+                openStudio(manageId);
+            }
+        })();
+    </script>
+</body>
+
+</html>

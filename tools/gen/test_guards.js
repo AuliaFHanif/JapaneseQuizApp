@@ -142,25 +142,41 @@ check('app/data contains no .txt files', dataTxt.length === 0,
     dataTxt.length ? dataTxt.join(', ') : 'app/data/*.txt absent');
 
 const mailDir = path.join(root, 'mail-copies');
-const mailPairs = fs.readdirSync(path.join(app, 'data'))
-    .filter(name => /^questionData_.+\.js$/.test(name))
-    .map(name => [
-        path.join(app, 'data', name),
-        path.join(mailDir, name.replace(/\.js$/, '.txt'))
-    ]);
-mailPairs.push([
-    path.join(app, 'KanjiBank.js'),
-    path.join(mailDir, 'KanjiBank.txt')
-]);
+function walkFiles(dir, suffix) {
+    const found = [];
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+        const full = path.join(dir, entry.name);
+        if (entry.isDirectory()) found.push(...walkFiles(full, suffix));
+        else if (entry.isFile() && (!suffix || entry.name.endsWith(suffix))) found.push(full);
+    }
+    return found;
+}
+const shippedSources = [
+    path.join(root, 'index.html'),
+    path.join(root, 'README.md'),
+    ...fs.readdirSync(app).filter(name => name.endsWith('.html')).map(name => path.join(app, name)),
+    ...fs.readdirSync(app).filter(name => name.endsWith('.js')).map(name => path.join(app, name)),
+    ...walkFiles(path.join(app, 'data'), '.js')
+].sort();
+const mailPairs = shippedSources.map(source => {
+    const relative = path.relative(root, source);
+    return [source, path.join(mailDir, relative + '.txt')];
+});
 const mailFailures = [];
+const expectedCopies = new Set(mailPairs.map(([, copy]) => copy));
 for (const [source, copy] of mailPairs) {
     if (!fs.existsSync(source) || !fs.existsSync(copy) ||
         !fs.readFileSync(source).equals(fs.readFileSync(copy))) {
         mailFailures.push(`${path.relative(root, source)} -> ${path.relative(root, copy)}`);
     }
 }
-check('all 16 mail copies are byte-identical to their sources',
-    mailPairs.length === 16 && mailFailures.length === 0,
-    mailFailures.length ? mailFailures.join(', ') : '16/16 pairs');
+for (const copy of walkFiles(mailDir, '.txt')) {
+    if (!expectedCopies.has(copy)) {
+        mailFailures.push(`stale mail copy ${path.relative(root, copy).replace(/\\/g, '/')} has no shipped source`);
+    }
+}
+check(`all ${mailPairs.length} mail copies are byte-identical to their sources`,
+    mailFailures.length === 0,
+    mailFailures.length ? mailFailures.join(', ') : `${mailPairs.length}/${mailPairs.length} pairs`);
 
 if (failures) process.exit(1);
