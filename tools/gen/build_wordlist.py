@@ -171,12 +171,21 @@ def load_dict() -> dict[str, list[dict]]:
     return by_word
 
 
-def pick_entry(entries: list[dict], reading: str) -> dict:
-    """The entry matching the chosen reading, richest glosses wins; else the first."""
+def pick_entry(entries: list[dict], reading: str, strict: bool = False) -> dict:
+    """The entry matching the chosen reading, richest glosses wins; else the first.
+
+    strict=True returns {} when nothing matches the reading. Falling back to entries[0] hands
+    back a DIFFERENT reading of the word, whose glosses describe another sense: the JMdict dump
+    has no 水/みず entry at all, only 水/すい "Wednesday" (the weekday abbreviation), so 水 was
+    shipped meaning "Wednesday", 月 (つき) meaning "Monday", 一番 (いちばん) meaning "pair;
+    couple". For glosses a mismatch must fall through to the JLPT CSV meaning instead.
+    """
     matches = [e for e in entries if (e.get("reading") or "").strip() == reading]
-    if not matches:
-        return entries[0] if entries else {}
-    return max(matches, key=lambda e: len(e.get("glossary_en") or []))
+    if matches:
+        return max(matches, key=lambda e: len(e.get("glossary_en") or []))
+    if strict:
+        return {}
+    return entries[0] if entries else {}
 
 
 def csv_reading_acceptable(word: str, reading: str) -> bool:
@@ -199,6 +208,14 @@ def load_overrides() -> dict[str, str]:
     if not path.exists():
         return {}
     return json.loads(path.read_text(encoding="utf-8"))
+
+
+def load_meaning_overrides() -> dict[str, str]:
+    """Hand-reviewed meanings (see the file's _comment for why each one exists)."""
+    path = GEN_DIR / "meaning_overrides.json"
+    if not path.exists():
+        return {}
+    return {k: v for k, v in json.loads(path.read_text(encoding="utf-8")).items() if not k.startswith("_")}
 
 
 def load_level_words() -> list[dict]:
@@ -234,6 +251,7 @@ def main() -> None:
     # so index readings too -- but only trust readings that map to ONE kanji form,
     # since かえる -> 帰る/変える/蛙 is otherwise a coin flip.
     overrides = load_overrides()
+    meaning_overrides = load_meaning_overrides()
     reading_index: dict[str, set[str]] = {}
     for w, entries_list in dict_by_word.items():
         for e in entries_list:
@@ -337,8 +355,13 @@ def main() -> None:
             category_source = "heuristic"
             stats["category_heuristic"] += 1
 
-        glosses = clean_glosses(entry.get("glossary_en", []))
+        gloss_entry = pick_entry(entries, reading, strict=True) if entries else {}
+        glosses = clean_glosses(gloss_entry.get("glossary_en", []))
         source_meaning = glosses or clean_csv_meaning(row["csv_meaning"])
+        meaning_override = meaning_overrides.get(word)
+        if meaning_override:
+            source_meaning = [meaning_override]
+            stats["meaning_override"] += 1
         if not source_meaning:
             stats["drop_no_meaning"] += 1
             dropped.append({**row, "pos": entry.get("pos", ""), "reason": "meaning"})

@@ -1599,7 +1599,7 @@ window.questionData_N4_verbs = [
   },
   {
     "word": "空く",
-    "meaning": "to become less crowded; to thin out; to get empty",
+    "meaning": "to open; to become empty (vacant)",
     "level": "N4",
     "category": "verb",
     "parts": [

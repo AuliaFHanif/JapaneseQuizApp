@@ -1021,7 +1021,7 @@ window.questionData_N4_nouns = [
   },
   {
     "word": "別",
-    "meaning": "lord (hereditary title for imperial descendants in outlying regions); hereditary title (used in ancient Japan to denote rank and political standing)",
+    "meaning": "distinction; different",
     "level": "N4",
     "category": "noun",
     "parts": [
@@ -1366,7 +1366,7 @@ window.questionData_N4_nouns = [
   },
   {
     "word": "堅",
-    "meaning": "strength; solidity; firmness",
+    "meaning": "solid; hard; firm",
     "level": "N4",
     "category": "noun",
     "parts": [
@@ -1384,7 +1384,7 @@ window.questionData_N4_nouns = [
   },
   {
     "word": "場合",
-    "meaning": "case; occasion; situation; circumstances; dialectal; case; occasion; situation; circumstances",
+    "meaning": "case; situation",
     "level": "N4",
     "category": "noun",
     "parts": [
@@ -1474,7 +1474,7 @@ window.questionData_N4_nouns = [
   },
   {
     "word": "大事",
-    "meaning": "serious matter; major incident; matter of grave concern; crisis; serious matter; major incident; matter of grave concern; crisis",
+    "meaning": "important; valuable; serious matter",
     "level": "N4",
     "category": "noun",
     "parts": [
@@ -2487,7 +2487,7 @@ window.questionData_N4_nouns = [
   },
   {
     "word": "星",
-    "meaning": "Chinese \"star\" constellation (one of the 28 mansions)",
+    "meaning": "star",
     "level": "N4",
     "category": "noun",
     "parts": [
@@ -2607,7 +2607,7 @@ window.questionData_N4_nouns = [
   },
   {
     "word": "月",
-    "meaning": "Monday",
+    "meaning": "month",
     "level": "N4",
     "category": "noun",
     "parts": [
@@ -2832,7 +2832,7 @@ window.questionData_N4_nouns = [
   },
   {
     "word": "毛",
-    "meaning": "one-thousandth; 0.03 mm (one-thousandth of a sun); 0.01 percent (one-thousandth of a wari); 3.75 milligrams (one-thousandth of a monme)",
+    "meaning": "hair; fur",
     "level": "N4",
     "category": "noun",
     "parts": [
@@ -3057,7 +3057,7 @@ window.questionData_N4_nouns = [
   },
   {
     "word": "湯",
-    "meaning": "soup; tāng; tang",
+    "meaning": "hot water",
     "level": "N4",
     "category": "noun",
     "parts": [
@@ -3460,7 +3460,7 @@ window.questionData_N4_nouns = [
   },
   {
     "word": "真中",
-    "meaning": "middle; centre; center; midpoint; heart",
+    "meaning": "middle; center",
     "level": "N4",
     "category": "noun",
     "parts": [
@@ -3752,7 +3752,7 @@ window.questionData_N4_nouns = [
   },
   {
     "word": "米",
-    "meaning": "(United States of) America; USA",
+    "meaning": "uncooked rice",
     "level": "N4",
     "category": "noun",
     "parts": [
@@ -4168,7 +4168,7 @@ window.questionData_N4_nouns = [
   },
   {
     "word": "見物",
-    "meaning": "sight; attraction; spectacle; something worth seeing",
+    "meaning": "sightseeing",
     "level": "N4",
     "category": "noun",
     "parts": [
@@ -4881,7 +4881,7 @@ window.questionData_N4_nouns = [
   },
   {
     "word": "首",
-    "meaning": "head (of a doll); head",
+    "meaning": "neck",
     "level": "N4",
     "category": "noun",
     "parts": [
@@ -4951,7 +4951,7 @@ window.questionData_N4_nouns = [
   },
   {
     "word": "髪",
-    "meaning": "(a) hair",
+    "meaning": "hair",
     "level": "N4",
     "category": "noun",
     "parts": [

@@ -478,7 +478,7 @@ window.questionData_N5_verbs = [
   },
   {
     "word": "居る",
-    "meaning": "to be (animate); to be; to exist",
+    "meaning": "(humble) to be (animate); to exist",
     "level": "N5",
     "category": "verb",
     "parts": [
@@ -785,7 +785,7 @@ window.questionData_N5_verbs = [
   },
   {
     "word": "止まる",
-    "meaning": "to remain; to abide; to stay (in the one place)",
+    "meaning": "to come to a halt",
     "level": "N5",
     "category": "verb",
     "parts": [

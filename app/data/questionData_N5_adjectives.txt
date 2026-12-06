@@ -965,7 +965,7 @@ window.questionData_N5_adjectives = [
   },
   {
     "word": "温い",
-    "meaning": "warm; mild; (pleasantly) hot",
+    "meaning": "lukewarm",
     "level": "N5",
     "category": "adjective",
     "parts": [
@@ -1085,7 +1085,7 @@ window.questionData_N5_adjectives = [
   },
   {
     "word": "細い",
-    "meaning": "small; fine; minute",
+    "meaning": "thin; slender; fine",
     "level": "N5",
     "category": "adjective",
     "parts": [

@@ -7914,7 +7914,7 @@ window.questionData_N2_nouns = [
   },
   {
     "word": "日",
-    "meaning": "Sunday",
+    "meaning": "day",
     "level": "N2",
     "category": "noun",
     "parts": [

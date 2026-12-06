@@ -326,7 +326,7 @@ window.questionData_N5_nouns = [
   },
   {
     "word": "一番",
-    "meaning": "pair; couple; brace",
+    "meaning": "best (most); first; number one",
     "level": "N5",
     "category": "noun",
     "parts": [
@@ -656,7 +656,7 @@ window.questionData_N5_nouns = [
   },
   {
     "word": "二十歳",
-    "meaning": "twenty years",
+    "meaning": "20 years old",
     "level": "N5",
     "category": "noun",
     "parts": [
@@ -691,7 +691,7 @@ window.questionData_N5_nouns = [
   },
   {
     "word": "五",
-    "meaning": "five; wǔ",
+    "meaning": "five",
     "level": "N5",
     "category": "noun",
     "parts": [
@@ -949,7 +949,7 @@ window.questionData_N5_nouns = [
   },
   {
     "word": "体",
-    "meaning": "appearance; air; condition; state; form",
+    "meaning": "body; health",
     "level": "N5",
     "category": "noun",
     "parts": [
@@ -1021,7 +1021,7 @@ window.questionData_N5_nouns = [
   },
   {
     "word": "側",
-    "meaning": "near; close; beside; vicinity; proximity; besides",
+    "meaning": "~ side",
     "level": "N5",
     "category": "noun",
     "parts": [
@@ -1110,7 +1110,7 @@ window.questionData_N5_nouns = [
   },
   {
     "word": "先生",
-    "meaning": "teacher; instructor; master; teacher; instructor; master",
+    "meaning": "teacher; professor; master; doctor",
     "level": "N5",
     "category": "noun",
     "parts": [
@@ -1940,7 +1940,7 @@ window.questionData_N5_nouns = [
   },
   {
     "word": "声",
-    "meaning": "voice; sound",
+    "meaning": "voice",
     "level": "N5",
     "category": "noun",
     "parts": [
@@ -2045,7 +2045,7 @@ window.questionData_N5_nouns = [
   },
   {
     "word": "大人",
-    "meaning": "adult; used when indicating admission fees, passenger fares, etc.; child (esp. one of elementary school age or younger); child in elementary or middle school",
+    "meaning": "adult",
     "level": "N5",
     "category": "noun",
     "parts": [
@@ -2081,7 +2081,7 @@ window.questionData_N5_nouns = [
   },
   {
     "word": "大勢",
-    "meaning": "general situation; general trend; general tendency; way things are moving; current (of the times); tide (e.g. of public opinion)",
+    "meaning": "great number of people",
     "level": "N5",
     "category": "noun",
     "parts": [
@@ -2172,7 +2172,7 @@ window.questionData_N5_nouns = [
   },
   {
     "word": "妹",
-    "meaning": "darling (woman); dear; honey; my betrothed",
+    "meaning": "younger sister (humble)",
     "level": "N5",
     "category": "noun",
     "parts": [
@@ -2397,7 +2397,7 @@ window.questionData_N5_nouns = [
   },
   {
     "word": "年",
-    "meaning": "year",
+    "meaning": "year; age",
     "level": "N5",
     "category": "noun",
     "parts": [
@@ -2505,7 +2505,7 @@ window.questionData_N5_nouns = [
   },
   {
     "word": "御飯",
-    "meaning": "cooked rice",
+    "meaning": "rice (cooked); meal",
     "level": "N5",
     "category": "noun",
     "parts": [
@@ -2780,7 +2780,7 @@ window.questionData_N5_nouns = [
   },
   {
     "word": "昨夜",
-    "meaning": "last night; yesterday evening",
+    "meaning": "last night",
     "level": "N5",
     "category": "noun",
     "parts": [
@@ -2849,7 +2849,7 @@ window.questionData_N5_nouns = [
   },
   {
     "word": "時",
-    "meaning": "time for ...; time to ...; after noun or -masu stem of verb",
+    "meaning": "~ o'clock (time)",
     "level": "N5",
     "category": "noun",
     "parts": [
@@ -3405,7 +3405,7 @@ window.questionData_N5_nouns = [
   },
   {
     "word": "毎月",
-    "meaning": "every month; each month; monthly",
+    "meaning": "every month; monthly",
     "level": "N5",
     "category": "noun",
     "parts": [
@@ -3457,7 +3457,7 @@ window.questionData_N5_nouns = [
   },
   {
     "word": "水",
-    "meaning": "Wednesday",
+    "meaning": "water",
     "level": "N5",
     "category": "noun",
     "parts": [
@@ -3927,7 +3927,7 @@ window.questionData_N5_nouns = [
   },
   {
     "word": "眼鏡",
-    "meaning": "glasses; eyeglasses; spectacles; glasses; eyeglasses; spectacles",
+    "meaning": "eye glasses",
     "level": "N5",
     "category": "noun",
     "parts": [
@@ -4151,7 +4151,7 @@ window.questionData_N5_nouns = [
   },
   {
     "word": "肉",
-    "meaning": "flesh (esp. of an animal); meat",
+    "meaning": "meat",
     "level": "N5",
     "category": "noun",
     "parts": [
@@ -4169,7 +4169,7 @@ window.questionData_N5_nouns = [
   },
   {
     "word": "背",
-    "meaning": "back (of the body)",
+    "meaning": "(one's) height; stature",
     "level": "N5",
     "category": "noun",
     "parts": [
@@ -4359,7 +4359,7 @@ window.questionData_N5_nouns = [
   },
   {
     "word": "西",
-    "meaning": "Spain",
+    "meaning": "west",
     "level": "N5",
     "category": "noun",
     "parts": [
@@ -4570,7 +4570,7 @@ window.questionData_N5_nouns = [
   },
   {
     "word": "辺",
-    "meaning": "side (esp. of a waterbody); edge; bank; shore",
+    "meaning": "area; vicinity",
     "level": "N5",
     "category": "noun",
     "parts": [
@@ -4760,7 +4760,7 @@ window.questionData_N5_nouns = [
   },
   {
     "word": "階",
-    "meaning": "stairs",
+    "meaning": "counter for stories (floors) of a building",
     "level": "N5",
     "category": "noun",
     "parts": [
