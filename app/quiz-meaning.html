@@ -194,12 +194,53 @@
             text-decoration: none;
             font-size: 1.1rem;
             font-weight: 500;
+            font-family: var(--font-system);
+            background: transparent;
+            cursor: pointer;
             transition: all 0.2s ease;
             text-align: center;
         }
 
         .btn:hover {
             background: rgba(0, 0, 0, 0.03);
+        }
+
+        .btn:disabled {
+            opacity: 0.45;
+            cursor: not-allowed;
+        }
+
+        /* Compact secondary action ("Show Clue"): same shape as .btn, smaller type */
+        .btn-sm {
+            padding: 8px 18px;
+            font-size: 0.9rem;
+            border-radius: 8px;
+            color: var(--text-light);
+        }
+
+        .btn-sm:hover {
+            color: var(--text-sepia);
+            border-color: var(--text-sepia);
+            background: rgba(0, 0, 0, 0.03);
+        }
+
+        /* Filled primary action, matching the home page's Start button */
+        .btn-primary {
+            background: var(--text-sepia);
+            color: var(--bg-sepia);
+            border: none;
+            font-weight: 600;
+        }
+
+        .btn-primary:hover:not(:disabled) {
+            background: var(--accent);
+            transform: scale(1.01);
+        }
+
+        .btn-block {
+            display: block;
+            width: 100%;
+            margin-top: 14px;
         }
     </style>
 </head>
@@ -231,12 +272,12 @@
                         autofocus>
                     <input type="text" id="meaning-input" placeholder="Meaning (english)" autocomplete="off"
                         style="margin-top: 10px;">
-                    <button type="submit" style="display: none;">Submit</button>
                     <div id="hiragana-display" class="hiragana-display"></div>
+                    <button type="submit" id="submit-btn" class="btn btn-primary btn-block">Check</button>
                 </form>
-                <div id="clue-container" style="text-align: center; margin-top: 10px; min-height: 30px;">
-                    <button type="button" id="clue-btn" class="btn" style="padding: 6px 12px; font-size: 0.9rem;">Show Clue</button>
-                    <div id="clue-display" style="display: none; font-size: 1rem; color: var(--accent); padding-top: 6px;"></div>
+                <div id="clue-container" style="text-align: center; margin-top: 12px; min-height: 30px;">
+                    <button type="button" id="clue-btn" class="btn btn-sm">Show Clue</button>
+                    <div id="clue-display" style="display: none; font-size: 1rem; color: var(--accent); padding-top: 8px;"></div>
                 </div>
                 <div id="feedback" class="feedback"></div>
             </div>
@@ -533,6 +574,7 @@
             const kanjiElement = document.getElementById('kanji-character');
             const form = document.getElementById('quiz-form');
             const input = document.getElementById('answer-input');
+            const submitBtn = document.getElementById('submit-btn');
             const meaningInput = document.getElementById('meaning-input');
 
             input.addEventListener('keydown', (e) => {
@@ -596,6 +638,7 @@
                 }
 
                 input.disabled = false;
+                if (submitBtn) submitBtn.disabled = false;
                 meaningInput.disabled = false;
                 meaningInput.value = '';
                 input.focus();
@@ -762,6 +805,7 @@
             function showFeedback(evalObj, userAnswer, userMeaning) {
                 isAnimating = true;
                 input.disabled = true;
+                if (submitBtn) submitBtn.disabled = true;
                 meaningInput.disabled = true;
                 feedback.className = 'feedback show';
 
