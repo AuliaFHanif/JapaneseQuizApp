@@ -47,12 +47,12 @@ JapaneseQuizApp/
 ├── tools/
 │   └── gen/              # Deterministic data generation and test pipeline
 ├── mail-copies/
-│   ├── index.html.txt      # 30-file mirror: root README and app files below
+│   ├── index.html.txt      # All 31 .txt attachments live directly here
 │   ├── README.md.txt
-│   └── app/
-│       ├── *.html.txt
-│       ├── *.js.txt
-│       └── data/*.js.txt
+│   ├── rebuild-app.ps1.txt
+│   ├── quiz.html.txt
+│   ├── questionData_N1_nouns.js.txt
+│   └── ...
 └── app/
     ├── dictionary.html   # Vocabulary dictionary and search
     ├── kanjidetail.html  # Detailed view for individual Kanji characters
@@ -67,12 +67,13 @@ JapaneseQuizApp/
 
 ### Why the mail copies live in `mail-copies/`
 
-**Do not delete the `.txt` files or this folder.** `mail-copies/` is a complete mail-safe mirror of the
-entire shipped app: 30 `<original filename>.txt` copies covering `index.html`, `README.md`, every `app/*.html`
-and `app/*.js`, and every `app/data/*.js` file. Mail providers reject `.js` attachments and often reject
-`.html`, so the copies let a recipient strip the final `.txt` extension and reconstruct the app. See
-`mail-copies/README.md` for use instructions. Verify with `python3 tools/sync_mail_copies.py --check`;
-regenerate with `python3 tools/sync_mail_copies.py --write`.
+**Do not delete the `.txt` files or this folder.** `mail-copies/` is a flat, mail-safe attachment set containing
+32 `<original filename>.txt` copies: `index.html`, `README.md`, every `app/*.html` and `app/*.js`, every
+`app/data/*.js`, `tools/rebuild-app.ps1`, plus `RESTORE-INSTRUCTIONS.md`. Mail providers reject `.js` and often reject `.html` attachments,
+so each copy is kept in this single folder and can be attached in one go. The restore script or manual placement
+table reconstructs the `app/` and `app/data/` layout. See `mail-copies/RESTORE-INSTRUCTIONS.md` for use instructions.
+Verify with `python3 tools/sync_mail_copies.py --check`; regenerate with
+`python3 tools/sync_mail_copies.py --write`.
 
 ---
 
@@ -98,5 +99,5 @@ From a folder containing the mail-safe mirror, run:
 powershell -ExecutionPolicy Bypass -File .\rebuild-app.ps1
 ```
 
-The restore script auto-detects mirrored or flat layout and verifies restored files against `MANIFEST.txt`. For manual reconstruction, strip `.txt` and place files according to `mail-copies/README.md`.
+The restore script detects the flat layout and verifies restored files against `MANIFEST.txt`. For manual reconstruction, strip `.txt` and place app files according to `mail-copies/RESTORE-INSTRUCTIONS.md`; do not restore that delivery document into the app tree.
 

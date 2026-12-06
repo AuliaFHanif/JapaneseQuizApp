@@ -154,19 +154,29 @@ function walkFiles(dir, suffix) {
 const shippedSources = [
     path.join(root, 'index.html'),
     path.join(root, 'README.md'),
-    ...fs.readdirSync(app).filter(name => name.endsWith('.html')).map(name => path.join(app, name)),
-    ...fs.readdirSync(app).filter(name => name.endsWith('.js')).map(name => path.join(app, name)),
-    ...walkFiles(path.join(app, 'data'), '.js'),
-    path.join(root, 'tools', 'rebuild-app.ps1')
+    ...fs.readdirSync(app).filter(name => name.endsWith('.html')).sort().map(name => path.join(app, name)),
+    ...fs.readdirSync(app).filter(name => name.endsWith('.js')).sort().map(name => path.join(app, name)),
+    ...walkFiles(path.join(app, 'data'), '.js').sort(),
+    path.join(root, 'tools', 'rebuild-app.ps1'),
+    path.join(mailDir, 'RESTORE-INSTRUCTIONS.md')
 ].sort();
-const mailPairs = shippedSources.map(source => {
-    const relative = path.relative(root, source);
-    const copy = source === path.join(root, 'tools', 'rebuild-app.ps1')
-        ? path.join(mailDir, 'rebuild-app.ps1.txt')
-        : path.join(mailDir, relative + '.txt');
-    return [source, copy];
-});
-check('mail copy pair count is 31', mailPairs.length === 31, `${mailPairs.length} pairs`);
+const basenamePaths = new Map();
+for (const source of shippedSources) {
+    const base = path.basename(source);
+    if (!basenamePaths.has(base)) basenamePaths.set(base, []);
+    basenamePaths.get(base).push(source);
+}
+const collisions = [];
+for (const [base, sources] of basenamePaths) {
+    if (sources.length > 1) collisions.push(`${base}: ${sources.map(s => path.relative(root, s)).join(', ')}`);
+}
+check('flat mail copy basenames are unique', collisions.length === 0,
+    collisions.length ? collisions.join('; ') : 'no basename collisions');
+const mailPairs = shippedSources.map(source => [source, path.join(mailDir, path.basename(source) + '.txt')]);
+check('mail copy pair count is 32', mailPairs.length === 32, `${mailPairs.length} pairs`);
+const mailSubdirs = fs.readdirSync(mailDir, { withFileTypes: true }).filter(entry => entry.isDirectory()).map(entry => entry.name);
+check('mail-copies is flat with no subdirectories', mailSubdirs.length === 0,
+    mailSubdirs.length ? mailSubdirs.join(', ') : 'flat folder');
 const mailFailures = [];
 const expectedCopies = new Set(mailPairs.map(([, copy]) => copy));
 for (const [source, copy] of mailPairs) {

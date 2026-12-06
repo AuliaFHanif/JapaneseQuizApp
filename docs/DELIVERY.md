@@ -42,7 +42,7 @@ The staging directory contains:
 - `MANIFEST.txt` - shipped paths, byte sizes, SHA-256 hashes, and a total count/size footer.
 - `UNPACK.txt` - copy-pasteable recipient instructions.
 
-The zip includes `app/data/*.js`, `app/KanjiBank.js`, and the complete 30-file mail-safe app mirror in `mail-copies/` (every shipped product file, plus `mail-copies/README.md`); `mail-copies/` now mirrors the whole app rather than only question data. It excludes `.git`, `.hermes`, `tools/gen/out`, `dist`, `node_modules`, `__pycache__`, and `*.pyc`.
+The zip includes `app/data/*.js`, `app/KanjiBank.js`, and the complete 32-file flat mail-safe attachment set in `mail-copies/` (every shipped product file plus `mail-copies/RESTORE-INSTRUCTIONS.md.txt`). The copies are single-folder `.txt` attachments; the restore script or `mail-copies/RESTORE-INSTRUCTIONS.md` reconstructs the `app/` and `app/data/` placement. The delivery instructions remain outside the restored app tree. It excludes `.git`, `.hermes`, `tools/gen/out`, `dist`, `node_modules`, `__pycache__`, and `*.pyc`.
 
 ## Recipient use
 

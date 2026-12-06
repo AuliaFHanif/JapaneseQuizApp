@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Keep mail-safe copies that mirror the whole app byte-identical to their sources."""
+"""Keep flat mail-safe copies byte-identical to the derived shipped sources."""
 from __future__ import annotations
 
 import argparse
@@ -22,25 +22,39 @@ def sha256(path: Path) -> str:
 
 
 def shipped_sources() -> list[Path]:
-    """Derive the shipped product set, then include the restore tool delivered with it."""
+    """Derive the shipped product set, plus explicitly included delivery documents."""
     sources = [REPO / "index.html", REPO / "README.md"]
     sources.extend(sorted((REPO / "app").glob("*.html")))
     sources.extend(sorted((REPO / "app").glob("*.js")))
     sources.extend(sorted((REPO / "app" / "data").glob("*.js")))
     sources.append(REPO / "tools" / "rebuild-app.ps1")
+
+    # This document is attachment content, but is deliberately not app content.
+    # Its source lives in mail-copies itself, so derive its mail-safe copy from
+    # an explicit delivery-document entry rather than from app directories.
+    sources.append(MAIL_DIR / "RESTORE-INSTRUCTIONS.md")
     return sorted(set(path for path in sources if path.is_file()), key=lambda path: path.relative_to(REPO).as_posix())
 
 
 def pairs() -> list[tuple[Path, Path]]:
-    mirrored_pairs = []
+    flat_pairs = []
+    by_basename: dict[str, list[Path]] = {}
+
     for source in shipped_sources():
-        relative = source.relative_to(REPO)
-        if source == REPO / "tools" / "rebuild-app.ps1":
-            copy = MAIL_DIR / "rebuild-app.ps1.txt"
-        else:
-            copy = MAIL_DIR / relative.parent / (relative.name + ".txt")
-        mirrored_pairs.append((source, copy))
-    return mirrored_pairs
+        basename = source.name
+        by_basename.setdefault(basename, []).append(source)
+
+    for basename, sources in by_basename.items():
+        if len(sources) > 1:
+            names = ", ".join(source.relative_to(REPO).as_posix() for source in sources)
+            raise RuntimeError(
+                f"FLAT MAIL-COPY COLLISION: shipped files share basename {basename!r}: {names}"
+            )
+
+    for source in shipped_sources():
+        copy = MAIL_DIR / (source.name + ".txt")
+        flat_pairs.append((source, copy))
+    return flat_pairs
 
 
 def all_copies() -> list[Path]:
@@ -109,12 +123,13 @@ def check_pairs() -> int:
 
 def manifest_text() -> str:
     lines = ["# SHA-256 manifest for shipped files"]
-    for source in shipped_sources():
+    app_sources = [source for source in shipped_sources() if source != MAIL_DIR / "RESTORE-INSTRUCTIONS.md"]
+    for source in app_sources:
         relative = source.relative_to(REPO).as_posix()
         if source == REPO / "tools" / "rebuild-app.ps1":
             relative = "rebuild-app.ps1"
         lines.append(f"{relative}\t{sha256(source)}")
-    lines.append(f"COUNT\t{len(shipped_sources())}")
+    lines.append(f"COUNT\t{len(app_sources)}")
     return "\n".join(lines) + "\n"
 
 
@@ -126,9 +141,15 @@ def main() -> int:
                         help="compare sources and copies by SHA-256 (default)")
     args = parser.parse_args()
 
+    try:
+        pair_list = pairs()
+    except RuntimeError as exc:
+        print(f"FAIL  {exc}", file=sys.stderr)
+        return 1
+
     if args.write:
         MAIL_DIR.mkdir(parents=True, exist_ok=True)
-        for source, copy in pairs():
+        for source, copy in pair_list:
             if not source.is_file():
                 print(f"FAIL  missing source {source.relative_to(REPO).as_posix()}", file=sys.stderr)
                 continue
@@ -137,7 +158,7 @@ def main() -> int:
             print(f"WROTE {copy.relative_to(REPO).as_posix()} <- {source.relative_to(REPO).as_posix()}")
         manifest = MAIL_DIR / "MANIFEST.txt"
         manifest.write_text(manifest_text(), encoding="utf-8", newline="")
-        print(f"WROTE {manifest.relative_to(REPO).as_posix()} - {len(pairs())} shipped files")
+        print(f"WROTE {manifest.relative_to(REPO).as_posix()} - {len(pair_list)} shipped files")
     return check_pairs()
 
 

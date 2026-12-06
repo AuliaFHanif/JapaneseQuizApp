@@ -39,9 +39,12 @@ function Find-DefaultSource {
     $start = $PSScriptRoot
     $candidate = $start
     while ($candidate) {
+        $mailCopies = Join-Path $candidate 'mail-copies'
+        if (Test-Path -LiteralPath $mailCopies -PathType Container) {
+            return $mailCopies
+        }
         if ((Test-Path (Join-Path $candidate 'index.html.txt')) -or
-            (Test-Path (Join-Path $candidate 'app')) -or
-            (Test-Path (Join-Path $candidate 'mail-copies'))) {
+            (Test-Path (Join-Path $candidate 'app'))) {
             return $candidate
         }
         $parent = Split-Path -Parent $candidate
@@ -128,6 +131,11 @@ if ($mirrored) {
     $copies = Get-ChildItem -LiteralPath $Source -Recurse -File -Filter '*.txt' |
         Where-Object { $_.Name -ne 'MANIFEST.txt' }
     foreach ($copy in $copies) {
+        if ($copy.Name -eq 'RESTORE-INSTRUCTIONS.md.txt') {
+            Write-Host "Delivery instructions ignored: RESTORE-INSTRUCTIONS.md.txt (not app content)."
+            $ignored++
+            continue
+        }
         $relative = $copy.FullName.Substring($Source.Length).TrimStart('\', '/')
         $relative = $relative.Substring(0, $relative.Length - 4)
         $target = Join-Path $Destination $relative
@@ -144,6 +152,11 @@ else {
     $copies = Get-ChildItem -LiteralPath $Source -Recurse -File -Filter '*.txt' |
         Where-Object { $_.Name -ne 'MANIFEST.txt' }
     foreach ($copy in $copies) {
+        if ($copy.Name -eq 'RESTORE-INSTRUCTIONS.md.txt') {
+            Write-Host "Delivery instructions ignored: RESTORE-INSTRUCTIONS.md.txt (not app content)."
+            $ignored++
+            continue
+        }
         $strippedName = $copy.Name.Substring(0, $copy.Name.Length - 4)
         $placement = Get-FlatPlacement -FileName $strippedName
         if (-not $placement) {
