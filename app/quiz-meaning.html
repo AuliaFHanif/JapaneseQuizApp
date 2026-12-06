@@ -478,19 +478,18 @@
                     }
                 }
             } else {
-                const difficulty = urlParams.get('difficulty') || 'hard';
+                const difficulty = urlParams.get('difficulty') || 'any';
 
                 let selectedCategories = urlParams.getAll('category');
                 if (selectedCategories.length === 0) {
                     selectedCategories = ['verb', 'noun', 'adjective']; // Select all by default
                 }
 
-                let allowedDifficulties = ['easy', 'medium', 'hard'];
-                if (difficulty === 'easy') {
-                    allowedDifficulties = ['easy'];
-                } else if (difficulty === 'medium') {
-                    allowedDifficulties = ['easy', 'medium'];
-                }
+                // Difficulty buckets are exclusive now (hard = irregular reading), so a chip
+                // selects exactly its bucket; 'any' (the default) keeps everything.
+                const allowedDifficulties = ['easy', 'medium', 'hard'].includes(difficulty)
+                    ? [difficulty]
+                    : ['easy', 'medium', 'hard'];
 
                 let quizDeck = questionData.filter(k =>
                     k.level === selectedLevel &&

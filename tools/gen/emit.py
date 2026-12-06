@@ -47,6 +47,28 @@ CLUE_LABEL = {
     "IRREG": "Special or Irregular reading",
 }
 PLURAL = {"noun": "nouns", "verb": "verbs", "adjective": "adjectives"}
+
+
+def difficulty_for(word: str, parts: list[dict], clue: str) -> str:
+    """Reading difficulty, derived from the data instead of asked of the model.
+
+    Difficulty used to come from the LLM (generate.py), which effectively just restated the
+    JLPT level: 74 of 7,299 words were "hard" and N5 had none at all, so the third option on
+    the home screen was a no-op there. This rule asks the question the quiz actually tests --
+    how predictable is the reading from the parts:
+
+      hard   irregular or mixed reading (帰る, 帽子, 平仮名, 大人) -- the reading cannot be
+             derived from the kanji's regular on/kun, which is exactly what a learner gets wrong
+      medium more than one morpheme, or three-plus kanji (一部分, 三味線, 落ち着き)
+      easy   short word with a regular reading
+
+    It is deterministic, so the buckets cannot drift when the model changes.
+    """
+    if clue in ("IRREG", "MIX"):
+        return "hard"
+    if len(parts) >= 2 or len(KANJI_RE.findall(word)) >= 3:
+        return "medium"
+    return "easy"
 CHUNK_ORDER = [
     "N5_nouns", "N5_verbs", "N5_adjectives",
     "N4_nouns", "N4_adjectives", "N4_verbs",
@@ -171,7 +193,7 @@ def main() -> None:
             "category": rec["category"],
             "parts": parts,
             "clue": rec["clue"],
-            "difficulty": rec["difficulty"],
+            "difficulty": difficulty_for(word, parts, rec["clue"]),
             "split_source": rec.get("split_source"),
         }
         # --- alternate readings: dictionary readings that ALSO distribute over this word
@@ -210,6 +232,13 @@ def main() -> None:
     print(f"rows to emit: {len(rows)}  (excluded kana-only {stats['excluded_kana_only']})")
     print("  by level:", {f"N{k}": by_level.get(k, 0) for k in sorted(by_level)})
     print("  by category:", dict(by_cat))
+    diff_by_level: dict[int, Counter] = defaultdict(Counter)
+    for r in rows:
+        diff_by_level[r["level"]][r["difficulty"]] += 1
+    for lvl in sorted(diff_by_level):
+        c = diff_by_level[lvl]
+        print(f"  N{lvl} difficulty: easy {c['easy']:5} medium {c['medium']:5} hard {c['hard']:4}"
+              f"  (total {sum(c.values())})")
     print(f"  repairs: parts rebuilt {stats['parts_rebuilt']}, collapsed {stats['parts_collapsed']}, "
           f"rebuilt for new reading {stats['parts_rebuilt_for_new_reading']}, "
           f"unresolved reading mismatches {stats['reading_mismatch_unresolved']}")

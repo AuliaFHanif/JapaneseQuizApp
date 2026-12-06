@@ -61,7 +61,7 @@ window.questionData_N5_nouns = [
         "reading": "おてあらい"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "おてあらい"
@@ -197,7 +197,7 @@ window.questionData_N5_nouns = [
         "reading": "おかね"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "おかね"
@@ -214,7 +214,7 @@ window.questionData_N5_nouns = [
         "reading": "おふろ"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "おふろ"
@@ -248,7 +248,7 @@ window.questionData_N5_nouns = [
         "reading": "さらいねん"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "さらいねん"
@@ -475,7 +475,7 @@ window.questionData_N5_nouns = [
         "reading": "みっつ"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "みっつ"
@@ -492,7 +492,7 @@ window.questionData_N5_nouns = [
         "reading": "みっか"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "みっか"
@@ -648,7 +648,7 @@ window.questionData_N5_nouns = [
         "reading": "はつか"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "はつか"
@@ -665,7 +665,7 @@ window.questionData_N5_nouns = [
         "reading": "はたち"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "はたち",
@@ -941,7 +941,7 @@ window.questionData_N5_nouns = [
         "reading": "おばさん"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "おばさん"
@@ -995,7 +995,7 @@ window.questionData_N5_nouns = [
         "reading": "さくぶん"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "さくぶん",
@@ -1224,7 +1224,7 @@ window.questionData_N5_nouns = [
         "reading": "やおや"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "やおや"
@@ -1310,7 +1310,7 @@ window.questionData_N5_nouns = [
         "reading": "さつ"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "さつ",
@@ -1362,7 +1362,7 @@ window.questionData_N5_nouns = [
         "reading": "れいぞうこ"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "れいぞうこ"
@@ -1795,7 +1795,7 @@ window.questionData_N5_nouns = [
         "reading": "きっさてん"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "きっさてん"
@@ -1863,7 +1863,7 @@ window.questionData_N5_nouns = [
         "reading": "としょかん"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "としょかん"
@@ -1880,7 +1880,7 @@ window.questionData_N5_nouns = [
         "reading": "どようび"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "どようび"
@@ -1897,7 +1897,7 @@ window.questionData_N5_nouns = [
         "reading": "ちかてつ"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "ちかてつ"
@@ -2037,7 +2037,7 @@ window.questionData_N5_nouns = [
         "reading": "がいこくじん"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "がいこくじん"
@@ -2054,7 +2054,7 @@ window.questionData_N5_nouns = [
         "reading": "おとな"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "おとな",
@@ -2073,7 +2073,7 @@ window.questionData_N5_nouns = [
         "reading": "たいしかん"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "たいしかん"
@@ -2163,7 +2163,7 @@ window.questionData_N5_nouns = [
         "reading": "こ"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "おんなのこ",
@@ -2235,7 +2235,7 @@ window.questionData_N5_nouns = [
         "reading": "じびき"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "じびき"
@@ -2287,7 +2287,7 @@ window.questionData_N5_nouns = [
         "reading": "かてい"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "かてい"
@@ -2338,7 +2338,7 @@ window.questionData_N5_nouns = [
         "reading": "ふうとう"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "ふうとう"
@@ -2372,7 +2372,7 @@ window.questionData_N5_nouns = [
         "reading": "ぼうし"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "ぼうし"
@@ -2389,7 +2389,7 @@ window.questionData_N5_nouns = [
         "reading": "ひらがな"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "ひらがな"
@@ -2425,7 +2425,7 @@ window.questionData_N5_nouns = [
         "reading": "みせ"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "みせ",
@@ -2444,7 +2444,7 @@ window.questionData_N5_nouns = [
         "reading": "にわ"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "にわ"
@@ -2461,7 +2461,7 @@ window.questionData_N5_nouns = [
         "reading": "ろうか"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "ろうか"
@@ -2478,7 +2478,7 @@ window.questionData_N5_nouns = [
         "reading": "たてもの"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "たてもの"
@@ -2495,7 +2495,7 @@ window.questionData_N5_nouns = [
         "reading": "おとうと"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "おとうと",
@@ -2721,7 +2721,7 @@ window.questionData_N5_nouns = [
         "reading": "にちようび"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "にちようび"
@@ -2755,7 +2755,7 @@ window.questionData_N5_nouns = [
         "reading": "えいがかん"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "えいがかん"
@@ -2841,7 +2841,7 @@ window.questionData_N5_nouns = [
         "reading": "ひるごはん"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ひるごはん"
@@ -2928,7 +2928,7 @@ window.questionData_N5_nouns = [
         "reading": "ばんごはん"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ばんごはん"
@@ -2980,7 +2980,7 @@ window.questionData_N5_nouns = [
         "reading": "げつようび"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "げつようび"
@@ -3034,7 +3034,7 @@ window.questionData_N5_nouns = [
         "reading": "あさごはん"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "あさごはん"
@@ -3069,7 +3069,7 @@ window.questionData_N5_nouns = [
         "reading": "もくようび"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "もくようび"
@@ -3484,7 +3484,7 @@ window.questionData_N5_nouns = [
         "reading": "すいようび"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "すいようび"
@@ -3586,7 +3586,7 @@ window.questionData_N5_nouns = [
         "reading": "かようび"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "かようび"
@@ -3603,7 +3603,7 @@ window.questionData_N5_nouns = [
         "reading": "はいざら"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "はいざら"
@@ -3637,7 +3637,7 @@ window.questionData_N5_nouns = [
         "reading": "かたかな"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "かたかな"
@@ -3798,7 +3798,7 @@ window.questionData_N5_nouns = [
         "reading": "こ"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "おとこのこ"
@@ -3815,7 +3815,7 @@ window.questionData_N5_nouns = [
         "reading": "りゅうがくせい"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "りゅうがくせい"
@@ -3919,7 +3919,7 @@ window.questionData_N5_nouns = [
         "reading": "みなさん"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "みなさん"
@@ -3988,7 +3988,7 @@ window.questionData_N5_nouns = [
         "reading": "わたし"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "わたし",
@@ -4197,7 +4197,7 @@ window.questionData_N5_nouns = [
         "reading": "せびろ"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "せびろ"
@@ -4231,7 +4231,7 @@ window.questionData_N5_nouns = [
         "reading": "じどうしゃ"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "じどうしゃ"
@@ -4248,7 +4248,7 @@ window.questionData_N5_nouns = [
         "reading": "じてんしゃ"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "じてんしゃ"
@@ -4422,7 +4422,7 @@ window.questionData_N5_nouns = [
         "reading": "たんじょうび"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "たんじょうび"
@@ -4473,7 +4473,7 @@ window.questionData_N5_nouns = [
         "reading": "だれか"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "だれか"
@@ -4545,7 +4545,7 @@ window.questionData_N5_nouns = [
         "reading": "もの"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "かいもの"
@@ -4615,7 +4615,7 @@ window.questionData_N5_nouns = [
         "reading": "へや"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "へや"
@@ -4649,7 +4649,7 @@ window.questionData_N5_nouns = [
         "reading": "しょうゆ"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "しょうゆ"
@@ -4666,7 +4666,7 @@ window.questionData_N5_nouns = [
         "reading": "やさい"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "やさい"
@@ -4700,7 +4700,7 @@ window.questionData_N5_nouns = [
         "reading": "えんぴつ"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "えんぴつ"
@@ -4717,7 +4717,7 @@ window.questionData_N5_nouns = [
         "reading": "ぎんこう"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "ぎんこう"
@@ -4734,7 +4734,7 @@ window.questionData_N5_nouns = [
         "reading": "かぎ"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "かぎ",
@@ -4752,7 +4752,7 @@ window.questionData_N5_nouns = [
         "reading": "もん"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "もん"
@@ -4787,7 +4787,7 @@ window.questionData_N5_nouns = [
         "reading": "かいだん"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "かいだん"
@@ -4804,7 +4804,7 @@ window.questionData_N5_nouns = [
         "reading": "ざっし"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "ざっし"
@@ -4821,7 +4821,7 @@ window.questionData_N5_nouns = [
         "reading": "あめ"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "あめ"
@@ -5009,7 +5009,7 @@ window.questionData_N5_nouns = [
         "reading": "ひこうき"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "ひこうき"
@@ -5030,7 +5030,7 @@ window.questionData_N5_nouns = [
         "reading": "もの"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "たべもの"
@@ -5069,7 +5069,7 @@ window.questionData_N5_nouns = [
         "reading": "もの"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "のみもの"

@@ -201,7 +201,7 @@ window.questionData_N5_adjectives = [
         "reading": "あぶない"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Mixed reading (Jūbako / Yutō)",
     "readings": [
       "あぶない"
@@ -371,7 +371,7 @@ window.questionData_N5_adjectives = [
         "reading": "だいじょうぶ"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "だいじょうぶ",
@@ -527,7 +527,7 @@ window.questionData_N5_adjectives = [
         "reading": "ちいさい"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "ちいさい"
@@ -544,7 +544,7 @@ window.questionData_N5_adjectives = [
         "reading": "ちいさな"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "ちいさな"
@@ -561,7 +561,7 @@ window.questionData_N5_adjectives = [
         "reading": "すくない"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "すくない"
@@ -578,7 +578,7 @@ window.questionData_N5_adjectives = [
         "reading": "ひだり"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "ひだり",
@@ -596,7 +596,7 @@ window.questionData_N5_adjectives = [
         "reading": "ひろい"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "ひろい"
@@ -613,7 +613,7 @@ window.questionData_N5_adjectives = [
         "reading": "よわい"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "よわい"
@@ -630,7 +630,7 @@ window.questionData_N5_adjectives = [
         "reading": "つよい"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "つよい",
@@ -648,7 +648,7 @@ window.questionData_N5_adjectives = [
         "reading": "うしろ"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "うしろ"
@@ -665,7 +665,7 @@ window.questionData_N5_adjectives = [
         "reading": "いそがしい"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "いそがしい",
@@ -683,7 +683,7 @@ window.questionData_N5_adjectives = [
         "reading": "わるい"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "わるい"
@@ -1112,7 +1112,7 @@ window.questionData_N5_adjectives = [
         "reading": "けっこう"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "hard",
     "clue": "Mixed reading (Jūbako / Yutō)",
     "readings": [
       "けっこう"
@@ -1129,7 +1129,7 @@ window.questionData_N5_adjectives = [
         "reading": "きれい"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "きれい"
@@ -1163,7 +1163,7 @@ window.questionData_N5_adjectives = [
         "reading": "おいしい"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "おいしい"
@@ -1180,7 +1180,7 @@ window.questionData_N5_adjectives = [
         "reading": "いろいろ"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "いろいろ"
@@ -1384,7 +1384,7 @@ window.questionData_N5_adjectives = [
         "reading": "とおい"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "とおい"
@@ -1401,7 +1401,7 @@ window.questionData_N5_adjectives = [
         "reading": "おもい"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "おもい"
@@ -1418,7 +1418,7 @@ window.questionData_N5_adjectives = [
         "reading": "ながい"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "ながい"
@@ -1537,7 +1537,7 @@ window.questionData_N5_adjectives = [
         "reading": "たかい"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "たかい"

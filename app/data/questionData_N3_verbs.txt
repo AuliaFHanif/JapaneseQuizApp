@@ -31,7 +31,7 @@ window.questionData_N3_verbs = [
         "reading": "のぼる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "のぼる"
@@ -48,7 +48,7 @@ window.questionData_N3_verbs = [
         "reading": "くだす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "くだす",
@@ -66,7 +66,7 @@ window.questionData_N3_verbs = [
         "reading": "くだる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "くだる"
@@ -83,7 +83,7 @@ window.questionData_N3_verbs = [
         "reading": "あたえる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "あたえる"
@@ -117,7 +117,7 @@ window.questionData_N3_verbs = [
         "reading": "かわかす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "かわかす"
@@ -134,7 +134,7 @@ window.questionData_N3_verbs = [
         "reading": "あらそう"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "あらそう"
@@ -151,7 +151,7 @@ window.questionData_N3_verbs = [
         "reading": "なくす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "なくす"
@@ -168,7 +168,7 @@ window.questionData_N3_verbs = [
         "reading": "まざる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "まざる"
@@ -185,7 +185,7 @@ window.questionData_N3_verbs = [
         "reading": "まじる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "まじる"
@@ -202,7 +202,7 @@ window.questionData_N3_verbs = [
         "reading": "まぜる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "まぜる"
@@ -254,7 +254,7 @@ window.questionData_N3_verbs = [
         "reading": "つきあう"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "つきあう"
@@ -271,7 +271,7 @@ window.questionData_N3_verbs = [
         "reading": "かえる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "かえる"
@@ -288,7 +288,7 @@ window.questionData_N3_verbs = [
         "reading": "かわる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "かわる"
@@ -322,7 +322,7 @@ window.questionData_N3_verbs = [
         "reading": "つたわる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "つたわる"
@@ -373,7 +373,7 @@ window.questionData_N3_verbs = [
         "reading": "にあう"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "にあう"
@@ -390,7 +390,7 @@ window.questionData_N3_verbs = [
         "reading": "しんじる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "hard",
     "clue": "Mixed reading (Jūbako / Yutō)",
     "readings": [
       "しんじる"
@@ -407,7 +407,7 @@ window.questionData_N3_verbs = [
         "reading": "たおす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "たおす"
@@ -424,7 +424,7 @@ window.questionData_N3_verbs = [
         "reading": "そなえる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "そなえる"
@@ -441,7 +441,7 @@ window.questionData_N3_verbs = [
         "reading": "いためる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "いためる"
@@ -458,7 +458,7 @@ window.questionData_N3_verbs = [
         "reading": "すぐれる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "すぐれる"
@@ -475,7 +475,7 @@ window.questionData_N3_verbs = [
         "reading": "そなえる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "そなえる"
@@ -492,7 +492,7 @@ window.questionData_N3_verbs = [
         "reading": "うつる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "うつる"
@@ -509,7 +509,7 @@ window.questionData_N3_verbs = [
         "reading": "さます"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "さます"
@@ -764,7 +764,7 @@ window.questionData_N3_verbs = [
         "reading": "くわわる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "くわわる"
@@ -781,7 +781,7 @@ window.questionData_N3_verbs = [
         "reading": "おとる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "おとる"
@@ -798,7 +798,7 @@ window.questionData_N3_verbs = [
         "reading": "たすかる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "たすかる"
@@ -815,7 +815,7 @@ window.questionData_N3_verbs = [
         "reading": "たすける"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "たすける"
@@ -832,7 +832,7 @@ window.questionData_N3_verbs = [
         "reading": "きく"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "きく"
@@ -849,7 +849,7 @@ window.questionData_N3_verbs = [
         "reading": "うごかす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "うごかす"
@@ -866,7 +866,7 @@ window.questionData_N3_verbs = [
         "reading": "すすめる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "すすめる"
@@ -883,7 +883,7 @@ window.questionData_N3_verbs = [
         "reading": "しめる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "しめる"
@@ -900,7 +900,7 @@ window.questionData_N3_verbs = [
         "reading": "おろす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "おろす"
@@ -934,7 +934,7 @@ window.questionData_N3_verbs = [
         "reading": "およぼす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "およぼす"
@@ -951,7 +951,7 @@ window.questionData_N3_verbs = [
         "reading": "おさめる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "おさめる"
@@ -989,7 +989,7 @@ window.questionData_N3_verbs = [
         "reading": "とれる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "とれる"
@@ -1027,7 +1027,7 @@ window.questionData_N3_verbs = [
         "reading": "さけぶ"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "さけぶ"
@@ -1044,7 +1044,7 @@ window.questionData_N3_verbs = [
         "reading": "あわせる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "あわせる"
@@ -1061,7 +1061,7 @@ window.questionData_N3_verbs = [
         "reading": "つく"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "つく",
@@ -1079,7 +1079,7 @@ window.questionData_N3_verbs = [
         "reading": "むく"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "むく"
@@ -1096,7 +1096,7 @@ window.questionData_N3_verbs = [
         "reading": "むける"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "むける"
@@ -1113,7 +1113,7 @@ window.questionData_N3_verbs = [
         "reading": "ほえる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ほえる"
@@ -1130,7 +1130,7 @@ window.questionData_N3_verbs = [
         "reading": "ふくむ"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ふくむ"
@@ -1147,7 +1147,7 @@ window.questionData_N3_verbs = [
         "reading": "ふくめる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ふくめる"
@@ -1164,7 +1164,7 @@ window.questionData_N3_verbs = [
         "reading": "めいじる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "hard",
     "clue": "Mixed reading (Jūbako / Yutō)",
     "readings": [
       "めいじる"
@@ -1181,7 +1181,7 @@ window.questionData_N3_verbs = [
         "reading": "くわえる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "くわえる"
@@ -1198,7 +1198,7 @@ window.questionData_N3_verbs = [
         "reading": "とう"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "hard",
     "clue": "Mixed reading (Jūbako / Yutō)",
     "readings": [
       "とう"
@@ -1215,7 +1215,7 @@ window.questionData_N3_verbs = [
         "reading": "かぐ"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "かぐ"
@@ -1283,7 +1283,7 @@ window.questionData_N3_verbs = [
         "reading": "ある"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "ある"
@@ -1300,7 +1300,7 @@ window.questionData_N3_verbs = [
         "reading": "うまる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "うまる"
@@ -1317,7 +1317,7 @@ window.questionData_N3_verbs = [
         "reading": "もとづく"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "もとづく"
@@ -1334,7 +1334,7 @@ window.questionData_N3_verbs = [
         "reading": "ます"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ます"
@@ -1351,7 +1351,7 @@ window.questionData_N3_verbs = [
         "reading": "ふやす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ふやす"
@@ -1402,7 +1402,7 @@ window.questionData_N3_verbs = [
         "reading": "はずれる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "はずれる"
@@ -1470,7 +1470,7 @@ window.questionData_N3_verbs = [
         "reading": "きらう"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "きらう"
@@ -1521,7 +1521,7 @@ window.questionData_N3_verbs = [
         "reading": "あてる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "あてる"
@@ -1538,7 +1538,7 @@ window.questionData_N3_verbs = [
         "reading": "よせる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "よせる"
@@ -1555,7 +1555,7 @@ window.questionData_N3_verbs = [
         "reading": "たいする"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "たいする"
@@ -1572,7 +1572,7 @@ window.questionData_N3_verbs = [
         "reading": "さす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "さす"
@@ -1589,7 +1589,7 @@ window.questionData_N3_verbs = [
         "reading": "つく"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "つく"
@@ -1606,7 +1606,7 @@ window.questionData_N3_verbs = [
         "reading": "とどく"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "とどく"
@@ -1623,7 +1623,7 @@ window.questionData_N3_verbs = [
         "reading": "まく"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "まく"
@@ -1763,7 +1763,7 @@ window.questionData_N3_verbs = [
         "reading": "ぱる"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ひっぱる"
@@ -1882,7 +1882,7 @@ window.questionData_N3_verbs = [
         "reading": "したがう"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "したがう"
@@ -1899,7 +1899,7 @@ window.questionData_N3_verbs = [
         "reading": "える"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "える",
@@ -1917,7 +1917,7 @@ window.questionData_N3_verbs = [
         "reading": "ほほえむ"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ほほえむ"
@@ -1934,7 +1934,7 @@ window.questionData_N3_verbs = [
         "reading": "おうじる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "おうじる"
@@ -1972,7 +1972,7 @@ window.questionData_N3_verbs = [
         "reading": "なまける"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "なまける"
@@ -1989,7 +1989,7 @@ window.questionData_N3_verbs = [
         "reading": "おそれる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "おそれる"
@@ -2006,7 +2006,7 @@ window.questionData_N3_verbs = [
         "reading": "なやむ"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "なやむ"
@@ -2023,7 +2023,7 @@ window.questionData_N3_verbs = [
         "reading": "かなしむ"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "かなしむ"
@@ -2040,7 +2040,7 @@ window.questionData_N3_verbs = [
         "reading": "あいする"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "hard",
     "clue": "Mixed reading (Jūbako / Yutō)",
     "readings": [
       "あいする"
@@ -2057,7 +2057,7 @@ window.questionData_N3_verbs = [
         "reading": "かんじる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "かんじる"
@@ -2160,7 +2160,7 @@ window.questionData_N3_verbs = [
         "reading": "あつかう"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "あつかう"
@@ -2211,7 +2211,7 @@ window.questionData_N3_verbs = [
         "reading": "かかえる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "かかえる"
@@ -2228,7 +2228,7 @@ window.questionData_N3_verbs = [
         "reading": "いだく"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "いだく",
@@ -2247,7 +2247,7 @@ window.questionData_N3_verbs = [
         "reading": "おさえる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "おさえる"
@@ -2264,7 +2264,7 @@ window.questionData_N3_verbs = [
         "reading": "まねく"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "まねく"
@@ -2281,7 +2281,7 @@ window.questionData_N3_verbs = [
         "reading": "ふく"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ふく"
@@ -2319,7 +2319,7 @@ window.questionData_N3_verbs = [
         "reading": "さす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "さす"
@@ -2387,7 +2387,7 @@ window.questionData_N3_verbs = [
         "reading": "めくる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "めくる",
@@ -2422,7 +2422,7 @@ window.questionData_N3_verbs = [
         "reading": "つぐ"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "つぐ",
@@ -2440,7 +2440,7 @@ window.questionData_N3_verbs = [
         "reading": "つかむ"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "つかむ"
@@ -2474,7 +2474,7 @@ window.questionData_N3_verbs = [
         "reading": "そろう"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "そろう"
@@ -2491,7 +2491,7 @@ window.questionData_N3_verbs = [
         "reading": "そろえる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "そろえる"
@@ -2508,7 +2508,7 @@ window.questionData_N3_verbs = [
         "reading": "えがく"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "えがく"
@@ -2542,7 +2542,7 @@ window.questionData_N3_verbs = [
         "reading": "かえる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "かえる"
@@ -2559,7 +2559,7 @@ window.questionData_N3_verbs = [
         "reading": "にぎる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "にぎる"
@@ -2576,7 +2576,7 @@ window.questionData_N3_verbs = [
         "reading": "つまむ"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "つまむ",
@@ -2594,7 +2594,7 @@ window.questionData_N3_verbs = [
         "reading": "うつ"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "うつ"
@@ -2611,7 +2611,7 @@ window.questionData_N3_verbs = [
         "reading": "まく"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "まく"
@@ -2628,7 +2628,7 @@ window.questionData_N3_verbs = [
         "reading": "ささえる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ささえる"
@@ -2645,7 +2645,7 @@ window.questionData_N3_verbs = [
         "reading": "しはらう"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "しはらう"
@@ -2662,7 +2662,7 @@ window.questionData_N3_verbs = [
         "reading": "せめる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "せめる"
@@ -2679,7 +2679,7 @@ window.questionData_N3_verbs = [
         "reading": "はなす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "はなす"
@@ -2696,7 +2696,7 @@ window.questionData_N3_verbs = [
         "reading": "はなれる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "はなれる"
@@ -2713,7 +2713,7 @@ window.questionData_N3_verbs = [
         "reading": "すくう"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "すくう"
@@ -2747,7 +2747,7 @@ window.questionData_N3_verbs = [
         "reading": "ちらす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ちらす"
@@ -2764,7 +2764,7 @@ window.questionData_N3_verbs = [
         "reading": "ちる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ちる"
@@ -2798,7 +2798,7 @@ window.questionData_N3_verbs = [
         "reading": "たつ"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "たつ"
@@ -2815,7 +2815,7 @@ window.questionData_N3_verbs = [
         "reading": "ことわる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ことわる"
@@ -3053,7 +3053,7 @@ window.questionData_N3_verbs = [
         "reading": "つぐ"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "つぐ"
@@ -3070,7 +3070,7 @@ window.questionData_N3_verbs = [
         "reading": "よす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "よす",
@@ -3088,7 +3088,7 @@ window.questionData_N3_verbs = [
         "reading": "のこす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "のこす"
@@ -3105,7 +3105,7 @@ window.questionData_N3_verbs = [
         "reading": "ふやす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ふやす"
@@ -3122,7 +3122,7 @@ window.questionData_N3_verbs = [
         "reading": "なぐる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "なぐる"
@@ -3156,7 +3156,7 @@ window.questionData_N3_verbs = [
         "reading": "きづく"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "きづく"
@@ -3173,7 +3173,7 @@ window.questionData_N3_verbs = [
         "reading": "もとめる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "もとめる"
@@ -3190,7 +3190,7 @@ window.questionData_N3_verbs = [
         "reading": "よごす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "よごす"
@@ -3207,7 +3207,7 @@ window.questionData_N3_verbs = [
         "reading": "くむ"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "くむ"
@@ -3224,7 +3224,7 @@ window.questionData_N3_verbs = [
         "reading": "しずむ"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "しずむ"
@@ -3241,7 +3241,7 @@ window.questionData_N3_verbs = [
         "reading": "おさめる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "おさめる"
@@ -3258,7 +3258,7 @@ window.questionData_N3_verbs = [
         "reading": "そう"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "そう"
@@ -3275,7 +3275,7 @@ window.questionData_N3_verbs = [
         "reading": "とめる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "とめる"
@@ -3292,7 +3292,7 @@ window.questionData_N3_verbs = [
         "reading": "そそぐ"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "そそぐ",
@@ -3310,7 +3310,7 @@ window.questionData_N3_verbs = [
         "reading": "さす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "さす"
@@ -3464,7 +3464,7 @@ window.questionData_N3_verbs = [
         "reading": "そう"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "そう"
@@ -3481,7 +3481,7 @@ window.questionData_N3_verbs = [
         "reading": "すむ"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "すむ"
@@ -3498,7 +3498,7 @@ window.questionData_N3_verbs = [
         "reading": "かわく"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "かわく"
@@ -3532,7 +3532,7 @@ window.questionData_N3_verbs = [
         "reading": "へらす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "へらす"
@@ -3549,7 +3549,7 @@ window.questionData_N3_verbs = [
         "reading": "へる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "へる"
@@ -3566,7 +3566,7 @@ window.questionData_N3_verbs = [
         "reading": "あたたまる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "あたたまる"
@@ -3583,7 +3583,7 @@ window.questionData_N3_verbs = [
         "reading": "あたためる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "あたためる",
@@ -3601,7 +3601,7 @@ window.questionData_N3_verbs = [
         "reading": "はかる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "はかる"
@@ -3618,7 +3618,7 @@ window.questionData_N3_verbs = [
         "reading": "わく"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "わく"
@@ -3635,7 +3635,7 @@ window.questionData_N3_verbs = [
         "reading": "しめる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "しめる"
@@ -3652,7 +3652,7 @@ window.questionData_N3_verbs = [
         "reading": "みちる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "みちる"
@@ -3669,7 +3669,7 @@ window.questionData_N3_verbs = [
         "reading": "たまる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "たまる"
@@ -3686,7 +3686,7 @@ window.questionData_N3_verbs = [
         "reading": "ためる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ためる"
@@ -3703,7 +3703,7 @@ window.questionData_N3_verbs = [
         "reading": "とく"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "とく"
@@ -3720,7 +3720,7 @@ window.questionData_N3_verbs = [
         "reading": "とける"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "とける"
@@ -3737,7 +3737,7 @@ window.questionData_N3_verbs = [
         "reading": "おぼれる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "おぼれる"
@@ -3754,7 +3754,7 @@ window.questionData_N3_verbs = [
         "reading": "すむ"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "すむ"
@@ -3771,7 +3771,7 @@ window.questionData_N3_verbs = [
         "reading": "ぬらす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ぬらす"
@@ -3788,7 +3788,7 @@ window.questionData_N3_verbs = [
         "reading": "たく"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "たく"
@@ -3805,7 +3805,7 @@ window.questionData_N3_verbs = [
         "reading": "いためる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "いためる"
@@ -3822,7 +3822,7 @@ window.questionData_N3_verbs = [
         "reading": "なる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "なる"
@@ -3839,7 +3839,7 @@ window.questionData_N3_verbs = [
         "reading": "たく"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "たく"
@@ -3856,7 +3856,7 @@ window.questionData_N3_verbs = [
         "reading": "にえる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "にえる"
@@ -3958,7 +3958,7 @@ window.questionData_N3_verbs = [
         "reading": "あらわす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "あらわす"
@@ -3975,7 +3975,7 @@ window.questionData_N3_verbs = [
         "reading": "あらわれる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "あらわれる"
@@ -3992,7 +3992,7 @@ window.questionData_N3_verbs = [
         "reading": "はえる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "はえる"
@@ -4009,7 +4009,7 @@ window.questionData_N3_verbs = [
         "reading": "しょうじる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "hard",
     "clue": "Mixed reading (Jūbako / Yutō)",
     "readings": [
       "しょうじる"
@@ -4026,7 +4026,7 @@ window.questionData_N3_verbs = [
         "reading": "はやす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "はやす"
@@ -4043,7 +4043,7 @@ window.questionData_N3_verbs = [
         "reading": "なる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "なる"
@@ -4060,7 +4060,7 @@ window.questionData_N3_verbs = [
         "reading": "うむ"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "うむ"
@@ -4077,7 +4077,7 @@ window.questionData_N3_verbs = [
         "reading": "もちいる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "もちいる"
@@ -4115,7 +4115,7 @@ window.questionData_N3_verbs = [
         "reading": "とどめる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "とどめる",
@@ -4133,7 +4133,7 @@ window.questionData_N3_verbs = [
         "reading": "ことなる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ことなる"
@@ -4150,7 +4150,7 @@ window.questionData_N3_verbs = [
         "reading": "たたむ"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "たたむ"
@@ -4167,7 +4167,7 @@ window.questionData_N3_verbs = [
         "reading": "うたがう"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "うたがう"
@@ -4184,7 +4184,7 @@ window.questionData_N3_verbs = [
         "reading": "はぶく"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "はぶく"
@@ -4201,7 +4201,7 @@ window.questionData_N3_verbs = [
         "reading": "ながめる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ながめる"
@@ -4218,7 +4218,7 @@ window.questionData_N3_verbs = [
         "reading": "つける"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "つける"
@@ -4235,7 +4235,7 @@ window.questionData_N3_verbs = [
         "reading": "やぶる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "やぶる"
@@ -4252,7 +4252,7 @@ window.questionData_N3_verbs = [
         "reading": "やぶれる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "やぶれる"
@@ -4269,7 +4269,7 @@ window.questionData_N3_verbs = [
         "reading": "たしかめる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "たしかめる"
@@ -4375,7 +4375,7 @@ window.questionData_N3_verbs = [
         "reading": "あがる"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "たちあがる"
@@ -4392,7 +4392,7 @@ window.questionData_N3_verbs = [
         "reading": "きずく"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "きずく"
@@ -4409,7 +4409,7 @@ window.questionData_N3_verbs = [
         "reading": "おさめる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "おさめる"
@@ -4426,7 +4426,7 @@ window.questionData_N3_verbs = [
         "reading": "おえる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "おえる"
@@ -4443,7 +4443,7 @@ window.questionData_N3_verbs = [
         "reading": "たつ"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "たつ"
@@ -4460,7 +4460,7 @@ window.questionData_N3_verbs = [
         "reading": "へる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "へる"
@@ -4477,7 +4477,7 @@ window.questionData_N3_verbs = [
         "reading": "むすぶ"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "むすぶ"
@@ -4494,7 +4494,7 @@ window.questionData_N3_verbs = [
         "reading": "つぐ"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "つぐ"
@@ -4511,7 +4511,7 @@ window.questionData_N3_verbs = [
         "reading": "とじる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "とじる"
@@ -4528,7 +4528,7 @@ window.questionData_N3_verbs = [
         "reading": "つながる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "つながる"
@@ -4545,7 +4545,7 @@ window.questionData_N3_verbs = [
         "reading": "つなぐ"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "つなぐ"
@@ -4562,7 +4562,7 @@ window.questionData_N3_verbs = [
         "reading": "つなげる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "つなげる"
@@ -4579,7 +4579,7 @@ window.questionData_N3_verbs = [
         "reading": "おる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "おる"
@@ -4617,7 +4617,7 @@ window.questionData_N3_verbs = [
         "reading": "ばっする"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "hard",
     "clue": "Mixed reading (Jūbako / Yutō)",
     "readings": [
       "ばっする"
@@ -4634,7 +4634,7 @@ window.questionData_N3_verbs = [
         "reading": "かかる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "かかる"
@@ -4651,7 +4651,7 @@ window.questionData_N3_verbs = [
         "reading": "そだつ"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "そだつ"
@@ -4685,7 +4685,7 @@ window.questionData_N3_verbs = [
         "reading": "のぞむ"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "のぞむ"
@@ -4702,7 +4702,7 @@ window.questionData_N3_verbs = [
         "reading": "いたる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "いたる"
@@ -4753,7 +4753,7 @@ window.questionData_N3_verbs = [
         "reading": "あらわす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "あらわす"
@@ -4804,7 +4804,7 @@ window.questionData_N3_verbs = [
         "reading": "あらわす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "hard",
     "clue": "Mixed reading (Jūbako / Yutō)",
     "readings": [
       "あらわす",
@@ -4840,7 +4840,7 @@ window.questionData_N3_verbs = [
         "reading": "さばく"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "hard",
     "clue": "Mixed reading (Jūbako / Yutō)",
     "readings": [
       "さばく"
@@ -4891,7 +4891,7 @@ window.questionData_N3_verbs = [
         "reading": "うらぎる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "うらぎる"
@@ -4925,7 +4925,7 @@ window.questionData_N3_verbs = [
         "reading": "みかける"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "みかける"
@@ -4959,7 +4959,7 @@ window.questionData_N3_verbs = [
         "reading": "さます"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "さます"
@@ -4993,7 +4993,7 @@ window.questionData_N3_verbs = [
         "reading": "ふれる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ふれる"
@@ -5010,7 +5010,7 @@ window.questionData_N3_verbs = [
         "reading": "はかる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "はかる"
@@ -5027,7 +5027,7 @@ window.questionData_N3_verbs = [
         "reading": "うつ"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "うつ"
@@ -5044,7 +5044,7 @@ window.questionData_N3_verbs = [
         "reading": "ゆるす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ゆるす"
@@ -5061,7 +5061,7 @@ window.questionData_N3_verbs = [
         "reading": "やくす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "やくす"
@@ -5078,7 +5078,7 @@ window.questionData_N3_verbs = [
         "reading": "うったえる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "うったえる"
@@ -5095,7 +5095,7 @@ window.questionData_N3_verbs = [
         "reading": "みる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "みる"
@@ -5112,7 +5112,7 @@ window.questionData_N3_verbs = [
         "reading": "ためす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ためす"
@@ -5129,7 +5129,7 @@ window.questionData_N3_verbs = [
         "reading": "つめる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "つめる"
@@ -5167,7 +5167,7 @@ window.questionData_N3_verbs = [
         "reading": "みとめる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "みとめる",
@@ -5185,7 +5185,7 @@ window.questionData_N3_verbs = [
         "reading": "さそう"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "さそう"
@@ -5202,7 +5202,7 @@ window.questionData_N3_verbs = [
         "reading": "かたる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "かたる"
@@ -5219,7 +5219,7 @@ window.questionData_N3_verbs = [
         "reading": "とく"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "とく"
@@ -5236,7 +5236,7 @@ window.questionData_N3_verbs = [
         "reading": "ろんじる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ろんじる"
@@ -5253,7 +5253,7 @@ window.questionData_N3_verbs = [
         "reading": "あきらめる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "あきらめる"
@@ -5270,7 +5270,7 @@ window.questionData_N3_verbs = [
         "reading": "はかる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "はかる"
@@ -5287,7 +5287,7 @@ window.questionData_N3_verbs = [
         "reading": "ゆずる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ゆずる"
@@ -5304,7 +5304,7 @@ window.questionData_N3_verbs = [
         "reading": "おう"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "おう"
@@ -5321,7 +5321,7 @@ window.questionData_N3_verbs = [
         "reading": "せめる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "せめる"
@@ -5508,7 +5508,7 @@ window.questionData_N3_verbs = [
         "reading": "かがやく"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "かがやく"
@@ -5542,7 +5542,7 @@ window.questionData_N3_verbs = [
         "reading": "のべる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "のべる"
@@ -5597,7 +5597,7 @@ window.questionData_N3_verbs = [
         "reading": "おう"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "おう"
@@ -5614,7 +5614,7 @@ window.questionData_N3_verbs = [
         "reading": "ひく"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ひく",
@@ -5633,7 +5633,7 @@ window.questionData_N3_verbs = [
         "reading": "さからう"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "hard",
     "clue": "Mixed reading (Jūbako / Yutō)",
     "readings": [
       "さからう"
@@ -5650,7 +5650,7 @@ window.questionData_N3_verbs = [
         "reading": "つうじる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "hard",
     "clue": "Mixed reading (Jūbako / Yutō)",
     "readings": [
       "つうじる"
@@ -5667,7 +5667,7 @@ window.questionData_N3_verbs = [
         "reading": "とおす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "とおす"
@@ -5705,7 +5705,7 @@ window.questionData_N3_verbs = [
         "reading": "すすめる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "すすめる"
@@ -5722,7 +5722,7 @@ window.questionData_N3_verbs = [
         "reading": "すごす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "すごす"
@@ -5739,7 +5739,7 @@ window.questionData_N3_verbs = [
         "reading": "たっする"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "hard",
     "clue": "Mixed reading (Jūbako / Yutō)",
     "readings": [
       "たっする"
@@ -5756,7 +5756,7 @@ window.questionData_N3_verbs = [
         "reading": "てきする"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "hard",
     "clue": "Mixed reading (Jūbako / Yutō)",
     "readings": [
       "てきする"
@@ -5773,7 +5773,7 @@ window.questionData_N3_verbs = [
         "reading": "あう"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "あう"
@@ -5790,7 +5790,7 @@ window.questionData_N3_verbs = [
         "reading": "くむ"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "くむ"
@@ -5824,7 +5824,7 @@ window.questionData_N3_verbs = [
         "reading": "かさなる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "hard",
     "clue": "Mixed reading (Jūbako / Yutō)",
     "readings": [
       "かさなる"
@@ -5841,7 +5841,7 @@ window.questionData_N3_verbs = [
         "reading": "かさねる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "かさねる"
@@ -6011,7 +6011,7 @@ window.questionData_N3_verbs = [
         "reading": "やとう"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "やとう"
@@ -6062,7 +6062,7 @@ window.questionData_N3_verbs = [
         "reading": "ふるえる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ふるえる"
@@ -6079,7 +6079,7 @@ window.questionData_N3_verbs = [
         "reading": "あずかる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "あずかる"
@@ -6096,7 +6096,7 @@ window.questionData_N3_verbs = [
         "reading": "あずける"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "あずける"
@@ -6113,7 +6113,7 @@ window.questionData_N3_verbs = [
         "reading": "たよる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "たよる"
@@ -6130,7 +6130,7 @@ window.questionData_N3_verbs = [
         "reading": "ねがう"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ねがう"
@@ -6147,7 +6147,7 @@ window.questionData_N3_verbs = [
         "reading": "とばす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "とばす"
@@ -6185,7 +6185,7 @@ window.questionData_N3_verbs = [
         "reading": "くう"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "くう"
@@ -6202,7 +6202,7 @@ window.questionData_N3_verbs = [
         "reading": "かう"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "かう"
@@ -6219,7 +6219,7 @@ window.questionData_N3_verbs = [
         "reading": "あきる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "あきる"
@@ -6236,7 +6236,7 @@ window.questionData_N3_verbs = [
         "reading": "ならす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "ならす"
@@ -6253,7 +6253,7 @@ window.questionData_N3_verbs = [
         "reading": "なれる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "なれる"
@@ -6270,7 +6270,7 @@ window.questionData_N3_verbs = [
         "reading": "かける"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "かける"
@@ -6287,7 +6287,7 @@ window.questionData_N3_verbs = [
         "reading": "だます"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "だます"
@@ -6304,7 +6304,7 @@ window.questionData_N3_verbs = [
         "reading": "たかまる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "hard",
     "clue": "Mixed reading (Jūbako / Yutō)",
     "readings": [
       "たかまる"
@@ -6321,7 +6321,7 @@ window.questionData_N3_verbs = [
         "reading": "たかめる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "hard",
     "clue": "Mixed reading (Jūbako / Yutō)",
     "readings": [
       "たかめる"
@@ -6338,7 +6338,7 @@ window.questionData_N3_verbs = [
         "reading": "ならす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "ならす"
@@ -6355,7 +6355,7 @@ window.questionData_N3_verbs = [
         "reading": "だまる"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "だまる"

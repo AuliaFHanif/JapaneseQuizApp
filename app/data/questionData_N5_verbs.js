@@ -505,7 +505,7 @@ window.questionData_N5_verbs = [
         "reading": "さす"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "さす"
@@ -522,7 +522,7 @@ window.questionData_N5_verbs = [
         "reading": "かえる"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "かえる"
@@ -539,7 +539,7 @@ window.questionData_N5_verbs = [
         "reading": "すわる"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "すわる"
@@ -556,7 +556,7 @@ window.questionData_N5_verbs = [
         "reading": "ひく"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "ひく"
@@ -573,7 +573,7 @@ window.questionData_N5_verbs = [
         "reading": "まつ"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "まつ"
@@ -590,7 +590,7 @@ window.questionData_N5_verbs = [
         "reading": "わすれる"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "わすれる"
@@ -760,7 +760,7 @@ window.questionData_N5_verbs = [
         "reading": "ある"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "ある"
@@ -1493,7 +1493,7 @@ window.questionData_N5_verbs = [
         "reading": "ちがう"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
       "ちがう",
