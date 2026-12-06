@@ -5,19 +5,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kanji Quiz - Flashcards</title>
-    <meta name="description" content="Multiple-choice flashcard practice for the Kanji Quiz app.">
+    <meta name="description" content="Minimalist flashcard and multiple choice practice for Japanese kanji and vocabulary.">
 
     <style>
         :root {
             --bg-sepia: #f9f6f0;
+            --surface-sepia: #fdfbf7;
+            --surface-card: #ffffff;
             --text-sepia: #4a3f35;
             --text-light: #8c7e71;
             --border-sepia: #dcd3c6;
+            --border-light: #ece5da;
             --accent: #b25d38;
+            --accent-soft: rgba(178, 93, 56, 0.08);
             --success: #5b7a5b;
+            --success-soft: rgba(91, 122, 91, 0.12);
             --error: #b25d38;
+            --error-soft: rgba(178, 93, 56, 0.12);
             --font-jp: "Hiragino Mincho ProN", "Hiragino Mincho Pro", "Yu Mincho", "MS PMincho", serif;
             --font-system: -apple-system, BlinkMacSystemFont, "San Francisco", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            --shadow-subtle: 0 4px 16px rgba(74, 63, 53, 0.06);
+            --shadow-card: 0 8px 24px rgba(74, 63, 53, 0.08);
         }
 
         * {
@@ -35,38 +43,51 @@
             align-items: flex-start;
             background-color: var(--bg-sepia);
             color: var(--text-sepia);
+            padding: 40px 20px;
         }
 
         .container {
             width: 100%;
-            max-width: 800px;
-            padding: 40px;
+            max-width: 760px;
         }
 
+        /* Header */
         header {
             display: flex;
             justify-content: space-between;
+            align-items: center;
+            margin-bottom: 24px;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+
+        .header-title-group {
+            display: flex;
             align-items: baseline;
-            margin-bottom: 32px;
+            gap: 14px;
         }
 
         h1 {
-            font-size: 1.4rem;
-            font-weight: 500;
-            letter-spacing: -0.02em;
+            font-family: var(--font-jp);
+            font-size: 2.2rem;
+            font-weight: 400;
+            letter-spacing: -0.01em;
+            color: var(--text-sepia);
         }
 
         .score-board {
-            font-size: 1.1rem;
+            font-size: 1.05rem;
             color: var(--text-light);
+            font-weight: 500;
         }
 
+        /* Mode & Config Controls */
         .progress-line {
             text-align: center;
-            font-size: 0.85rem;
+            font-size: 0.86rem;
             color: var(--text-light);
-            margin-bottom: 14px;
-            letter-spacing: 0.04em;
+            margin-bottom: 16px;
+            letter-spacing: 0.03em;
         }
 
         .custom-set-banner {
@@ -74,41 +95,45 @@
             text-align: center;
             font-size: 0.85rem;
             color: var(--accent);
-            background: rgba(178, 93, 56, 0.08);
+            background: var(--accent-soft);
             border: 1px solid rgba(178, 93, 56, 0.25);
             border-radius: 8px;
-            padding: 8px 14px;
-            margin: -16px auto 24px;
+            padding: 8px 16px;
+            margin: -10px auto 20px;
             max-width: fit-content;
         }
 
-        /* --- card --- */
+        /* --- Flashcard Stage --- */
         .card-stage {
             width: 100%;
         }
 
+        /* Standard Flashcard Container */
         .flashcard {
             position: relative;
             width: 100%;
-            min-height: 190px;
+            min-height: 220px;
             display: flex;
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            gap: 14px;
-            background: rgba(0, 0, 0, 0.02);
+            gap: 16px;
+            background: var(--surface-sepia);
             border: 1px solid var(--border-sepia);
-            border-radius: 14px;
-            padding: 30px 28px;
+            border-radius: 16px;
+            padding: 36px 30px;
+            box-shadow: var(--shadow-card);
+            transition: border-color 0.2s;
         }
 
-        /* flip style (style=flip) keeps the 3D faces */
+        /* Flip 3D Mode */
         .flashcard.flip-mode {
             perspective: 1400px;
             background: none;
             border: none;
+            box-shadow: none;
             padding: 0;
-            min-height: 340px;
+            min-height: 380px;
             display: block;
             transform-style: preserve-3d;
             transition: transform 0.5s cubic-bezier(0.4, 0.2, 0.2, 1);
@@ -122,19 +147,17 @@
 
         .face {
             position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
+            inset: 0;
             display: flex;
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            gap: 14px;
-            background: rgba(0, 0, 0, 0.02);
+            gap: 16px;
+            background: var(--surface-sepia);
             border: 1px solid var(--border-sepia);
-            border-radius: 14px;
-            padding: 28px;
+            border-radius: 16px;
+            padding: 36px 28px;
+            box-shadow: var(--shadow-card);
             backface-visibility: hidden;
             -webkit-backface-visibility: hidden;
             overflow-y: auto;
@@ -142,12 +165,11 @@
 
         .face-back {
             transform: rotateY(180deg);
-            align-items: stretch;
-            justify-content: flex-start;
+            background: #fdfaf4;
         }
 
         .q-prompt {
-            font-size: 1rem;
+            font-size: 0.95rem;
             color: var(--text-light);
             text-align: center;
             letter-spacing: 0.02em;
@@ -155,17 +177,20 @@
 
         .front-word {
             font-family: var(--font-jp);
-            font-size: clamp(2.6rem, 11vw, 4.2rem);
-            line-height: 1.2;
-            letter-spacing: 0.05em;
+            font-size: clamp(3.2rem, 12vw, 5.4rem);
+            line-height: 1.15;
+            letter-spacing: 0.04em;
             text-align: center;
+            color: var(--text-sepia);
         }
 
         .front-meaning {
-            font-size: 1.45rem;
+            font-size: 1.5rem;
             line-height: 1.5;
             text-align: center;
-            max-width: 32ch;
+            max-width: 34ch;
+            color: var(--text-sepia);
+            font-weight: 500;
         }
 
         .chip-row {
@@ -176,158 +201,178 @@
         }
 
         .chip {
-            font-size: 0.75rem;
+            font-size: 0.74rem;
             color: var(--text-light);
             border: 1px solid var(--border-sepia);
             border-radius: 999px;
             padding: 3px 10px;
             letter-spacing: 0.04em;
             text-transform: uppercase;
+            font-weight: 500;
         }
 
         .hint-line {
-            font-size: 0.8rem;
+            font-size: 0.82rem;
             color: var(--text-light);
             opacity: 0.75;
             text-align: center;
+            margin-top: 4px;
         }
 
-        /* --- A/B/C/D options --- */
+        /* --- MCQ Options --- */
         .options {
             display: grid;
-            gap: 10px;
-            margin-top: 20px;
+            gap: 12px;
+            margin-top: 24px;
             width: 100%;
         }
 
         .option {
             display: flex;
             align-items: center;
-            gap: 12px;
+            gap: 14px;
             text-align: left;
-            padding: 14px 16px;
+            padding: 15px 18px;
             border: 1px solid var(--border-sepia);
             border-radius: 10px;
-            background: transparent;
+            background: var(--surface-sepia);
             font-family: var(--font-system);
             font-size: 1.05rem;
             color: var(--text-sepia);
             cursor: pointer;
-            transition: background 0.15s ease, border-color 0.15s ease;
+            transition: all 0.15s ease;
             width: 100%;
+            box-shadow: var(--shadow-subtle);
         }
 
         .option:hover:not(.locked) {
-            background: rgba(0, 0, 0, 0.03);
+            background: rgba(255, 255, 255, 0.9);
             border-color: var(--text-sepia);
+            transform: translateY(-1px);
         }
 
         .option .key {
-            flex: 0 0 26px;
-            width: 26px;
-            height: 26px;
+            flex: 0 0 28px;
+            width: 28px;
+            height: 28px;
             display: grid;
             place-items: center;
             border: 1px solid var(--border-sepia);
             border-radius: 6px;
             font-size: 0.8rem;
+            font-weight: 600;
             color: var(--text-light);
-            text-transform: lowercase;
+            text-transform: uppercase;
+            background: rgba(0, 0, 0, 0.02);
         }
 
         .option.option-jp {
             font-family: var(--font-jp);
-            font-size: 1.3rem;
+            font-size: 1.35rem;
         }
 
         .option.correct {
             border-color: var(--success);
-            background: rgba(91, 122, 91, 0.12);
+            background: var(--success-soft);
+            color: var(--success);
         }
 
         .option.correct .key {
             border-color: var(--success);
             color: var(--success);
+            background: rgba(91, 122, 91, 0.15);
         }
 
         .option.wrong {
             border-color: var(--error);
-            background: rgba(178, 93, 56, 0.12);
+            background: var(--error-soft);
+            color: var(--error);
         }
 
         .option.wrong .key {
             border-color: var(--error);
             color: var(--error);
+            background: rgba(178, 93, 56, 0.15);
         }
 
         .option.locked {
             cursor: default;
         }
 
-        /* --- answer detail --- */
+        /* --- Answer Detail View --- */
         .detail {
             display: none;
-            margin-top: 18px;
-            padding-top: 16px;
+            margin-top: 20px;
+            padding-top: 18px;
             border-top: 1px solid var(--border-sepia);
             width: 100%;
-            text-align: left;
+            text-align: center;
         }
 
         .detail.show {
             display: block;
+            animation: fadeIn 0.2s ease-out;
         }
 
         .back-word {
             font-family: var(--font-jp);
-            font-size: 1.9rem;
-            line-height: 1.3;
+            font-size: clamp(2.4rem, 8vw, 3.6rem);
+            line-height: 1.2;
+            color: var(--text-sepia);
         }
 
         .back-reading {
             font-family: var(--font-jp);
-            font-size: 1.2rem;
+            font-size: 1.45rem;
             color: var(--accent);
-            margin-top: 2px;
+            margin-top: 4px;
         }
 
         .back-meaning {
-            font-size: 1.05rem;
+            font-size: 1.15rem;
             line-height: 1.5;
-            margin-top: 6px;
+            margin-top: 10px;
+            max-width: 40ch;
+            margin-left: auto;
+            margin-right: auto;
+            color: var(--text-sepia);
         }
 
-        .back-row {
+        .back-meta {
             font-size: 0.85rem;
             color: var(--text-light);
-            margin-top: 8px;
+            margin-top: 12px;
         }
 
         .answer-parts {
             display: flex;
             flex-wrap: wrap;
             gap: 8px;
-            margin-top: 6px;
+            justify-content: center;
+            margin-top: 12px;
         }
 
         .answer-parts .part {
             border: 1px solid var(--border-sepia);
             border-radius: 8px;
-            padding: 5px 10px;
+            padding: 5px 12px;
             font-family: var(--font-jp);
             font-size: 1.05rem;
             background: rgba(0, 0, 0, 0.02);
+            color: var(--text-sepia);
         }
 
         .answer-parts .part span {
-            font-size: 0.8rem;
+            font-size: 0.82rem;
             color: var(--text-light);
             font-family: var(--font-system);
+            margin-left: 4px;
         }
 
         .verdict {
-            font-size: 1.05rem;
+            font-size: 1.1rem;
             font-weight: 600;
+            margin-bottom: 6px;
         }
 
         .verdict.right {
@@ -338,11 +383,11 @@
             color: var(--error);
         }
 
-        /* --- actions --- */
+        /* --- Actions / Buttons --- */
         .grade-row {
             display: none;
-            gap: 12px;
-            margin-top: 20px;
+            gap: 14px;
+            margin-top: 24px;
         }
 
         .grade-row.show {
@@ -351,26 +396,31 @@
 
         .grade-row .btn {
             flex: 1;
+            padding: 15px;
+            font-size: 1rem;
         }
 
         .key-hints {
             text-align: center;
-            font-size: 0.75rem;
+            font-size: 0.78rem;
             color: var(--text-light);
             opacity: 0.8;
-            margin-top: 14px;
+            margin-top: 16px;
         }
 
         .btn {
-            display: inline-block;
-            padding: 14px 24px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 10px 20px;
             border: 1px solid var(--border-sepia);
             border-radius: 8px;
             color: var(--text-sepia);
             background: transparent;
             text-decoration: none;
             font-family: var(--font-system);
-            font-size: 1.05rem;
+            font-size: 0.95rem;
             font-weight: 500;
             transition: all 0.2s ease;
             text-align: center;
@@ -393,42 +443,62 @@
             border-color: var(--accent);
         }
 
+        .btn.success {
+            background: var(--success);
+            color: #ffffff;
+            border-color: var(--success);
+        }
+
+        .btn.success:hover {
+            background: #4d684d;
+            border-color: #4d684d;
+        }
+
         .btn.danger {
             color: var(--error);
+            border-color: rgba(178, 93, 56, 0.4);
+            background: rgba(178, 93, 56, 0.05);
+        }
+
+        .btn.danger:hover {
+            background: var(--error);
+            color: #ffffff;
             border-color: var(--error);
         }
 
         .btn.small {
-            padding: 6px 12px;
+            padding: 6px 14px;
             font-size: 0.85rem;
         }
 
+        /* Summary View */
         .feedback {
             margin-top: 24px;
             text-align: center;
-            opacity: 0;
-            transition: opacity 0.3s ease;
+            display: none;
         }
 
         .feedback.show {
-            opacity: 1;
+            display: block;
+            animation: fadeIn 0.3s ease-out;
         }
 
         .summary-list {
-            max-height: 260px;
+            max-height: 280px;
             overflow-y: auto;
             text-align: left;
-            margin: 20px 0;
+            margin: 24px 0;
             border-top: 1px solid var(--border-sepia);
-            padding-top: 15px;
+            border-bottom: 1px solid var(--border-sepia);
+            padding: 12px 0;
         }
 
         .summary-item {
-            margin-bottom: 12px;
-            padding: 10px 12px;
-            background: rgba(0, 0, 0, 0.02);
-            border-radius: 4px;
-            border-left: 3px solid var(--border-sepia);
+            margin-bottom: 8px;
+            padding: 10px 14px;
+            background: var(--surface-sepia);
+            border-radius: 8px;
+            border-left: 4px solid var(--border-sepia);
         }
 
         .summary-item.got {
@@ -441,12 +511,18 @@
 
         .summary-word {
             font-family: var(--font-jp);
-            font-size: 1.3rem;
+            font-size: 1.25rem;
         }
 
         .summary-meta {
             font-size: 0.85rem;
             color: var(--text-light);
+            margin-top: 2px;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
         }
     </style>
 </head>
@@ -454,18 +530,18 @@
 <body>
     <div class="container">
         <header>
-            <div style="display: flex; align-items: baseline; gap: 15px;">
-                <a href="../index.html"
-                    style="text-decoration: none; color: var(--text-light); font-size: 1.4rem; transition: color 0.2s;"
-                    onmouseover="this.style.color='var(--text-sepia)'"
-                    onmouseout="this.style.color='var(--text-light)'">&larr;</a>
+            <div class="header-title-group">
                 <h1 id="page-title">Flashcards</h1>
             </div>
-            <div class="score-board"><span id="known">0</span> / <span id="total-questions">0</span> correct</div>
+            <div style="display: flex; align-items: center; gap: 14px;">
+                <div class="score-board"><span id="known">0</span> / <span id="total-questions">0</span> correct</div>
+                <a href="../index.html" class="btn small" id="navReturnHomeBtn">Return Home</a>
+            </div>
         </header>
 
-        <div id="customSetBanner" class="custom-set-banner">Custom set practice &mdash; results are not saved to your
-            SRS stats</div>
+        <div id="customSetBanner" class="custom-set-banner">
+            Custom set practice &mdash; results are not recorded to your SRS stats
+        </div>
 
         <div class="progress-line" id="progressLine"></div>
 
@@ -479,12 +555,12 @@
         </main>
 
         <div class="grade-row" id="gradeRow">
-            <button type="button" class="btn danger" id="missedBtn">Missed</button>
-            <button type="button" class="btn primary" id="gotItBtn">Got it</button>
+            <button type="button" class="btn danger" id="missedBtn">✕ Missed (1)</button>
+            <button type="button" class="btn success" id="gotItBtn">✓ Got it (2)</button>
         </div>
 
         <div class="grade-row" id="nextRow">
-            <button type="button" class="btn primary" id="nextBtn">Next question</button>
+            <button type="button" class="btn primary" id="nextBtn">Next question &rarr;</button>
         </div>
 
         <div class="key-hints" id="keyHints"></div>
@@ -496,7 +572,7 @@
     <script src="dataManager.js"></script>
     <script src="customSetManager.js"></script>
     <script>
-        // SRS Tracker Logic — keyed by the full word (matches quiz.html / quiz-meaning.html)
+        // SRS Tracker Logic
         class KanjiTracker {
             constructor() {
                 this.storageKey = 'kanji_srs_data';
@@ -556,8 +632,10 @@
         }
 
         const flashcard = document.getElementById('flashcard');
-        const cardBody = document.getElementById('cardBody');
-        const detail = document.getElementById('detail');
+        // Re-captured by setupMcqDeck() after it rebuilds the card markup: a reference taken
+        // here would point at a detached node and every write to it would silently vanish.
+        let cardBody = document.getElementById('cardBody');
+        let detail = document.getElementById('detail');
         const optionsEl = document.getElementById('options');
         const gradeRow = document.getElementById('gradeRow');
         const nextRow = document.getElementById('nextRow');
@@ -569,13 +647,13 @@
 
         const OPTION_KEYS = ['a', 'b', 'c', 'd'];
 
-        let style = 'mcq';       // mcq | flip
-        let ask = 'mixed';        // meaning (word -> pick meaning) | word (meaning -> pick word) | mixed
-        let frontMode = 'word';   // flip style only: word | meaning | mixed
-        let faceFrontEl = null;   // flip style faces (created at boot)
+        let style = 'flip';       // flip | mcq -- fixed for the session, chosen in the main menu
+        let ask = 'meaning';      // meaning (word -> meaning) | word (meaning -> word) | mixed
+        let faceFrontEl = null;
         let faceBackEl = null;
-        let questions = [];       // [{wordObj, ask, options:[{text,correct}], ...}]
-        let sessionDeck = [];     // flip style
+        let questions = [];
+        let sessionDeck = [];
+        let baseDeck = [];
         let currentIndex = 0;
         let revealed = false;
         let answered = false;
@@ -585,6 +663,8 @@
         let customSetId = null;
         let currentDirection = 'word';
         let finished = false;
+        let meaningPool = [];
+        let wordPool = [];
 
         function showEmptyState(message, linkHref, linkText) {
             optionsEl.innerHTML = '';
@@ -597,9 +677,7 @@
             keyHints.textContent = '';
         }
 
-        /* ---------- question building (A/B/C/D) ---------- */
-
-        // prefer distractors that share the level and category, then same level, then anything
+        /* Distractor selection for Multiple Choice */
         function pickDistractors(candidates, correctText, preferLevel, preferCategory) {
             const seen = new Set([correctText]);
             const tiers = [[], [], [], []];
@@ -619,7 +697,7 @@
             return picks;
         }
 
-        function buildQuestions(deck, count, types, meaningPool, wordPool) {
+        function buildQuestions(deck, count, types, mPool, wPool) {
             const out = [];
             for (let i = 0; out.length < count && i < count * 3 + 20; i++) {
                 const wordObj = deck[i % deck.length];
@@ -627,20 +705,18 @@
 
                 let correctText, candidates, isJp;
                 if (type === 'meaning') {
-                    // show the word, ask for its meaning
                     correctText = truncate(wordObj.meaning, 60);
-                    candidates = meaningPool;
+                    candidates = mPool;
                     isJp = false;
                 } else {
-                    // show the meaning, ask for the word
                     correctText = wordObj.word;
-                    candidates = wordPool;
+                    candidates = wPool;
                     isJp = true;
                 }
                 if (!correctText) continue;
 
                 const distractors = pickDistractors(candidates, correctText, wordObj.level, wordObj.category);
-                if (distractors.length < 3) continue;   // not enough material for 4 options
+                if (distractors.length < 3) continue;
 
                 out.push({
                     wordObj,
@@ -656,14 +732,6 @@
             return out;
         }
 
-        /* ---------- rendering ---------- */
-
-        function questionPrompt(q) {
-            return q.ask === 'meaning'
-                ? 'What does this word mean?'
-                : 'Which word means this?';
-        }
-
         function renderQuestion() {
             if (currentIndex >= questions.length) {
                 finishSession();
@@ -672,14 +740,15 @@
             const q = questions[currentIndex];
             const w = q.wordObj;
             answered = false;
-            flashcard.classList.remove('revealed');
+            flashcard.classList.remove('revealed', 'flip-mode');
             detail.classList.remove('show');
             nextRow.classList.remove('show');
             gradeRow.classList.remove('show');
             feedback.className = 'feedback';
+            cardBody.style.display = 'block';
 
             cardBody.innerHTML =
-                '<div class="q-prompt">' + escapeHtml(questionPrompt(q)) + '</div>' +
+                '<div class="q-prompt">' + (q.ask === 'meaning' ? 'What does this word mean?' : 'Which word matches this meaning?') + '</div>' +
                 (q.ask === 'meaning'
                     ? '<div class="front-word">' + escapeHtml(w.word) + '</div>'
                     : '<div class="front-meaning">' + escapeHtml(w.meaning) + '</div>') +
@@ -697,7 +766,7 @@
             });
 
             progressLine.textContent = (currentIndex + 1) + ' / ' + questions.length + '  ·  ' +
-                (q.ask === 'meaning' ? 'word \u2192 meaning' : 'meaning \u2192 word');
+                (q.ask === 'meaning' ? 'Kanji \u2192 Meaning' : 'Meaning \u2192 Kanji');
             keyHints.innerHTML = 'a b c d answer &middot; &larr; skip';
         }
 
@@ -709,14 +778,20 @@
             const q = sessionDeck[currentIndex];
             revealed = false;
             answered = false;
+            flashcard.classList.add('flip-mode');
             flashcard.classList.remove('revealed');
             detail.classList.remove('show');
             optionsEl.innerHTML = '';
             nextRow.classList.remove('show');
+            gradeRow.classList.remove('show');
 
-            currentDirection = frontMode === 'mixed'
-                ? (currentIndex % 2 === 0 ? 'word' : 'meaning')
-                : frontMode;
+            if (ask === 'word') {
+                currentDirection = 'meaning';
+            } else if (ask === 'mixed') {
+                currentDirection = currentIndex % 2 === 0 ? 'word' : 'meaning';
+            } else {
+                currentDirection = 'word';
+            }
 
             const levelChip = '<span class="chip">' + escapeHtml(q.level) + '</span>' +
                 '<span class="chip">' + escapeHtml(q.category) + '</span>';
@@ -725,33 +800,34 @@
                 faceFrontEl.innerHTML =
                     '<div class="front-word">' + escapeHtml(q.word) + '</div>' +
                     '<div class="chip-row">' + levelChip + '</div>' +
-                    '<div class="hint-line">tap or press space to reveal the reading</div>';
+                    '<div class="hint-line">Tap card or press Space to reveal</div>';
             } else {
                 faceFrontEl.innerHTML =
                     '<div class="front-meaning">' + escapeHtml(q.meaning) + '</div>' +
                     '<div class="chip-row">' + levelChip + '</div>' +
-                    '<div class="hint-line">name the word, then tap to check</div>';
+                    '<div class="hint-line">Recall the Japanese word, then tap to check</div>';
             }
 
-            faceBackEl.innerHTML = detailHtml(q);
+            faceBackEl.innerHTML = detailHtml(q, false);
             progressLine.textContent = (currentIndex + 1) + ' / ' + sessionDeck.length +
-                (currentDirection === 'word' ? '  ·  word \u2192 reading' : '  ·  meaning \u2192 word');
-            keyHints.innerHTML = 'space reveal &middot; 1 missed &middot; 2 got it &middot; &larr; skip';
+                (currentDirection === 'word' ? '  ·  Kanji \u2192 Reading + Meaning' : '  ·  Meaning \u2192 Kanji');
+            keyHints.innerHTML = 'Space to flip &middot; 1 Missed &middot; 2 Got it &middot; &larr; Skip';
         }
 
-        function detailHtml(w) {
+        // includeClue=false for the flip back face: the clue is a pre-answer hint and has no
+        // place on the revealed side of a card you are self-grading.
+        function detailHtml(w, includeClue) {
+            const showClue = includeClue !== false;
             const partsHtml = (w.parts || []).map(p =>
                 '<span class="part">' + escapeHtml(p.kanji) + ' <span>' + escapeHtml(p.reading) + '</span></span>'
             ).join('');
             return '<div class="back-word">' + escapeHtml(w.word) + '</div>' +
                 '<div class="back-reading">' + escapeHtml(fullReading(w)) + '</div>' +
                 '<div class="back-meaning">' + escapeHtml(w.meaning) + '</div>' +
-                '<div class="back-row">Clue: ' + escapeHtml(w.clue || 'Unknown') + ' &middot; difficulty: ' +
-                escapeHtml(w.difficulty) + '</div>' +
-                '<div class="answer-parts">' + partsHtml + '</div>';
+                (partsHtml ? '<div class="answer-parts">' + partsHtml + '</div>' : '') +
+                '<div class="back-meta">' + (showClue && w.clue ? 'Clue: ' + escapeHtml(w.clue) + ' &middot; ' : '') +
+                escapeHtml(w.level) + ' ' + escapeHtml(w.category) + '</div>';
         }
-
-        /* ---------- answering ---------- */
 
         function answerQuestion(pickedIndex) {
             if (answered || finished) return;
@@ -784,11 +860,11 @@
             }
 
             detail.innerHTML = '<div class="verdict ' + (pickedCorrect ? 'right' : 'wrong') + '">' +
-                (pickedCorrect ? '✅ Correct' : '❌ Not quite') + '</div>' +
-                '<div style="margin-top:14px;">' + detailHtml(q.wordObj) + '</div>';
+                (pickedCorrect ? '✓ Correct' : '✕ Not quite') + '</div>' +
+                '<div style="margin-top:12px;">' + detailHtml(q.wordObj) + '</div>';
             detail.classList.add('show');
             nextRow.classList.add('show');
-            keyHints.innerHTML = 'space / enter next &middot; &larr; skip';
+            keyHints.innerHTML = 'Space / Enter next &middot; &larr; skip';
             document.getElementById('nextBtn').focus();
         }
 
@@ -797,7 +873,7 @@
             revealed = true;
             flashcard.classList.add('revealed');
             gradeRow.classList.add('show');
-            keyHints.innerHTML = '1 missed &middot; 2 got it &middot; &larr; skip';
+            keyHints.innerHTML = '1 Missed &middot; 2 Got it &middot; &larr; Skip';
         }
 
         function grade(isCorrect) {
@@ -816,8 +892,6 @@
             nextQuestion();
         }
 
-        /* ---------- navigation ---------- */
-
         function nextQuestion() {
             gradeRow.classList.remove('show');
             nextRow.classList.remove('show');
@@ -828,7 +902,6 @@
 
         function skip() {
             if (finished) return;
-            // log the skip so the summary shows every question, not just answered ones
             if (style === 'flip') {
                 const q = sessionDeck[currentIndex];
                 if (q) sessionLog.push({ word: q.word, answer: 'skipped', type: 'flip' });
@@ -842,8 +915,6 @@
             }
             nextQuestion();
         }
-
-        /* ---------- summary ---------- */
 
         function finishSession() {
             finished = true;
@@ -860,12 +931,12 @@
             const totalQ = style === 'flip' ? sessionDeck.length : questions.length;
             const skippedCount = sessionLog.filter(i => i.answer === 'skipped').length;
 
-            let html = '<h2>Session Complete</h2>';
-            html += '<p style="margin: 15px 0;">Correct: <strong>' + known + ' / ' + totalQ + '</strong>' +
+            let html = '<h2 style="font-family:var(--font-jp);font-size:2rem;font-weight:400;margin-bottom:8px;">Session Complete</h2>';
+            html += '<p style="margin: 12px 0; font-size: 1.15rem;">Remembered: <strong>' + known + ' / ' + totalQ + '</strong>' +
                 (skippedCount ? '<span style="color: var(--text-light); font-size: 0.9rem;"> &middot; ' + skippedCount + ' skipped</span>' : '') +
                 '</p>';
             if (isCustomMode) {
-                html += '<p style="margin: -8px 0 15px; font-size: 0.85rem; color: var(--text-light);">Custom set practice &mdash; not counted toward SRS stats.</p>';
+                html += '<p style="margin: -4px 0 16px; font-size: 0.85rem; color: var(--text-light);">Custom set practice &mdash; not counted toward SRS stats.</p>';
             }
 
             html += '<div class="summary-list">';
@@ -878,14 +949,13 @@
                 html += '<div class="summary-item ' + (wasCorrect ? 'got' : (wasSkipped ? '' : 'missed')) + '">' +
                     '<div class="summary-word">' + escapeHtml(item.word) +
                     ' <span class="summary-meta">(' + escapeHtml(meaning) + ')</span></div>' +
-                    '<div class="summary-meta">' + (wasCorrect ? '✅' : (wasSkipped ? '&mdash;' : '❌')) + ' ' +
-                    escapeHtml(reading) +
-                    (item.type ? ' &middot; ' + escapeHtml(item.type) : '') + '</div>' +
+                    '<div class="summary-meta">' + (wasCorrect ? '✓' : (wasSkipped ? '&mdash;' : '✕')) + ' ' +
+                    escapeHtml(reading) + '</div>' +
                     '</div>';
             });
             html += '</div>';
 
-            // Anti-cheat session log — only for SRS-tracked (non-custom) sessions
+            // Anti-cheat session log — only for non-custom
             if (!isCustomMode) {
                 const existingSessions = JSON.parse(localStorage.getItem('kanji_session_logs') || '[]');
                 existingSessions.push({
@@ -896,23 +966,40 @@
                 localStorage.setItem('kanji_session_logs', JSON.stringify(existingSessions));
             }
 
-            const replayParams = isCustomMode
-                ? '?customSet=' + encodeURIComponent(customSetId) + '&style=' + style + '&ask=' + ask
-                : '#';
-            const replayOnclick = isCustomMode ? '' : 'onclick="location.reload(); return false;"';
             const homeHref = isCustomMode ? 'customsets.html' : '../index.html';
             const homeText = isCustomMode ? 'Back to Custom Sets' : 'Return Home';
 
             html += '<div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">' +
                 '<a href="' + homeHref + '" class="btn" style="flex:1; min-width:140px;">' + homeText + '</a>' +
-                '<a href="' + replayParams + '" class="btn primary" style="flex:1; min-width:140px;" ' + replayOnclick + '>Practice Again</a>' +
-                (isCustomMode ? '' : '<a href="stats.html" class="btn" style="flex:1; min-width:140px; background: rgba(0,0,0,0.03);">View Stats</a>') +
+                '<button type="button" class="btn primary" onclick="location.reload()" style="flex:1; min-width:140px;">Practice Again</button>' +
+                (isCustomMode ? '' : '<a href="stats.html" class="btn" style="flex:1; min-width:140px;">View Stats</a>') +
                 '</div>';
 
             feedback.innerHTML = html;
         }
 
-        /* ---------- interactions ---------- */
+        function setupFlipDeck() {
+            flashcard.classList.add('flip-mode');
+            flashcard.innerHTML = '<div class="face face-front" id="faceFront"></div>' +
+                '<div class="face face-back" id="faceBack"></div>';
+            faceFrontEl = document.getElementById('faceFront');
+            faceBackEl = document.getElementById('faceBack');
+            sessionDeck = baseDeck;
+            totalEl.textContent = sessionDeck.length;
+        }
+
+        function setupMcqDeck() {
+            flashcard.classList.remove('flip-mode');
+            flashcard.innerHTML = '<div id="cardBody"></div><div class="detail" id="detail"></div>';
+            cardBody = document.getElementById('cardBody');
+            detail = document.getElementById('detail');
+            const types = ask === 'mixed' ? ['meaning', 'word'] : [ask];
+            const cap = baseDeck.length * types.length;
+            const requestedLength = parseInt(new URLSearchParams(window.location.search).get('length')) || 20;
+            const questionCount = Math.max(1, Math.min(requestedLength, cap));
+            questions = buildQuestions(baseDeck, questionCount, types, meaningPool, wordPool);
+            totalEl.textContent = questions.length;
+        }
 
         flashcard.addEventListener('click', () => {
             if (style === 'flip') reveal();
@@ -947,42 +1034,36 @@
                     else nextQuestion();
                     return;
                 }
-                if (k === '1') { grade(false); return; }
-                if (k === '2') { grade(true); return; }
+                if (k === '1' || e.key === 'ArrowLeft') {
+                    if (revealed) { grade(false); return; }
+                }
+                if (k === '2' || e.key === 'ArrowRight') {
+                    if (revealed) { grade(true); return; }
+                }
             }
 
-            if (e.key === 'ArrowLeft') {
-                e.preventDefault();
-                skip();
-            } else if (e.key === 'Escape') {
+            if (e.key === 'Escape') {
                 window.location.href = isCustomMode ? 'customsets.html' : '../index.html';
             }
         });
 
-        // touch: swipe once a card is answered/revealed to move on
-        let touchStartX = null;
-        document.addEventListener('touchstart', (e) => {
-            touchStartX = e.changedTouches[0].clientX;
-        }, { passive: true });
-        document.addEventListener('touchend', (e) => {
-            if (touchStartX === null) return;
-            const dx = e.changedTouches[0].clientX - touchStartX;
-            touchStartX = null;
-            if (!finished && Math.abs(dx) > 60 && (answered || revealed)) nextQuestion();
-        }, { passive: true });
-
         /* ---------- boot ---------- */
-
         (async function init() {
             const urlParams = new URLSearchParams(window.location.search);
             const selectedLevel = urlParams.get('level') || 'N5';
             customSetId = urlParams.get('customSet');
             isCustomMode = !!customSetId;
-            style = urlParams.get('style') === 'flip' ? 'flip' : 'mcq';
-            ask = urlParams.get('ask') || 'mixed';
-            if (!['meaning', 'word', 'mixed'].includes(ask)) ask = 'mixed';
-            frontMode = urlParams.get('front') || 'word';
-            if (!['word', 'meaning', 'mixed'].includes(frontMode)) frontMode = 'word';
+            // Style and direction come from the main menu and are fixed for the session --
+            // there is no in-page switch, so a deck cannot change format halfway through.
+            style = urlParams.get('style') === 'mcq' ? 'mcq' : 'flip';
+            const frontToAsk = { word: 'meaning', meaning: 'word', mixed: 'mixed' };
+            ask = urlParams.get('ask') || frontToAsk[urlParams.get('front') || 'word'] || 'meaning';
+            if (!['meaning', 'word', 'mixed'].includes(ask)) ask = 'meaning';
+
+            if (isCustomMode) {
+                document.getElementById('navReturnHomeBtn').textContent = 'Custom Sets';
+                document.getElementById('navReturnHomeBtn').href = 'customsets.html';
+            }
 
             let customSetInfo = null;
             try {
@@ -999,11 +1080,10 @@
             }
 
             const requestedLength = parseInt(urlParams.get('length')) || 20;
-            let deck = [];
 
             if (isCustomMode) {
                 document.getElementById('page-title').textContent =
-                    customSetInfo ? 'Flashcards: ' + customSetInfo.name : 'Flashcards';
+                    customSetInfo ? customSetInfo.name : 'Custom Deck';
                 document.getElementById('customSetBanner').style.display = 'block';
 
                 if (!customSetInfo || customSetInfo.words.length === 0) {
@@ -1011,12 +1091,11 @@
                     showEmptyState('This custom set has no words yet.', 'customsets.html', 'Manage Custom Sets');
                     return;
                 }
-                deck = shuffleArray(customSetInfo.words
+                baseDeck = shuffleArray(customSetInfo.words
                     .map(w => questionData.find(q => q.word === w))
                     .filter(Boolean));
             } else {
                 const difficulty = urlParams.get('difficulty') || 'hard';
-
                 let selectedCategories = urlParams.getAll('category');
                 if (selectedCategories.length === 0) {
                     selectedCategories = ['verb', 'noun', 'adjective'];
@@ -1039,7 +1118,6 @@
                     if (quizDeck.length === 0) quizDeck = questionData;
                 }
 
-                // Adaptive ordering — keyed by the full word, matching recordAttempt storage
                 const weightedDeck = quizDeck.map(wordObj => {
                     let weight = 1;
                     const wordSrsData = tracker.data[wordObj.word];
@@ -1057,6 +1135,7 @@
                 });
 
                 const maxWords = Math.min(requestedLength, weightedDeck.length);
+                const deck = [];
                 while (deck.length < maxWords && weightedDeck.length > 0) {
                     const totalWeight = weightedDeck.reduce((sum, item) => sum + item.weight, 0);
                     let picked = false;
@@ -1082,28 +1161,15 @@
                         weightedDeck.splice(weightedDeck.length - 1, 1);
                     }
                 }
+                baseDeck = deck;
             }
 
-            if (deck.length === 0) {
-                showEmptyState('No cards match your selection.', '../index.html', 'Return Home');
+            if (baseDeck.length === 0) {
+                showEmptyState('No words match your selection.', '../index.html', 'Return Home');
                 return;
             }
 
-            if (style === 'flip') {
-                flashcard.classList.add('flip-mode');
-                flashcard.innerHTML = '<div class="face face-front" id="faceFront"></div>' +
-                    '<div class="face face-back" id="faceBack"></div>';
-                faceFrontEl = document.getElementById('faceFront');
-                faceBackEl = document.getElementById('faceBack');
-                sessionDeck = deck;
-                totalEl.textContent = sessionDeck.length;
-                renderFlipCard();
-                return;
-            }
-
-            // distractor pools for A/B/C/D (built from every loaded word)
-            const meaningPool = [];
-            const wordPool = [];
+            // Distractor pool preparation
             const seenMeanings = new Set();
             const seenWords = new Set();
             questionData.forEach(q => {
@@ -1118,17 +1184,13 @@
                 }
             });
 
-            const types = ask === 'mixed' ? ['meaning', 'word'] : [ask];
-            const cap = deck.length * types.length;
-            const questionCount = Math.max(1, Math.min(requestedLength, cap));
-            questions = buildQuestions(deck, questionCount, types, meaningPool, wordPool);
-
-            if (questions.length === 0) {
-                showEmptyState('Not enough words to build answer options.', '../index.html', 'Return Home');
-                return;
+            if (style === 'flip') {
+                setupFlipDeck();
+                renderFlipCard();
+            } else {
+                setupMcqDeck();
+                renderQuestion();
             }
-            totalEl.textContent = questions.length;
-            renderQuestion();
         })();
     </script>
 </body>
