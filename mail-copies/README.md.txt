@@ -88,4 +88,15 @@ regenerate with `python3 tools/sync_mail_copies.py --write`.
 
 - **Data Management**: The app uses split, dynamically fetched Javascript chunks (inside `app/data/`) to load thousands of vocabulary words efficiently. `dataManager.js` handles loading only the required chunks via script injection to preserve memory and UI performance while maintaining local file system compatibility.
 - **State passing**: Quiz configurations from `index.html` are passed to the quiz pages (`quiz.html` or `quiz-meaning.html`) via URL parameters (GET request).
-- **Local Storage**: Your quiz statistics and progress are saved using the browser's `localStorage` API, allowing your data to persist between sessions without needing a backend server.
+- **Local Storage**: Your quiz statistics and progress are saved using the browser's `localStorage` API, allowing you to persist them between sessions without needing a backend server.
+
+## Recreating the app
+
+From a folder containing the mail-safe mirror, run:
+
+```text
+powershell -ExecutionPolicy Bypass -File .\rebuild-app.ps1
+```
+
+The restore script auto-detects mirrored or flat layout and verifies restored files against `MANIFEST.txt`. For manual reconstruction, strip `.txt` and place files according to `mail-copies/README.md`.
+

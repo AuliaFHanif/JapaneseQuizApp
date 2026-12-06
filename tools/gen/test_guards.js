@@ -156,12 +156,17 @@ const shippedSources = [
     path.join(root, 'README.md'),
     ...fs.readdirSync(app).filter(name => name.endsWith('.html')).map(name => path.join(app, name)),
     ...fs.readdirSync(app).filter(name => name.endsWith('.js')).map(name => path.join(app, name)),
-    ...walkFiles(path.join(app, 'data'), '.js')
+    ...walkFiles(path.join(app, 'data'), '.js'),
+    path.join(root, 'tools', 'rebuild-app.ps1')
 ].sort();
 const mailPairs = shippedSources.map(source => {
     const relative = path.relative(root, source);
-    return [source, path.join(mailDir, relative + '.txt')];
+    const copy = source === path.join(root, 'tools', 'rebuild-app.ps1')
+        ? path.join(mailDir, 'rebuild-app.ps1.txt')
+        : path.join(mailDir, relative + '.txt');
+    return [source, copy];
 });
+check('mail copy pair count is 31', mailPairs.length === 31, `${mailPairs.length} pairs`);
 const mailFailures = [];
 const expectedCopies = new Set(mailPairs.map(([, copy]) => copy));
 for (const [source, copy] of mailPairs) {
@@ -171,6 +176,7 @@ for (const [source, copy] of mailPairs) {
     }
 }
 for (const copy of walkFiles(mailDir, '.txt')) {
+    if (path.basename(copy) === 'MANIFEST.txt') continue;
     if (!expectedCopies.has(copy)) {
         mailFailures.push(`stale mail copy ${path.relative(root, copy).replace(/\\/g, '/')} has no shipped source`);
     }

@@ -22,11 +22,12 @@ def sha256(path: Path) -> str:
 
 
 def shipped_sources() -> list[Path]:
-    """Return exactly the files in the shipped product set, with no tooling files."""
+    """Derive the shipped product set, then include the restore tool delivered with it."""
     sources = [REPO / "index.html", REPO / "README.md"]
     sources.extend(sorted((REPO / "app").glob("*.html")))
     sources.extend(sorted((REPO / "app").glob("*.js")))
     sources.extend(sorted((REPO / "app" / "data").glob("*.js")))
+    sources.append(REPO / "tools" / "rebuild-app.ps1")
     return sorted(set(path for path in sources if path.is_file()), key=lambda path: path.relative_to(REPO).as_posix())
 
 
@@ -34,14 +35,17 @@ def pairs() -> list[tuple[Path, Path]]:
     mirrored_pairs = []
     for source in shipped_sources():
         relative = source.relative_to(REPO)
-        copy = MAIL_DIR / relative.parent / (relative.name + ".txt")
+        if source == REPO / "tools" / "rebuild-app.ps1":
+            copy = MAIL_DIR / "rebuild-app.ps1.txt"
+        else:
+            copy = MAIL_DIR / relative.parent / (relative.name + ".txt")
         mirrored_pairs.append((source, copy))
     return mirrored_pairs
 
 
 def all_copies() -> list[Path]:
     return sorted(
-        (copy for copy in MAIL_DIR.rglob("*.txt") if copy.is_file()),
+        (copy for copy in MAIL_DIR.rglob("*.txt") if copy.is_file() and copy.name != "MANIFEST.txt"),
         key=lambda path: path.relative_to(MAIL_DIR).as_posix(),
     )
 
@@ -82,12 +86,36 @@ def check_pairs() -> int:
         print(f"FAIL  {copy_label} - stale copy has no shipped source")
 
     total = len(pairs())
+    manifest_path = MAIL_DIR / "MANIFEST.txt"
+    if manifest_path.is_file():
+        if manifest_path.read_text(encoding="utf-8") == manifest_text():
+            print(f"PASS  mail-copies/MANIFEST.txt - {total} files")
+        else:
+            mismatches += 1
+            issues.append("STALE MANIFEST mail-copies/MANIFEST.txt")
+            print("FAIL  mail-copies/MANIFEST.txt - stale manifest")
+    else:
+        mismatches += 1
+        issues.append("MISSING mail-copies/MANIFEST.txt")
+        print("FAIL  mail-copies/MANIFEST.txt - missing manifest")
+
     print(f"{checked}/{total} in sync")
     if mismatches:
         for issue in issues:
             print(issue, file=sys.stderr)
         return 1
     return 0
+
+
+def manifest_text() -> str:
+    lines = ["# SHA-256 manifest for shipped files"]
+    for source in shipped_sources():
+        relative = source.relative_to(REPO).as_posix()
+        if source == REPO / "tools" / "rebuild-app.ps1":
+            relative = "rebuild-app.ps1"
+        lines.append(f"{relative}\t{sha256(source)}")
+    lines.append(f"COUNT\t{len(shipped_sources())}")
+    return "\n".join(lines) + "\n"
 
 
 def main() -> int:
@@ -104,8 +132,12 @@ def main() -> int:
             if not source.is_file():
                 print(f"FAIL  missing source {source.relative_to(REPO).as_posix()}", file=sys.stderr)
                 continue
+            copy.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(source, copy)
             print(f"WROTE {copy.relative_to(REPO).as_posix()} <- {source.relative_to(REPO).as_posix()}")
+        manifest = MAIL_DIR / "MANIFEST.txt"
+        manifest.write_text(manifest_text(), encoding="utf-8", newline="")
+        print(f"WROTE {manifest.relative_to(REPO).as_posix()} - {len(pairs())} shipped files")
     return check_pairs()
 
 
