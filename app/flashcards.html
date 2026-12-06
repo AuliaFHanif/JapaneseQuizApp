@@ -1107,10 +1107,8 @@
                     selectedCategories.includes(k.category) &&
                     allowedDifficulties.includes(k.difficulty)
                 );
-                if (quizDeck.length === 0) {
-                    quizDeck = questionData.filter(k => k.level === selectedLevel && allowedDifficulties.includes(k.difficulty));
-                    if (quizDeck.length === 0) quizDeck = questionData;
-                }
+                // No silent fallback: if these filters match nothing, say so via showEmptyState
+                // instead of quietly widening the deck behind the user's back.
 
                 // Priority scheduling from srs.js: due reviews first (most overdue first), then
                 // unseen words, then not-yet-due ones. New words are deliberately not capped.

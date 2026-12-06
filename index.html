@@ -150,6 +150,17 @@
             margin-top: -4px;
         }
 
+        .deck-preview {
+            min-height: 1.3em;
+            margin-top: 2px;
+            font-size: 0.85rem;
+            color: var(--text-light);
+        }
+
+        .deck-preview.warn {
+            color: var(--accent);
+        }
+
         .secondary-btn {
             flex: 1;
             padding: 12px;
@@ -262,6 +273,10 @@
                 <label>Word Category</label>
                 <div class="radio-group">
                     <label class="radio-btn">
+                        <input type="checkbox" id="category-all" checked>
+                        <span>All</span>
+                    </label>
+                    <label class="radio-btn">
                         <input type="checkbox" name="category" value="verb">
                         <span>Verb</span>
                     </label>
@@ -326,6 +341,7 @@
                 </div>
             </div>
 
+            <div class="deck-preview" id="deck-preview"></div>
             <button type="submit" id="submit-btn">Start Quiz</button>
             <div class="secondary-actions">
                 <a href="app/dictionary.html" class="secondary-btn">Dictionary</a>
@@ -372,11 +388,29 @@
         });
 
         // Update difficulty counts dynamically via dataManager
-        // The buckets are now exclusive (see difficulty_for() in tools/gen/emit.py): "Hard" is
-        // irregular-reading words, not "everything". Counts are per bucket, so the chip labelled
-        // Hard shows what selecting it will actually give you.
-        async function updateDifficultyCounts() {
+        // The buckets are exclusive (see difficulty_for() in tools/gen/emit.py): "Hard" is
+        // irregular-reading words, not "everything". Counts follow the level AND the category
+        // selection (they used to ignore categories), and the same numbers drive the deck-size
+        // preview next to Start so a filter that matches nothing is visible before you launch.
+        const CATEGORY_VALUES = ['verb', 'noun', 'adjective'];
+        const categoryBoxes = Array.from(document.querySelectorAll('input[name="category"]'));
+        const allCategoriesBox = document.getElementById('category-all');
+
+        function selectedCategories() {
+            const ticked = categoryBoxes.filter(i => i.checked).map(i => i.value);
+            return ticked.length ? ticked : CATEGORY_VALUES;   // nothing ticked = everything
+        }
+
+        function selectedDifficulty() {
+            const el = document.querySelector('input[name="difficulty"]:checked');
+            return el ? el.value : 'any';
+        }
+
+        async function updateCounts() {
             const level = document.querySelector('input[name="level"]:checked').value;
+            const categories = selectedCategories();
+            const difficulty = selectedDifficulty();
+
             ['any', 'easy', 'medium', 'hard'].forEach(k => {
                 document.getElementById('diff-' + k + '-label').innerText =
                     (k === 'any' ? 'Any' : k.charAt(0).toUpperCase() + k.slice(1)) + '\n(...)';
@@ -384,34 +418,66 @@
 
             try {
                 await dataManager.loadQuestionDataByLevel(level);
+                const pool = (typeof questionData === 'undefined' ? [] : questionData)
+                    .filter(w => w.level === level && categories.includes(w.category));
+
                 const counts = { easy: 0, medium: 0, hard: 0 };
+                pool.forEach(w => { if (counts[w.difficulty] !== undefined) counts[w.difficulty]++; });
 
-                if (typeof questionData !== 'undefined') {
-                    for (const word of questionData) {
-                        if (word.level === level && counts[word.difficulty] !== undefined) {
-                            counts[word.difficulty]++;
-                        }
-                    }
-                }
-
-                const total = counts.easy + counts.medium + counts.hard;
-                document.getElementById('diff-any-label').innerText = `Any\n(${total})`;
+                document.getElementById('diff-any-label').innerText = `Any\n(${pool.length})`;
                 document.getElementById('diff-easy-label').innerText = `Easy\n(${counts.easy})`;
                 document.getElementById('diff-medium-label').innerText = `Medium\n(${counts.medium})`;
                 document.getElementById('diff-hard-label').innerText = `Hard\n(${counts.hard})`;
+
+                const preview = document.getElementById('deck-preview');
+                if (!preview) return;
+                const matching = difficulty === 'any' ? pool.length : (counts[difficulty] || 0);
+                const lengthEl = document.querySelector('input[name="length"]:checked');
+                const perSession = parseInt(lengthEl ? lengthEl.value : '20', 10) || 20;
+
+                if (matching === 0) {
+                    preview.classList.add('warn');
+                    preview.textContent = 'No words match these filters — loosen one before starting.';
+                } else {
+                    preview.classList.remove('warn');
+                    preview.textContent = matching + (matching === 1 ? ' word matches' : ' words match') +
+                        ' · ' + Math.min(perSession, matching) + ' this session';
+                }
             } catch (err) {
                 console.error('Failed to load level data for count update', err);
             }
         }
 
+        // "All" is a master chip for the category checkboxes. It carries no name attribute, so it
+        // is never submitted; it exists so that "nothing ticked = everything" is visible.
+        if (allCategoriesBox) {
+            allCategoriesBox.addEventListener('change', () => {
+                if (allCategoriesBox.checked) categoryBoxes.forEach(i => { i.checked = false; });
+                else if (!categoryBoxes.some(i => i.checked)) allCategoriesBox.checked = true;
+                updateCounts();
+            });
+        }
+        categoryBoxes.forEach(input => {
+            input.addEventListener('change', () => {
+                if (allCategoriesBox) allCategoriesBox.checked = !categoryBoxes.some(i => i.checked);
+                updateCounts();
+            });
+        });
+
         const levelInputs = document.querySelectorAll('input[name="level"]');
         levelInputs.forEach(input => {
-            input.addEventListener('change', updateDifficultyCounts);
+            input.addEventListener('change', updateCounts);
+        });
+        document.querySelectorAll('input[name="length"]').forEach(input => {
+            input.addEventListener('change', updateCounts);
+        });
+        document.querySelectorAll('input[name="difficulty"]').forEach(input => {
+            input.addEventListener('change', updateCounts);
         });
 
         // Initial setup
         updateModeUI();
-        updateDifficultyCounts();
+        updateCounts();
     </script>
 </body>
 

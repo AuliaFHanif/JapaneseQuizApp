@@ -496,11 +496,9 @@
                     selectedCategories.includes(k.category) &&
                     allowedDifficulties.includes(k.difficulty)
                 );
-                if (quizDeck.length === 0) {
-                    // Fallback if no words match the selected category for this level
-                    quizDeck = questionData.filter(k => k.level === selectedLevel && allowedDifficulties.includes(k.difficulty));
-                    if (quizDeck.length === 0) quizDeck = questionData;
-                }
+                // No silent fallback: if these filters match nothing, say so. Previously the page
+                // quietly dropped the category filter (and then every filter) and started a deck
+                // the user never asked for.
 
                 // Priority scheduling from srs.js: due reviews first (most overdue first), then
                 // unseen words, then not-yet-due ones. Replaces the old lifetime-accuracy
