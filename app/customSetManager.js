@@ -5,11 +5,8 @@ const customSetManager = (function () {
     const STORAGE_KEY = 'kanji_custom_sets';
 
     function getAllSets() {
-        try {
-            return JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
-        } catch (e) {
-            return [];
-        }
+        const result = StorageUtils.parse(STORAGE_KEY, []);
+        return Array.isArray(result.value) ? result.value : [];
     }
 
     function saveAllSets(sets) {
@@ -71,6 +68,33 @@ const customSetManager = (function () {
         return true;
     }
 
+    function addWordsToSet(id, wordsArray) {
+        if (!Array.isArray(wordsArray) || wordsArray.length === 0) return false;
+        const sets = getAllSets();
+        const set = sets.find(s => s.id === id);
+        if (!set) return false;
+        let addedCount = 0;
+        wordsArray.forEach(word => {
+            if (word && !set.words.includes(word)) {
+                set.words.push(word);
+                addedCount++;
+            }
+        });
+        if (addedCount > 0) {
+            saveAllSets(sets);
+        }
+        return addedCount;
+    }
+
+    function clearSet(id) {
+        const sets = getAllSets();
+        const set = sets.find(s => s.id === id);
+        if (!set) return false;
+        set.words = [];
+        saveAllSets(sets);
+        return true;
+    }
+
     return {
         STORAGE_KEY,
         getAllSets,
@@ -80,6 +104,8 @@ const customSetManager = (function () {
         getSet,
         renameSet,
         addWordToSet,
-        removeWordFromSet
+        addWordsToSet,
+        removeWordFromSet,
+        clearSet
     };
 })();

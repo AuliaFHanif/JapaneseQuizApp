@@ -282,7 +282,8 @@
                 <a href="../index.html"
                     style="text-decoration: none; color: var(--text-light); font-size: 1.4rem; transition: color 0.2s;"
                     onmouseover="this.style.color='var(--text-sepia)'"
-                    onmouseout="this.style.color='var(--text-light)'">&larr;</a>
+                    onmouseout="this.style.color='var(--text-light)'"
+                    onclick="return confirm('Leave this session? Cards you have already answered are saved.')">&larr;</a>
                 <h1 id="page-title">Kanji</h1>
             </div>
             <div class="score-board"><span id="question-progress">Question 1</span> &middot; <span id="score">0</span> / <span id="total-questions">0</span> correct</div>
@@ -312,6 +313,7 @@
         </main>
     </div>
 
+    <script src="storage.js"></script>
     <script src="KanjiBank.js"></script>
     <script src="srs.js"></script>
     <script src="dataManager.js"></script>
@@ -516,6 +518,8 @@
             const form = document.getElementById('quiz-form');
             const input = document.getElementById('answer-input');
             const submitBtn = document.getElementById('submit-btn');
+            input.addEventListener('compositionstart', () => { input.composing = true; });
+            input.addEventListener('compositionend', () => { input.composing = false; });
             const hiraganaDisplay = document.getElementById('hiragana-display');
             const feedback = document.getElementById('feedback');
             const scoreElement = document.getElementById('score');
@@ -679,7 +683,8 @@
                 // never let a quota error take down the summary screen.
                 if (!isCustomMode) {
                     try {
-                        const existingSessions = JSON.parse(localStorage.getItem('kanji_session_logs') || '[]');
+                        const existingResult = StorageUtils.parse('kanji_session_logs', []);
+                        const existingSessions = Array.isArray(existingResult.value) ? existingResult.value : [];
                         existingSessions.push({
                             level: selectedLevel,
                             date: new Date().toISOString(),
@@ -820,6 +825,7 @@
             }
 
             form.addEventListener('submit', (e) => {
+                if (e.isComposing || e.keyCode === 229) return;
                 e.preventDefault();
                 if (isAnimating) return;
 
@@ -834,6 +840,7 @@
             // Enter moves past the feedback — the answer input is disabled there, so the form
             // submit path cannot fire. Guarded by awaitingNext so it cannot double-advance.
             document.addEventListener('keydown', (e) => {
+                if (e.isComposing || e.keyCode === 229) return;
                 if (e.key === 'Enter' && awaitingNext) {
                     e.preventDefault();
                     advance();

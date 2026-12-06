@@ -364,6 +364,7 @@
             <h1>Word Detail</h1>
             <div class="header-actions">
                 <a href="customsets.html" class="btn">Custom Sets</a>
+                <a href="../index.html" class="btn">Return Home</a>
                 <a href="stats.html" class="btn">Back to Stats</a>
             </div>
         </header>
@@ -376,6 +377,7 @@
     <div class="toast" id="toast"></div>
 
     <!-- Include the shared data containing questionData and kanjiDictionary -->
+    <script src="storage.js"></script>
     <script src="KanjiBank.js"></script>
     <script src="srs.js"></script>
     <script src="dataManager.js"></script>
@@ -403,8 +405,8 @@
                     sets.forEach(s => {
                         const already = s.words.includes(word);
                         html += `
-                            <div class="set-picker-item ${already ? 'added' : ''}" data-set-id="${s.id}">
-                                <span>${s.name}</span>
+                            <div class="set-picker-item ${already ? 'added' : ''}" data-set-id="${StorageUtils.escapeHtml(s.id)}">
+                                <span>${StorageUtils.escapeHtml(s.name)}</span>
                                 <span class="item-badge">${already ? '✓ Added' : '+ Add'}</span>
                             </div>
                         `;
@@ -438,7 +440,10 @@
                     showToast(`Created "${name}" and added "${word}"`);
                     render();
                 });
+                nameInput.addEventListener('compositionstart', () => { nameInput.composing = true; });
+                nameInput.addEventListener('compositionend', () => { nameInput.composing = false; });
                 nameInput.addEventListener('keydown', (e) => {
+                    if (e.isComposing || e.keyCode === 229) return;
                     if (e.key === 'Enter') {
                         e.stopPropagation();
                         picker.querySelector('.create-and-add').click();

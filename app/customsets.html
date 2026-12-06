@@ -795,6 +795,7 @@
 
     <div class="toast" id="toast"></div>
 
+    <script src="storage.js"></script>
     <script src="KanjiBank.js"></script>
     <script src="dataManager.js"></script>
     <script src="customSetManager.js"></script>
@@ -832,9 +833,12 @@
 
         /* ------------------- Dashboard Rendering ------------------- */
         function renderSetList() {
+            const setsResult = StorageUtils.parse('kanji_custom_sets', []);
             const sets = customSetManager.getAllSets();
+            const notice = setsResult.corrupt ? '<p style="margin: 12px 0; color: var(--text-light); font-size: 0.9rem;">Could not read your saved custom sets - starting from empty. Your previous data has not been deleted. (kanji_custom_sets)</p>' : '';
+
             if (sets.length === 0) {
-                setListEl.innerHTML = `
+                setListEl.innerHTML = notice + `
                     <div class="empty-state">
                         <h3>No Custom Sets Yet</h3>
                         <p>Build your own study lists for JLPT vocabulary, textbook chapters, or tricky kanji.</p>
@@ -844,7 +848,7 @@
                 return;
             }
 
-            setListEl.innerHTML = '';
+            setListEl.innerHTML = notice;
             sets.forEach(set => {
                 const card = document.createElement('div');
                 card.className = 'set-card';
@@ -951,9 +955,12 @@
             }
 
             input.addEventListener('keydown', (e) => {
+                if (e.isComposing || e.keyCode === 229) return;
                 if (e.key === 'Enter') commit();
                 else if (e.key === 'Escape') cancel();
             });
+            input.addEventListener('compositionstart', () => { input.composing = true; });
+            input.addEventListener('compositionend', () => { input.composing = false; });
             input.addEventListener('blur', commit);
         }
 
@@ -1030,6 +1037,10 @@
             }
         });
 
+        studioTitleInput.addEventListener('compositionstart', () => { studioTitleInput.composing = true; });
+        studioTitleInput.addEventListener('compositionend', () => { studioTitleInput.composing = false; });
+        studioSearchInput.addEventListener('compositionstart', () => { studioSearchInput.composing = true; });
+        studioSearchInput.addEventListener('compositionend', () => { studioSearchInput.composing = false; });
         studioTitleInput.addEventListener('change', () => {
             if (activeSetId) {
                 const val = studioTitleInput.value.trim();

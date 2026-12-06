@@ -264,6 +264,7 @@ button:hover, .btn:hover {
         <div class="pagination" id="pagNever"></div>
     </div>
 
+    <script src="storage.js"></script>
     <script src="KanjiBank.js"></script>
     <script src="srs.js"></script>
     <script src="dataManager.js"></script>
@@ -273,9 +274,22 @@ button:hover, .btn:hover {
         await dataManager.loadAllQuestionData();
 
         const storageKey = 'kanji_srs_data';
-        const rawData = localStorage.getItem(storageKey);
-        const data = rawData ? JSON.parse(rawData) : {};
-        
+        const srsResult = StorageUtils.parse(storageKey, {});
+        const data = srsResult.value && typeof srsResult.value === 'object' ? srsResult.value : {};
+        if (srsResult.corrupt) {
+            const notice = '<p style="margin: 12px 0; color: var(--text-light); font-size: 0.9rem;">Could not read your saved progress - starting from zero. Your previous data has not been deleted. (kanji_srs_data)</p>';
+            const anchor = document.querySelector('.stats-summary')
+                || document.querySelector('main')
+                || document.body;
+            try {
+                if (anchor && typeof anchor.insertAdjacentHTML === 'function') {
+                    anchor.insertAdjacentHTML('beforebegin', notice);
+                }
+            } catch (noticeError) {
+                // Counts must still render even if the corrupt-state notice cannot be inserted.
+            }
+        }
+
         const rememberedEl = document.getElementById('totalRemembered');
         const learningEl = document.getElementById('totalLearning');
         const neverEl = document.getElementById('totalNever');

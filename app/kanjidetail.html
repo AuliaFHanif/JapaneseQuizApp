@@ -213,6 +213,7 @@
         <header>
             <h1>Kanji Detail</h1>
             <a href="stats.html" class="btn">Back to Stats</a>
+            <a href="../index.html" class="btn">Return Home</a>
         </header>
 
         <div id="content">
@@ -221,6 +222,7 @@
     </div>
 
     <!-- Include the shared data containing questionData and kanjiDictionary -->
+    <script src="storage.js"></script>
     <script src="KanjiBank.js"></script>
     <script src="srs.js"></script>
     <script src="dataManager.js"></script>
@@ -290,7 +292,11 @@
 
                 // SRS progress is stored per vocabulary WORD, so looking up the bare kanji never
                 // matched anything. Aggregate the words that contain this kanji instead.
-                const srsData = JSON.parse(localStorage.getItem('kanji_srs_data') || '{}');
+                const srsResult = StorageUtils.parse('kanji_srs_data', {});
+                const srsData = srsResult.value && typeof srsResult.value === 'object' ? srsResult.value : {};
+                if (srsResult.corrupt) {
+                    document.getElementById('content').insertAdjacentHTML('afterbegin', '<p style="margin: 12px 0; color: var(--text-light); font-size: 0.9rem;">Could not read your saved progress - starting from zero. Your previous data has not been deleted. (kanji_srs_data)</p>');
+                }
                 const srsSection = document.getElementById('srsScore');
                 const isRemembered = st => SRS.isRemembered(SRS.normalize(st));
                 const practised = relatedWords.filter(q => srsData[q.word]);

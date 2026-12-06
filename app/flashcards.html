@@ -535,7 +535,7 @@
             </div>
             <div style="display: flex; align-items: center; gap: 14px;">
                 <div class="score-board"><span id="known">0</span> / <span id="total-questions">0</span> correct</div>
-                <a href="../index.html" class="btn small" id="navReturnHomeBtn">Return Home</a>
+                <a href="../index.html" class="btn small" id="navReturnHomeBtn" onclick="return confirm('Leave this session? Cards you have already answered are saved.')">Return Home</a>
             </div>
         </header>
 
@@ -568,6 +568,7 @@
         <div id="feedback" class="feedback"></div>
     </div>
 
+    <script src="storage.js"></script>
     <script src="KanjiBank.js"></script>
     <script src="srs.js"></script>
     <script src="dataManager.js"></script>
@@ -936,7 +937,8 @@
             // and never let a quota error take down the summary screen.
             if (!isCustomMode) {
                 try {
-                    const existingSessions = JSON.parse(localStorage.getItem('kanji_session_logs') || '[]');
+                    const existingResult = StorageUtils.parse('kanji_session_logs', []);
+                    const existingSessions = Array.isArray(existingResult.value) ? existingResult.value : [];
                     existingSessions.push({
                         level: (new URLSearchParams(window.location.search).get('level') || 'N5'),
                         date: new Date().toISOString(),

@@ -20,6 +20,16 @@ const dataManager = (function() {
         });
     }
 
+    const basePath = (function() {
+        const scripts = document.getElementsByTagName('script');
+        for (let s of scripts) {
+            if (s.src && s.src.includes('dataManager.js')) {
+                return s.src.substring(0, s.src.lastIndexOf('/') + 1) + 'data/';
+            }
+        }
+        return 'data/';
+    })();
+
     async function loadChunk(chunkName) {
         if (loadedChunks.has(chunkName)) {
             return window[`questionData_${chunkName}`];
@@ -29,7 +39,7 @@ const dataManager = (function() {
             return loadingPromises[chunkName];
         }
 
-        loadingPromises[chunkName] = loadScript(`data/questionData_${chunkName}.js`)
+        loadingPromises[chunkName] = loadScript(`${basePath}questionData_${chunkName}.js`)
             .then(() => {
                 loadedChunks.add(chunkName);
                 const data = window[`questionData_${chunkName}`];
