@@ -10,14 +10,17 @@
     <style>
         :root {
             --bg-sepia: #f9f6f0;
+            --surface-sepia: #fdfbf7;
             --text-sepia: #4a3f35;
             --text-light: #8c7e71;
             --border-sepia: #dcd3c6;
+            --border-light: #ece5da;
             --accent: #b25d38;
+            --accent-soft: rgba(178, 93, 56, 0.08);
+            --success: #5b7a5b;
             --font-jp: "Hiragino Mincho ProN", "Hiragino Mincho Pro", "Yu Mincho", "MS PMincho", serif;
-
-            /* Apple system font stack */
             --font-system: -apple-system, BlinkMacSystemFont, "San Francisco", "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+            --shadow-subtle: 0 4px 18px rgba(74, 63, 53, 0.06);
         }
 
         * {
@@ -31,32 +34,151 @@
             -webkit-font-smoothing: antialiased;
             min-height: 100vh;
             display: flex;
-            justify-content: center;
             align-items: center;
+            justify-content: center;
             background-color: var(--bg-sepia);
             color: var(--text-sepia);
+            padding: 24px 40px;
         }
 
         .container {
             width: 100%;
-            max-width: 520px;
-            padding: 24px;
-            text-align: center;
+            max-width: 1060px;
+            animation: softFadeIn 0.45s ease-out;
         }
 
-        h1 {
+        /* Desktop Header Bar */
+        .top-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 24px;
+            padding-bottom: 22px;
+            margin-bottom: 26px;
+            border-bottom: 1px solid var(--border-sepia);
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .brand-seal {
+            width: 46px;
+            height: 46px;
+            border-radius: 10px;
+            background: var(--accent-soft);
+            border: 1px solid rgba(178, 93, 56, 0.25);
+            display: grid;
+            place-items: center;
             font-family: var(--font-jp);
-            font-size: 2.75rem;
-            font-weight: 400;
-            margin-bottom: 24px;
-            color: var(--text-sepia);
-            animation: softFadeIn 0.8s ease-out;
+            font-size: 1.45rem;
+            color: var(--accent);
+            flex-shrink: 0;
         }
 
-        form {
+        .brand-text h1 {
+            font-family: var(--font-jp);
+            font-size: 1.95rem;
+            font-weight: 400;
+            color: var(--text-sepia);
+            line-height: 1.1;
+            letter-spacing: -0.01em;
+        }
+
+        .brand-subtitle {
+            font-size: 0.84rem;
+            color: var(--text-light);
+            margin-top: 2px;
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .srs-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 8px 14px;
+            border-radius: 999px;
+            background: rgba(91, 122, 91, 0.08);
+            border: 1px solid rgba(91, 122, 91, 0.25);
+            color: var(--text-sepia);
+            font-size: 0.83rem;
+            text-decoration: none;
+            font-variant-numeric: tabular-nums;
+            transition: all 0.18s ease;
+        }
+
+        .srs-pill:hover {
+            border-color: var(--success);
+            background: rgba(91, 122, 91, 0.13);
+        }
+
+        .srs-pill strong {
+            color: var(--success);
+            font-weight: 600;
+        }
+
+        .top-nav {
+            display: flex;
+            gap: 10px;
+        }
+
+        .nav-btn {
+            padding: 10px 18px;
+            font-size: 0.9rem;
+            font-family: var(--font-system);
+            font-weight: 500;
+            color: var(--text-sepia);
+            background: var(--surface-sepia);
+            border: 1px solid var(--border-sepia);
+            border-radius: 8px;
+            text-decoration: none;
+            transition: all 0.18s ease;
+            white-space: nowrap;
+        }
+
+        .nav-btn:hover {
+            background: #f4efe6;
+            border-color: var(--text-sepia);
+            transform: translateY(-1px);
+        }
+
+        /* Two-Column Desktop Studio Grid */
+        form.setup-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 26px;
+            align-items: stretch;
+        }
+
+        .panel {
+            background: var(--surface-sepia);
+            border: 1px solid var(--border-sepia);
+            border-radius: 16px;
+            padding: 20px;
+            box-shadow: var(--shadow-subtle);
             display: flex;
             flex-direction: column;
             gap: 16px;
+        }
+
+        .panel-heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.78rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--text-light);
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--border-light);
         }
 
         .form-group {
@@ -67,8 +189,9 @@
 
         .form-group>label {
             font-size: 0.78rem;
+            font-weight: 600;
             color: var(--text-light);
-            margin-bottom: 8px;
+            margin-bottom: 7px;
             text-transform: uppercase;
             letter-spacing: 0.05em;
         }
@@ -98,16 +221,20 @@
         .radio-btn span {
             flex: 1;
             display: flex;
+            flex-direction: column;
             align-items: center;
             justify-content: center;
-            padding: 8px 6px;
+            padding: 11px 10px;
             text-align: center;
+            background: var(--bg-sepia);
             border: 1px solid var(--border-sepia);
-            border-radius: 6px;
+            border-radius: 9px;
             color: var(--text-light);
-            transition: all 0.2s ease;
-            font-size: 0.9rem;
-            line-height: 1.3;
+            transition: all 0.18s ease;
+            font-size: 0.92rem;
+            font-weight: 500;
+            line-height: 1.35;
+            font-variant-numeric: tabular-nums;
         }
 
         .radio-btn input:checked~span {
@@ -116,68 +243,219 @@
             border-color: var(--text-sepia);
         }
 
+        .radio-btn input:focus-visible~span {
+            outline: 2px solid var(--accent);
+            outline-offset: 2px;
+        }
+
         .radio-btn:hover span {
             border-color: var(--text-sepia);
             color: var(--text-sepia);
         }
 
-        button[type="submit"] {
-            margin-top: 6px;
-            padding: 13px;
-            font-size: 1.05rem;
-            font-family: var(--font-system);
-            background: var(--text-sepia);
+        .radio-btn input:checked~span:hover {
             color: var(--bg-sepia);
-            border: none;
-            border-radius: 8px;
-            cursor: pointer;
-            transition: transform 0.2s ease, background 0.2s ease;
-            /* Stay reachable: the form is taller than a laptop viewport, so pin the CTA. */
-            position: sticky;
-            bottom: 12px;
-            z-index: 10;
-            box-shadow: 0 8px 20px rgba(74, 63, 53, 0.18);
         }
 
-        button[type="submit"]:hover {
-            background: var(--accent);
-            transform: scale(1.02);
+        /* Compact JLPT Level Tiles */
+        .level-btn {
+            flex-basis: 0;
         }
 
-        .secondary-actions {
+        .level-btn span {
+            height: 68px;
+            min-height: 44px;
+            padding: 8px;
+            font-family: var(--font-jp);
+            font-size: 1.15rem;
+            font-weight: 500;
+            line-height: 1.1;
+        }
+
+
+
+        .checkbox-btn span {
+            flex-direction: row;
+            gap: 7px;
+        }
+
+        .checkbox-btn span::before {
+            content: "";
+            width: 12px;
+            height: 12px;
+            border: 1.5px solid currentColor;
+            border-radius: 3px;
+            opacity: 0.6;
+            flex-shrink: 0;
+        }
+
+        .checkbox-btn input:checked~span::before {
+            content: "✓";
+            border-color: transparent;
+            opacity: 1;
+            font-size: 0.8rem;
+            line-height: 12px;
+            font-weight: 700;
+        }
+
+        /* Mode Selector Cards */
+        .mode-list {
             display: flex;
-            gap: 15px;
-            margin-top: -4px;
+            flex-direction: column;
+            gap: 8px;
+            width: 100%;
+        }
+
+        .mode-card {
+            display: flex;
+            position: relative;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        .mode-card input {
+            position: absolute;
+            opacity: 0;
+            height: 0;
+            width: 0;
+        }
+
+        .mode-card-body {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 2px;
+            padding: 9px 14px;
+            background: var(--bg-sepia);
+            border: 1px solid var(--border-sepia);
+            border-radius: 10px;
+            text-align: left;
+            transition: all 0.18s ease;
+        }
+
+        .mode-card-title {
+            font-size: 0.96rem;
+            font-weight: 600;
+            color: var(--text-sepia);
+        }
+
+        .mode-card-desc {
+            font-size: 0.82rem;
+            color: var(--text-light);
+            line-height: 1.35;
+        }
+
+        .mode-card:hover .mode-card-body {
+            border-color: var(--text-sepia);
+        }
+
+        .mode-card input:checked~.mode-card-body {
+            background: var(--text-sepia);
+            border-color: var(--text-sepia);
+        }
+
+        .mode-card input:checked~.mode-card-body .mode-card-title {
+            color: var(--bg-sepia);
+        }
+
+        .mode-card input:checked~.mode-card-body .mode-card-desc {
+            color: rgba(249, 246, 240, 0.78);
+        }
+
+        .mode-card input:focus-visible~.mode-card-body {
+            outline: 2px solid var(--accent);
+            outline-offset: 2px;
+        }
+
+        .flashcard-options {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            padding: 10px;
+            background: var(--accent-soft);
+            border: 1px solid rgba(178, 93, 56, 0.22);
+            border-radius: 10px;
+        }
+
+        .flashcard-options .form-group {
+            display: grid;
+            grid-template-columns: 118px minmax(0, 1fr);
+            align-items: center;
+        }
+
+        .flashcard-options .form-group>label {
+            margin-bottom: 0;
+            font-size: 0.68rem;
+            letter-spacing: 0.04em;
+        }
+
+        .flashcard-options .radio-group {
+            gap: 6px;
+        }
+
+        .flashcard-options .radio-btn span {
+            min-height: 44px;
+            padding: 6px 4px;
+            font-size: 0.82rem;
+        }
+
+        .flashcard-options.inactive {
+            opacity: 0.45;
+            pointer-events: none;
+        }
+
+        .panel-footer {
+            margin-top: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            padding-top: 8px;
+            border-top: 1px solid var(--border-light);
         }
 
         .deck-preview {
             min-height: 1.3em;
-            margin-top: 2px;
-            font-size: 0.85rem;
+            font-size: 0.86rem;
             color: var(--text-light);
+            text-align: center;
+            font-variant-numeric: tabular-nums;
         }
 
         .deck-preview.warn {
             color: var(--accent);
-        }
-
-        .secondary-btn {
-            flex: 1;
-            padding: 12px;
-            text-align: center;
-            font-size: 0.95rem;
-            font-family: var(--font-system);
             font-weight: 500;
-            color: var(--text-sepia);
-            border: 1px solid var(--border-sepia);
-            border-radius: 8px;
-            text-decoration: none;
-            transition: all 0.2s ease;
         }
 
-        .secondary-btn:hover {
-            background: rgba(0, 0, 0, 0.03);
-            border-color: var(--text-sepia);
+        button[type="submit"] {
+            width: 100%;
+            padding: 15px 20px;
+            font-size: 1.04rem;
+            font-weight: 600;
+            font-family: var(--font-system);
+            background: var(--text-sepia);
+            color: var(--bg-sepia);
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: transform 0.18s ease, background 0.18s ease, opacity 0.18s ease;
+        }
+
+        button[type="submit"]:hover:not(:disabled) {
+            background: var(--accent);
+            transform: translateY(-1px);
+        }
+
+        button[type="submit"]:disabled {
+            opacity: 0.45;
+            cursor: not-allowed;
+        }
+
+        .shortcut-hint {
+            text-align: center;
+            font-size: 0.76rem;
+            color: var(--text-light);
+            opacity: 0.8;
         }
 
         @keyframes softFadeIn {
@@ -196,158 +474,198 @@
 
 <body>
     <div class="container">
-        <h1>Kanji Quiz App</h1>
-
-        <form action="app/quiz.html" method="GET" id="start-form">
-            <div class="form-group">
-                <label>JLPT Level</label>
-                <div class="radio-group">
-                    <label class="radio-btn">
-                        <input type="radio" name="level" value="N5" checked>
-                        <span>N5</span>
-                    </label>
-                    <label class="radio-btn">
-                        <input type="radio" name="level" value="N4">
-                        <span>N4</span>
-                    </label>
-                    <label class="radio-btn">
-                        <input type="radio" name="level" value="N3">
-                        <span>N3</span>
-                    </label>
-                    <label class="radio-btn">
-                        <input type="radio" name="level" value="N2">
-                        <span>N2</span>
-                    </label>
-                    <label class="radio-btn">
-                        <input type="radio" name="level" value="N1">
-                        <span>N1</span>
-                    </label>
+        <header class="top-header">
+            <div class="brand">
+                <div class="brand-seal" aria-hidden="true">漢</div>
+                <div class="brand-text">
+                    <h1>Kanji Quiz App</h1>
+                    <p class="brand-subtitle">JLPT N5–N1 Kanji &amp; Vocabulary Practice</p>
                 </div>
             </div>
+            <div class="header-right">
+                <a href="app/stats.html" class="srs-pill" id="srs-summary-pill" title="View your progress">
+                    <span><strong id="pill-remembered">0</strong> remembered</span>
+                    <span>&middot;</span>
+                    <span id="pill-learning">0 learning</span>
+                </a>
+                <nav class="top-nav" aria-label="Primary">
+                    <a href="app/dictionary.html" class="nav-btn">Dictionary</a>
+                    <a href="app/customsets.html" class="nav-btn">Create Custom Question Sets</a>
+                    <a href="app/stats.html" class="nav-btn">Stats</a>
+                </nav>
+            </div>
+        </header>
 
-            <div class="form-group">
-                <label>Difficulty</label>
-                <div class="radio-group" id="difficulty-group">
-                    <label class="radio-btn">
-                        <input type="radio" name="difficulty" value="any" checked>
-                        <span id="diff-any-label">Any</span>
-                    </label>
-                    <label class="radio-btn">
-                        <input type="radio" name="difficulty" value="easy">
-                        <span id="diff-easy-label">Easy</span>
-                    </label>
-                    <label class="radio-btn">
-                        <input type="radio" name="difficulty" value="medium">
-                        <span id="diff-medium-label">Medium</span>
-                    </label>
-                    <label class="radio-btn">
-                        <input type="radio" name="difficulty" value="hard">
-                        <span id="diff-hard-label">Hard</span>
-                    </label>
+        <form action="app/quiz.html" method="GET" id="start-form" class="setup-grid">
+            <section class="panel" aria-label="Study Material">
+                <div class="panel-heading">
+                    <span>1 &middot; Study Material</span>
+                    <span id="level-srs-status"></span>
                 </div>
-            </div>
 
-            <div class="form-group">
-                <label>Number of Questions</label>
-                <div class="radio-group">
-                    <label class="radio-btn">
-                        <input type="radio" name="length" value="10" checked>
-                        <span>10</span>
-                    </label>
-                    <label class="radio-btn">
-                        <input type="radio" name="length" value="20">
-                        <span>20</span>
-                    </label>
-                    <label class="radio-btn">
-                        <input type="radio" name="length" value="50">
-                        <span>50</span>
-                    </label>
-                    <label class="radio-btn">
-                        <input type="radio" name="length" value="100">
-                        <span>100</span>
-                    </label>
+                <div class="form-group">
+                    <label>JLPT Level</label>
+                    <div class="radio-group">
+                        <label class="radio-btn level-btn">
+                            <input type="radio" name="level" value="N5" checked>
+                            <span>N5</span>
+                        </label>
+                        <label class="radio-btn level-btn">
+                            <input type="radio" name="level" value="N4">
+                            <span>N4</span>
+                        </label>
+                        <label class="radio-btn level-btn">
+                            <input type="radio" name="level" value="N3">
+                            <span>N3</span>
+                        </label>
+                        <label class="radio-btn level-btn">
+                            <input type="radio" name="level" value="N2">
+                            <span>N2</span>
+                        </label>
+                        <label class="radio-btn level-btn">
+                            <input type="radio" name="level" value="N1">
+                            <span>N1</span>
+                        </label>
+                    </div>
                 </div>
-            </div>
 
-            <div class="form-group">
-                <label>Word Category</label>
-                <div class="radio-group">
-                    <label class="radio-btn">
-                        <input type="checkbox" id="category-all" checked>
-                        <span>All</span>
-                    </label>
-                    <label class="radio-btn">
-                        <input type="checkbox" name="category" value="verb">
-                        <span>Verb</span>
-                    </label>
-                    <label class="radio-btn">
-                        <input type="checkbox" name="category" value="noun">
-                        <span>Noun</span>
-                    </label>
-                    <label class="radio-btn">
-                        <input type="checkbox" name="category" value="adjective">
-                        <span>Adjective</span>
-                    </label>
+                <div class="form-group">
+                    <label>Difficulty</label>
+                    <div class="radio-group" id="difficulty-group">
+                        <label class="radio-btn">
+                            <input type="radio" name="difficulty" value="any" checked>
+                            <span id="diff-any-label">Any</span>
+                        </label>
+                        <label class="radio-btn">
+                            <input type="radio" name="difficulty" value="easy">
+                            <span id="diff-easy-label">Easy</span>
+                        </label>
+                        <label class="radio-btn">
+                            <input type="radio" name="difficulty" value="medium">
+                            <span id="diff-medium-label">Medium</span>
+                        </label>
+                        <label class="radio-btn">
+                            <input type="radio" name="difficulty" value="hard">
+                            <span id="diff-hard-label">Hard</span>
+                        </label>
+                    </div>
                 </div>
-            </div>
 
-            <div class="form-group">
-                <label>Quiz Mode</label>
-                <div class="radio-group">
-                    <label class="radio-btn">
-                        <input type="radio" name="mode" value="reading" checked>
-                        <span>Reading</span>
-                    </label>
-                    <label class="radio-btn">
-                        <input type="radio" name="mode" value="meaning">
-                        <span>Reading + Meaning</span>
-                    </label>
-                    <label class="radio-btn">
-                        <input type="radio" name="mode" value="flashcards">
-                        <span>Flashcards</span>
-                    </label>
+                <div class="form-group">
+                    <label>Word Category</label>
+                    <div class="radio-group">
+                        <label class="radio-btn">
+                            <input type="checkbox" id="category-all" checked>
+                            <span>All</span>
+                        </label>
+                        <label class="radio-btn checkbox-btn">
+                            <input type="checkbox" name="category" value="verb">
+                            <span>Verb</span>
+                        </label>
+                        <label class="radio-btn checkbox-btn">
+                            <input type="checkbox" name="category" value="noun">
+                            <span>Noun</span>
+                        </label>
+                        <label class="radio-btn checkbox-btn">
+                            <input type="checkbox" name="category" value="adjective">
+                            <span>Adjective</span>
+                        </label>
+                    </div>
                 </div>
-            </div>
 
-            <div class="form-group" id="flashcard-style-group" style="display: none;">
-                <label>Flashcard Style</label>
-                <div class="radio-group">
-                    <label class="radio-btn">
-                        <input type="radio" name="style" value="flip" checked>
-                        <span>Flip Card</span>
-                    </label>
-                    <label class="radio-btn">
-                        <input type="radio" name="style" value="mcq">
-                        <span>Multiple Choice</span>
-                    </label>
+                <div class="form-group">
+                    <label>Session Length</label>
+                    <div class="radio-group">
+                        <label class="radio-btn">
+                            <input type="radio" name="length" value="10" checked>
+                            <span>10 questions</span>
+                        </label>
+                        <label class="radio-btn">
+                            <input type="radio" name="length" value="20">
+                            <span>20 questions</span>
+                        </label>
+                        <label class="radio-btn">
+                            <input type="radio" name="length" value="50">
+                            <span>50 questions</span>
+                        </label>
+                        <label class="radio-btn">
+                            <input type="radio" name="length" value="100">
+                            <span>100 questions</span>
+                        </label>
+                    </div>
                 </div>
-            </div>
+            </section>
 
-            <div class="form-group" id="flashcard-front-group" style="display: none;">
-                <label>Practice Direction</label>
-                <div class="radio-group">
-                    <label class="radio-btn">
-                        <input type="radio" name="front" value="word" checked>
-                        <span>日 &rarr; En</span>
-                    </label>
-                    <label class="radio-btn">
-                        <input type="radio" name="front" value="meaning">
-                        <span>En &rarr; 日</span>
-                    </label>
-                    <label class="radio-btn">
-                        <input type="radio" name="front" value="mixed">
-                        <span>Mixed</span>
-                    </label>
+            <section class="panel" aria-label="Quiz Mode">
+                <div class="panel-heading">2 &middot; Practice Mode</div>
+
+                <div class="form-group">
+                    <label>Mode</label>
+                    <div class="mode-list">
+                        <label class="mode-card">
+                            <input type="radio" name="mode" value="reading" checked>
+                            <span class="mode-card-body">
+                                <span class="mode-card-title">Reading</span>
+                                <span class="mode-card-desc">Type the hiragana or romaji reading for each word.</span>
+                            </span>
+                        </label>
+                        <label class="mode-card">
+                            <input type="radio" name="mode" value="meaning">
+                            <span class="mode-card-body">
+                                <span class="mode-card-title">Reading + Meaning</span>
+                                <span class="mode-card-desc">Recall both the kana reading and English meaning.</span>
+                            </span>
+                        </label>
+                        <label class="mode-card">
+                            <input type="radio" name="mode" value="flashcards">
+                            <span class="mode-card-body">
+                                <span class="mode-card-title">Flashcards</span>
+                                <span class="mode-card-desc">Flip cards or multiple choice with keyboard shortcuts.</span>
+                            </span>
+                        </label>
+                    </div>
                 </div>
-            </div>
 
-            <div class="deck-preview" id="deck-preview"></div>
-            <button type="submit" id="submit-btn">Start Quiz</button>
-            <div class="secondary-actions">
-                <a href="app/dictionary.html" class="secondary-btn">Dictionary</a>
-                <a href="app/customsets.html" class="secondary-btn">Custom Sets</a>
-                <a href="app/stats.html" class="secondary-btn">View Stats</a>
-            </div>
+                <div class="flashcard-options inactive" id="flashcard-options" aria-disabled="true">
+                    <div class="form-group" id="flashcard-style-group">
+                        <label>Flashcard Style</label>
+                        <div class="radio-group">
+                            <label class="radio-btn">
+                                <input type="radio" name="style" value="flip" checked>
+                                <span>Flip Card</span>
+                            </label>
+                            <label class="radio-btn">
+                                <input type="radio" name="style" value="mcq">
+                                <span>Multiple Choice</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group" id="flashcard-front-group">
+                        <label>Practice Direction</label>
+                        <div class="radio-group">
+                            <label class="radio-btn">
+                                <input type="radio" name="front" value="word" checked>
+                                <span>日 &rarr; En</span>
+                            </label>
+                            <label class="radio-btn">
+                                <input type="radio" name="front" value="meaning">
+                                <span>En &rarr; 日</span>
+                            </label>
+                            <label class="radio-btn">
+                                <input type="radio" name="front" value="mixed">
+                                <span>Mixed</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel-footer">
+                    <div class="deck-preview" id="deck-preview"></div>
+                    <button type="submit" id="submit-btn">Start Quiz</button>
+                    <div class="shortcut-hint">Press Enter to launch</div>
+                </div>
+            </section>
         </form>
     </div>
 
@@ -355,14 +673,18 @@
     <script>
         const form = document.getElementById('start-form');
         const submitBtn = document.getElementById('submit-btn');
+        const flashcardOptions = document.getElementById('flashcard-options');
         const flashcardStyleGroup = document.getElementById('flashcard-style-group');
         const flashcardFrontGroup = document.getElementById('flashcard-front-group');
 
         function updateModeUI() {
             const mode = document.querySelector('input[name="mode"]:checked').value;
             const isFlash = mode === 'flashcards';
-            flashcardStyleGroup.style.display = isFlash ? 'flex' : 'none';
-            flashcardFrontGroup.style.display = isFlash ? 'flex' : 'none';
+            flashcardOptions.classList.toggle('inactive', !isFlash);
+            flashcardOptions.setAttribute('aria-disabled', isFlash ? 'false' : 'true');
+            flashcardOptions.querySelectorAll('input').forEach(input => {
+                input.tabIndex = isFlash ? 0 : -1;
+            });
 
             if (mode === 'meaning') {
                 submitBtn.textContent = 'Start Meaning Quiz';
@@ -438,15 +760,73 @@
                 if (matching === 0) {
                     preview.classList.add('warn');
                     preview.textContent = 'No words match these filters — loosen one before starting.';
+                    submitBtn.disabled = true;
                 } else {
                     preview.classList.remove('warn');
                     preview.textContent = matching + (matching === 1 ? ' word matches' : ' words match') +
                         ' · ' + Math.min(perSession, matching) + ' this session';
+                    submitBtn.disabled = false;
                 }
+
+                updateSrsSummary(level);
             } catch (err) {
                 console.error('Failed to load level data for count update', err);
             }
         }
+
+        function updateSrsSummary(activeLevel) {
+            let srsData = {};
+            try {
+                srsData = JSON.parse(localStorage.getItem('kanji_srs_data') || '{}');
+            } catch (e) {
+                srsData = {};
+            }
+
+            let totalRemembered = 0;
+            let totalLearning = 0;
+            let levelRemembered = 0;
+            let levelLearning = 0;
+
+            Object.values(srsData).forEach(entry => {
+                if (!entry) return;
+                const c = entry.correctCount || 0;
+                const w = entry.wrongCount || 0;
+                const total = c + w;
+                if (total === 0) return;
+
+                const isRemembered = total >= 10 && (c / total) >= 0.8;
+                if (isRemembered) totalRemembered++;
+                else totalLearning++;
+
+                if (entry.level === activeLevel) {
+                    if (isRemembered) levelRemembered++;
+                    else levelLearning++;
+                }
+            });
+
+            const pillRem = document.getElementById('pill-remembered');
+            const pillLearn = document.getElementById('pill-learning');
+            const levelStatus = document.getElementById('level-srs-status');
+
+            if (pillRem) pillRem.textContent = totalRemembered;
+            if (pillLearn) pillLearn.textContent = `${totalLearning} learning`;
+            if (levelStatus) {
+                levelStatus.textContent = (levelRemembered + levelLearning) > 0
+                    ? `${activeLevel}: ${levelRemembered} remembered · ${levelLearning} learning`
+                    : `${activeLevel}: Not started`;
+            }
+        }
+
+        // Allow Enter to launch the quiz from anywhere except navigation links
+        document.addEventListener('keydown', (e) => {
+            if (e.key !== 'Enter') return;
+            const active = document.activeElement;
+            if (active && (active.tagName === 'A' || active.tagName === 'BUTTON')) return;
+            if (!submitBtn.disabled) {
+                e.preventDefault();
+                form.requestSubmit();
+            }
+        });
 
         // "All" is a master chip for the category checkboxes. It carries no name attribute, so it
         // is never submitted; it exists so that "nothing ticked = everything" is visible.
