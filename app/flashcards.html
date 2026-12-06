@@ -819,7 +819,9 @@
             });
 
             if (!isCustomMode) {
-                tracker.recordAttempt(q.wordObj.word, q.wordObj.level, q.wordObj.meaning, pickedCorrect);
+                // Recognising the right option is weaker evidence than producing the answer, so it
+                // grades as 'weak': half the interval bump, no ease increase.
+                tracker.recordAttempt(q.wordObj.word, q.wordObj.level, q.wordObj.meaning, pickedCorrect, 'weak');
             }
             sessionLog.push({
                 word: q.wordObj.word,
@@ -854,7 +856,9 @@
             const q = sessionDeck[currentIndex];
 
             if (!isCustomMode) {
-                tracker.recordAttempt(q.word, q.level, q.meaning, isCorrect);
+                // A self-graded "Got it" is not proof of recall, so it grades as 'weak' (slower
+                // interval growth, no ease increase). "Missed" is still a full lapse.
+                tracker.recordAttempt(q.word, q.level, q.meaning, isCorrect, 'weak');
             }
             sessionLog.push({ word: q.word, answer: isCorrect ? 'got-it' : 'missed', type: 'flip' });
 

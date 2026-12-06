@@ -82,5 +82,38 @@ tracker.recordAttempt('水', 'N5', 'water', true);
 check('recordAttempt persists a full record', Object.keys(S.load()['水']).sort(),
     ['correctCount', 'dueAt', 'easeFactor', 'intervalDays', 'lapses', 'lastAttempt', 'level', 'meaning', 'reps', 'wrongCount']);
 
+// --- evidence strength: typed production vs weak (self-graded / recognition)
+const typedData = {}, weakData = {};
+let tt = Date.UTC(2026, 0, 1);
+const typedLadder = [], weakLadder = [];
+for (let i = 0; i < 6; i++) {
+    S.grade(typedData, 'w', 'N5', 'x', true, tt);
+    S.grade(weakData, 'w', 'N5', 'x', true, tt, 'weak');
+    typedLadder.push(typedData['w'].intervalDays);
+    weakLadder.push(weakData['w'].intervalDays);
+    tt += 60 * DAY;
+}
+console.log('        typed ladder: ' + typedLadder.join(', ') + '   weak ladder: ' + weakLadder.join(', '));
+check('typed ladder', typedLadder, [1, 3, 8, 21, 57, 157]);
+check('weak ladder climbs slower but still geometrically', weakLadder, [1, 2, 4, 7, 12, 21]);
+check('weak answers never raise ease', weakData['w'].easeFactor, 2.5);
+check('typed answers do raise ease', typedData['w'].easeFactor > 2.5, true);
+
+// remembered timing: typed gets there on the 4th correct, weak on the 6th
+const typed4 = {}, weak4 = {}, weak6 = {};
+for (let i = 0; i < 4; i++) { S.grade(typed4, 'w', 'N5', 'x', true, tt); S.grade(weak4, 'w', 'N5', 'x', true, tt, 'weak'); }
+for (let i = 0; i < 6; i++) S.grade(weak6, 'w', 'N5', 'x', true, tt, 'weak');
+check('after 4 corrects: typed remembered, weak not',
+    [S.isRemembered(typed4['w']), S.isRemembered(weak4['w'])], [true, false]);
+check('after 6 corrects: weak remembered too', S.isRemembered(weak6['w']), true);
+
+// a lapse is a lapse regardless of source
+const lapseTyped = {}, lapseWeak = {};
+S.grade(lapseTyped, 'w', 'N5', 'x', true, tt); S.grade(lapseTyped, 'w', 'N5', 'x', false, tt + DAY);
+S.grade(lapseWeak, 'w', 'N5', 'x', true, tt, 'weak'); S.grade(lapseWeak, 'w', 'N5', 'x', false, tt + DAY, 'weak');
+check('a miss behaves the same for both sources',
+    [lapseTyped['w'].intervalDays, lapseWeak['w'].intervalDays,
+     lapseTyped['w'].reps, lapseWeak['w'].reps], [1, 1, 0, 0]);
+
 console.log(fail === 0 ? '\nALL PASS' : `\n${fail} FAILURE(S)`);
 process.exit(fail ? 1 : 0);

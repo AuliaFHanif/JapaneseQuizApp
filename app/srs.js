@@ -106,27 +106,49 @@
         return 'due in ' + days + ' days';
     }
 
-    function nextIntervalDays(rec, correct) {
-        if (!correct) return 1;
+    /**
+     * How far out a correct answer pushes the next review.
+     *
+     * `source` separates evidence strength. 'typed' is production recall (the quiz pages).
+     * 'weak' covers a self-graded "Got it" on a flip card and a 4-option recognition pick:
+     * neither proves you could produce the reading, so such answers grow at HALF the usual
+     * rate and (see grade) never raise ease. Halving the type-one ladder instead would make
+     * weak-only intervals crawl (1, 2, 3, 4, 5) because the halving would compound with the
+     * smaller interval it feeds; growing by 1 + (ease-1)/2 keeps it geometric.
+     *
+     * Resulting ladders, from new:  typed 1, 3, 8, 21 (remembered at the 4th correct)
+     *                                weak  1, 2, 4, 7, 12, 21 (remembered at the 6th)
+     */
+    function nextIntervalDays(rec, correct, source) {
+        if (!correct) return 1;                    // a miss is a miss, whatever produced it
         const reps = (rec.reps || 0) + 1;
+        const ease = rec.easeFactor || DEFAULT_EASE;
+        if (source === 'weak') {
+            if (reps === 1) return 1;
+            if (reps === 2) return 2;
+            return Math.max(1, Math.round((rec.intervalDays || 1) * (1 + (ease - 1) / 2)));
+        }
         if (reps === 1) return 1;
         if (reps === 2) return 3;
-        return Math.max(1, Math.round((rec.intervalDays || 1) * (rec.easeFactor || DEFAULT_EASE)));
+        return Math.max(1, Math.round((rec.intervalDays || 1) * ease));
     }
 
     /** Grade one answer. Returns the mutated record (also stored in `data`). */
-    function grade(data, word, level, meaning, correct, at) {
+    function grade(data, word, level, meaning, correct, at, source) {
         const t = (at == null) ? nowMs() : at;
+        const origin = source === 'weak' ? 'weak' : 'typed';
         const rec = normalize(data[word]) || newRecord(level, meaning);
 
         if (level) rec.level = level;
         if (meaning) rec.meaning = meaning;
 
-        const interval = nextIntervalDays(rec, correct);
+        const interval = nextIntervalDays(rec, correct, origin);
         if (correct) {
             rec.reps = (rec.reps || 0) + 1;
             rec.correctCount = (rec.correctCount || 0) + 1;
-            rec.easeFactor = Math.min(MAX_EASE, (rec.easeFactor || DEFAULT_EASE) + 0.05);
+            if (origin !== 'weak') {
+                rec.easeFactor = Math.min(MAX_EASE, (rec.easeFactor || DEFAULT_EASE) + 0.05);
+            }
         } else {
             rec.reps = 0;
             rec.lapses = (rec.lapses || 0) + 1;
@@ -187,8 +209,13 @@
             Object.keys(this.data).forEach(k => normalize(this.data[k]));
         }
 
-        recordAttempt(word, level, meaning, isCorrect) {
-            const rec = grade(this.data, word, level, meaning, isCorrect);
+        /**
+         * @param {string} [source] 'typed' (default, production recall) or 'weak' (self-graded
+         *   flip "got it", or a recognition pick) — weak answers earn half the interval and
+         *   never raise ease.
+         */
+        recordAttempt(word, level, meaning, isCorrect, source) {
+            const rec = grade(this.data, word, level, meaning, isCorrect, undefined, source);
             this.save();                       // the pages rely on this call to persist
             return rec;
         }
