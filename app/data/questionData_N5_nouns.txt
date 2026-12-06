@@ -1,465 +1,83 @@
 window.questionData_N5_nouns = [
   {
-    "word": "毎朝",
-    "meaning": "every morning",
+    "word": "お兄さん",
+    "meaning": "older brother; elder brother",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "毎朝",
-        "reading": "まいあさ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "問題",
-    "meaning": "problem",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "問題",
-        "reading": "もんだい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "お茶",
-    "meaning": "green tea",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "お茶",
-        "reading": "おちゃ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "黒",
-    "meaning": "black",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "黒",
-        "reading": "くろ"
+        "kanji": "お兄さん",
+        "reading": "おにいさん"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "台所",
-    "meaning": "kitchen",
+    "word": "お姉さん",
+    "meaning": "older sister; elder sister",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "台所",
-        "reading": "だいどころ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "葉書",
-    "meaning": "postcard",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "葉書",
-        "reading": "はがき"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "花瓶",
-    "meaning": "a vase",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "花瓶",
-        "reading": "かびん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "電気",
-    "meaning": "electricity; electric light",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "電気",
-        "reading": "でんき"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "病気",
-    "meaning": "illness",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "病気",
-        "reading": "びょうき"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "頭",
-    "meaning": "head",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "頭",
-        "reading": "あたま"
+        "kanji": "お姉さん",
+        "reading": "おねえさん"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "英語",
-    "meaning": "English language",
+    "word": "お弁当",
+    "meaning": "bento; Japanese box lunch",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "英語",
-        "reading": "えいご"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "家",
-    "meaning": "house",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "家",
-        "reading": "いえ"
+        "kanji": "お弁当",
+        "reading": "おべんとう"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "一月",
-    "meaning": "one month",
+    "word": "お手洗い",
+    "meaning": "toilet; restroom; lavatory; bathroom",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "一月",
-        "reading": "いちがつ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "九",
-    "meaning": "nine",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "九",
-        "reading": "きゅう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "奥さん",
-    "meaning": "(honorable) wife",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "奥さん",
-        "reading": "おくさん"
+        "kanji": "お手洗い",
+        "reading": "おてあらい"
       }
     ],
     "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "作文",
-    "meaning": "composition; writing",
+    "word": "お母さん",
+    "meaning": "mother; mom; mum; ma",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "作文",
-        "reading": "さくぶん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "便利",
-    "meaning": "useful; convenient",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "便利",
-        "reading": "べんり"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "右",
-    "meaning": "right side",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "右",
-        "reading": "みぎ"
+        "kanji": "お母さん",
+        "reading": "おかあさん"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "十",
-    "meaning": "ten",
+    "word": "お父さん",
+    "meaning": "father; dad; papa; pa; pop; daddy",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "十",
-        "reading": "じゅう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "中",
-    "meaning": "middle",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "中",
-        "reading": "なか"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "近く",
-    "meaning": "near",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "近く",
-        "reading": "ちかく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "七つ",
-    "meaning": "seven",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "七つ",
-        "reading": "ななつ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "目",
-    "meaning": "eye",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "目",
-        "reading": "め"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "空",
-    "meaning": "sky",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "空",
-        "reading": "そら"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "六日",
-    "meaning": "six days; sixth day of the month",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "六日",
-        "reading": "ろくにち"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "年",
-    "meaning": "year",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "年",
-        "reading": "とし"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "男の子",
-    "meaning": "boy",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "男の",
-        "reading": "おとこの"
-      },
-      {
-        "kanji": "子",
-        "reading": "こ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "冷蔵庫",
-    "meaning": "refrigerator",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "冷蔵庫",
-        "reading": "れいぞうこ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "玄関",
-    "meaning": "entry hall",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "玄関",
-        "reading": "げんかん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "練習",
-    "meaning": "to practice",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "練習",
-        "reading": "れんしゅう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "何",
-    "meaning": "what",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "何",
-        "reading": "なに"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "毎月",
-    "meaning": "every month",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "毎月",
-        "reading": "まいつき"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "雨",
-    "meaning": "rain",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "雨",
-        "reading": "あめ"
+        "kanji": "お父さん",
+        "reading": "おとうさん"
       }
     ],
     "difficulty": "easy",
@@ -476,8 +94,78 @@ window.questionData_N5_nouns = [
         "reading": "おさら"
       }
     ],
-    "difficulty": "hard",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "お腹",
+    "meaning": "belly; abdomen; stomach",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "お腹",
+        "reading": "おなか"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "お茶",
+    "meaning": "tea (esp. green or barley)",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "お茶",
+        "reading": "おちゃ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "お菓子",
+    "meaning": "confections; sweets; candy; cake",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "お菓子",
+        "reading": "おかし"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "お酒",
+    "meaning": "alcohol; sake",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "お酒",
+        "reading": "おさけ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "お金",
+    "meaning": "money",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "お金",
+        "reading": "おかね"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Special or Irregular reading"
   },
   {
     "word": "お風呂",
@@ -490,638 +178,36 @@ window.questionData_N5_nouns = [
         "reading": "おふろ"
       }
     ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "廊下",
-    "meaning": "corridor",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "廊下",
-        "reading": "ろうか"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "茶色",
-    "meaning": "brown",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "茶色",
-        "reading": "ちゃいろ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "手紙",
-    "meaning": "letter",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "手紙",
-        "reading": "てがみ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "時々",
-    "meaning": "sometimes",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "時々",
-        "reading": "ときどき"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "傘",
-    "meaning": "umbrella",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "傘",
-        "reading": "かさ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "電話",
-    "meaning": "telephone",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "電話",
-        "reading": "でんわ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "道",
-    "meaning": "street",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "道",
-        "reading": "みち"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "新聞",
-    "meaning": "newspaper",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "新聞",
-        "reading": "しんぶん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "庭",
-    "meaning": "garden",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "庭",
-        "reading": "にわ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "大きな",
-    "meaning": "big",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "大きな",
-        "reading": "おおきな"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "辺",
-    "meaning": "area",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "辺",
-        "reading": "あたり"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "番号",
-    "meaning": "number",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "番号",
-        "reading": "ばんごう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "家族",
-    "meaning": "family",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "家族",
-        "reading": "かぞく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "下手",
-    "meaning": "unskillful",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "下手",
-        "reading": "へた"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "料理",
-    "meaning": "cuisine",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "料理",
-        "reading": "りょうり"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "六",
-    "meaning": "six",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "六",
-        "reading": "ろく"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "今年",
-    "meaning": "this year",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "今年",
-        "reading": "ことし"
-      }
-    ],
     "difficulty": "easy",
     "clue": "Special or Irregular reading"
   },
   {
-    "word": "初めて",
-    "meaning": "for the first time",
+    "word": "か月",
+    "meaning": "(number of) months",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "初めて",
-        "reading": "はじめて"
+        "kanji": "か月",
+        "reading": "かげつ"
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "風邪",
-    "meaning": "a cold",
+    "word": "さ来年",
+    "meaning": "year after next",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "風邪",
-        "reading": "かぜ"
+        "kanji": "さ来年",
+        "reading": "さらいねん"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "西",
-    "meaning": "west",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "西",
-        "reading": "にし"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "毎週",
-    "meaning": "every week",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "毎週",
-        "reading": "まいしゅう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "五つ",
-    "meaning": "five",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "五つ",
-        "reading": "いつつ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "建物",
-    "meaning": "building",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "建物",
-        "reading": "たてもの"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "風",
-    "meaning": "wind",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "風",
-        "reading": "かぜ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "少し",
-    "meaning": "few",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "少し",
-        "reading": "すこし"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "大学",
-    "meaning": "university",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "大学",
-        "reading": "だいがく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "病院",
-    "meaning": "hospital",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "病院",
-        "reading": "びょういん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "会社",
-    "meaning": "company",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "会社",
-        "reading": "かいしゃ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "地下鉄",
-    "meaning": "underground train",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "地下鉄",
-        "reading": "ちかてつ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "辞書",
-    "meaning": "dictionary",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "辞書",
-        "reading": "じしょ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "万年筆",
-    "meaning": "fountain pen",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "万年筆",
-        "reading": "まんねんひつ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "海",
-    "meaning": "sea",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "海",
-        "reading": "うみ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "夕方",
-    "meaning": "evening",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "夕方",
-        "reading": "ゆうがた"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "東",
-    "meaning": "east",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "東",
-        "reading": "ひがし"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "声",
-    "meaning": "voice",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "声",
-        "reading": "こえ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "私",
-    "meaning": "(humble) I; myself",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "私",
-        "reading": "わたし"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "両親",
-    "meaning": "both parents",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "両親",
-        "reading": "りょうしん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "好き",
-    "meaning": "likeable",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "好き",
-        "reading": "すき"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "静か",
-    "meaning": "quiet",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "静か",
-        "reading": "しずか"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "お父さん",
-    "meaning": "(honorable) father",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "お父さん",
-        "reading": "おとうさん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "人",
-    "meaning": "person",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "人",
-        "reading": "ひと"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "休み",
-    "meaning": "rest; holiday",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "休み",
-        "reading": "やすみ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "池",
-    "meaning": "pond",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "池",
-        "reading": "いけ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "掃除",
-    "meaning": "to clean; to sweep",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "掃除",
-        "reading": "そうじ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "賑やか",
-    "meaning": "bustling; busy",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "賑やか",
-        "reading": "にぎやか"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
   },
   {
     "word": "一つ",
@@ -1138,106 +224,22 @@ window.questionData_N5_nouns = [
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "来週",
-    "meaning": "next week",
+    "word": "一人",
+    "meaning": "one person",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "来週",
-        "reading": "らいしゅう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "財布",
-    "meaning": "wallet",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "財布",
-        "reading": "さいふ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "朝御飯",
-    "meaning": "breakfast",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "朝御飯",
-        "reading": "あさごはん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "言葉",
-    "meaning": "word; language",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "言葉",
-        "reading": "ことば"
+        "kanji": "一人",
+        "reading": "ひとり"
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "赤",
-    "meaning": "red",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "赤",
-        "reading": "あか"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "自分",
-    "meaning": "oneself",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "自分",
-        "reading": "じぶん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "卵",
-    "meaning": "egg",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "卵",
-        "reading": "たまご"
-      }
-    ],
-    "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
     "word": "一日",
-    "meaning": "one day; first of month",
+    "meaning": "one day",
     "level": "N5",
     "category": "noun",
     "parts": [
@@ -1246,274 +248,442 @@ window.questionData_N5_nouns = [
         "reading": "いちにち"
       }
     ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "小さな",
-    "meaning": "little",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "小さな",
-        "reading": "ちいさな"
-      }
-    ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "時間",
-    "meaning": "time",
+    "word": "一月",
+    "meaning": "one month",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "時間",
-        "reading": "じかん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "生徒",
-    "meaning": "pupil",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "生徒",
-        "reading": "せいと"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "音楽",
-    "meaning": "music",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "音楽",
-        "reading": "おんがく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "歌",
-    "meaning": "song",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "歌",
-        "reading": "うた"
+        "kanji": "一月",
+        "reading": "ひとつき"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "山",
-    "meaning": "mountain",
+    "word": "一番",
+    "meaning": "pair; couple; brace",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "山",
-        "reading": "やま"
+        "kanji": "一番",
+        "reading": "いちばん"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "授業",
-    "meaning": "lesson; class work",
+    "word": "一緒",
+    "meaning": "(doing) together",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "授業",
-        "reading": "じゅぎょう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "自転車",
-    "meaning": "bicycle",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "自転車",
-        "reading": "じてんしゃ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "さ来年",
-    "meaning": "year after next",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "さ来年",
-        "reading": "さらいねん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "学校",
-    "meaning": "school",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "学校",
-        "reading": "がっこう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "四",
-    "meaning": "four",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "四",
-        "reading": "よん"
+        "kanji": "一緒",
+        "reading": "いっしょ"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "外国",
-    "meaning": "foreign country",
+    "word": "七",
+    "meaning": "seven",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "外国",
-        "reading": "がいこく"
+        "kanji": "七",
+        "reading": "しち"
       }
     ],
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "仕事",
-    "meaning": "job",
+    "word": "七つ",
+    "meaning": "seven",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "仕事",
-        "reading": "しごと"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "窓",
-    "meaning": "window",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "窓",
-        "reading": "まど"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "晩",
-    "meaning": "evening",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "晩",
-        "reading": "ばん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "村",
-    "meaning": "village",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "村",
-        "reading": "むら"
+        "kanji": "七つ",
+        "reading": "ななつ"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "鉛筆",
-    "meaning": "pencil",
+    "word": "七日",
+    "meaning": "seven days; seventh day (of the month)",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "鉛筆",
-        "reading": "えんぴつ"
+        "kanji": "七日",
+        "reading": "なのか"
       }
     ],
-    "difficulty": "hard",
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "万",
+    "meaning": "10,000; ten thousand",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "万",
+        "reading": "まん"
+      }
+    ],
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "雑誌",
-    "meaning": "magazine",
+    "word": "万年筆",
+    "meaning": "fountain pen",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "雑誌",
-        "reading": "ざっし"
+        "kanji": "万年筆",
+        "reading": "まんねんひつ"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "国",
-    "meaning": "country",
+    "word": "三",
+    "meaning": "three; 3",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "国",
-        "reading": "くに"
+        "kanji": "三",
+        "reading": "さん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "三つ",
+    "meaning": "three",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "三つ",
+        "reading": "みっつ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "三日",
+    "meaning": "three days; third day of the month",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "三日",
+        "reading": "みっか"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "上着",
+    "meaning": "coat; jacket; outerwear",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "上着",
+        "reading": "うわぎ"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "両親",
+    "meaning": "parents; both parents",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "両親",
+        "reading": "りょうしん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "九",
+    "meaning": "nine; 9",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "九",
+        "reading": "きゅう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "九つ",
+    "meaning": "nine",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "九つ",
+        "reading": "ここのつ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "九日",
+    "meaning": "nine days; ninth day of the month",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "九日",
+        "reading": "ここのか"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "二",
+    "meaning": "two; 2",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "二",
+        "reading": "に"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "二つ",
+    "meaning": "two",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "二つ",
+        "reading": "ふたつ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "二人",
+    "meaning": "two persons; two people; pair; couple",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "二人",
+        "reading": "ふたり"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "二十日",
+    "meaning": "twenty days; twentieth (day of the month)",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "二十日",
+        "reading": "はつか"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "二十歳",
+    "meaning": "twenty years",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "二十歳",
+        "reading": "はたち"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "二日",
+    "meaning": "two days; second day of the month",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "二日",
+        "reading": "ふつか"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "五",
+    "meaning": "five; wǔ",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "五",
+        "reading": "ご"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "五つ",
+    "meaning": "five",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "五つ",
+        "reading": "いつつ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "五日",
+    "meaning": "five days; fifth day of the month",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "五日",
+        "reading": "いつか"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "交差点",
+    "meaning": "crossing; intersection",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "交差点",
+        "reading": "こうさてん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "交番",
+    "meaning": "police box; koban; small neighborhood police station",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "交番",
+        "reading": "こうばん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "人",
+    "meaning": "person; someone; somebody",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "人",
+        "reading": "ひと"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "今年",
+    "meaning": "this year",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "今年",
+        "reading": "ことし"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "今晩",
+    "meaning": "tonight; this evening",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "今晩",
+        "reading": "こんばん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "今月",
+    "meaning": "this month",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "今月",
+        "reading": "こんげつ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
   },
   {
     "word": "今朝",
@@ -1526,152 +696,306 @@ window.questionData_N5_nouns = [
         "reading": "けさ"
       }
     ],
-    "difficulty": "medium",
-    "clue": "Special or Irregular reading"
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "夕飯",
-    "meaning": "dinner",
+    "word": "今週",
+    "meaning": "this week",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "夕飯",
-        "reading": "ゆうはん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "一緒",
-    "meaning": "together",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "一緒",
-        "reading": "いっしょ"
+        "kanji": "今週",
+        "reading": "こんしゅう"
       }
     ],
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "元気",
-    "meaning": "health; vitality",
+    "word": "仕事",
+    "meaning": "work; job; labor; labour; business; task",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "元気",
-        "reading": "げんき"
+        "kanji": "仕事",
+        "reading": "しごと"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "休み",
+    "meaning": "rest; recess; respite",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "休み",
+        "reading": "やすみ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "会社",
+    "meaning": "company; corporation; firm",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "会社",
+        "reading": "かいしゃ"
       }
     ],
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "天気",
-    "meaning": "weather",
+    "word": "伯母さん",
+    "meaning": "aunt",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "天気",
-        "reading": "てんき"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "医者",
-    "meaning": "medical doctor",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "医者",
-        "reading": "いしゃ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "七",
-    "meaning": "seven",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "七",
-        "reading": "なな"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "戸",
-    "meaning": "Japanese style door",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "戸",
-        "reading": "と"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "今日",
-    "meaning": "today",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "今日",
-        "reading": "きょう"
+        "kanji": "伯母さん",
+        "reading": "おばさん"
       }
     ],
     "difficulty": "easy",
     "clue": "Special or Irregular reading"
   },
   {
-    "word": "一昨年",
-    "meaning": "year before last",
+    "word": "体",
+    "meaning": "appearance; air; condition; state; form",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "一昨年",
-        "reading": "いっさくねん"
+        "kanji": "体",
+        "reading": "からだ"
       }
     ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "文章",
-    "meaning": "sentence; text",
+    "word": "何",
+    "meaning": "what",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "文章",
-        "reading": "ぶんしょう"
+        "kanji": "何",
+        "reading": "なん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "作文",
+    "meaning": "writing (an essay, prose, etc.); composition; writing (poetry); composing",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "作文",
+        "reading": "さくぶん"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "個",
+    "meaning": "counter for (small) things or pieces",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "個",
+        "reading": "こ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "側",
+    "meaning": "near; close; beside; vicinity; proximity; besides",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "側",
+        "reading": "がわ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "傘",
+    "meaning": "umbrella; parasol",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "傘",
+        "reading": "かさ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "兄",
+    "meaning": "older brother; elder brother",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "兄",
+        "reading": "あに"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "兄弟",
+    "meaning": "siblings; brothers and sisters",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "兄弟",
+        "reading": "きょうだい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "先月",
+    "meaning": "last month",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "先月",
+        "reading": "せんげつ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "先生",
+    "meaning": "teacher; instructor; master; teacher; instructor; master",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "先生",
+        "reading": "せんせい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "先週",
+    "meaning": "last week; the week before",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "先週",
+        "reading": "せんしゅう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "入口",
+    "meaning": "entrance",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "入口",
+        "reading": "いりぐち"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "八",
+    "meaning": "eight; 8",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "八",
+        "reading": "はち"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "八つ",
+    "meaning": "eight",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "八つ",
+        "reading": "やっつ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "八日",
+    "meaning": "eight days; eighth day of the month",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "八日",
+        "reading": "ようか"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "八百屋",
+    "meaning": "greengrocer; fruit and vegetable shop",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "八百屋",
+        "reading": "やおや"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
   },
   {
     "word": "公園",
-    "meaning": "park",
+    "meaning": "(public) park",
     "level": "N5",
     "category": "noun",
     "parts": [
@@ -1680,90 +1004,68 @@ window.questionData_N5_nouns = [
         "reading": "こうえん"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "口",
-    "meaning": "mouth; opening",
+    "word": "六",
+    "meaning": "six; 6",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "口",
-        "reading": "くち"
+        "kanji": "六",
+        "reading": "ろく"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "上着",
-    "meaning": "jacket",
+    "word": "六つ",
+    "meaning": "six",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "上着",
-        "reading": "うわぎ"
+        "kanji": "六つ",
+        "reading": "むっつ"
       }
     ],
-    "difficulty": "hard",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "秋",
-    "meaning": "autumn",
+    "word": "六日",
+    "meaning": "six days; sixth day of month",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "秋",
-        "reading": "あき"
+        "kanji": "六日",
+        "reading": "むいか"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "冊",
+    "meaning": "counter for books",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "冊",
+        "reading": "さつ"
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "木曜日",
-    "meaning": "Thursday",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "木曜日",
-        "reading": "もくようび"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "お手洗い",
-    "meaning": "bathroom",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "お",
-        "reading": "お"
-      },
-      {
-        "kanji": "手洗",
-        "reading": "てあら"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
+    "clue": "Onyomi (Chinese reading)"
   },
   {
     "word": "写真",
-    "meaning": "photograph",
+    "meaning": "photograph; photo; picture; photography",
     "level": "N5",
     "category": "noun",
     "parts": [
@@ -1774,6 +1076,244 @@ window.questionData_N5_nouns = [
     ],
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "冬",
+    "meaning": "winter",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "冬",
+        "reading": "ふゆ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "冷蔵庫",
+    "meaning": "refrigerator; fridge",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "冷蔵庫",
+        "reading": "れいぞうこ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "出口",
+    "meaning": "exit; way out",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "出口",
+        "reading": "でぐち"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "切手",
+    "meaning": "stamp (postage)",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "切手",
+        "reading": "きって"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "切符",
+    "meaning": "ticket",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "切符",
+        "reading": "きっぷ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "勉強",
+    "meaning": "study",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "勉強",
+        "reading": "べんきょう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "動物",
+    "meaning": "animal",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "動物",
+        "reading": "どうぶつ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "北",
+    "meaning": "north",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "北",
+        "reading": "きた"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "匹",
+    "meaning": "counter for small animals",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "匹",
+        "reading": "ひき"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "医者",
+    "meaning": "doctor; physician",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "医者",
+        "reading": "いしゃ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "十",
+    "meaning": "ten; 10",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "十",
+        "reading": "じゅう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "十日",
+    "meaning": "ten days; tenth day of the month",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "十日",
+        "reading": "とおか"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "千",
+    "meaning": "thousand; 1,000",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "千",
+        "reading": "せん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "午前",
+    "meaning": "morning; a.m.",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "午前",
+        "reading": "ごぜん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "午後",
+    "meaning": "afternoon; p.m.",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "午後",
+        "reading": "ごご"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "半",
+    "meaning": "half; semi-; partial",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "半",
+        "reading": "はん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "半分",
+    "meaning": "half",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "半分",
+        "reading": "はんぶん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
   },
   {
     "word": "南",
@@ -1787,77 +1327,255 @@ window.questionData_N5_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "五日",
-    "meaning": "five days; fifth day",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "五日",
-        "reading": "ごにち"
-      }
-    ],
-    "difficulty": "hard",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "来月",
-    "meaning": "next month",
+    "word": "卵",
+    "meaning": "eggs; egg; spawn; roe",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "来月",
-        "reading": "らいげつ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "果物",
-    "meaning": "fruit",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "果物",
-        "reading": "くだもの"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "大好き",
-    "meaning": "to be very likeable",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "大好",
-        "reading": "だいす"
-      },
-      {
-        "kanji": "き",
-        "reading": "き"
+        "kanji": "卵",
+        "reading": "たまご"
       }
     ],
     "difficulty": "easy",
-    "clue": "Special or Irregular reading"
+    "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "妹",
-    "meaning": "(humble) younger sister",
+    "word": "去年",
+    "meaning": "last year",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "妹",
-        "reading": "いもうと"
+        "kanji": "去年",
+        "reading": "きょねん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "友達",
+    "meaning": "friend; companion",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "友達",
+        "reading": "ともだち"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "台",
+    "meaning": "stand; rest; base; pedestal; platform; table",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "台",
+        "reading": "だい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "台所",
+    "meaning": "kitchen",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "台所",
+        "reading": "だいどころ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "名前",
+    "meaning": "name",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "名前",
+        "reading": "なまえ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "向こう",
+    "meaning": "opposite side; other side",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "向こう",
+        "reading": "むこう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "問題",
+    "meaning": "question (e.g. on a test); problem",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "問題",
+        "reading": "もんだい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "喫茶店",
+    "meaning": "coffee shop; tearoom; coffee lounge; coffeehouse; cafe",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "喫茶店",
+        "reading": "きっさてん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "四つ",
+    "meaning": "four; 4",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "四つ",
+        "reading": "よっつ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "四日",
+    "meaning": "four days; fourth day of the month",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "四日",
+        "reading": "よっか"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "回",
+    "meaning": "counter for occurrences",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "回",
+        "reading": "かい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "図書館",
+    "meaning": "library",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "図書館",
+        "reading": "としょかん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "土曜日",
+    "meaning": "Saturday",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "土曜日",
+        "reading": "どようび"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "地下鉄",
+    "meaning": "subway; metro; underground (railway)",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "地下鉄",
+        "reading": "ちかてつ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "地図",
+    "meaning": "map; atlas; chart; plan",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "地図",
+        "reading": "ちず"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "塩",
+    "meaning": "salt; common salt; table salt; sodium chloride",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "塩",
+        "reading": "しお"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "声",
+    "meaning": "voice; sound",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "声",
+        "reading": "こえ"
       }
     ],
     "difficulty": "easy",
@@ -1878,176 +1596,64 @@ window.questionData_N5_nouns = [
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "今晩",
-    "meaning": "this evening",
+    "word": "夏休み",
+    "meaning": "summer vacation; summer holiday",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "今晩",
-        "reading": "こんばん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "塩",
-    "meaning": "salt",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "塩",
-        "reading": "しお"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "先週",
-    "meaning": "last week",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "先週",
-        "reading": "せんしゅう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "木",
-    "meaning": "tree; wood",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "木",
-        "reading": "き"
+        "kanji": "夏休み",
+        "reading": "なつやすみ"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "薬",
-    "meaning": "medicine",
+    "word": "夕方",
+    "meaning": "early evening (usu. from 3pm to 6pm); dusk",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "薬",
-        "reading": "くすり"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "お菓子",
-    "meaning": "sweets; candy",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "お菓子",
-        "reading": "おかし"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "金曜日",
-    "meaning": "Friday",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "金曜日",
-        "reading": "きんようび"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "お酒",
-    "meaning": "alcohol; rice wine",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "お酒",
-        "reading": "おさけ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "動物",
-    "meaning": "animal",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "動物",
-        "reading": "どうぶつ"
+        "kanji": "夕方",
+        "reading": "ゆうがた"
       }
     ],
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "切符",
-    "meaning": "ticket",
+    "word": "夕飯",
+    "meaning": "evening meal; dinner; supper",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "切符",
-        "reading": "きっぷ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "体",
-    "meaning": "body",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "体",
-        "reading": "からだ"
+        "kanji": "夕飯",
+        "reading": "ゆうはん"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "二日",
-    "meaning": "two days; second day of the month",
+    "word": "外国人",
+    "meaning": "foreigner; foreign citizen; foreign national; alien; non-Japanese",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "二日",
-        "reading": "ににち"
+        "kanji": "外国人",
+        "reading": "がいこくじん"
       }
     ],
-    "difficulty": "hard",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
     "word": "大人",
-    "meaning": "adult",
+    "meaning": "adult; used when indicating admission fees, passenger fares, etc.; child (esp. one of elementary school age or younger); child in elementary or middle school",
     "level": "N5",
     "category": "noun",
     "parts": [
@@ -2060,88 +1666,764 @@ window.questionData_N5_nouns = [
     "clue": "Special or Irregular reading"
   },
   {
-    "word": "歯",
-    "meaning": "tooth",
+    "word": "大使館",
+    "meaning": "embassy",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "歯",
-        "reading": "は"
+        "kanji": "大使館",
+        "reading": "たいしかん"
       }
     ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "冬",
-    "meaning": "winter",
+    "word": "大勢",
+    "meaning": "general situation; general trend; general tendency; way things are moving; current (of the times); tide (e.g. of public opinion)",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "冬",
-        "reading": "ふゆ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "所",
-    "meaning": "place",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "所",
-        "reading": "ところ"
+        "kanji": "大勢",
+        "reading": "おおぜい"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "足",
-    "meaning": "foot; leg",
+    "word": "大学",
+    "meaning": "university; college",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "足",
-        "reading": "あし"
+        "kanji": "大学",
+        "reading": "だいがく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "天気",
+    "meaning": "weather",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "天気",
+        "reading": "てんき"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "箱",
-    "meaning": "box",
+    "word": "奥さん",
+    "meaning": "wife; your wife; his wife; married lady; madam",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "箱",
-        "reading": "はこ"
+        "kanji": "奥さん",
+        "reading": "おくさん"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "八",
-    "meaning": "eight",
+    "word": "女の子",
+    "meaning": "girl; daughter; baby girl",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "八",
-        "reading": "はち"
+        "kanji": "女の",
+        "reading": "おんなの"
+      },
+      {
+        "kanji": "子",
+        "reading": "こ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "妹",
+    "meaning": "darling (woman); dear; honey; my betrothed",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "妹",
+        "reading": "いもうと"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "姉",
+    "meaning": "older sister; elder sister",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "姉",
+        "reading": "あね"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "子供",
+    "meaning": "child; children",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "子供",
+        "reading": "こども"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "字引",
+    "meaning": "dictionary",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "字引",
+        "reading": "じびき"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "学校",
+    "meaning": "school",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "学校",
+        "reading": "がっこう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "学生",
+    "meaning": "student (esp. a university student)",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "学生",
+        "reading": "がくせい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "家庭",
+    "meaning": "home; household; family; hearth",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "家庭",
+        "reading": "かてい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "家族",
+    "meaning": "family",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "家族",
+        "reading": "かぞく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "宿題",
+    "meaning": "homework; assignment",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "宿題",
+        "reading": "しゅくだい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "封筒",
+    "meaning": "envelope",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "封筒",
+        "reading": "ふうとう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "川",
+    "meaning": "river; stream",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "川",
+        "reading": "かわ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "帽子",
+    "meaning": "hat; cap",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "帽子",
+        "reading": "ぼうし"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "平仮名",
+    "meaning": "hiragana; cursive Japanese syllabary used primarily for native Japanese words (esp. function words, inflections, etc.)",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "平仮名",
+        "reading": "ひらがな"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "年",
+    "meaning": "year",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "年",
+        "reading": "とし"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "店",
+    "meaning": "store; shop; establishment; restaurant",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "店",
+        "reading": "みせ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "庭",
+    "meaning": "garden; yard; courtyard",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "庭",
+        "reading": "にわ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "廊下",
+    "meaning": "corridor; hallway; passageway",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "廊下",
+        "reading": "ろうか"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "建物",
+    "meaning": "building",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "建物",
+        "reading": "たてもの"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "弟",
+    "meaning": "younger brother; little brother; kid brother",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "弟",
+        "reading": "おとうと"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "御飯",
+    "meaning": "cooked rice",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "御飯",
+        "reading": "ごはん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "意味",
+    "meaning": "meaning; significance; sense",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "意味",
+        "reading": "いみ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "戸",
+    "meaning": "door (esp. Japanese-style)",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "戸",
+        "reading": "と"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "手紙",
+    "meaning": "letter; note",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "手紙",
+        "reading": "てがみ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "掃除",
+    "meaning": "cleaning; sweeping; dusting; scrubbing",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "掃除",
+        "reading": "そうじ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "授業",
+    "meaning": "lesson; class; teaching; instruction; classwork; schoolwork",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "授業",
+        "reading": "じゅぎょう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "教室",
+    "meaning": "classroom; lecture room",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "教室",
+        "reading": "きょうしつ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "散歩",
+    "meaning": "walk; stroll",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "散歩",
+        "reading": "さんぽ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "文章",
+    "meaning": "writing; composition; essay; article; passage; prose",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "文章",
+        "reading": "ぶんしょう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "料理",
+    "meaning": "cooking; cookery; cuisine; food; dish",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "料理",
+        "reading": "りょうり"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "新聞",
+    "meaning": "newspaper",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "新聞",
+        "reading": "しんぶん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "旅行",
+    "meaning": "travel; trip; journey; excursion; tour",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "旅行",
+        "reading": "りょこう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "日曜日",
+    "meaning": "Sunday",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "日曜日",
+        "reading": "にちようび"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "映画",
+    "meaning": "movie; film; motion picture",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "映画",
+        "reading": "えいが"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "映画館",
+    "meaning": "movie theatre; movie theater; cinema",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "映画館",
+        "reading": "えいがかん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "春",
+    "meaning": "spring; springtime",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "春",
+        "reading": "はる"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "昨夜",
+    "meaning": "last night; yesterday evening",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "昨夜",
+        "reading": "ゆうべ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "昨日",
+    "meaning": "yesterday",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "昨日",
+        "reading": "きのう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "昼",
+    "meaning": "noon; midday",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "昼",
+        "reading": "ひる"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "昼御飯",
+    "meaning": "lunch; midday meal",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "昼御飯",
+        "reading": "ひるごはん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "時",
+    "meaning": "time for ...; time to ...; after noun or -masu stem of verb",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "時",
+        "reading": "とき"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "時計",
+    "meaning": "clock; watch; timepiece",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "時計",
+        "reading": "とけい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "時間",
+    "meaning": "time",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "時間",
+        "reading": "じかん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "晩",
+    "meaning": "evening; night",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "晩",
+        "reading": "ばん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "晩御飯",
+    "meaning": "dinner; evening meal",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "晩御飯",
+        "reading": "ばんごはん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "暇",
+    "meaning": "spare time; free time; leisure",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "暇",
+        "reading": "ひま"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "曇り",
+    "meaning": "cloudiness; cloudy weather",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "曇り",
+        "reading": "くもり"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "月曜日",
+    "meaning": "Monday",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "月曜日",
+        "reading": "げつようび"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "服",
+    "meaning": "clothes (esp. Western clothes); clothing; dress; costume; suit; outfit",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "服",
+        "reading": "ふく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
   },
   {
     "word": "朝",
@@ -2158,298 +2440,294 @@ window.questionData_N5_nouns = [
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "一昨日",
-    "meaning": "day before yesterday",
+    "word": "朝御飯",
+    "meaning": "breakfast",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "一昨日",
-        "reading": "おととい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "有名",
-    "meaning": "famous",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "有名",
-        "reading": "ゆうめい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "二十日",
-    "meaning": "twenty days; twentieth",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "二十日",
-        "reading": "にじゅうにち"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "時計",
-    "meaning": "watch; clock",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "時計",
-        "reading": "とけい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "午後",
-    "meaning": "afternoon",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "午後",
-        "reading": "ごご"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "食べ物",
-    "meaning": "food",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "食べ",
-        "reading": "たべ"
-      },
-      {
-        "kanji": "物",
-        "reading": "もの"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "大使館",
-    "meaning": "embassy",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "大使館",
-        "reading": "たいしかん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "誰",
-    "meaning": "who",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "誰",
-        "reading": "だれ"
+        "kanji": "朝御飯",
+        "reading": "あさごはん"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "上",
-    "meaning": "on top of",
+    "word": "木",
+    "meaning": "tree; shrub; bush",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "上",
-        "reading": "うえ"
+        "kanji": "木",
+        "reading": "き"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "五",
-    "meaning": "five",
+    "word": "木曜日",
+    "meaning": "Thursday",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "五",
-        "reading": "ご"
+        "kanji": "木曜日",
+        "reading": "もくようび"
       }
     ],
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "十日",
-    "meaning": "ten days; the tenth day",
+    "word": "本",
+    "meaning": "book; volume; script",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "十日",
-        "reading": "じゅうにち"
+        "kanji": "本",
+        "reading": "ほん"
       }
     ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "今週",
-    "meaning": "this week",
+    "word": "本棚",
+    "meaning": "bookshelves; bookshelf; bookcase",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "今週",
-        "reading": "こんしゅう"
+        "kanji": "本棚",
+        "reading": "ほんだな"
       }
     ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "肉",
-    "meaning": "meat",
+    "word": "机",
+    "meaning": "desk",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "肉",
-        "reading": "にく"
+        "kanji": "机",
+        "reading": "つくえ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "村",
+    "meaning": "village",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "村",
+        "reading": "むら"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "来年",
+    "meaning": "next year",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "来年",
+        "reading": "らいねん"
       }
     ],
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "零",
-    "meaning": "zero",
+    "word": "来月",
+    "meaning": "next month",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "零",
-        "reading": "れい"
+        "kanji": "来月",
+        "reading": "らいげつ"
       }
     ],
-    "difficulty": "hard",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "豚肉",
-    "meaning": "pork",
+    "word": "来週",
+    "meaning": "next week",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "豚肉",
-        "reading": "ぶたにく"
+        "kanji": "来週",
+        "reading": "らいしゅう"
       }
     ],
-    "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)"
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "靴下",
-    "meaning": "socks",
+    "word": "東",
+    "meaning": "east",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "靴下",
-        "reading": "くつした"
+        "kanji": "東",
+        "reading": "ひがし"
       }
     ],
-    "difficulty": "hard",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "一人",
-    "meaning": "one person",
+    "word": "枚",
+    "meaning": "counter for thin, flat objects (e.g. sheets of paper, plates, coins)",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "一人",
-        "reading": "いちにん"
+        "kanji": "枚",
+        "reading": "まい"
       }
     ],
-    "difficulty": "hard",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "向こう",
-    "meaning": "over there",
+    "word": "果物",
+    "meaning": "fruit",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "向こう",
-        "reading": "むこう"
+        "kanji": "果物",
+        "reading": "くだもの"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "上手",
-    "meaning": "skillful",
+    "word": "椅子",
+    "meaning": "chair; seat; stool; bench",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "上手",
-        "reading": "じょうず"
+        "kanji": "椅子",
+        "reading": "いす"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "横",
+    "meaning": "horizontal (as opposed to vertical)",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "横",
+        "reading": "よこ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "橋",
+    "meaning": "bridge",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "橋",
+        "reading": "はし"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "歯",
+    "meaning": "tooth; teeth",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "歯",
+        "reading": "は"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "歳",
+    "meaning": "... years old; age (of) ...",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "歳",
+        "reading": "さい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "母",
+    "meaning": "mother",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "母",
+        "reading": "はは"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "毎年",
+    "meaning": "every year; yearly; annually",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "毎年",
+        "reading": "まいねん"
+      }
+    ],
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "牛肉",
-    "meaning": "beef",
+    "word": "毎日",
+    "meaning": "every day; daily",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "牛肉",
-        "reading": "ぎゅうにく"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "話",
-    "meaning": "talk; story",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "話",
-        "reading": "はなし"
+        "kanji": "毎日",
+        "reading": "まいにち"
       }
     ],
     "difficulty": "easy",
@@ -2466,175 +2744,147 @@ window.questionData_N5_nouns = [
         "reading": "まいばん"
       }
     ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "三つ",
-    "meaning": "three",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "三つ",
-        "reading": "みっつ"
-      }
-    ],
-    "difficulty": "hard",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "銀行",
-    "meaning": "bank",
+    "word": "毎月",
+    "meaning": "every month; each month; monthly",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "銀行",
-        "reading": "ぎんこう"
+        "kanji": "毎月",
+        "reading": "まいげつ"
       }
     ],
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "大切",
-    "meaning": "important",
+    "word": "毎朝",
+    "meaning": "every morning",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "大切",
-        "reading": "たいせつ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "学生",
-    "meaning": "student",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "学生",
-        "reading": "がくせい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "部屋",
-    "meaning": "room",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "部屋",
-        "reading": "へや"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "昼御飯",
-    "meaning": "midday meal",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "昼御飯",
-        "reading": "ひるごはん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "下",
-    "meaning": "below",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "下",
-        "reading": "した"
+        "kanji": "毎朝",
+        "reading": "まいあさ"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "二つ",
-    "meaning": "two",
+    "word": "毎週",
+    "meaning": "every week",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "二つ",
-        "reading": "ふたつ"
+        "kanji": "毎週",
+        "reading": "まいしゅう"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "百",
-    "meaning": "hundred",
+    "word": "水",
+    "meaning": "Wednesday",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "百",
-        "reading": "ひゃく"
+        "kanji": "水",
+        "reading": "みず"
       }
     ],
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "地図",
-    "meaning": "map",
+    "word": "水曜日",
+    "meaning": "Wednesday",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "地図",
-        "reading": "ちず"
+        "kanji": "水曜日",
+        "reading": "すいようび"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "八百屋",
-    "meaning": "greengrocer",
+    "word": "池",
+    "meaning": "pond",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "八百屋",
-        "reading": "やおや"
+        "kanji": "池",
+        "reading": "いけ"
       }
     ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "去年",
-    "meaning": "last year",
+    "word": "洋服",
+    "meaning": "Western-style clothes (cf. traditional Japanese clothes)",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "去年",
-        "reading": "きょねん"
+        "kanji": "洋服",
+        "reading": "ようふく"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "洗濯",
+    "meaning": "washing; laundry",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "洗濯",
+        "reading": "せんたく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "海",
+    "meaning": "sea; ocean; waters",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "海",
+        "reading": "うみ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "漢字",
+    "meaning": "kanji; Chinese character",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "漢字",
+        "reading": "かんじ"
+      }
+    ],
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
@@ -2646,276 +2896,6 @@ window.questionData_N5_nouns = [
       {
         "kanji": "火曜日",
         "reading": "かようび"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "弟",
-    "meaning": "younger brother",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "弟",
-        "reading": "おとうと"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "千",
-    "meaning": "thousand",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "千",
-        "reading": "せん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "緑",
-    "meaning": "green",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "緑",
-        "reading": "みどり"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "帽子",
-    "meaning": "hat",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "帽子",
-        "reading": "ぼうし"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "丈夫",
-    "meaning": "strong; durable",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "丈夫",
-        "reading": "じょうぶ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "二十歳",
-    "meaning": "20 years old; 20th year",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "二十歳",
-        "reading": "にじゅうさい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "三日",
-    "meaning": "three days; third day of the month",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "三日",
-        "reading": "さんにち"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "夏休み",
-    "meaning": "summer holiday",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "夏休",
-        "reading": "なつやす"
-      },
-      {
-        "kanji": "み",
-        "reading": "み"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "友達",
-    "meaning": "friend",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "友達",
-        "reading": "ともだち"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "横",
-    "meaning": "beside; side; width",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "横",
-        "reading": "よこ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "夜",
-    "meaning": "evening; night",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "夜",
-        "reading": "よる"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "暇",
-    "meaning": "free time",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "暇",
-        "reading": "ひま"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "隣",
-    "meaning": "next door to",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "隣",
-        "reading": "となり"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "先生",
-    "meaning": "teacher; doctor",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "先生",
-        "reading": "せんせい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "出口",
-    "meaning": "exit",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "出口",
-        "reading": "いでぐち"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "後ろ",
-    "meaning": "behind",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "後ろ",
-        "reading": "うしろ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "先月",
-    "meaning": "last month",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "先月",
-        "reading": "せんげつ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "お姉さん",
-    "meaning": "(honorable) older sister",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "お姉さん",
-        "reading": "おねえさん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "本",
-    "meaning": "book",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "本",
-        "reading": "ほん"
       }
     ],
     "difficulty": "easy",
@@ -2932,452 +2912,88 @@ window.questionData_N5_nouns = [
         "reading": "はいざら"
       }
     ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "門",
-    "meaning": "gate",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "門",
-        "reading": "もん"
-      }
-    ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "荷物",
-    "meaning": "luggage",
+    "word": "父",
+    "meaning": "father",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "荷物",
-        "reading": "にもつ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "毎年",
-    "meaning": "every year",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "毎年",
-        "reading": "まいとし"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "明日",
-    "meaning": "tomorrow",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "明日",
-        "reading": "あした"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "電車",
-    "meaning": "electric train",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "電車",
-        "reading": "でんしゃ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "嫌",
-    "meaning": "unpleasant",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "嫌",
-        "reading": "いや"
+        "kanji": "父",
+        "reading": "ちち"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "宿題",
-    "meaning": "homework",
+    "word": "片仮名",
+    "meaning": "katakana; angular Japanese syllabary used primarily for loanwords",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "宿題",
-        "reading": "しゅくだい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "万",
-    "meaning": "ten thousand",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "万",
-        "reading": "ばん"
+        "kanji": "片仮名",
+        "reading": "かたかな"
       }
     ],
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "映画",
-    "meaning": "movie",
+    "word": "牛乳",
+    "meaning": "(cow's) milk",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "映画",
-        "reading": "えいが"
+        "kanji": "牛乳",
+        "reading": "ぎゅうにゅう"
       }
     ],
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "耳",
-    "meaning": "ear",
+    "word": "牛肉",
+    "meaning": "beef",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "耳",
-        "reading": "みみ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "四つ",
-    "meaning": "four",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "四つ",
-        "reading": "よっつ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "机",
-    "meaning": "desk",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "机",
-        "reading": "つくえ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "教室",
-    "meaning": "classroom",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "教室",
-        "reading": "きょうしつ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "姉",
-    "meaning": "(humble) older sister",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "姉",
-        "reading": "あね"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "大勢",
-    "meaning": "great number of people",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "大勢",
-        "reading": "たいせい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "店",
-    "meaning": "shop",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "店",
-        "reading": "みせ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "北",
-    "meaning": "north",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "北",
-        "reading": "きた"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "全部",
-    "meaning": "all",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "全部",
-        "reading": "ぜんぶ"
+        "kanji": "牛肉",
+        "reading": "ぎゅうにく"
       }
     ],
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "橋",
-    "meaning": "bridge",
+    "word": "物",
+    "meaning": "thing; object; article; stuff; substance",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "橋",
-        "reading": "はし"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "入口",
-    "meaning": "entrance",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "入口",
-        "reading": "いりぐち"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "自動車",
-    "meaning": "automobile",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "自動車",
-        "reading": "じどうしゃ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "昼",
-    "meaning": "noon; daytime",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "昼",
-        "reading": "ひる"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "色",
-    "meaning": "colour",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "色",
-        "reading": "いろ"
+        "kanji": "物",
+        "reading": "もの"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "黄色",
-    "meaning": "yellow",
+    "word": "犬",
+    "meaning": "dog (Canis (lupus) familiaris)",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "黄色",
-        "reading": "きいろ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "左",
-    "meaning": "left hand side",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "左",
-        "reading": "ひだり"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "野菜",
-    "meaning": "vegetable",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "野菜",
-        "reading": "やさい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "散歩",
-    "meaning": "to stroll",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "散歩",
-        "reading": "さんぽ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "三",
-    "meaning": "three",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "三",
-        "reading": "さん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "映画館",
-    "meaning": "cinema",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "映画館",
-        "reading": "えいがかん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "誕生日",
-    "meaning": "birthday",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "誕生日",
-        "reading": "たんじょうび"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "七日",
-    "meaning": "seven days; the seventh day",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "七日",
-        "reading": "ななにち"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "後",
-    "meaning": "afterwards",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "後",
-        "reading": "のち"
+        "kanji": "犬",
+        "reading": "いぬ"
       }
     ],
     "difficulty": "easy",
@@ -3398,112 +3014,186 @@ window.questionData_N5_nouns = [
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "図書館",
-    "meaning": "library",
+    "word": "玄関",
+    "meaning": "entrance; front door; entryway; entranceway; entry hall; vestibule",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "図書館",
-        "reading": "としょかん"
+        "kanji": "玄関",
+        "reading": "げんかん"
       }
     ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "八日",
-    "meaning": "eight days; eighth day of the month",
+    "word": "生徒",
+    "meaning": "pupil; student; schoolchild",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "八日",
-        "reading": "はちにち"
+        "kanji": "生徒",
+        "reading": "せいと"
       }
     ],
-    "difficulty": "hard",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "九日",
-    "meaning": "nine days; ninth day",
+    "word": "男",
+    "meaning": "man; male; woman; female",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "九日",
-        "reading": "きゅうにち"
+        "kanji": "男",
+        "reading": "おとこ"
       }
     ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "お兄さん",
-    "meaning": "(honorable) older brother",
+    "word": "男の子",
+    "meaning": "boy; son; baby boy",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "お兄さん",
-        "reading": "おにいさん"
+        "kanji": "男の",
+        "reading": "おとこの"
+      },
+      {
+        "kanji": "子",
+        "reading": "こ"
       }
     ],
-    "difficulty": "hard",
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "留学生",
+    "meaning": "overseas student; exchange student",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "留学生",
+        "reading": "りゅうがくせい"
+      }
+    ],
+    "difficulty": "easy",
     "clue": "Special or Irregular reading"
   },
   {
-    "word": "手",
-    "meaning": "hand",
+    "word": "番",
+    "meaning": "number (in a series)",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "手",
-        "reading": "て"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "毎日",
-    "meaning": "every day",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "毎日",
-        "reading": "まいにち"
+        "kanji": "番",
+        "reading": "ばん"
       }
     ],
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "花",
-    "meaning": "flower",
+    "word": "番号",
+    "meaning": "number; series of digits",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "花",
-        "reading": "はな"
+        "kanji": "番号",
+        "reading": "ばんごう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "病気",
+    "meaning": "illness (usu. excluding minor ailments, e.g. common cold); disease; sickness",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "病気",
+        "reading": "びょうき"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "病院",
+    "meaning": "hospital; clinic; doctor's office; doctor's surgery; infirmary",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "病院",
+        "reading": "びょういん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "百",
+    "meaning": "hundred; 100",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "百",
+        "reading": "ひゃく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "皆さん",
+    "meaning": "all; everyone; everybody",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "皆さん",
+        "reading": "みなさん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "眼鏡",
+    "meaning": "glasses; eyeglasses; spectacles; glasses; eyeglasses; spectacles",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "眼鏡",
+        "reading": "めがね"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "一",
-    "meaning": "one",
+    "word": "石鹸",
+    "meaning": "soap",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "一",
-        "reading": "いち"
+        "kanji": "石鹸",
+        "reading": "せっけん"
       }
     ],
     "difficulty": "easy",
@@ -3520,985 +3210,91 @@ window.questionData_N5_nouns = [
         "reading": "さとう"
       }
     ],
-    "difficulty": "hard",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "今",
-    "meaning": "now",
+    "word": "私",
+    "meaning": "I; me; slightly formal or feminine",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "今",
-        "reading": "いま"
+        "kanji": "私",
+        "reading": "わたし"
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "旅行",
-    "meaning": "travel",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "旅行",
-        "reading": "りょこう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "春",
-    "meaning": "spring",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "春",
-        "reading": "はる"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "八つ",
-    "meaning": "eight",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "八つ",
-        "reading": "やっつ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "町",
-    "meaning": "town; city",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "町",
-        "reading": "まち"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "青",
-    "meaning": "blue",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "青",
-        "reading": "あお"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "白",
-    "meaning": "white",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "白",
-        "reading": "しろ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "水",
-    "meaning": "water",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "水",
-        "reading": "みず"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "御飯",
-    "meaning": "cooked rice; meal",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "御飯",
-        "reading": "ごはん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "皆さん",
-    "meaning": "everyone",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "皆さん",
-        "reading": "みなさん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "外",
-    "meaning": "outside",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "外",
-        "reading": "そと"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "前",
-    "meaning": "before",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "前",
-        "reading": "まえ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "洗濯",
-    "meaning": "washing",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "洗濯",
-        "reading": "せんたく"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "九つ",
-    "meaning": "nine",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "九つ",
-        "reading": "ここのつ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "来年",
-    "meaning": "next year",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "来年",
-        "reading": "らいねん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "眼鏡",
-    "meaning": "glasses",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "眼鏡",
-        "reading": "めがね"
-      }
-    ],
-    "difficulty": "hard",
     "clue": "Special or Irregular reading"
   },
   {
-    "word": "背",
-    "meaning": "height; stature",
+    "word": "秋",
+    "meaning": "autumn; fall",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "背",
-        "reading": "せ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "水曜日",
-    "meaning": "Wednesday",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "水曜日",
-        "reading": "すいようび"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "お金",
-    "meaning": "money",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "お金",
-        "reading": "おかね"
+        "kanji": "秋",
+        "reading": "あき"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "同じ",
-    "meaning": "same",
+    "word": "窓",
+    "meaning": "window",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "同じ",
-        "reading": "おなじ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "土曜日",
-    "meaning": "Saturday",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "土曜日",
-        "reading": "どようび"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "階段",
-    "meaning": "stairs",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "階段",
-        "reading": "かいだん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "半分",
-    "meaning": "half minute",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "半分",
-        "reading": "はんぶん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "背広",
-    "meaning": "business suit",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "背広",
-        "reading": "せびろ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "晴れ",
-    "meaning": "clear weather",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "晴れ",
-        "reading": "はれ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "飲み物",
-    "meaning": "a drink",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "飲み",
-        "reading": "のみ"
-      },
-      {
-        "kanji": "物",
-        "reading": "もの"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "雪",
-    "meaning": "snow",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "雪",
-        "reading": "ゆき"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "買い物",
-    "meaning": "shopping",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "買い",
-        "reading": "かい"
-      },
-      {
-        "kanji": "物",
-        "reading": "もの"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "交差点",
-    "meaning": "intersection",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "交差点",
-        "reading": "こうさてん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "駅",
-    "meaning": "station",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "駅",
-        "reading": "えき"
+        "kanji": "窓",
+        "reading": "まど"
       }
     ],
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "大丈夫",
-    "meaning": "all right",
+    "word": "箱",
+    "meaning": "box; case; chest; package; pack; crate",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "大丈夫",
-        "reading": "だいじょうぶ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "勉強",
-    "meaning": "to study",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "勉強",
-        "reading": "べんきょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "兄弟",
-    "meaning": "(humble) siblings",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "兄弟",
-        "reading": "きょうだい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "封筒",
-    "meaning": "envelope",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "封筒",
-        "reading": "ふうとう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "漢字",
-    "meaning": "Chinese character",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "漢字",
-        "reading": "かんじ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "喫茶店",
-    "meaning": "coffee lounge",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "喫茶店",
-        "reading": "きっさてん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "子供",
-    "meaning": "child",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "子供",
-        "reading": "こども"
+        "kanji": "箱",
+        "reading": "はこ"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "女の子",
-    "meaning": "girl",
+    "word": "箸",
+    "meaning": "chopsticks",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "女の",
-        "reading": "おんなの"
-      },
-      {
-        "kanji": "子",
-        "reading": "こ"
+        "kanji": "箸",
+        "reading": "はし"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "紙",
-    "meaning": "paper",
+    "word": "紅茶",
+    "meaning": "black tea",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "紙",
-        "reading": "かみ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "字引",
-    "meaning": "dictionary",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "字引",
-        "reading": "じびき"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "先",
-    "meaning": "the future; previous",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "先",
-        "reading": "さき"
+        "kanji": "紅茶",
+        "reading": "こうちゃ"
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "食堂",
-    "meaning": "dining hall",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "食堂",
-        "reading": "しょくどう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "交番",
-    "meaning": "police box",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "交番",
-        "reading": "こうばん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "洋服",
-    "meaning": "western-style clothes",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "洋服",
-        "reading": "ようふく"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "晩御飯",
-    "meaning": "evening meal",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "晩御飯",
-        "reading": "ばんごはん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "車",
-    "meaning": "car; vehicle",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "車",
-        "reading": "くるま"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "もう一度",
-    "meaning": "again",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "もう一度",
-        "reading": "もういちど"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "服",
-    "meaning": "clothes",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "服",
-        "reading": "ふく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "半",
-    "meaning": "half",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "半",
-        "reading": "はん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "四日",
-    "meaning": "four days; fouth day of the month",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "四日",
-        "reading": "よんにち"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "警官",
-    "meaning": "policeman",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "警官",
-        "reading": "けいかん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "鳥",
-    "meaning": "bird",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "鳥",
-        "reading": "とり"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "方",
-    "meaning": "person; way of doing",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "方",
-        "reading": "ほう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "次",
-    "meaning": "next",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "次",
-        "reading": "つぎ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "角",
-    "meaning": "a corner",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "角",
-        "reading": "かく"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "男",
-    "meaning": "man",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "男",
-        "reading": "おとこ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "お母さん",
-    "meaning": "(honorable) mother",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "お母さん",
-        "reading": "おかあさん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "意味",
-    "meaning": "meaning",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "意味",
-        "reading": "いみ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "物",
-    "meaning": "thing",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "物",
-        "reading": "もの"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "魚",
-    "meaning": "fish",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "魚",
-        "reading": "さかな"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "切手",
-    "meaning": "postage stamp",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "切手",
-        "reading": "きって"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "犬",
-    "meaning": "dog",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "犬",
-        "reading": "いぬ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "女",
-    "meaning": "woman",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "女",
-        "reading": "おんな"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "飛行機",
-    "meaning": "aeroplane",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "飛行機",
-        "reading": "ひこうき"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "日曜日",
-    "meaning": "Sunday",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "日曜日",
-        "reading": "にちようび"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "午前",
-    "meaning": "morning",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "午前",
-        "reading": "ごぜん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "名前",
-    "meaning": "name",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "名前",
-        "reading": "なまえ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "鼻",
-    "meaning": "nose",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "鼻",
-        "reading": "はな"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "お弁当",
-    "meaning": "boxed lunch",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "お弁当",
-        "reading": "おべんとう"
-      }
-    ],
-    "difficulty": "hard",
     "clue": "Onyomi (Chinese reading)"
   },
   {
@@ -4516,172 +3312,428 @@ window.questionData_N5_nouns = [
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "家庭",
-    "meaning": "household",
+    "word": "絵",
+    "meaning": "picture; drawing; painting; sketch",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "家庭",
-        "reading": "かてい"
+        "kanji": "絵",
+        "reading": "え"
       }
     ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "靴",
-    "meaning": "shoes",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "靴",
-        "reading": "くつ"
-      }
-    ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "今月",
-    "meaning": "this month",
+    "word": "練習",
+    "meaning": "practice; training; drill; (an) exercise; workout",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "今月",
-        "reading": "こんげつ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "二人",
-    "meaning": "two people",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "二人",
-        "reading": "ににん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "飴",
-    "meaning": "candy",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "飴",
-        "reading": "あめ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "質問",
-    "meaning": "question",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "質問",
-        "reading": "しつもん"
+        "kanji": "練習",
+        "reading": "れんしゅう"
       }
     ],
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "牛乳",
-    "meaning": "milk",
+    "word": "耳",
+    "meaning": "ear",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "牛乳",
-        "reading": "ぎゅうにゅう"
+        "kanji": "耳",
+        "reading": "みみ"
       }
     ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "二",
-    "meaning": "two",
+    "word": "肉",
+    "meaning": "flesh (esp. of an animal); meat",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "二",
-        "reading": "に"
+        "kanji": "肉",
+        "reading": "にく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "背",
+    "meaning": "back (of the body)",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "背",
+        "reading": "せい"
       }
     ],
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "紅茶",
-    "meaning": "black tea",
+    "word": "背広",
+    "meaning": "business suit; poss. from \"civil clothes\" or \"Savile Row\"",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "紅茶",
-        "reading": "こうちゃ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "兄",
-    "meaning": "(humble) older brother",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "兄",
-        "reading": "あに"
+        "kanji": "背広",
+        "reading": "せびろ"
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "留学生",
-    "meaning": "overseas student",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "留学生",
-        "reading": "りゅうがくせい"
-      }
-    ],
-    "difficulty": "hard",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "月曜日",
-    "meaning": "Monday",
+    "word": "自分",
+    "meaning": "myself; yourself; oneself; himself; herself",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "月曜日",
-        "reading": "げつようび"
+        "kanji": "自分",
+        "reading": "じぶん"
       }
     ],
-    "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)"
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "自動車",
+    "meaning": "car; automobile; motorcar; motor vehicle; auto",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "自動車",
+        "reading": "じどうしゃ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "自転車",
+    "meaning": "bicycle; bike",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "自転車",
+        "reading": "じてんしゃ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "花",
+    "meaning": "flower; blossom; bloom; petal",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "花",
+        "reading": "はな"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "花瓶",
+    "meaning": "(flower) vase",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "花瓶",
+        "reading": "かびん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "英語",
+    "meaning": "English (language)",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "英語",
+        "reading": "えいご"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "茶碗",
+    "meaning": "rice bowl; tea cup; teacup",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "茶碗",
+        "reading": "ちゃわん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "荷物",
+    "meaning": "luggage; baggage; package",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "荷物",
+        "reading": "にもつ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "葉書",
+    "meaning": "postcard",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "葉書",
+        "reading": "はがき"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "西",
+    "meaning": "Spain",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "西",
+        "reading": "にし"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "言葉",
+    "meaning": "language; dialect",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "言葉",
+        "reading": "ことば"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "話",
+    "meaning": "talk; speech; chat; conversation",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "話",
+        "reading": "はなし"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "誕生日",
+    "meaning": "birthday",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "誕生日",
+        "reading": "たんじょうび"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "語",
+    "meaning": "word; term",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "語",
+        "reading": "ご"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "誰",
+    "meaning": "who",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "誰",
+        "reading": "だれ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "誰か",
+    "meaning": "someone; somebody",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "誰か",
+        "reading": "だれか"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "警官",
+    "meaning": "police officer; policeman; constable",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "警官",
+        "reading": "けいかん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "豚肉",
+    "meaning": "pork",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "豚肉",
+        "reading": "ぶたにく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "財布",
+    "meaning": "wallet; purse; coin purse; billfold; pocketbook",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "財布",
+        "reading": "さいふ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "買い物",
+    "meaning": "shopping; purchased goods",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "買い",
+        "reading": "かい"
+      },
+      {
+        "kanji": "物",
+        "reading": "もの"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "辞書",
+    "meaning": "dictionary; lexicon",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "辞書",
+        "reading": "じしょ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "辺",
+    "meaning": "side (esp. of a waterbody); edge; bank; shore",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "辺",
+        "reading": "へん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "週間",
+    "meaning": "week",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "週間",
+        "reading": "しゅうかん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "部屋",
+    "meaning": "room; chamber",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "部屋",
+        "reading": "へや"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Special or Irregular reading"
   },
   {
     "word": "郵便局",
@@ -4694,105 +3746,435 @@ window.questionData_N5_nouns = [
         "reading": "ゆうびんきょく"
       }
     ],
-    "difficulty": "hard",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "六つ",
-    "meaning": "six",
+    "word": "醤油",
+    "meaning": "soy sauce; soya sauce; shoyu",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "六つ",
-        "reading": "むっつ"
+        "kanji": "醤油",
+        "reading": "しょうゆ"
       }
     ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "本棚",
-    "meaning": "bookshelves",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "本棚",
-        "reading": "ほんだな"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "結構",
-    "meaning": "splendid; enough",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "結構",
-        "reading": "けっこう"
-      }
-    ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "昨夜",
-    "meaning": "last night",
+    "word": "野菜",
+    "meaning": "vegetable",
     "level": "N5",
     "category": "noun",
     "parts": [
       {
-        "kanji": "昨夜",
-        "reading": "さくや"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "外国人",
-    "meaning": "foreigner",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "外国人",
-        "reading": "がいこくじん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "絵",
-    "meaning": "picture",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "絵",
-        "reading": "え"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "昨日",
-    "meaning": "yesterday",
-    "level": "N5",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "昨日",
-        "reading": "きのう"
+        "kanji": "野菜",
+        "reading": "やさい"
       }
     ],
     "difficulty": "easy",
     "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "金曜日",
+    "meaning": "Friday",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "金曜日",
+        "reading": "きんようび"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "鉛筆",
+    "meaning": "pencil",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "鉛筆",
+        "reading": "えんぴつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "銀行",
+    "meaning": "bank; banking institution",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "銀行",
+        "reading": "ぎんこう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "鍵",
+    "meaning": "key",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "鍵",
+        "reading": "かぎ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "門",
+    "meaning": "gate",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "門",
+        "reading": "もん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "階",
+    "meaning": "stairs",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "階",
+        "reading": "かい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "階段",
+    "meaning": "stairs; stairway; staircase",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "階段",
+        "reading": "かいだん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "雑誌",
+    "meaning": "magazine; journal; periodical",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "雑誌",
+        "reading": "ざっし"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "雨",
+    "meaning": "rain",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "雨",
+        "reading": "あめ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "雪",
+    "meaning": "snow; snowfall",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "雪",
+        "reading": "ゆき"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "零",
+    "meaning": "zero; nought",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "零",
+        "reading": "れい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "電気",
+    "meaning": "electricity",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "電気",
+        "reading": "でんき"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "電話",
+    "meaning": "telephone call; phone call",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "電話",
+        "reading": "でんわ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "電車",
+    "meaning": "train; electric train",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "電車",
+        "reading": "でんしゃ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "靴",
+    "meaning": "shoe; shoes; boots; footwear; footgear",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "靴",
+        "reading": "くつ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "靴下",
+    "meaning": "socks; sock; stockings; stocking",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "靴下",
+        "reading": "くつした"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "音楽",
+    "meaning": "music",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "音楽",
+        "reading": "おんがく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "顔",
+    "meaning": "face; visage",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "顔",
+        "reading": "かお"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "風邪",
+    "meaning": "(common) cold; influenza; flu; ague; inflammatory respiratory system illness (in general)",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "風邪",
+        "reading": "かぜ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "飛行機",
+    "meaning": "airplane; aeroplane; plane; aircraft",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "飛行機",
+        "reading": "ひこうき"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "食べ物",
+    "meaning": "food",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "食べ",
+        "reading": "たべ"
+      },
+      {
+        "kanji": "物",
+        "reading": "もの"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "食堂",
+    "meaning": "dining room; dining hall; cafeteria; canteen; messroom",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "食堂",
+        "reading": "しょくどう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "飲み物",
+    "meaning": "drink; beverage",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "飲み",
+        "reading": "のみ"
+      },
+      {
+        "kanji": "物",
+        "reading": "もの"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "飴",
+    "meaning": "(hard) candy; toffee",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "飴",
+        "reading": "あめ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "駅",
+    "meaning": "railway station; train station",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "駅",
+        "reading": "えき"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "鳥",
+    "meaning": "bird",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "鳥",
+        "reading": "とり"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "鶏肉",
+    "meaning": "chicken meat",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "鶏肉",
+        "reading": "とりにく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "鼻",
+    "meaning": "nose",
+    "level": "N5",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "鼻",
+        "reading": "はな"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
   }
 ];

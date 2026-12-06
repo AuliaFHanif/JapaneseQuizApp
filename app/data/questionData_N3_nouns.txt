@@ -1,287 +1,133 @@
 window.questionData_N3_nouns = [
   {
-    "word": "合図",
-    "meaning": "sign; signal",
+    "word": "お前",
+    "meaning": "you; formerly honorific, now very informal",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "合図",
-        "reading": "あいず"
+        "kanji": "お",
+        "reading": "お"
+      },
+      {
+        "kanji": "前",
+        "reading": "まえ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "お喋り",
+    "meaning": "chattering; talk; idle talk; chat; chitchat; gossip",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "お",
+        "reading": "お"
+      },
+      {
+        "kanji": "喋り",
+        "reading": "しゃべり"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "お昼",
+    "meaning": "lunch",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "お",
+        "reading": "お"
+      },
+      {
+        "kanji": "昼",
+        "reading": "ひる"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "お目に掛かる",
+    "meaning": "meet ~; see ~",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "お",
+        "reading": "お"
+      },
+      {
+        "kanji": "目に",
+        "reading": "めに"
+      },
+      {
+        "kanji": "掛かる",
+        "reading": "かかる"
       }
     ],
     "difficulty": "hard",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "お辞儀",
+    "meaning": "bow; bowing",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "お",
+        "reading": "お"
+      },
+      {
+        "kanji": "辞儀",
+        "reading": "じぎ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "ジェット機",
+    "meaning": "jet aeroplane; jet airplane",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "ジェット",
+        "reading": "ジェット"
+      },
+      {
+        "kanji": "機",
+        "reading": "き"
+      }
+    ],
+    "difficulty": "medium",
     "clue": "Mixed reading (Jūbako / Yutō)"
   },
   {
-    "word": "清潔",
-    "meaning": "clean",
+    "word": "一人一人",
+    "meaning": "each (person); individually; one by one; one at a time; in turn",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "清潔",
-        "reading": "せいけつ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "幕",
-    "meaning": "curtain; bunting; act (in play)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "幕",
-        "reading": "まく"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "馬",
-    "meaning": "horse; promoted bishop (shogi)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "馬",
-        "reading": "うま"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "香り",
-    "meaning": "aroma; fragrance; scent; smell",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "香り",
-        "reading": "かおり"
+        "kanji": "一人一人",
+        "reading": "ひとりひとり"
       }
     ],
     "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "歩道",
-    "meaning": "footpath; walkway; sidewalk",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "歩道",
-        "reading": "ほどう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "想像",
-    "meaning": "imagination; guess",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "想像",
-        "reading": "そうぞう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "便",
-    "meaning": "way; means",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "便",
-        "reading": "びん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "平均",
-    "meaning": "equilibrium; balance; average; mean",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "平均",
-        "reading": "へいきん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "革",
-    "meaning": "leather",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "革",
-        "reading": "かわ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "礼儀",
-    "meaning": "manners; courtesy; etiquette",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "礼儀",
-        "reading": "れいぎ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "意思",
-    "meaning": "intention; purpose",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "意思",
-        "reading": "いし"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "全く",
-    "meaning": "really; truly; entirely; completely",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "全く",
-        "reading": "まったく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "中央",
-    "meaning": "centre; central; center; middle",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "中央",
-        "reading": "ちゅうおう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "歓迎",
-    "meaning": "welcome; reception",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "歓迎",
-        "reading": "かんげい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "輸出",
-    "meaning": "export",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "輸出",
-        "reading": "ゆしゅつ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "喉",
-    "meaning": "throat",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "喉",
-        "reading": "のど"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "間",
-    "meaning": "space; room; time; pause",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "間",
-        "reading": "ま"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "修正",
-    "meaning": "amendment; correction; revision; modification",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "修正",
-        "reading": "しゅうせい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "記念",
-    "meaning": "commemoration; memory",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "記念",
-        "reading": "きねん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
   },
   {
     "word": "一家",
-    "meaning": "a house; a home; a family; a household",
+    "meaning": "a family; a household; a home; one's family; whole family",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -290,684 +136,40 @@ window.questionData_N3_nouns = [
         "reading": "いっか"
       }
     ],
-    "difficulty": "hard",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "活動",
-    "meaning": "action; activity",
+    "word": "一帯",
+    "meaning": "whole area; whole region",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "活動",
-        "reading": "かつどう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "少年",
-    "meaning": "boys; juveniles",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "少年",
-        "reading": "しょうねん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "違い",
-    "meaning": "difference; discrepancy",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "違い",
-        "reading": "ちがい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "週",
-    "meaning": "week",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "週",
-        "reading": "しゅう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "適用",
-    "meaning": "applying",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "適用",
-        "reading": "てきよう"
+        "kanji": "一帯",
+        "reading": "いったい"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "批判",
-    "meaning": "criticism; judgement; comment",
+    "word": "一方",
+    "meaning": "one (esp. of two); the other; one way; the other way; one direction; the other direction",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "批判",
-        "reading": "ひはん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "場",
-    "meaning": "place; field (physics)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "場",
-        "reading": "ば"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "何か",
-    "meaning": "something",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "何か",
-        "reading": "なにか"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "利口",
-    "meaning": "clever; shrewd; bright; sharp; wise; intelligent",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "利口",
-        "reading": "りこう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "味方",
-    "meaning": "friend; ally; supporter",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "味方",
-        "reading": "みかた"
+        "kanji": "一方",
+        "reading": "いっぽう"
       }
     ],
     "difficulty": "medium",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "局",
-    "meaning": "court lady; lady in waiting",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "局",
-        "reading": "つぼね"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "恋人",
-    "meaning": "lover; sweetheart",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "恋人",
-        "reading": "こいびと"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "軍隊",
-    "meaning": "army; troops",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "軍隊",
-        "reading": "ぐんたい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "運",
-    "meaning": "fortune; luck",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "運",
-        "reading": "うん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "責任",
-    "meaning": "duty; responsibility",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "責任",
-        "reading": "せきにん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "両替",
-    "meaning": "change; money exchange",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "両替",
-        "reading": "りょうがえ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "平和",
-    "meaning": "peace; harmony",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "平和",
-        "reading": "へいわ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "経由",
-    "meaning": "go by the way; via",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "経由",
-        "reading": "けいゆ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "国境",
-    "meaning": "national or state border",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "国境",
-        "reading": "こっきょう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "昼食",
-    "meaning": "lunch; midday meal",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "昼食",
-        "reading": "ちゅうしょく"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "弁当",
-    "meaning": "box lunch",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "弁当",
-        "reading": "べんとう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "手間",
-    "meaning": "time; labour",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "手間",
-        "reading": "てま"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "逮捕",
-    "meaning": "arrest; apprehension; capture",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "逮捕",
-        "reading": "たいほ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "批評",
-    "meaning": "criticism; review; commentary",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "批評",
-        "reading": "ひひょう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "管",
-    "meaning": "pipe; tube",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "管",
-        "reading": "かん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "板",
-    "meaning": "board; plank",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "板",
-        "reading": "いた"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "冒険",
-    "meaning": "risk; venture; adventure",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "冒険",
-        "reading": "ぼうけん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "周囲",
-    "meaning": "surroundings; circumference; environs",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "周囲",
-        "reading": "しゅうい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "乗客",
-    "meaning": "passenger",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "乗客",
-        "reading": "じょうきゃく"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "勝ち",
-    "meaning": "win; victory",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "勝ち",
-        "reading": "かち"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "曜日",
-    "meaning": "day of the week",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "曜日",
-        "reading": "ようび"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "関心",
-    "meaning": "concern; interest",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "関心",
-        "reading": "かんしん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "棒",
-    "meaning": "pole; rod; stick",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "棒",
-        "reading": "ぼう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "更に",
-    "meaning": "furthermore; again; after all; more and more; moreover",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "更に",
-        "reading": "さらに"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "地球",
-    "meaning": "the earth",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "地球",
-        "reading": "ちきゅう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "担当",
-    "meaning": "(in) charge",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "担当",
-        "reading": "たんとう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "直",
-    "meaning": "earnestly; immediately; exactly",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "直",
-        "reading": "ただし"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "お昼",
-    "meaning": "lunch; noon",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "お昼",
-        "reading": "おひる"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "建設",
-    "meaning": "construction; establishment",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "建設",
-        "reading": "けんせつ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "頬",
-    "meaning": "cheek (of face)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "頬",
-        "reading": "ほお"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "人気",
-    "meaning": "sign of life",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "人気",
-        "reading": "にんき"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "消防",
-    "meaning": "fire fighting; fire department",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "消防",
-        "reading": "しょうぼう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "単に",
-    "meaning": "simply; merely; only; solely",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "単に",
-        "reading": "たんに"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "値段",
-    "meaning": "price; cost",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "値段",
-        "reading": "ねだん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "様々",
-    "meaning": "varied; various",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "様々",
-        "reading": "さまざま"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "生地",
-    "meaning": "birthplace",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "生地",
-        "reading": "きじ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "容易",
-    "meaning": "easy; simple; plain",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "容易",
-        "reading": "ようい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "事情",
-    "meaning": "circumstances; consideration; conditions; situation; reasons",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "事情",
-        "reading": "じじょう"
-      }
-    ],
-    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
     "word": "一時",
-    "meaning": "moment; time",
+    "meaning": "one o'clock",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -980,8600 +182,50 @@ window.questionData_N3_nouns = [
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "文明",
-    "meaning": "civilization; culture",
+    "word": "一瞬",
+    "meaning": "instant; moment; for an instant",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "文明",
-        "reading": "ぶんめい"
+        "kanji": "一瞬",
+        "reading": "いっしゅん"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "貸し",
-    "meaning": "loan; lending",
+    "word": "一種",
+    "meaning": "a kind; a sort; a variety; a species",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "貸し",
-        "reading": "かし"
+        "kanji": "一種",
+        "reading": "いっしゅ"
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "要するに",
-    "meaning": "in a word; after all; the point is ..; in short ..",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "要するに",
-        "reading": "ようするに"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "実験",
-    "meaning": "experiment",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "実験",
-        "reading": "じっけん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "徹底",
-    "meaning": "thoroughness; completeness",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "徹底",
-        "reading": "てってい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "尊敬",
-    "meaning": "respect; esteem; reverence; honour",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "尊敬",
-        "reading": "そんけい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "心臓",
-    "meaning": "heart",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "心臓",
-        "reading": "しんぞう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "完全",
-    "meaning": "perfection; completeness",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "完全",
-        "reading": "かんぜん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "家具",
-    "meaning": "furniture",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "家具",
-        "reading": "かぐ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "試し",
-    "meaning": "trial; test",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "試し",
-        "reading": "ためし"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "才能",
-    "meaning": "talent; ability",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "才能",
-        "reading": "さいのう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "有効",
-    "meaning": "validity; availability; effectiveness",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "有効",
-        "reading": "ゆうこう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "笑い",
-    "meaning": "laugh; laughter; smile",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "笑い",
-        "reading": "わらい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "大家",
-    "meaning": "rich family; distinguished family",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "大家",
-        "reading": "おおや"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "突然",
-    "meaning": "abruptly; suddenly; unexpectedly; all at once",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "突然",
-        "reading": "とつぜん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "券",
-    "meaning": "ticket; coupon; bond; certificate",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "券",
-        "reading": "けん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "遂に",
-    "meaning": "finally; at last",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "遂に",
-        "reading": "ついに"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "墓",
-    "meaning": "grave; tomb",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "墓",
-        "reading": "はか"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "選択",
-    "meaning": "selection; choice",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "選択",
-        "reading": "せんたく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "気の毒",
-    "meaning": "pitiful; a pity",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "気の",
-        "reading": "きの"
-      },
-      {
-        "kanji": "毒",
-        "reading": "どく"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "内",
-    "meaning": "inside",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "内",
-        "reading": "うち"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "組",
-    "meaning": "class; group; team; set",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "組",
-        "reading": "くみ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "迷子",
-    "meaning": "lost (stray) child",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "迷子",
-        "reading": "まいご"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "注目",
-    "meaning": "notice; attention; observation",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "注目",
-        "reading": "ちゅうもく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "方",
-    "meaning": "side",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "方",
-        "reading": "ほう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "地区",
-    "meaning": "district; section; sector",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "地区",
-        "reading": "ちく"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "人工",
-    "meaning": "artificial; manmade; human work; human skill; artificiality",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "人工",
-        "reading": "じんこう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "火曜",
-    "meaning": "(abbr) Tuesday",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "火曜",
-        "reading": "かよう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "俳優",
-    "meaning": "actor; actress; player; performer",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "俳優",
-        "reading": "はいゆう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "歌手",
-    "meaning": "singer",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "歌手",
-        "reading": "かしゅ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "特徴",
-    "meaning": "feature; characteristic",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "特徴",
-        "reading": "とくちょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "銀",
-    "meaning": "silver; silver coin; silver paint",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "銀",
-        "reading": "ぎん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "進歩",
-    "meaning": "progress; development",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "進歩",
-        "reading": "しんぽ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "雰囲気",
-    "meaning": "atmosphere (e.g. musical); mood; ambience",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "雰囲気",
-        "reading": "ふんいき"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "嫁",
-    "meaning": "bride; daughter-in-law",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "嫁",
-        "reading": "よめ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "次々",
-    "meaning": "in succession; one by one",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "次々",
-        "reading": "つぎつぎ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "順",
-    "meaning": "order; turn",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "順",
-        "reading": "じゅん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "承認",
-    "meaning": "recognition; acknowledgement; approval; consent; agreement",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "承認",
-        "reading": "しょうにん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "豆",
-    "meaning": "beans; peas",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "豆",
-        "reading": "まめ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "合格",
-    "meaning": "success; passing (e.g. exam); eligibility",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "合格",
-        "reading": "ごうかく"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "以前",
-    "meaning": "ago; since; before; previous",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "以前",
-        "reading": "いぜん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "筋肉",
-    "meaning": "muscle; sinew",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "筋肉",
-        "reading": "きんにく"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "下",
-    "meaning": "under; below; beneath",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "下",
-        "reading": "した"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "暮らし",
-    "meaning": "living; livelihood; subsistence; circumstances",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "暮らし",
-        "reading": "くらし"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "方法",
-    "meaning": "method; manner; way; means; technique",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "方法",
-        "reading": "ほうほう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "生産",
-    "meaning": "production; manufacture",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "生産",
-        "reading": "せいさん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "次第",
-    "meaning": "order; precedence; circumstances; immediate(ly)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "次第",
-        "reading": "しだい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "家事",
-    "meaning": "housework; domestic chores",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "家事",
-        "reading": "かじ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "結局",
-    "meaning": "after all; eventually",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "結局",
-        "reading": "けっきょく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "身長",
-    "meaning": "height (of body); stature",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "身長",
-        "reading": "しんちょう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "計画",
-    "meaning": "plan; project; schedule; scheme; program",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "計画",
-        "reading": "けいかく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "物理",
-    "meaning": "physics",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "物理",
-        "reading": "ぶつり"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "教授",
-    "meaning": "teaching; instruction; professor",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "教授",
-        "reading": "きょうじゅ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "書斎",
-    "meaning": "study",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "書斎",
-        "reading": "しょさい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "飛行",
-    "meaning": "aviation",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "飛行",
-        "reading": "ひこう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "必死",
-    "meaning": "inevitable death; desperation; frantic; inevitable result",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "必死",
-        "reading": "ひっし"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "満足",
-    "meaning": "satisfaction",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "満足",
-        "reading": "まんぞく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "誤り",
-    "meaning": "error",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "誤り",
-        "reading": "あやまり"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "釣",
-    "meaning": "",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "釣",
-        "reading": "つり"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "奥",
-    "meaning": "interior; inner part",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "奥",
-        "reading": "おく"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "地下",
-    "meaning": "basement; underground",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "地下",
-        "reading": "ちか"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "文句",
-    "meaning": "phrase; complaint",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "文句",
-        "reading": "もんく"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "食卓",
-    "meaning": "dining table",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "食卓",
-        "reading": "しょくたく"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "情報",
-    "meaning": "information; (military) intelligence",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "情報",
-        "reading": "じょうほう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "泳ぎ",
-    "meaning": "swimming",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "泳ぎ",
-        "reading": "およぎ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "泉",
-    "meaning": "spring; fountain",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "泉",
-        "reading": "いずみ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "観光",
-    "meaning": "sightseeing",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "観光",
-        "reading": "かんこう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "航空",
-    "meaning": "aviation; flying",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "航空",
-        "reading": "こうくう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "嘘",
-    "meaning": "lie; falsehood; incorrect fact; inappropriate",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "嘘",
-        "reading": "うそ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "日付",
-    "meaning": "date; dating",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "日付",
-        "reading": "ひづけ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "物語",
-    "meaning": "tale; story; legend",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "物語",
-        "reading": "ものがたり"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "食品",
-    "meaning": "commodity; foodstuff",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "食品",
-        "reading": "しょくひん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "結果",
-    "meaning": "result; consequence",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "結果",
-        "reading": "けっか"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "騒ぎ",
-    "meaning": "uproar; disturbance",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "騒ぎ",
-        "reading": "さわぎ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "語学",
-    "meaning": "language study",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "語学",
-        "reading": "ごがく"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "申し訳",
-    "meaning": "apology; excuse",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "申し",
-        "reading": "もうし"
-      },
-      {
-        "kanji": "訳",
-        "reading": "わけ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "孫",
-    "meaning": "grandchild",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "孫",
-        "reading": "まご"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "肌",
-    "meaning": "skin",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "肌",
-        "reading": "はだ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "尤も",
-    "meaning": "quite right; plausible; natural; but then; although",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "尤も",
-        "reading": "もっとも"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "教師",
-    "meaning": "teacher (classroom)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "教師",
-        "reading": "きょうし"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "裁判",
-    "meaning": "trial; judgement",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "裁判",
-        "reading": "さいばん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "心配",
-    "meaning": "worry; concern; anxiety; care",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "心配",
-        "reading": "しんぱい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "小麦",
-    "meaning": "wheat",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "小麦",
-        "reading": "こむぎ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "混雑",
-    "meaning": "confusion; congestion",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "混雑",
-        "reading": "こんざつ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "余り",
-    "meaning": "not very (used as adverb); not much",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "余り",
-        "reading": "あまり"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "岩",
-    "meaning": "rock; crag",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "岩",
-        "reading": "いわ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "月曜",
-    "meaning": "Monday",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "月曜",
-        "reading": "げつよう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "前進",
-    "meaning": "advance; drive; progress",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "前進",
-        "reading": "ぜんしん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "資本",
-    "meaning": "funds; capital",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "資本",
-        "reading": "しほん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "演説",
-    "meaning": "speech; address",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "演説",
-        "reading": "えんぜつ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "見事",
-    "meaning": "splendid; magnificent; beautiful; admirable",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "見事",
-        "reading": "みごと"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "再び",
-    "meaning": "again; once more; a second time",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "再び",
-        "reading": "ふたたび"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "万一",
-    "meaning": "by some chance; by some possibility; if by any chance",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "万一",
-        "reading": "まんいち"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "常に",
-    "meaning": "always; constantly",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "常に",
-        "reading": "つねに"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "地平線",
-    "meaning": "horizon",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "地平線",
-        "reading": "ちへいせん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "医師",
-    "meaning": "doctor; physician",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "医師",
-        "reading": "いし"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "身体",
-    "meaning": "the body",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "身体",
-        "reading": "しんたい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "出版",
-    "meaning": "publication",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "出版",
-        "reading": "しゅっぱん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "技師",
-    "meaning": "engineer; technician",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "技師",
-        "reading": "ぎし"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "精々",
-    "meaning": "at the most; at best; to the utmost; as much (far) as possible",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "精々",
-        "reading": "きよし々"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "大抵",
-    "meaning": "usually; generally",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "大抵",
-        "reading": "たいてい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "区別",
-    "meaning": "distinction; differentiation; classification",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "区別",
-        "reading": "くべつ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "博物館",
-    "meaning": "museum",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "博物館",
-        "reading": "はくぶつかん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "目的",
-    "meaning": "purpose; goal; aim; objective; intention",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "目的",
-        "reading": "もくてき"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "予算",
-    "meaning": "estimate; budget",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "予算",
-        "reading": "よさん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "我慢",
-    "meaning": "patience; endurance; perseverance",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "我慢",
-        "reading": "がまん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "底",
-    "meaning": "bottom; sole",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "底",
-        "reading": "そこ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "気候",
-    "meaning": "climate",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "気候",
-        "reading": "きこう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "風呂",
-    "meaning": "bath",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "風呂",
-        "reading": "ふろ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "今日",
-    "meaning": "today; this day",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "今日",
-        "reading": "きょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "制度",
-    "meaning": "system; institution; organization",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "制度",
-        "reading": "せいど"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "牛",
-    "meaning": "cattle; cow",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "牛",
-        "reading": "うし"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "栄養",
-    "meaning": "nutrition; nourishment",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "栄養",
-        "reading": "えいよう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "尻",
-    "meaning": "buttocks; bottom",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "尻",
-        "reading": "しり"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "跡",
-    "meaning": "trace; tracks; mark; sign; remains; ruins; scar",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "跡",
-        "reading": "あと"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "入場",
-    "meaning": "entrance; admission; entering",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "入場",
-        "reading": "にゅうじょう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "唯一",
-    "meaning": "only; sole; unique",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "唯一",
-        "reading": "ゆいいつ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "幸せ",
-    "meaning": "happiness; good fortune; luck; blessing",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "幸せ",
-        "reading": "しあわせ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "書類",
-    "meaning": "documents; official papers",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "書類",
-        "reading": "しょるい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "喧嘩",
-    "meaning": "quarrel; (drunken) brawl; failure",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "喧嘩",
-        "reading": "けんか"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "骨折",
-    "meaning": "bone fracture",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "骨折",
-        "reading": "こっせつ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "教科書",
-    "meaning": "text book",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "教科書",
-        "reading": "きょうかしょ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "説",
-    "meaning": "theory",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "説",
-        "reading": "せつ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "相当",
-    "meaning": "suitable; fair; tolerable; proper",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "相当",
-        "reading": "そうとう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "全員",
-    "meaning": "all members (unanimity); all hands; the whole crew",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "全員",
-        "reading": "ぜんいん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "比較",
-    "meaning": "comparison",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "比較",
-        "reading": "ひかく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "契約",
-    "meaning": "contract; compact; agreement",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "契約",
-        "reading": "けいやく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "鍵",
-    "meaning": "key",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "鍵",
-        "reading": "かぎ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "境",
-    "meaning": "border; boundary; mental state",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "境",
-        "reading": "さかい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "場面",
-    "meaning": "scene; setting (e.g. of novel)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "場面",
-        "reading": "ばめん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "環境",
-    "meaning": "environment; circumstance",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "環境",
-        "reading": "かんきょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "気温",
-    "meaning": "temperature",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "気温",
-        "reading": "きおん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "実は",
-    "meaning": "as a matter of fact; by the way",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "実は",
-        "reading": "じつは"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "物質",
-    "meaning": "material; substance",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "物質",
-        "reading": "ぶっしつ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "家賃",
-    "meaning": "rent",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "家賃",
-        "reading": "やちん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "回り",
-    "meaning": "circumference; surroundings; circulation",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "回り",
-        "reading": "まわり"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "全て",
-    "meaning": "all; the whole; entirely; in general; wholly",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "全て",
-        "reading": "すべて"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "不平",
-    "meaning": "complaint; discontent; dissatisfaction",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "不平",
-        "reading": "ふへい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "硬貨",
-    "meaning": "coin",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "硬貨",
-        "reading": "こうか"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "援助",
-    "meaning": "assistance; aid; support",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "援助",
-        "reading": "えんじょ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "工場",
-    "meaning": "factory; plant; mill; workshop",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "工場",
-        "reading": "こうじょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "偶々",
-    "meaning": "casually; unexpectedly; accidentally; by chance",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "偶々",
-        "reading": "偶々"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "永久",
-    "meaning": "eternity; perpetuity; immortality",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "永久",
-        "reading": "えいきゅう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "需要",
-    "meaning": "demand; request",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "需要",
-        "reading": "じゅよう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "立派",
-    "meaning": "splendid; fine; handsome; elegant; imposing; prominent; legal; legitimate",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "立派",
-        "reading": "りっぱ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "発明",
-    "meaning": "invention",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "発明",
-        "reading": "はつめい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "火災",
-    "meaning": "conflagration; fire",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "火災",
-        "reading": "かさい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "酸素",
-    "meaning": "oxygen",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "酸素",
-        "reading": "さんそ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "質",
-    "meaning": "quality; nature (of person)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "質",
-        "reading": "しつ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "諺",
-    "meaning": "proverb; maxim",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "諺",
-        "reading": "ことわざ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "開始",
-    "meaning": "start; commencement; beginning",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "開始",
-        "reading": "かいし"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "幸い",
-    "meaning": "happiness; blessedness",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "幸い",
-        "reading": "さいわい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "老い",
-    "meaning": "old age; old person; the old; the aged",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "老い",
-        "reading": "おい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "王",
-    "meaning": "king; ruler; sovereign; monarch",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "王",
-        "reading": "おう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "田",
-    "meaning": "rice field",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "田",
-        "reading": "た"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "砂漠",
-    "meaning": "desert",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "砂漠",
-        "reading": "さばく"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "支払",
-    "meaning": "payment",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "支払",
-        "reading": "しはらい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "大した",
-    "meaning": "considerable; great; important; significant; a big deal",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "大した",
-        "reading": "たいした"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "頭痛",
-    "meaning": "headache",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "頭痛",
-        "reading": "ずつう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "彼等",
-    "meaning": "they (usually male)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "彼等",
-        "reading": "かれら"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "真っ赤",
-    "meaning": "deep red; flushed (of face)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "真っ",
-        "reading": "まっ"
-      },
-      {
-        "kanji": "赤",
-        "reading": "か"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "体温",
-    "meaning": "temperature (body)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "体温",
-        "reading": "たいおん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "悪口",
-    "meaning": "abuse; insult; slander; evil speaking",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "悪口",
-        "reading": "わるぐち"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "通学",
-    "meaning": "commuting to school",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "通学",
-        "reading": "つうがく"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "息",
-    "meaning": "breath; tone",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "息",
-        "reading": "いき"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "抵抗",
-    "meaning": "electrical resistance; resistance; opposition",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "抵抗",
-        "reading": "ていこう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "台",
-    "meaning": "stand; rack; table; support",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "台",
-        "reading": "だい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "同一",
-    "meaning": "identity; sameness; similarity",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "同一",
-        "reading": "どういつ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "唯",
-    "meaning": "free of charge; mere; sole; only; usual; common",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "唯",
-        "reading": "ただ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "陸",
-    "meaning": "six (used in legal documents)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "陸",
-        "reading": "りく"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "青年",
-    "meaning": "youth; young man",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "青年",
-        "reading": "せいねん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "誤解",
-    "meaning": "misunderstanding",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "誤解",
-        "reading": "ごかい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "代理",
-    "meaning": "representation; agency; proxy; deputy; agent",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "代理",
-        "reading": "だいり"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "川",
-    "meaning": "river",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "川",
-        "reading": "かわ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "出会い",
-    "meaning": "meeting; rendezvous; encounter",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "出会",
-        "reading": "であ"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "意外",
-    "meaning": "unexpected; surprising",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "意外",
-        "reading": "いがい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "玉",
-    "meaning": "ball; sphere; coin",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "玉",
-        "reading": "たま"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "愛",
-    "meaning": "love",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "愛",
-        "reading": "あい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "状況",
-    "meaning": "state of affairs; situation; circumstances",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "状況",
-        "reading": "じょうきょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "風景",
-    "meaning": "scenery",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "風景",
-        "reading": "ふうけい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "姉妹",
-    "meaning": "sisters",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "姉妹",
-        "reading": "しまい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "年中",
-    "meaning": "whole year; always; everyday",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "年中",
-        "reading": "ねんじゅう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "学習",
-    "meaning": "study; learning",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "学習",
-        "reading": "がくしゅう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "不満",
-    "meaning": "dissatisfaction; displeasure; discontent; complaints; unhappiness",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "不満",
-        "reading": "ふまん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "刑事",
-    "meaning": "criminal case; (police) detective",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "刑事",
-        "reading": "けいじ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "哀れ",
-    "meaning": "helpless; pity; sorrow; grief",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "哀れ",
-        "reading": "あわれ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "時",
-    "meaning": "time; hour; occasion; moment",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "時",
-        "reading": "とき"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "夜中",
-    "meaning": "midnight; dead of night",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "夜中",
-        "reading": "よなか"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "当時",
-    "meaning": "at that time; in those days",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "当時",
-        "reading": "とうじ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "面倒",
-    "meaning": "trouble; difficulty; care; attention",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "面倒",
-        "reading": "めんどう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "基",
-    "meaning": "basis",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "基",
-        "reading": "もと"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "明らか",
-    "meaning": "obvious; evident; clear",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "明らか",
-        "reading": "あきらか"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "思い出",
-    "meaning": "memories; recollections; reminiscence",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "思い",
-        "reading": "おもい"
-      },
-      {
-        "kanji": "出",
-        "reading": "で"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "未来",
-    "meaning": "future (life; tense)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "未来",
-        "reading": "みらい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "邪魔",
-    "meaning": "hindrance; intrusion",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "邪魔",
-        "reading": "じゃま"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "魚",
-    "meaning": "fish",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "魚",
-        "reading": "さかな"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "急激",
-    "meaning": "sudden; precipitous; radical",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "急激",
-        "reading": "きゅうげき"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "出来事",
-    "meaning": "incident; affair; happening; event",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "出来事",
-        "reading": "できごと"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "結論",
-    "meaning": "conclusion",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "結論",
-        "reading": "けつろん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "土",
-    "meaning": "earth; soil",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "土",
-        "reading": "ど"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "独特",
-    "meaning": "peculiarity; uniqueness; characteristic",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "独特",
-        "reading": "どくとく"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "丘",
-    "meaning": "hill; height; knoll; rising ground",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "丘",
-        "reading": "おか"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "小包",
-    "meaning": "parcel; package",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "小包",
-        "reading": "こづつみ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "重要",
-    "meaning": "important; momentous; essential; principal; major",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "重要",
-        "reading": "じゅうよう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "表現",
-    "meaning": "expression; presentation; representation (math)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "表現",
-        "reading": "ひょうげん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "世紀",
-    "meaning": "century; era",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "世紀",
-        "reading": "せいき"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "値",
-    "meaning": "value; price; cost",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "値",
-        "reading": "ね"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "喜び",
-    "meaning": "(a) joy; (a) delight; rapture; pleasure; gratification; rejoicing; congratulations; felicitations",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "喜び",
-        "reading": "よろこび"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "ジェット機",
-    "meaning": "jet aeroplane",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "ジェット機",
-        "reading": "ジェットき"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "梅雨",
-    "meaning": "rainy season; rain during the rainy season",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "梅雨",
-        "reading": "つゆ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "首相",
-    "meaning": "Prime Minister",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "首相",
-        "reading": "しゅしょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "望み",
-    "meaning": "wish; desire; (a) hope",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "望み",
-        "reading": "のぞみ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "木曜",
-    "meaning": "Thursday",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "木曜",
-        "reading": "もくよう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "書物",
-    "meaning": "books",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "書物",
-        "reading": "しょもつ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "腹",
-    "meaning": "abdomen; belly; stomach",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "腹",
-        "reading": "はら"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "現れ",
-    "meaning": "embodiment; materialization",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "現れ",
-        "reading": "あらわれ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "定期",
-    "meaning": "fixed term",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "定期",
-        "reading": "ていき"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "都会",
-    "meaning": "city",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "都会",
-        "reading": "とかい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "年代",
-    "meaning": "age; era; period; date",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "年代",
-        "reading": "ねんだい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "正",
-    "meaning": "(logical) true; regular",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "正",
-        "reading": "ただし"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "表",
-    "meaning": "table (e.g. Tab 1); chart; list",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "表",
-        "reading": "ひょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "籠",
-    "meaning": "basket; cage",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "籠",
-        "reading": "かご"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "付き合い",
-    "meaning": "association; socializing; fellowship",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "付き",
-        "reading": "つき"
-      },
-      {
-        "kanji": "合い",
-        "reading": "あい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "植物",
-    "meaning": "plant; vegetation",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "植物",
-        "reading": "しょくぶつ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "学者",
-    "meaning": "scholar",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "学者",
-        "reading": "がくしゃ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "気味",
-    "meaning": "-like; -looking; -looked",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "気味",
-        "reading": "きみ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "性",
-    "meaning": "sex; gender",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "性",
-        "reading": "せい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "役",
-    "meaning": "use; service; role; position",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "役",
-        "reading": "やく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "幾ら",
-    "meaning": "how much?; how many?",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "幾ら",
-        "reading": "いくら"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "渋滞",
-    "meaning": "congestion (e.g. traffic); delay; stagnation",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "渋滞",
-        "reading": "じゅうたい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "無料",
-    "meaning": "free; no charge",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "無料",
-        "reading": "むりょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "随分",
-    "meaning": "extremely",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "随分",
-        "reading": "ずいぶん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "真剣",
-    "meaning": "seriousness; earnestness",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "真剣",
-        "reading": "しんけん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "推薦",
-    "meaning": "recommendation",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "推薦",
-        "reading": "すいせん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "優秀",
-    "meaning": "superiority; excellence",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "優秀",
-        "reading": "ゆうしゅう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "敬意",
-    "meaning": "respect; honour",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "敬意",
-        "reading": "けいい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "衣服",
-    "meaning": "clothes",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "衣服",
-        "reading": "いふく"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "御",
-    "meaning": "honourable",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "御",
-        "reading": "お"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "処理",
-    "meaning": "processing; dealing with; treatment; disposition; disposal",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "処理",
-        "reading": "しょり"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "患者",
-    "meaning": "a patient",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "患者",
-        "reading": "かんじゃ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "順調",
-    "meaning": "favourable; doing well; O.K.; all right",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "順調",
-        "reading": "じゅんちょう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "行動",
-    "meaning": "action; conduct; behaviour; mobilization",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "行動",
-        "reading": "こうどう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "演技",
-    "meaning": "acting; performance",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "演技",
-        "reading": "えんぎ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "後",
-    "meaning": "afterwards; since then; in the future",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "後",
-        "reading": "のち"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "幅",
-    "meaning": "width; breadth",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "幅",
-        "reading": "はば"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "生",
-    "meaning": "draft (beer); raw; unprocessed",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "生",
-        "reading": "なま"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "過去",
-    "meaning": "the past; bygone days; the previous",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "過去",
-        "reading": "かこ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "勢い",
-    "meaning": "force; vigor; energy; spirit",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "勢い",
-        "reading": "いきおい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "保証",
-    "meaning": "guarantee; security; assurance; pledge; warranty",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "保証",
-        "reading": "ほしょう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "居間",
-    "meaning": "living room (western style)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "居間",
-        "reading": "いま"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "全国",
-    "meaning": "country-wide; nation-wide; whole country; national",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "全国",
-        "reading": "ぜんこく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "微妙",
-    "meaning": "delicate; subtle",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "微妙",
-        "reading": "びみょう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "感じ",
-    "meaning": "feeling; sense; impression",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "感じ",
-        "reading": "かんじ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "徹夜",
-    "meaning": "all night; all night vigil; sleepless night",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "徹夜",
-        "reading": "てつや"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "価格",
-    "meaning": "price; value; cost",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "価格",
-        "reading": "かかく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "軒",
-    "meaning": "eaves",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "軒",
-        "reading": "のき"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "熱帯",
-    "meaning": "tropics",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "熱帯",
-        "reading": "ねったい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "自身",
-    "meaning": "by oneself; personally",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "自身",
-        "reading": "じしん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "対象",
-    "meaning": "target; object (of worship; study; etc); subject (of taxation; etc)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "対象",
-        "reading": "たいしょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "二十",
-    "meaning": "20 years old; 20th year",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "二十",
-        "reading": "にじゅう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "武器",
-    "meaning": "weapon; arms; ordinance",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "武器",
-        "reading": "ぶき"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "膝",
-    "meaning": "knee; lap",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "膝",
-        "reading": "ひざ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "入院",
-    "meaning": "hospitalization",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "入院",
-        "reading": "にゅういん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "農民",
-    "meaning": "farmers; peasants",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "農民",
-        "reading": "のうみん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "辺り",
-    "meaning": "vicinity; nearby",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "辺り",
-        "reading": "あたり"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "宅",
-    "meaning": "house; home; husband",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "宅",
-        "reading": "たく"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "戦い",
-    "meaning": "battle; fight; struggle; conflict",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "戦い",
-        "reading": "たたかい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "神経",
-    "meaning": "nerve; sensitivity",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "神経",
-        "reading": "しんけい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "郵便",
-    "meaning": "mail; postal service",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "郵便",
-        "reading": "ゆうびん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "連れ",
-    "meaning": "companion; company",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "連れ",
-        "reading": "つれ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "包み",
-    "meaning": "bundle; package; parcel; bale",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "包み",
-        "reading": "つつみ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "納得",
-    "meaning": "consent; assent; understanding",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "納得",
-        "reading": "なっとく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "豊富",
-    "meaning": "abundance; wealth; plenty; bounty",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "豊富",
-        "reading": "ほうふ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "文",
-    "meaning": "sentence",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "文",
-        "reading": "ぶん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "何とか",
-    "meaning": "somehow; anyhow; one way or another",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "何とか",
-        "reading": "なんとか"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "床",
-    "meaning": "floor",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "床",
-        "reading": "ゆか"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "存在",
-    "meaning": "existence; being",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "存在",
-        "reading": "そんざい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "料金",
-    "meaning": "fee; charge; fare",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "料金",
-        "reading": "りょうきん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "用心",
-    "meaning": "care; precaution; guarding; caution",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "用心",
-        "reading": "ようじん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "大統領",
-    "meaning": "president; chief executive",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "大統領",
-        "reading": "だいとうりょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "正確",
-    "meaning": "accurate; punctuality; exactness; authenticity; veracity",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "正確",
-        "reading": "せいかく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "注文",
-    "meaning": "order; request",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "注文",
-        "reading": "ちゅうもん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "夫婦",
-    "meaning": "married couple; husband and wife",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "夫婦",
-        "reading": "ふうふ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "障害",
-    "meaning": "obstacle; impediment (fault); damage",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "障害",
-        "reading": "しょうがい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "演奏",
-    "meaning": "musical performance",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "演奏",
-        "reading": "えんそう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "一番",
-    "meaning": "best; first; number one",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "一番",
-        "reading": "いちばん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "日本",
-    "meaning": "Japan",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "日本",
-        "reading": "にっぽん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "母親",
-    "meaning": "mother",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "母親",
-        "reading": "ははおや"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "優勝",
-    "meaning": "overall victory; championship",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "優勝",
-        "reading": "ゆうしょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "誇り",
-    "meaning": "pride",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "誇り",
-        "reading": "ほこり"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "縦",
-    "meaning": "length; height",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "縦",
-        "reading": "たて"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "端",
-    "meaning": "end (e.g. of street); edge; tip; margin; point",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "端",
-        "reading": "はじ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "一般",
-    "meaning": "general; liberal; universal; ordinary; average",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "一般",
-        "reading": "いっぱん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "費用",
-    "meaning": "cost; expense",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "費用",
-        "reading": "ひよう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "舞台",
-    "meaning": "stage (theatre)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "舞台",
-        "reading": "ぶたい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "道路",
-    "meaning": "road; highway",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "道路",
-        "reading": "どうろ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "信頼",
-    "meaning": "reliance; trust; confidence",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "信頼",
-        "reading": "しんらい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "可能",
-    "meaning": "possible; practicable; feasible",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "可能",
-        "reading": "かのう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "日中",
-    "meaning": "daytime; broad daylight",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "日中",
-        "reading": "にちちゅう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "実施",
-    "meaning": "enforcement; enact; put into practice; carry out; operation",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "実施",
-        "reading": "じっし"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "年齢",
-    "meaning": "age; years",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "年齢",
-        "reading": "ねんれい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "評判",
-    "meaning": "fame; reputation; popularity; arrant",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "評判",
-        "reading": "ひょうばん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "九",
-    "meaning": "nine",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "九",
-        "reading": "きゅう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "涙",
-    "meaning": "tear",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "涙",
-        "reading": "なみだ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "記入",
-    "meaning": "entry; filling in of forms",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "記入",
-        "reading": "きにゅう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "欠点",
-    "meaning": "faults; defect; weakness",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "欠点",
-        "reading": "けってん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "角",
-    "meaning": "horn",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "角",
-        "reading": "かく"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "本当",
-    "meaning": "truth; reality",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "本当",
-        "reading": "ほんとう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "遠慮",
-    "meaning": "diffidence; restraint; reserve",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "遠慮",
-        "reading": "えんりょ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "全体",
-    "meaning": "whole; entirety; whatever (is the matter)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "全体",
-        "reading": "ぜんたい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "迷惑",
-    "meaning": "trouble; bother; annoyance",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "迷惑",
-        "reading": "めいわく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "人類",
-    "meaning": "mankind; humanity",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "人類",
-        "reading": "じんるい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "独り",
-    "meaning": "alone; unmarried",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "独り",
-        "reading": "ひとり"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "束",
-    "meaning": "handbreadth; bundle",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "束",
-        "reading": "たば"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "具体",
-    "meaning": "concrete; tangible; material",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "具体",
-        "reading": "ぐたい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "額",
-    "meaning": "forehead; brow",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "額",
-        "reading": "がく"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "芸術",
-    "meaning": "(fine) art; the arts",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "芸術",
-        "reading": "げいじゅつ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "市場",
-    "meaning": "(the) market (as a concept)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "市場",
-        "reading": "しじょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "皮",
-    "meaning": "skin; hide; leather; fur; pelt; bark; shell",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "皮",
-        "reading": "かわ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "滞在",
-    "meaning": "stay; sojourn",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "滞在",
-        "reading": "たいざい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "法",
-    "meaning": "Act (law: the X Act)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "法",
-        "reading": "ほう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "不幸",
-    "meaning": "unhappiness; sorrow; misfortune; disaster; accident; death",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "不幸",
-        "reading": "ふこう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "有能",
-    "meaning": "able; capable; efficient; skill",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "有能",
-        "reading": "ゆうのう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "拍手",
-    "meaning": "clapping hands; applause",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "拍手",
-        "reading": "はくしゅ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "立場",
-    "meaning": "standpoint; position; situation",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "立場",
-        "reading": "たちば"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "無視",
-    "meaning": "disregard; ignore",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "無視",
-        "reading": "むし"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "半ば",
-    "meaning": "middle; half; semi; halfway; partly",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "半ば",
-        "reading": "なかば"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "兎",
-    "meaning": "rabbit; hare; cony",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "兎",
-        "reading": "うさぎ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "正午",
-    "meaning": "noon; mid-day",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "正午",
-        "reading": "しょうご"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "仲間",
-    "meaning": "company; fellow; colleague; associate",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "仲間",
-        "reading": "なかま"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "級",
-    "meaning": "class; grade; rank; school class; grade",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "級",
-        "reading": "きゅう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "感心",
-    "meaning": "admiration; Well done!",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "感心",
-        "reading": "かんしん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "穴",
-    "meaning": "hole",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "穴",
-        "reading": "あな"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "便り",
-    "meaning": "news; tidings; information; correspondence; letter",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "便り",
-        "reading": "たより"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "日曜",
-    "meaning": "Sunday",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "日曜",
-        "reading": "にちよう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "相談",
-    "meaning": "consultation; discussion",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "相談",
-        "reading": "そうだん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "生き物",
-    "meaning": "living thing; animal",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "生き",
-        "reading": "いき"
-      },
-      {
-        "kanji": "物",
-        "reading": "もの"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "助手",
-    "meaning": "helper; helpmeet; assistant; tutor",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "助手",
-        "reading": "じょしゅ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "旧",
-    "meaning": "ex-",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "旧",
-        "reading": "きゅう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "金銭",
-    "meaning": "money; cash",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "金銭",
-        "reading": "きんせん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "合計",
-    "meaning": "sum total; total amount",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "合計",
-        "reading": "ごうけい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "詩人",
-    "meaning": "poet",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "詩人",
-        "reading": "しじん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "機械",
-    "meaning": "machine; mechanism",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "機械",
-        "reading": "きかい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "限界",
-    "meaning": "limit; bound",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "限界",
-        "reading": "げんかい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "縄",
-    "meaning": "rope; hemp",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "縄",
-        "reading": "なわ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "金融",
-    "meaning": "monetary circulation; credit situation",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "金融",
-        "reading": "きんゆう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "明かり",
-    "meaning": "lamplight; light (in general); brightness",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "明かり",
-        "reading": "あかり"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "少しも",
-    "meaning": "anything of; not one bit",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "少しも",
-        "reading": "すこしも"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "頃",
-    "meaning": "time; about; toward; approximately (time)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "頃",
-        "reading": "ころ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "冗談",
-    "meaning": "jest; joke",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "冗談",
-        "reading": "じょうだん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "正式",
-    "meaning": "due form; official; formality",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "正式",
-        "reading": "せいしき"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "式",
-    "meaning": "equation; formula; ceremony",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "式",
-        "reading": "しき"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "濠",
-    "meaning": "moat",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "濠",
-        "reading": "ほり"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "損",
-    "meaning": "loss; disadvantage",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "損",
-        "reading": "そん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "文字",
-    "meaning": "letter (of alphabet); character",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "文字",
-        "reading": "もじ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "禁止",
-    "meaning": "prohibition; ban",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "禁止",
-        "reading": "きんし"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "茶",
-    "meaning": "tea",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "茶",
-        "reading": "ちゃ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "幸運",
-    "meaning": "good luck; fortune",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "幸運",
-        "reading": "こううん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "昨",
-    "meaning": "last (year); yesterday",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "昨",
-        "reading": "さく"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "会計",
-    "meaning": "account; finance; accountant",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "会計",
-        "reading": "かいけい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "根",
-    "meaning": "root",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "根",
-        "reading": "ね"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "温暖",
-    "meaning": "warmth",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "温暖",
-        "reading": "おんだん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "計",
-    "meaning": "plan",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "計",
-        "reading": "けい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "確実",
-    "meaning": "certainty; reliability; soundness",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "確実",
-        "reading": "かくじつ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "胸",
-    "meaning": "breast; chest",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "胸",
-        "reading": "むね"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "記憶",
-    "meaning": "memory; recollection; remembrance",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "記憶",
-        "reading": "きおく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "建築",
-    "meaning": "construction; architecture",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "建築",
-        "reading": "けんちく"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "煙",
-    "meaning": "smoke; fumes",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "煙",
-        "reading": "けむり"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "知らせ",
-    "meaning": "notice",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "知らせ",
-        "reading": "しらせ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "掲示",
-    "meaning": "notice; bulletin",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "掲示",
-        "reading": "けいじ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "刺激",
-    "meaning": "stimulus; impetus; incentive",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "刺激",
-        "reading": "しげき"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "診察",
-    "meaning": "medical examination",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "診察",
-        "reading": "しんさつ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "機関",
-    "meaning": "organ; mechanism; facility; engine",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "機関",
-        "reading": "きかん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "石油",
-    "meaning": "oil; petroleum; kerosene",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "石油",
-        "reading": "せきゆ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "駄目",
-    "meaning": "useless; no good; hopeless",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "駄目",
-        "reading": "だめ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "食欲",
-    "meaning": "appetite (for food)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "食欲",
-        "reading": "しょくよく"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "破産",
-    "meaning": "(personal) bankruptcy",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "破産",
-        "reading": "はさん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "印刷",
-    "meaning": "printing",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "印刷",
-        "reading": "いんさつ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "名",
-    "meaning": "name; reputation",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "名",
-        "reading": "な"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "見当",
-    "meaning": "be found; aim; estimate; guess; approx",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "見当",
-        "reading": "けんとう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "言わば",
-    "meaning": "so to speak",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "言わば",
-        "reading": "いわば"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "象",
-    "meaning": "elephant",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "象",
-        "reading": "ぞう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "陽気",
-    "meaning": "season; weather; cheerfulness",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "陽気",
-        "reading": "ようき"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "人種",
-    "meaning": "race (of people)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "人種",
-        "reading": "じんしゅ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "縁",
-    "meaning": "a means; e.g. of living",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "縁",
-        "reading": "えん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "相手",
-    "meaning": "companion; partner; company",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "相手",
-        "reading": "あいて"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "決心",
-    "meaning": "determination; resolution",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "決心",
-        "reading": "けっしん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "愛情",
-    "meaning": "love; affection",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "愛情",
-        "reading": "あいじょう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "幸福",
-    "meaning": "happiness; blessedness",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "幸福",
-        "reading": "こうふく"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "量",
-    "meaning": "quantity; amount; volume; portion (of food)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "量",
-        "reading": "りょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "豪華",
-    "meaning": "wonderful; gorgeous; splendor; pomp; extravagance",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "豪華",
-        "reading": "ごうか"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "有利",
-    "meaning": "advantageous; better; profitable; lucrative",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "有利",
-        "reading": "ゆうり"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "引用",
-    "meaning": "quotation; citation",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "引用",
-        "reading": "いんよう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "桜",
-    "meaning": "cherry blossom; cherry tree",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "桜",
-        "reading": "さくら"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "人込み",
-    "meaning": "crowd of people",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "人込",
-        "reading": "ひとご"
-      },
-      {
-        "kanji": "み",
-        "reading": "み"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "仲",
-    "meaning": "relation; relationship",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "仲",
-        "reading": "なか"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "論文",
-    "meaning": "thesis; essay; treatise; paper",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "論文",
-        "reading": "ろんぶん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "約",
-    "meaning": "approximately; about; some",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "約",
-        "reading": "やく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "美人",
-    "meaning": "beautiful person (woman)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "美人",
-        "reading": "びじん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "予報",
-    "meaning": "forecast; prediction",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "予報",
-        "reading": "よほう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "毛布",
-    "meaning": "blanket",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "毛布",
-        "reading": "もうふ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "賛成",
-    "meaning": "approval; agreement; support; favour",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "賛成",
-        "reading": "さんせい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "発見",
-    "meaning": "discovery; detection; finding",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "発見",
-        "reading": "はっけん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "輪",
-    "meaning": "ring; hoop; circle",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "輪",
-        "reading": "わ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "見舞い",
-    "meaning": "enquiry; expression of sympathy; expression of concern",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "見舞",
-        "reading": "みま"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "巨大",
-    "meaning": "huge; gigantic; enormous",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "巨大",
-        "reading": "きょだい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "物価",
-    "meaning": "prices of commodities; prices (in general)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "物価",
-        "reading": "ぶっか"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "中学",
-    "meaning": "middle school; junior high school",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "中学",
-        "reading": "ちゅうがく"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "実際",
-    "meaning": "practical; actual condition; status quo",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "実際",
-        "reading": "じっさい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "模様",
-    "meaning": "pattern; figure; design",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "模様",
-        "reading": "もよう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "税",
-    "meaning": "",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "税",
-        "reading": "ぜい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "直ちに",
-    "meaning": "at once; immediately; directly; in person",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "直ちに",
-        "reading": "ただちに"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "何",
-    "meaning": "what",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "何",
-        "reading": "なに"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "土曜",
-    "meaning": "Saturday",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "土曜",
-        "reading": "どよう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "服装",
-    "meaning": "garments",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "服装",
-        "reading": "ふくそう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "塵",
-    "meaning": "dust; dirt",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "塵",
-        "reading": "ちり"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "河",
-    "meaning": "river; stream",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "河",
-        "reading": "かわ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "議会",
-    "meaning": "Diet; congress; parliament",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "議会",
-        "reading": "ぎかい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "発表",
-    "meaning": "announcement; publication",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "発表",
-        "reading": "はっぴょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "勤め",
-    "meaning": "service; duty; business; responsibility; task; Buddhist religious services",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "勤め",
-        "reading": "つとめ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "影響",
-    "meaning": "influence; effect",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "影響",
-        "reading": "えいきょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "実行",
-    "meaning": "practice; performance; execution (e.g. program); realization",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "実行",
-        "reading": "じっこう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "素",
-    "meaning": "prime",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "素",
-        "reading": "もと"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "髪の毛",
-    "meaning": "hair (head)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "髪の",
-        "reading": "かみの"
-      },
-      {
-        "kanji": "毛",
-        "reading": "け"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "宿",
-    "meaning": "inn; lodging",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "宿",
-        "reading": "やど"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "食物",
-    "meaning": "food; foodstuff",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "食物",
-        "reading": "しょくもつ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "期待",
-    "meaning": "expectation; anticipation; hope",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "期待",
-        "reading": "きたい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "健康",
-    "meaning": "health; sound; wholesome",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "健康",
-        "reading": "けんこう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "脇",
-    "meaning": "side",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "脇",
-        "reading": "わき"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "務め",
-    "meaning": "service; duty; Buddhist religious services",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "務め",
-        "reading": "つとめ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "真似",
-    "meaning": "mimicry; imitation; behavior; pretense",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "真似",
-        "reading": "まね"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "銃",
-    "meaning": "gun",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "銃",
-        "reading": "じゅう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "心理",
-    "meaning": "mentality",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "心理",
-        "reading": "しんり"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "代金",
-    "meaning": "price; payment; cost; charge",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "代金",
-        "reading": "だいきん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "何で",
-    "meaning": "Why?; What for?",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "何で",
-        "reading": "なんで"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "札",
-    "meaning": "token; label; ticket; charm",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "札",
-        "reading": "さつ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "座席",
-    "meaning": "seat",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "座席",
-        "reading": "ざせき"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "傷",
-    "meaning": "wound; injury; hurt; cut",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "傷",
-        "reading": "きず"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "重視",
-    "meaning": "importance; stress; serious consideration",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "重視",
-        "reading": "じゅうし"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "販売",
-    "meaning": "sale; selling; marketing",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "販売",
-        "reading": "はんばい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "差",
-    "meaning": "difference; variation",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "差",
-        "reading": "さ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "恋",
-    "meaning": "love; tender passion",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "恋",
-        "reading": "こい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "筆",
-    "meaning": "writing brush",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "筆",
-        "reading": "ふで"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "課",
-    "meaning": "counter for chapters (of a book)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "課",
-        "reading": "か"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "最も",
-    "meaning": "most; extremely",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "最も",
-        "reading": "もっとも"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "態度",
-    "meaning": "attitude; manner",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "態度",
-        "reading": "たいど"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "偉大",
-    "meaning": "greatness",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "偉大",
-        "reading": "いだい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "岸",
-    "meaning": "bank; coast; shore",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "岸",
-        "reading": "きし"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "途端",
-    "meaning": "just (now; at the moment; etc.)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "途端",
-        "reading": "とたん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "覚悟",
-    "meaning": "resolution; resignation; readiness; preparedness",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "覚悟",
-        "reading": "かくご"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "出発",
-    "meaning": "departure",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "出発",
-        "reading": "しゅっぱつ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "紐",
-    "meaning": "string; cord; pimp",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "紐",
-        "reading": "ひも"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "泡",
-    "meaning": "bubble; foam; froth; head on beer",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "泡",
-        "reading": "あわ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "丸",
-    "meaning": "circle; full (month); perfection; purity; suffix for ship names",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "丸",
-        "reading": "まる"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "実現",
-    "meaning": "implementation; materialization; realization",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "実現",
-        "reading": "じつげん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "日光",
-    "meaning": "sunlight",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "日光",
-        "reading": "にっこう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "信仰",
-    "meaning": "(religious) faith; belief; creed",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "信仰",
-        "reading": "しんこう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "印象",
-    "meaning": "impression",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "印象",
-        "reading": "いんしょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "眺め",
-    "meaning": "scene; view; prospect; outlook",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "眺め",
-        "reading": "ながめ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "生まれ",
-    "meaning": "birth; birth-place",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "生まれ",
-        "reading": "うまれ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "極",
-    "meaning": "quite; very",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "極",
-        "reading": "ごく"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "単なる",
-    "meaning": "mere; simple; sheer",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "単なる",
-        "reading": "たんなる"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "筋",
-    "meaning": "muscle; string; line",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "筋",
-        "reading": "すじ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "種類",
-    "meaning": "variety; kind; type",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "種類",
-        "reading": "しゅるい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "球",
-    "meaning": "globe; sphere; ball",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "球",
-        "reading": "たま"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "石炭",
-    "meaning": "coal",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "石炭",
-        "reading": "せきたん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "今回",
-    "meaning": "now; this time; lately",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "今回",
-        "reading": "こんかい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "不正",
-    "meaning": "injustice; unfairness",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "不正",
-        "reading": "ふせい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "全然",
-    "meaning": "wholly; entirely; completely; not at all (with neg. verb)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "全然",
-        "reading": "ぜんぜん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "切れ",
-    "meaning": "cloth; piece; cut; chop",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "切れ",
-        "reading": "きれ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "可",
-    "meaning": "passable",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "可",
-        "reading": "か"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "改善",
-    "meaning": "betterment; improvement",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "改善",
-        "reading": "かいぜん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "野",
-    "meaning": "field",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "野",
-        "reading": "の"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "等",
-    "meaning": "et cetera; etc.; and the like",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "等",
-        "reading": "ひとし"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "松",
-    "meaning": "pine tree; highest (of a three-tier ranking system)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "松",
-        "reading": "まつ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "噂",
-    "meaning": "rumour; report; gossip; common talk",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "噂",
-        "reading": "うわさ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "鍋",
-    "meaning": "saucepan; pot",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "鍋",
-        "reading": "なべ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "お目に掛かる",
-    "meaning": "",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "お目に",
-        "reading": "おめに"
-      },
-      {
-        "kanji": "掛かる",
-        "reading": "かかる"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "克服",
-    "meaning": "subjugation; conquest",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "克服",
-        "reading": "こくふく"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "意識",
-    "meaning": "consciousness; senses",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "意識",
-        "reading": "いしき"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "善",
-    "meaning": "good; goodness; right; virtue",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "善",
-        "reading": "ぜん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "熱中",
-    "meaning": "nuts!; enthusiasm; zeal; mania",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "熱中",
-        "reading": "ねっちゅう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "男子",
-    "meaning": "youth; young man",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "男子",
-        "reading": "だんし"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "恐怖",
-    "meaning": "be afraid; dread; dismay; terror",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "恐怖",
-        "reading": "きょうふ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "終",
-    "meaning": "the end",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "終",
-        "reading": "おわり"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "主義",
-    "meaning": "doctrine; rule; principle",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "主義",
-        "reading": "しゅぎ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "準備",
-    "meaning": "preparation; arrangements; provision; reserve",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "準備",
-        "reading": "じゅんび"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "軍",
-    "meaning": "army; force; troops",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "軍",
-        "reading": "ぐん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "苦労",
-    "meaning": "troubles; hardships",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "苦労",
-        "reading": "くろう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "高価",
-    "meaning": "high price",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "高価",
-        "reading": "こうか"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "逆",
-    "meaning": "reverse; opposite",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "逆",
-        "reading": "ぎゃく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "旗",
-    "meaning": "flag",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "旗",
-        "reading": "はた"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "不",
-    "meaning": "un; non; negative prefix",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "不",
-        "reading": "ふ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "仏",
-    "meaning": "Buddha; merciful person; Buddhist image; the dead",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "仏",
-        "reading": "ふつ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "側",
-    "meaning": "side; edge; third person",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "側",
-        "reading": "がわ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "運動",
-    "meaning": "motion; exercise",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "運動",
-        "reading": "うんどう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "先ず",
-    "meaning": "first (of all); to start with; about; almost; hardly (with neg. verb)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "先ず",
-        "reading": "まず"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "面",
-    "meaning": "face; mug; surface; facial features; mask; face guard; side or facet; corner; page",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "面",
-        "reading": "めん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "船",
-    "meaning": "ship; boat; watercraft; shipping; vessel; steamship",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "船",
-        "reading": "ふね"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "中心",
-    "meaning": "center; core; heart; pivot; emphasis; balance",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "中心",
-        "reading": "ちゅうしん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "鬼",
-    "meaning": "ogre; demon; it (i.e.; in a game of tag)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "鬼",
-        "reading": "おに"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "原",
-    "meaning": "field; plain; prairie; tundra; moor; wilderness",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "原",
-        "reading": "はら"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "見解",
-    "meaning": "opinion; point of view",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "見解",
-        "reading": "けんかい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "監督",
-    "meaning": "supervision; control; superintendence",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "監督",
-        "reading": "かんとく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "本人",
-    "meaning": "the person himself",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "本人",
-        "reading": "ほんにん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "品",
-    "meaning": "thing; article; goods; dignity; article (goods); counter for meal courses",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "品",
-        "reading": "しな"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "故郷",
-    "meaning": "home town; birthplace; old village; historic village",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "故郷",
-        "reading": "こきょう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "困難",
-    "meaning": "difficulty; distress",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "困難",
-        "reading": "こんなん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "調査",
-    "meaning": "investigation; examination; inquiry; survey",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "調査",
-        "reading": "ちょうさ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "我々",
-    "meaning": "we",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "我々",
-        "reading": "われわれ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "疲れ",
-    "meaning": "tiredness; fatigue",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "疲れ",
-        "reading": "つかれ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "注",
-    "meaning": "annotation; explanatory note",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "注",
-        "reading": "ちゅう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "委員",
-    "meaning": "committee member",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "委員",
-        "reading": "いいん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "輸入",
-    "meaning": "importation; import; introduction",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "輸入",
-        "reading": "ゆにゅう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "現代",
-    "meaning": "nowadays; modern times; present-day",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "現代",
-        "reading": "げんだい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "金額",
-    "meaning": "amount of money",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "金額",
-        "reading": "きんがく"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "友人",
-    "meaning": "friend",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "友人",
-        "reading": "ゆうじん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "作品",
-    "meaning": "work; opus; performance; production",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "作品",
-        "reading": "さくひん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "絶滅",
-    "meaning": "destruction; extinction",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "絶滅",
-        "reading": "ぜつめつ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "表情",
-    "meaning": "facial expression",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "表情",
-        "reading": "ひょうじょう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "言語",
-    "meaning": "language",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "言語",
-        "reading": "げんご"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "回",
-    "meaning": "counter for occurrences",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "回",
-        "reading": "かい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "綿",
-    "meaning": "cotton; padding",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "綿",
-        "reading": "めん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "大臣",
-    "meaning": "cabinet minister",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "大臣",
-        "reading": "だいじん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "引退",
-    "meaning": "retire",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "引退",
-        "reading": "いんたい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "女子",
-    "meaning": "woman; girl",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "女子",
-        "reading": "じょし"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "訓",
-    "meaning": "native Japanese reading of a Chinese character",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "訓",
-        "reading": "くん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "少女",
-    "meaning": "daughter; young lady; virgin; maiden; little girl",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "少女",
-        "reading": "しょうじょ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "一層",
-    "meaning": "much more; still more; all the more",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "一層",
-        "reading": "いっそう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "期間",
-    "meaning": "period; term",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "期間",
-        "reading": "きかん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "掃除",
-    "meaning": "cleaning; sweeping",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "掃除",
-        "reading": "そうじ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "確認",
-    "meaning": "affirmation; confirmation",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "確認",
-        "reading": "かくにん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "問い",
-    "meaning": "question; query",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "問い",
-        "reading": "とい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "機嫌",
-    "meaning": "humour; temper; mood",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "機嫌",
-        "reading": "きげん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "予期",
-    "meaning": "expectation; assume will happen; forecast",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "予期",
-        "reading": "よき"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "犯人",
-    "meaning": "offender; criminal",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "犯人",
-        "reading": "はんにん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "資源",
-    "meaning": "resources",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "資源",
-        "reading": "しげん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "対",
-    "meaning": "pair; couple; set",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "対",
-        "reading": "たい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "後者",
-    "meaning": "the latter",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "後者",
-        "reading": "こうしゃ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "姿",
-    "meaning": "figure; shape; appearance",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "姿",
-        "reading": "すがた"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "支出",
-    "meaning": "expenditure; expenses",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "支出",
-        "reading": "ししゅつ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "読書",
-    "meaning": "reading",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "読書",
-        "reading": "どくしょ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "霜",
-    "meaning": "frost",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "霜",
-        "reading": "しも"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "例",
-    "meaning": "instance; example; case",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "例",
-        "reading": "れい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "金",
-    "meaning": "gold; gold general (shogi) (abbr)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "金",
-        "reading": "きむ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "通信",
-    "meaning": "correspondence; communication; news; signal",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "通信",
-        "reading": "つうしん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "訓練",
-    "meaning": "practice; training",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "訓練",
-        "reading": "くんれん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "近頃",
-    "meaning": "lately; recently; nowadays",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "近頃",
-        "reading": "ちかごろ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "登山",
-    "meaning": "mountain-climbing",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "登山",
-        "reading": "とざん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "国家",
-    "meaning": "state; country; nation",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "国家",
-        "reading": "こっか"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "作家",
-    "meaning": "author; writer; novelist; artist",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "作家",
-        "reading": "さっか"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "勿論",
-    "meaning": "of course; certainly; naturally",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "勿論",
-        "reading": "もちろん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "独身",
-    "meaning": "bachelorhood; single; unmarried; celibate",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "独身",
-        "reading": "どくしん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "休憩",
-    "meaning": "rest; break; recess; intermission",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "休憩",
-        "reading": "きゅうけい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "成人",
-    "meaning": "adult",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "成人",
-        "reading": "せいじん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "作業",
-    "meaning": "work; operation; manufacturing; fatigue duty",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "作業",
-        "reading": "さぎょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "投票",
-    "meaning": "voting; poll",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "投票",
-        "reading": "とうひょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "会",
-    "meaning": "meeting; assembly; party; association; club",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "会",
-        "reading": "かい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "世間",
-    "meaning": "world; society",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "世間",
-        "reading": "せけん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "末",
-    "meaning": "the end of; powder",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "末",
-        "reading": "すえ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "活気",
-    "meaning": "energy; liveliness",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "活気",
-        "reading": "かっき"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "金庫",
-    "meaning": "safe; vault; treasury; provider of funds",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "金庫",
-        "reading": "きんこ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "世話",
-    "meaning": "looking after; help; aid; assistance",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "世話",
-        "reading": "せわ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "旅",
-    "meaning": "travel; trip; journey",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "旅",
-        "reading": "たび"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "制限",
-    "meaning": "restriction; restraint; limitation",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "制限",
-        "reading": "せいげん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "王様",
-    "meaning": "king",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "王様",
-        "reading": "おうさま"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "未だ",
-    "meaning": "yet; still; more; besides",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "未だ",
-        "reading": "いまだ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "記事",
-    "meaning": "article; news story; report; account",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "記事",
-        "reading": "きじ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "混乱",
-    "meaning": "disorder; chaos; confusion; mayhem",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "混乱",
-        "reading": "こんらん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "給料",
-    "meaning": "salary; wages",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "給料",
-        "reading": "きゅうりょう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "男の人",
-    "meaning": "man",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "男の",
-        "reading": "おとこの"
-      },
-      {
-        "kanji": "人",
-        "reading": "ひと"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "練習",
-    "meaning": "practice",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "練習",
-        "reading": "れんしゅう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "一方",
-    "meaning": "on the other hand; meanwhile; only; simple; in turn",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "一方",
-        "reading": "いっぽう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "修理",
-    "meaning": "repairing; mending",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "修理",
-        "reading": "しゅうり"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "地",
-    "meaning": "earth",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "地",
-        "reading": "ち"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "感情",
-    "meaning": "emotion(s); feeling(s); sentiment",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "感情",
-        "reading": "かんじょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "知識",
-    "meaning": "knowledge; information",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "知識",
-        "reading": "ちしき"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "組合",
-    "meaning": "association; union",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "組合",
-        "reading": "くみあい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "首都",
-    "meaning": "capital city",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "首都",
-        "reading": "しゅと"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "党",
-    "meaning": "party (political)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "党",
-        "reading": "とう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "講演",
-    "meaning": "lecture; address",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "講演",
-        "reading": "こうえん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "直接",
-    "meaning": "direct; immediate; personal; firsthand",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "直接",
-        "reading": "ちょくせつ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "雷",
-    "meaning": "thunder",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "雷",
-        "reading": "かみなり"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "恩",
-    "meaning": "favour; obligation; debt of gratitude",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "恩",
-        "reading": "おん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "位置",
-    "meaning": "place; situation; position; location",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "位置",
-        "reading": "いち"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "余裕",
-    "meaning": "surplus; composure; margin; room; time; allowance; scope; rope",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "余裕",
-        "reading": "よゆう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "率",
-    "meaning": "rate; ratio; proportion; percentage",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "率",
-        "reading": "りつ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "消費",
-    "meaning": "consumption; expenditure",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "消費",
-        "reading": "しょうひ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "精神",
-    "meaning": "mind; soul; heart; spirit; intention",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "精神",
-        "reading": "せいしん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "手伝い",
-    "meaning": "help; helper; assistant",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "手伝",
-        "reading": "てつだ"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "今後",
-    "meaning": "from now on; hereafter",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "今後",
-        "reading": "こんご"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "大気",
-    "meaning": "atmosphere",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "大気",
-        "reading": "たいき"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "全",
-    "meaning": "all; whole; entire; complete; overall; pan",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "全",
-        "reading": "ちょん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "下り",
-    "meaning": "down-train (going away from Tokyo)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "下り",
-        "reading": "くだり"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "柄",
-    "meaning": "handle; grip",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "柄",
-        "reading": "え"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "収穫",
-    "meaning": "harvest; crop; ingathering",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "収穫",
-        "reading": "しゅうかく"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "反抗",
-    "meaning": "opposition; resistance",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "反抗",
-        "reading": "はんこう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "参考",
-    "meaning": "reference; consultation",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "参考",
-        "reading": "さんこう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "食糧",
-    "meaning": "provisions; rations",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "食糧",
-        "reading": "しょくりょう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "範囲",
-    "meaning": "extent; scope; sphere; range",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "範囲",
-        "reading": "はんい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "大",
-    "meaning": "",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "大",
-        "reading": "だい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "妙",
-    "meaning": "strange; unusual",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "妙",
-        "reading": "みょう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "密",
-    "meaning": "",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "密",
-        "reading": "みつ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "羽",
-    "meaning": "counter for birds; counter for rabbits",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "羽",
-        "reading": "はね"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "笑顔",
-    "meaning": "smiling face",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "笑顔",
-        "reading": "えがお"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "知能",
-    "meaning": "intelligence; brains",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "知能",
-        "reading": "ちのう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "協力",
-    "meaning": "cooperation; collaboration",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "協力",
-        "reading": "きょうりょく"
-      }
-    ],
-    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "章",
-    "meaning": "chapter; section; medal",
+    "word": "一致",
+    "meaning": "agreement; accord; correspondence; consistency; coincidence; match",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "章",
-        "reading": "あきら"
+        "kanji": "一致",
+        "reading": "いっち"
       }
     ],
     "difficulty": "medium",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "集団",
-    "meaning": "group; mass",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "集団",
-        "reading": "しゅうだん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "明後日",
-    "meaning": "day after tomorrow",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "明後日",
-        "reading": "みょうごにち"
-      }
-    ],
-    "difficulty": "hard",
     "clue": "Onyomi (Chinese reading)"
   },
   {
     "word": "一言",
-    "meaning": "single word",
+    "meaning": "single word; a few words; brief comment",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -9586,746 +238,102 @@ window.questionData_N3_nouns = [
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "虫歯",
-    "meaning": "cavity; tooth decay; decayed tooth; caries",
+    "word": "万一",
+    "meaning": "(unlikely event of) emergency; the worst(-case scenario); (literally); 10000 to 1",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "虫歯",
-        "reading": "むしば"
+        "kanji": "万一",
+        "reading": "まんいち"
       }
     ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "解決",
-    "meaning": "settlement; solution; resolution",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "解決",
-        "reading": "かいけつ"
-      }
-    ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "猿",
-    "meaning": "monkey",
+    "word": "上京",
+    "meaning": "going (up) to the capital; going to Tokyo",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "猿",
-        "reading": "さる"
+        "kanji": "上京",
+        "reading": "じょうきょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "上司",
+    "meaning": "(one's) superior; (one's) boss; the higher-ups",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "上司",
+        "reading": "じょうし"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "上達",
+    "meaning": "improvement (e.g. in skill, ability); advance; progress",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "上達",
+        "reading": "じょうたつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "下り",
+    "meaning": "down-train; train heading toward the ending point of its route",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "下り",
+        "reading": "くだり"
       }
     ],
     "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "塔",
-    "meaning": "tower; pagoda",
+    "word": "不通",
+    "meaning": "suspension; interruption; stoppage; tie-up; cessation",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "塔",
-        "reading": "とう"
+        "kanji": "不通",
+        "reading": "ふつう"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "お腹",
-    "meaning": "stomach",
+    "word": "世",
+    "meaning": "world; society; public",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "お腹",
-        "reading": "おなか"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "不可",
-    "meaning": "wrong; bad; improper; unjustifiable; inadvisable",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "不可",
-        "reading": "ふか"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "議長",
-    "meaning": "chairman",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "議長",
-        "reading": "ぎちょう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "放送",
-    "meaning": "broadcast; broadcasting",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "放送",
-        "reading": "ほうそう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "支度",
-    "meaning": "preparation",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "支度",
-        "reading": "したく"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "作法",
-    "meaning": "manners; etiquette; propriety",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "作法",
-        "reading": "さほう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "双子",
-    "meaning": "twins; a twin",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "双子",
-        "reading": "ふたご"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "熱心",
-    "meaning": "zeal; enthusiasm",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "熱心",
-        "reading": "ねっしん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "景気",
-    "meaning": "condition; state; business (condition)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "景気",
-        "reading": "けいき"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "多少",
-    "meaning": "more or less; somewhat; a little; some",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "多少",
-        "reading": "たしょう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "氷",
-    "meaning": "ice; hail",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "氷",
-        "reading": "こおり"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "生物",
-    "meaning": "raw food",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "生物",
-        "reading": "せいぶつ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "死亡",
-    "meaning": "death; mortality",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "死亡",
-        "reading": "しぼう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "商品",
-    "meaning": "commodity; article of commerce; goods; stock; merchandise",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "商品",
-        "reading": "しょうひん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "傾向",
-    "meaning": "tendency; trend; inclination",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "傾向",
-        "reading": "けいこう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "計算",
-    "meaning": "calculation; reckoning",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "計算",
-        "reading": "けいさん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "土産",
-    "meaning": "present; souvenir",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "土産",
-        "reading": "みやげ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "内容",
-    "meaning": "subject; contents; matter; substance; detail; import",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "内容",
-        "reading": "ないよう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "虎",
-    "meaning": "tiger",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "虎",
-        "reading": "とら"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "通り",
-    "meaning": "in accordance with ~; following ~; ~ Street; ~ Avenue",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "通り",
-        "reading": "とおり"
+        "kanji": "世",
+        "reading": "よ"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "大変",
-    "meaning": "awful; dreadful; terrible; very",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "大変",
-        "reading": "たいへん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "月",
-    "meaning": "moon; month",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "月",
-        "reading": "つき"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "悪魔",
-    "meaning": "devil; demon; evil spirit",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "悪魔",
-        "reading": "あくま"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "鉄道",
-    "meaning": "railroad",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "鉄道",
-        "reading": "てつどう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "日",
-    "meaning": "sun; sunshine; day",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "日",
-        "reading": "ひ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "貢献",
-    "meaning": "contribution; services",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "貢献",
-        "reading": "こうけん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "吸収",
-    "meaning": "absorption; suction; attraction",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "吸収",
-        "reading": "きゅうしゅう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "騒音",
-    "meaning": "noise",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "騒音",
-        "reading": "そうおん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "伝統",
-    "meaning": "tradition; convention",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "伝統",
-        "reading": "でんとう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "化粧",
-    "meaning": "make-up (cosmetic)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "化粧",
-        "reading": "けしょう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "何でも",
-    "meaning": "by all means; everything",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "何でも",
-        "reading": "なにでも"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "本物",
-    "meaning": "genuine article",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "本物",
-        "reading": "ほんもの"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "始まり",
-    "meaning": "origin; beginning",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "始まり",
-        "reading": "はじまり"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "増加",
-    "meaning": "increase; addition",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "増加",
-        "reading": "ぞうか"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "事務",
-    "meaning": "business; office work",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "事務",
-        "reading": "じむ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "菓子",
-    "meaning": "pastry",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "菓子",
-        "reading": "かし"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "今にも",
-    "meaning": "at any time; soon",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "今にも",
-        "reading": "いまにも"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "老人",
-    "meaning": "the aged; old person",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "老人",
-        "reading": "ろうじん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "運転",
-    "meaning": "operation; motion; driving",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "運転",
-        "reading": "うんてん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "非常",
-    "meaning": "emergency; extraordinary; unusual",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "非常",
-        "reading": "ひじょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "他",
-    "meaning": "other (esp. places and things)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "他",
-        "reading": "た"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "表面",
-    "meaning": "surface; outside; face; appearance",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "表面",
-        "reading": "ひょうめん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "自動",
-    "meaning": "automatic; self-motion",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "自動",
-        "reading": "じどう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "谷",
-    "meaning": "valley",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "谷",
-        "reading": "たに"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "汗",
-    "meaning": "sweat; perspiration",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "汗",
-        "reading": "あせ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "報告",
-    "meaning": "report; information",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "報告",
-        "reading": "ほうこく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "目標",
-    "meaning": "mark; objective; target",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "目標",
-        "reading": "もくひょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "楽",
-    "meaning": "comfort; ease",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "楽",
-        "reading": "らく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "手術",
-    "meaning": "surgical operation",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "手術",
-        "reading": "しゅじゅつ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
   },
   {
     "word": "世の中",
@@ -10346,320 +354,428 @@ window.questionData_N3_nouns = [
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "故障",
-    "meaning": "break-down; failure; accident; out of order",
+    "word": "世紀",
+    "meaning": "century",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "故障",
-        "reading": "こしょう"
+        "kanji": "世紀",
+        "reading": "せいき"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "急速",
-    "meaning": "rapid (e.g. progress)",
+    "word": "世間",
+    "meaning": "world; society; people; the public",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "急速",
-        "reading": "きゅうそく"
+        "kanji": "世間",
+        "reading": "せけん"
       }
     ],
-    "difficulty": "hard",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "絵画",
-    "meaning": "picture",
+    "word": "丘",
+    "meaning": "hill; height; knoll; rising ground",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "絵画",
-        "reading": "かいが"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "波",
-    "meaning": "wave",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "波",
-        "reading": "なみ"
+        "kanji": "丘",
+        "reading": "おか"
       }
     ],
     "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "損害",
-    "meaning": "damage; injury; loss",
+    "word": "丘陵",
+    "meaning": "hill; hillock",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "損害",
-        "reading": "そんがい"
+        "kanji": "丘陵",
+        "reading": "きゅうりょう"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "快適",
-    "meaning": "pleasant; agreeable; comfortable",
+    "word": "両替",
+    "meaning": "change; money exchange",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "快適",
-        "reading": "かいてき"
+        "kanji": "両替",
+        "reading": "りょうがえ"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "単位",
-    "meaning": "unit; denomination; credit (in school)",
+    "word": "中味",
+    "meaning": "contents; interior; filling",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "単位",
-        "reading": "たんい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "所為",
-    "meaning": "cause; reason; fault",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "所為",
-        "reading": "しょい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "穀物",
-    "meaning": "grain; cereal; corn",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "穀物",
-        "reading": "こくもつ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "常識",
-    "meaning": "common sense",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "常識",
-        "reading": "じょうしき"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "指導",
-    "meaning": "leadership; guidance; coaching",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "指導",
-        "reading": "しどう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "語",
-    "meaning": "language; word",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "語",
-        "reading": "かたり"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "中",
-    "meaning": "inside; middle; among",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "中",
-        "reading": "なか"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "間違い",
-    "meaning": "mistake",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "間違",
-        "reading": "まちが"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "利益",
-    "meaning": "profits; gains; (political; economic) interest",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "利益",
-        "reading": "りえき"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "腰",
-    "meaning": "hip",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "腰",
-        "reading": "こし"
+        "kanji": "中味",
+        "reading": "なかみ"
       }
     ],
     "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "又",
-    "meaning": "again; and",
+    "word": "中学",
+    "meaning": "junior high school; middle school; lower secondary school",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "又",
-        "reading": "また"
+        "kanji": "中学",
+        "reading": "ちゅうがく"
       }
     ],
-    "difficulty": "hard",
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "中止",
+    "meaning": "interruption; discontinuance; suspension; stoppage",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "中止",
+        "reading": "ちゅうし"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "中身",
+    "meaning": "contents; interior; filling",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "中身",
+        "reading": "なかみ"
+      }
+    ],
+    "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "発行",
-    "meaning": "issue (publications)",
+    "word": "丸",
+    "meaning": "circle; ○",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "発行",
-        "reading": "はっこう"
+        "kanji": "丸",
+        "reading": "まる"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "主婦",
+    "meaning": "housewife; mistress (of the house); homemaker",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "主婦",
+        "reading": "しゅふ"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "成功",
-    "meaning": "success; hit",
+    "word": "主張",
+    "meaning": "claim; insistence; assertion; advocacy; emphasis; contention",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "成功",
-        "reading": "せいこう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "現状",
-    "meaning": "present condition; existing state; status quo",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "現状",
-        "reading": "げんじょう"
+        "kanji": "主張",
+        "reading": "しゅちょう"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "従兄弟",
-    "meaning": "cousin (male)",
+    "word": "主義",
+    "meaning": "doctrine; rule; principle; -ism",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "従兄弟",
-        "reading": "いとこ"
+        "kanji": "主義",
+        "reading": "しゅぎ"
       }
     ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "勉強",
-    "meaning": "study; diligence; discount; reduction",
+    "word": "乗客",
+    "meaning": "passenger",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "勉強",
-        "reading": "べんきょう"
+        "kanji": "乗客",
+        "reading": "じょうきゃく"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "乾燥",
+    "meaning": "dryness; aridity; drying (e.g. clothes); dehydration; desiccation",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "乾燥",
+        "reading": "かんそう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "予報",
+    "meaning": "forecast; prediction",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "予報",
+        "reading": "よほう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "予期",
+    "meaning": "expectation; anticipation; forecast",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "予期",
+        "reading": "よき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Mixed reading (Jūbako / Yutō)"
+  },
+  {
+    "word": "予測",
+    "meaning": "prediction; estimation",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "予測",
+        "reading": "よそく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "予算",
+    "meaning": "estimate (of costs); budget",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "予算",
+        "reading": "よさん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "予防",
+    "meaning": "prevention; protection (against); precaution",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "予防",
+        "reading": "よぼう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "事件",
+    "meaning": "event; affair; incident; case; plot; trouble",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "事件",
+        "reading": "じけん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "事実",
+    "meaning": "fact; truth; reality",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "事実",
+        "reading": "じじつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "事情",
+    "meaning": "circumstances; conditions; situation; reasons; state of affairs",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "事情",
+        "reading": "じじょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "交換",
+    "meaning": "exchange; interchange; switching; reciprocity; barter; substitution",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "交換",
+        "reading": "こうかん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "交際",
+    "meaning": "company; friendship; association; society; acquaintance",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "交際",
+        "reading": "こうさい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "享受",
+    "meaning": "enjoyment (of freedom, beauty, etc.); reception (of a right, privilege, rank, etc.); having",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "享受",
+        "reading": "きょうじゅ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "人物",
+    "meaning": "person; character; figure; personage; man; woman",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "人物",
+        "reading": "じんぶつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "人生",
+    "meaning": "(one's) life",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "人生",
+        "reading": "じんせい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "人種",
+    "meaning": "race (of people)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "人種",
+        "reading": "じんしゅ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "人込み",
+    "meaning": "crowd of people",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "人込み",
+        "reading": "ひとごみ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
   },
   {
     "word": "人間",
-    "meaning": "human being; man; person",
+    "meaning": "human being; human; person; man; mankind; humankind",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -10668,180 +784,142 @@ window.questionData_N3_nouns = [
         "reading": "にんげん"
       }
     ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "女優",
-    "meaning": "actress",
+    "word": "人類",
+    "meaning": "mankind; humanity",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "女優",
-        "reading": "じょゆう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "天然",
-    "meaning": "nature; spontaneity",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "天然",
-        "reading": "てんねん"
+        "kanji": "人類",
+        "reading": "じんるい"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "七",
-    "meaning": "seven",
+    "word": "今回",
+    "meaning": "this time; now",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "七",
-        "reading": "なな"
+        "kanji": "今回",
+        "reading": "こんかい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "今後",
+    "meaning": "from now on; hereafter",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "今後",
+        "reading": "こんご"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "今日",
+    "meaning": "today; this day",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "今日",
+        "reading": "きょう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "仏",
+    "meaning": "France",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "仏",
+        "reading": "ふつ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "仕様",
+    "meaning": "way; method; means; resource; remedy",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "仕様",
+        "reading": "しよう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "他",
+    "meaning": "another place; some other place; somewhere else; outside",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "他",
+        "reading": "ほか"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "警告",
-    "meaning": "warning; advice",
+    "word": "他人",
+    "meaning": "another person; other people; others; (other) people; others",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "警告",
-        "reading": "けいこく"
+        "kanji": "他人",
+        "reading": "たにん"
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "連続",
-    "meaning": "serial; consecutive; continuity; continuing",
+    "word": "付き合い",
+    "meaning": "association; socializing; socialising; fellowship",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "連続",
-        "reading": "れんぞく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "現実",
-    "meaning": "reality",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
+        "kanji": "付き",
+        "reading": "つき"
+      },
       {
-        "kanji": "現実",
-        "reading": "げんじつ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "農業",
-    "meaning": "agriculture",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "農業",
-        "reading": "のうぎょう"
+        "kanji": "合い",
+        "reading": "あい"
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "現金",
-    "meaning": "cash; ready money; mercenary; self-interested",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "現金",
-        "reading": "げんきん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "変更",
-    "meaning": "change; modification; alteration",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "変更",
-        "reading": "へんこう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "流行",
-    "meaning": "fashionable; fad; in vogue; prevailing",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "流行",
-        "reading": "りゅうこう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "図書",
-    "meaning": "books",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "図書",
-        "reading": "としょ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "経営",
-    "meaning": "management; administration",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "経営",
-        "reading": "けいえい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Kunyomi (Japanese reading)"
   },
   {
     "word": "代表",
-    "meaning": "representative; representation; delegation; type; example; model",
+    "meaning": "representation; representative; delegate; delegation",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -10850,246 +928,32 @@ window.questionData_N3_nouns = [
         "reading": "だいひょう"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "散歩",
-    "meaning": "walk; stroll",
+    "word": "代金",
+    "meaning": "price; cost; charge; payment; bill; fee",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "散歩",
-        "reading": "さんぽ"
+        "kanji": "代金",
+        "reading": "だいきん"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "深刻",
-    "meaning": "serious",
+    "word": "以前",
+    "meaning": "before; prior to; ago",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "深刻",
-        "reading": "しんこく"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "親戚",
-    "meaning": "relative",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "親戚",
-        "reading": "しんせき"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "国会",
-    "meaning": "National Diet; parliament; congress",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "国会",
-        "reading": "こっかい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "帯",
-    "meaning": "band (e.g. conduction; valence)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "帯",
-        "reading": "おび"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "誕生",
-    "meaning": "birth",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "誕生",
-        "reading": "たんじょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "参加",
-    "meaning": "participation",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "参加",
-        "reading": "さんか"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "夜明け",
-    "meaning": "dawn; daybreak",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "夜明",
-        "reading": "よあ"
-      },
-      {
-        "kanji": "け",
-        "reading": "け"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "関連",
-    "meaning": "relation; connection; relevance",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "関連",
-        "reading": "かんれん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "順番",
-    "meaning": "turn (in line); order of things",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "順番",
-        "reading": "じゅんばん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "穏やか",
-    "meaning": "calm; gentle; quiet",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "穏やか",
-        "reading": "おだやか"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "弾",
-    "meaning": "bullet; shot; shell",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "弾",
-        "reading": "たま"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "宗教",
-    "meaning": "religion",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "宗教",
-        "reading": "しゅうきょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "完成",
-    "meaning": "complete; completion; perfection; accomplishment",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "完成",
-        "reading": "かんせい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "お互い",
-    "meaning": "mutual; reciprocal; each other",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "お互い",
-        "reading": "おたがい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "芝生",
-    "meaning": "lawn",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "芝生",
-        "reading": "しばふ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "程度",
-    "meaning": "degree; amount; grade; standard; of the order of (following a number)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "程度",
-        "reading": "ていど"
+        "kanji": "以前",
+        "reading": "いぜん"
       }
     ],
     "difficulty": "easy",
@@ -11110,1996 +974,358 @@ window.questionData_N3_nouns = [
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "支店",
-    "meaning": "branch store (office)",
+    "word": "仮定",
+    "meaning": "assumption; supposition; hypothesis",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "支店",
-        "reading": "してん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "尊重",
-    "meaning": "respect; esteem; regard",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "尊重",
-        "reading": "そんちょう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "段",
-    "meaning": "step; stair; flight of steps; grade; rank; level",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "段",
-        "reading": "だん"
+        "kanji": "仮定",
+        "reading": "かてい"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "政府",
-    "meaning": "government; administration",
+    "word": "仲",
+    "meaning": "relation; relationship",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "政府",
-        "reading": "せいふ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "配達",
-    "meaning": "delivery; distribution",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "配達",
-        "reading": "はいたつ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "強盗",
-    "meaning": "robbery; burglary",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "強盗",
-        "reading": "ごうとう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "駐車",
-    "meaning": "parking (e.g. car)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "駐車",
-        "reading": "ちゅうしゃ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "梅",
-    "meaning": "plum; plum-tree; lowest (of a three-tier ranking system)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "梅",
-        "reading": "うめ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "否",
-    "meaning": "no; the noes",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "否",
-        "reading": "いな"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "厄介",
-    "meaning": "trouble; burden; care; bother",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "厄介",
-        "reading": "やっかい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "咳",
-    "meaning": "cough",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "咳",
-        "reading": "せき"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "者",
-    "meaning": "person",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "者",
-        "reading": "もの"
+        "kanji": "仲",
+        "reading": "なか"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "方々",
-    "meaning": "persons; this and that; here and there; everywhere",
+    "word": "仲間",
+    "meaning": "companion; fellow; friend; mate; comrade; partner",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "方々",
-        "reading": "かたがた"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "国語",
-    "meaning": "national language",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "国語",
-        "reading": "こくご"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "能力",
-    "meaning": "ability; faculty",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "能力",
-        "reading": "のうりょく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "都",
-    "meaning": "capital",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "都",
-        "reading": "と"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "支配",
-    "meaning": "rule; control; direction",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "支配",
-        "reading": "しはい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "材料",
-    "meaning": "ingredients; material",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "材料",
-        "reading": "ざいりょう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "名人",
-    "meaning": "master; expert",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "名人",
-        "reading": "めいじん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "空",
-    "meaning": "sky",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "空",
-        "reading": "そら"
+        "kanji": "仲間",
+        "reading": "なかま"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "僅か",
-    "meaning": "only; merely; a little; small quantity",
+    "word": "企業",
+    "meaning": "enterprise; business; company; corporation",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "僅か",
-        "reading": "わずか"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "画家",
-    "meaning": "painter; artist",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "画家",
-        "reading": "がか"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "皆",
-    "meaning": "all; everyone; everybody",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "皆",
-        "reading": "みな"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "影",
-    "meaning": "shade; shadow; other side",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "影",
-        "reading": "かげ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "感動",
-    "meaning": "being deeply moved; excitement; impression; deep emotion",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "感動",
-        "reading": "かんどう"
+        "kanji": "企業",
+        "reading": "きぎょう"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "現在",
-    "meaning": "present; up to now; nowadays; modern times; current",
+    "word": "休憩",
+    "meaning": "rest; break; recess; intermission",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "現在",
-        "reading": "げんざい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "屋根",
-    "meaning": "roof",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "屋根",
-        "reading": "やね"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "天候",
-    "meaning": "weather",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "天候",
-        "reading": "てんこう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "自慢",
-    "meaning": "pride; boast",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "自慢",
-        "reading": "じまん"
+        "kanji": "休憩",
+        "reading": "きゅうけい"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "失業",
-    "meaning": "unemployment",
+    "word": "休暇",
+    "meaning": "holiday; vacation; day off; time off; leave; furlough",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "失業",
-        "reading": "しつぎょう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "大戦",
-    "meaning": "great war; great battle",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "大戦",
-        "reading": "たいせん"
+        "kanji": "休暇",
+        "reading": "きゅうか"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "価値",
-    "meaning": "value; worth; merit",
+    "word": "会合",
+    "meaning": "meeting; assembly; gathering",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "価値",
-        "reading": "かち"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "集まり",
-    "meaning": "gathering; meeting; assembly; collection",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "集まり",
-        "reading": "あつまり"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "大使",
-    "meaning": "ambassador",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "大使",
-        "reading": "たいし"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "分析",
-    "meaning": "analysis",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "分析",
-        "reading": "ぶんせき"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "先日",
-    "meaning": "the other day; a few days ago",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "先日",
-        "reading": "せんじつ"
+        "kanji": "会合",
+        "reading": "かいごう"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "悲劇",
-    "meaning": "tragedy",
+    "word": "会員",
+    "meaning": "member; the membership",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "悲劇",
-        "reading": "ひげき"
+        "kanji": "会員",
+        "reading": "かいいん"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "友情",
-    "meaning": "friendship; fellowship",
+    "word": "伝統",
+    "meaning": "tradition; convention",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "友情",
-        "reading": "ゆうじょう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "泥",
-    "meaning": "mud",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "泥",
-        "reading": "どろ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "刀",
-    "meaning": "sword; saber; knife; engraving tool",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "刀",
-        "reading": "かたな"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "話題",
-    "meaning": "topic; subject",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "話題",
-        "reading": "わだい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "通過",
-    "meaning": "passage through; passing",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "通過",
-        "reading": "つうか"
+        "kanji": "伝統",
+        "reading": "でんとう"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "滅多に",
-    "meaning": "rarely (with neg. verb); seldom",
+    "word": "伝言",
+    "meaning": "(verbal) message; word (from someone)",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "滅多に",
-        "reading": "めったに"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "度",
-    "meaning": "counter for occurrences",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "度",
-        "reading": "ど"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "希望",
-    "meaning": "hope; wish; aspiration",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "希望",
-        "reading": "きぼう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "様子",
-    "meaning": "aspect; state; appearance",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "様子",
-        "reading": "ようす"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "交際",
-    "meaning": "company; friendship; association; society; acquaintance",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "交際",
-        "reading": "こうさい"
+        "kanji": "伝言",
+        "reading": "でんごん"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "程",
-    "meaning": "degree; extent; bounds; limit",
+    "word": "位置",
+    "meaning": "place; position; location",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "程",
-        "reading": "ほど"
+        "kanji": "位置",
+        "reading": "いち"
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "救助",
-    "meaning": "relief; aid; rescue",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "救助",
-        "reading": "きゅうじょ"
-      }
-    ],
-    "difficulty": "hard",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "新た",
-    "meaning": "new; fresh; novel",
+    "word": "住",
+    "meaning": "dwelling; living",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "新た",
-        "reading": "あらた"
+        "kanji": "住",
+        "reading": "じゅう"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "列車",
-    "meaning": "train (ordinary)",
+    "word": "住宅",
+    "meaning": "residence; housing; residential building",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "列車",
-        "reading": "れっしゃ"
+        "kanji": "住宅",
+        "reading": "じゅうたく"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "一種",
-    "meaning": "a species; a kind; a variety",
+    "word": "住民",
+    "meaning": "inhabitant; resident; citizen; population",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "一種",
-        "reading": "いっしゅ"
+        "kanji": "住民",
+        "reading": "じゅうみん"
       }
     ],
-    "difficulty": "hard",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "考え",
-    "meaning": "thinking; thought; ideas; intention",
+    "word": "体温",
+    "meaning": "body temperature",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "考え",
-        "reading": "かんがえ"
+        "kanji": "体温",
+        "reading": "たいおん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "体育",
+    "meaning": "physical education; PE; gym (class)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "体育",
+        "reading": "たいいく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "体重",
+    "meaning": "(body) weight",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "体重",
+        "reading": "たいじゅう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "何か",
+    "meaning": "something; some; any",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "何か",
+        "reading": "なにか"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "商売",
-    "meaning": "trade; business; commerce; transaction; occupation",
+    "word": "余裕",
+    "meaning": "surplus; margin; leeway; room; space; time",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "商売",
-        "reading": "しょうばい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "欠席",
-    "meaning": "absence; non-attendance",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "欠席",
-        "reading": "けっせき"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "絶対",
-    "meaning": "absolute; unconditional; absoluteness",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "絶対",
-        "reading": "ぜったい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "農家",
-    "meaning": "farmer; farm family",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "農家",
-        "reading": "のうか"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "幾つ",
-    "meaning": "how many?; how old?",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "幾つ",
-        "reading": "いくつ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "信号",
-    "meaning": "traffic lights; signal; semaphore",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "信号",
-        "reading": "しんごう"
+        "kanji": "余裕",
+        "reading": "よゆう"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "生命",
-    "meaning": "life; existence",
+    "word": "作",
+    "meaning": "work (e.g. of art); piece; production",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "生命",
-        "reading": "せいめい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "交換",
-    "meaning": "exchange; interchange; reciprocity",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "交換",
-        "reading": "こうかん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "知事",
-    "meaning": "prefectural governor",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "知事",
-        "reading": "ちじ"
+        "kanji": "作",
+        "reading": "さく"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "爆発",
-    "meaning": "explosion; detonation; eruption",
+    "word": "作品",
+    "meaning": "work (e.g. book, film, painting, composition); piece; production; opus",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "爆発",
-        "reading": "ばくはつ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "害",
-    "meaning": "injury; harm; evil influence; damage",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "害",
-        "reading": "がい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "自殺",
-    "meaning": "suicide",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "自殺",
-        "reading": "じさつ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "承知",
-    "meaning": "consent; acceptance; assent; admitting",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "承知",
-        "reading": "しょうち"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "宇宙",
-    "meaning": "universe; cosmos; space",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "宇宙",
-        "reading": "うちゅう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "適切",
-    "meaning": "pertinent; appropriate; adequate; relevance",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "適切",
-        "reading": "てきせつ"
+        "kanji": "作品",
+        "reading": "さくひん"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "管理",
-    "meaning": "control; management (e.g. of a business)",
+    "word": "作家",
+    "meaning": "author; writer; novelist; artist",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "管理",
-        "reading": "かんり"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "豊か",
-    "meaning": "abundant; wealthy; plentiful; rich",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "豊か",
-        "reading": "ゆたか"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "競技",
-    "meaning": "game; match; contest",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "競技",
-        "reading": "きょうぎ"
+        "kanji": "作家",
+        "reading": "さっか"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "設計",
-    "meaning": "plan; design",
+    "word": "作曲",
+    "meaning": "composition (of music); setting; writing music",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "設計",
-        "reading": "せっけい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "汚染",
-    "meaning": "pollution; contamination",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "汚染",
-        "reading": "おせん"
+        "kanji": "作曲",
+        "reading": "さっきょく"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "調子",
-    "meaning": "tune; tone; key",
+    "word": "作業",
+    "meaning": "work; operation; task",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "調子",
-        "reading": "ちょうし"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "海外",
-    "meaning": "foreign; abroad; overseas",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "海外",
-        "reading": "かいがい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "安定",
-    "meaning": "stability; equilibrium",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "安定",
-        "reading": "あんてい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "記者",
-    "meaning": "reporter",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "記者",
-        "reading": "きしゃ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "負け",
-    "meaning": "defeat; loss; losing (a game)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "負け",
-        "reading": "まけ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "流れ",
-    "meaning": "stream; current",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "流れ",
-        "reading": "ながれ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "評価",
-    "meaning": "valuation; estimation; assessment; evaluation",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "評価",
-        "reading": "ひょうか"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "憲法",
-    "meaning": "constitution",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "憲法",
-        "reading": "けんぽう"
+        "kanji": "作業",
+        "reading": "さぎょう"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "劇場",
-    "meaning": "theatre; playhouse",
+    "word": "作法",
+    "meaning": "manners; etiquette; propriety",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "劇場",
-        "reading": "げきじょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "働き",
-    "meaning": "work; labor",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "働き",
-        "reading": "はたらき"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "停留所",
-    "meaning": "bus or tram stop",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "停留所",
-        "reading": "ていりゅうじょ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "骨",
-    "meaning": "bone",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "骨",
-        "reading": "ほね"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "癖",
-    "meaning": "a habit (often a bad habit); peculiarity",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "癖",
-        "reading": "くせ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "詩",
-    "meaning": "poem; verse of poetry",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "詩",
-        "reading": "し"
+        "kanji": "作法",
+        "reading": "さほう"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "上",
-    "meaning": "upper; outer; surface",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "上",
-        "reading": "うえ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "保存",
-    "meaning": "preservation; conservation; storage; maintenance",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "保存",
-        "reading": "ほぞん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "適度",
-    "meaning": "moderate",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "適度",
-        "reading": "てきど"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "横断",
-    "meaning": "crossing",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "横断",
-        "reading": "おうだん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "布",
-    "meaning": "cloth",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "布",
-        "reading": "ぬの"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "夕べ",
-    "meaning": "evening",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "夕べ",
-        "reading": "ゆうべ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "専攻",
-    "meaning": "major subject; special study",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "専攻",
-        "reading": "せんこう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "答案",
-    "meaning": "examination paper; examination script",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "答案",
-        "reading": "とうあん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "寄付",
-    "meaning": "contribution; donation",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "寄付",
-        "reading": "きふ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "円",
-    "meaning": "circle; money",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "円",
-        "reading": "えん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "係",
-    "meaning": "official; duty; person in charge",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "係",
-        "reading": "かかり"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "偶",
-    "meaning": "even number; couple; man and wife; friend",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "偶",
-        "reading": "偶"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "検査",
-    "meaning": "inspection (e.g. customs; factory); examination",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "検査",
-        "reading": "けんさ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "位",
-    "meaning": "grade; rank; about",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "位",
-        "reading": "くらい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "維持",
-    "meaning": "maintenance; preservation",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "維持",
-        "reading": "いじ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "陰",
-    "meaning": "shade; shadow; other side",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "陰",
-        "reading": "かげ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "節約",
-    "meaning": "economising; saving",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "節約",
-        "reading": "せつやく"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "光景",
-    "meaning": "scene; spectacle",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "光景",
-        "reading": "こうけい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "他人",
-    "meaning": "another person; unrelated person; outsider; stranger",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "他人",
-        "reading": "たにん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "祝い",
-    "meaning": "celebration; festival",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "祝い",
-        "reading": "いわい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "主婦",
-    "meaning": "housewife; mistress",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "主婦",
-        "reading": "しゅふ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "思わず",
-    "meaning": "unintentional; spontaneous",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "思わず",
-        "reading": "おもわず"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "団体",
-    "meaning": "organization; association",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "団体",
-        "reading": "だんたい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "日常",
-    "meaning": "ordinary; regular; everyday; usual",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "日常",
-        "reading": "にちじょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "基本",
-    "meaning": "foundation; basis; standard",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "基本",
-        "reading": "きほん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "敵",
-    "meaning": "enemy; rival",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "敵",
-        "reading": "てき"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "製品",
-    "meaning": "manufactured goods; finished goods",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "製品",
-        "reading": "せいひん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "案内",
-    "meaning": "information; guidance; leading",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "案内",
-        "reading": "あんない"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "電子",
-    "meaning": "electron",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "電子",
-        "reading": "でんし"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "拡大",
-    "meaning": "magnification; enlargement",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "拡大",
-        "reading": "かくだい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "一致",
-    "meaning": "coincidence; agreement; conformity",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "一致",
-        "reading": "いっち"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "鉄",
-    "meaning": "iron",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "鉄",
-        "reading": "てつ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "税金",
-    "meaning": "tax; duty",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "税金",
-        "reading": "ぜいきん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "四",
-    "meaning": "four",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "四",
-        "reading": "よん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "強力",
-    "meaning": "herculean strength; mountain carrier-guide",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "強力",
-        "reading": "きょうりょく"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "現象",
-    "meaning": "phenomenon",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "現象",
-        "reading": "げんしょう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "主張",
-    "meaning": "claim; request; insistence; assertion",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "主張",
-        "reading": "しゅちょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "音",
-    "meaning": "sound; note",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "音",
-        "reading": "おと"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "小屋",
-    "meaning": "hut; cabin; shed; (animal) pen",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "小屋",
-        "reading": "こや"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "個人",
-    "meaning": "individual; private person; personal; private",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "個人",
-        "reading": "こじん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "苦手",
-    "meaning": "poor (at); weak (in); dislike (of)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "苦手",
-        "reading": "にがて"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "通行",
-    "meaning": "passage; passing",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "通行",
-        "reading": "つうこう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "宝",
-    "meaning": "treasure",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "宝",
-        "reading": "たから"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "知恵",
-    "meaning": "wisdom; wit; sagacity; sense; intelligence; advice",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "知恵",
-        "reading": "ちえ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "宝石",
-    "meaning": "gem; jewel",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "宝石",
-        "reading": "ほうせき"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "婚約",
-    "meaning": "engagement; betrothal",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "婚約",
-        "reading": "こんやく"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "城",
-    "meaning": "castle",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "城",
-        "reading": "しろ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "年寄",
-    "meaning": "old people; the aged",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "年寄",
-        "reading": "としより"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "外交",
-    "meaning": "diplomacy",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "外交",
-        "reading": "がいこう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "観客",
-    "meaning": "audience; spectator(s)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "観客",
-        "reading": "かんきゃく"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "衛星",
-    "meaning": "satellite",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "衛星",
-        "reading": "えいせい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "義務",
-    "meaning": "duty; obligation; responsibility",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "義務",
-        "reading": "ぎむ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "候補",
-    "meaning": "candidacy",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "候補",
-        "reading": "こうほ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "水準",
-    "meaning": "water level; level; standard",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "水準",
-        "reading": "すいじゅん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "平ら",
-    "meaning": "flatness; level; smooth; calm; plain",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "平ら",
-        "reading": "たいら"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
   },
   {
     "word": "作物",
-    "meaning": "produce (e.g. agricultural); crops",
+    "meaning": "crop; crops; (agricultural) produce; farm products",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -13108,130 +1334,60 @@ window.questionData_N3_nouns = [
         "reading": "さくもつ"
       }
     ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "飯",
-    "meaning": "(sl) meals; food",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "飯",
-        "reading": "めし"
-      }
-    ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "型",
-    "meaning": "mold; model; style; shape; data-type",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "型",
-        "reading": "かた"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "収入",
-    "meaning": "income; receipts; revenue",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "収入",
-        "reading": "しゅうにゅう"
-      }
-    ],
-    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "広告",
-    "meaning": "advertisement",
+    "word": "使用",
+    "meaning": "use; application; employment; utilization; utilisation",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "広告",
-        "reading": "こうこく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "帰宅",
-    "meaning": "returning home",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "帰宅",
-        "reading": "きたく"
+        "kanji": "使用",
+        "reading": "しよう"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "暮れ",
-    "meaning": "year end; sunset; nightfall; end",
+    "word": "例",
+    "meaning": "example; instance; illustration; case",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "暮れ",
-        "reading": "くれ"
+        "kanji": "例",
+        "reading": "れい"
       }
     ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "禁煙",
-    "meaning": "No Smoking!",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "禁煙",
-        "reading": "きんえん"
-      }
-    ],
-    "difficulty": "hard",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "寧ろ",
-    "meaning": "rather; better; instead",
+    "word": "例え",
+    "meaning": "example",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "寧ろ",
-        "reading": "むしろ"
+        "kanji": "例え",
+        "reading": "たとえ"
       }
     ],
-    "difficulty": "hard",
+    "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "疑問",
-    "meaning": "question; problem; doubt; guess",
+    "word": "供",
+    "meaning": "companion; follower; attendant; retinue",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "疑問",
-        "reading": "ぎもん"
+        "kanji": "供",
+        "reading": "とも"
       }
     ],
     "difficulty": "medium",
@@ -13252,586 +1408,8 @@ window.questionData_N3_nouns = [
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "議員",
-    "meaning": "member of the Diet; congress or parliament",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "議員",
-        "reading": "ぎいん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "最低",
-    "meaning": "least; lowest; worst",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "最低",
-        "reading": "さいてい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "科目",
-    "meaning": "(school) subject; curriculum; course",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "科目",
-        "reading": "かもく"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "長期",
-    "meaning": "long time period",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "長期",
-        "reading": "ちょうき"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "空き",
-    "meaning": "room; time to spare; emptiness",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "空き",
-        "reading": "あき"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "芝居",
-    "meaning": "play; drama",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "芝居",
-        "reading": "しばい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "土地",
-    "meaning": "plot of land; lot; soil",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "土地",
-        "reading": "とち"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "塀",
-    "meaning": "wall; fence",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "塀",
-        "reading": "へい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "離婚",
-    "meaning": "divorce",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "離婚",
-        "reading": "りこん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "共同",
-    "meaning": "cooperation; association; collaboration; joint",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "共同",
-        "reading": "きょうどう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "住民",
-    "meaning": "citizens; inhabitants; residents; population",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "住民",
-        "reading": "じゅうみん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "街",
-    "meaning": "town; street; road",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "街",
-        "reading": "まち"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "感覚",
-    "meaning": "sense; sensation",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "感覚",
-        "reading": "かんかく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "居眠り",
-    "meaning": "dozing; nodding off",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "居眠",
-        "reading": "いねむ"
-      },
-      {
-        "kanji": "り",
-        "reading": "り"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "緊張",
-    "meaning": "tension; mental strain; nervousness",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "緊張",
-        "reading": "きんちょう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "物音",
-    "meaning": "sounds",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "物音",
-        "reading": "ものおと"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "変化",
-    "meaning": "goblin; ghost; apparition; bugbear",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "変化",
-        "reading": "へんか"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "節",
-    "meaning": "tune; tone; knot; knob; point",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "節",
-        "reading": "ふし"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "検討",
-    "meaning": "consideration; examination; investigation; study; scrutiny",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "検討",
-        "reading": "けんとう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "別に",
-    "meaning": "(not) particularly; nothing",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "別に",
-        "reading": "べつに"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "財産",
-    "meaning": "property; fortune; assets",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "財産",
-        "reading": "ざいさん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "炎",
-    "meaning": "flame",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "炎",
-        "reading": "ほのお"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "発展",
-    "meaning": "development; growth",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "発展",
-        "reading": "はってん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "不安",
-    "meaning": "anxiety; uneasiness; insecurity; suspense",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "不安",
-        "reading": "ふあん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "粉",
-    "meaning": "flour; meal; powder",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "粉",
-        "reading": "こな"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "必ずしも",
-    "meaning": "(not) always; (not) necessarily; (not) all; (not) entirely",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "必ずしも",
-        "reading": "かならずしも"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "左右",
-    "meaning": "left and right; influence; control; domination",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "左右",
-        "reading": "さゆう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "速度",
-    "meaning": "speed; velocity; rate",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "速度",
-        "reading": "そくど"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "印",
-    "meaning": "mark; symbol; evidence",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "印",
-        "reading": "しるし"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "移動",
-    "meaning": "removal; migration; movement",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "移動",
-        "reading": "いどう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "友",
-    "meaning": "friend; companion; pal",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "友",
-        "reading": "とも"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "命",
-    "meaning": "command; decree; life; destiny",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "命",
-        "reading": "いのち"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "黒板",
-    "meaning": "blackboard",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "黒板",
-        "reading": "こくばん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "著者",
-    "meaning": "author; writer",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "著者",
-        "reading": "ちょしゃ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "審判",
-    "meaning": "refereeing; trial; judgement; umpire; referee",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "審判",
-        "reading": "しんぱん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "休暇",
-    "meaning": "holiday; day off; furlough",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "休暇",
-        "reading": "きゅうか"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "共に",
-    "meaning": "sharing with; participate in",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "共に",
-        "reading": "ともに"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "少々",
-    "meaning": "just a minute; small quantity",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "少々",
-        "reading": "しょうしょう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "番",
-    "meaning": "",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "番",
-        "reading": "ばん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "苦痛",
-    "meaning": "pain; agony",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "苦痛",
-        "reading": "くつう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "免許",
-    "meaning": "license; permit; licence; certificate",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "免許",
-        "reading": "めんきょ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
     "word": "依頼",
-    "meaning": "request; commission; dispatch; dependence; trust",
+    "meaning": "request; commission; entrusting (with a matter)",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -13840,642 +1418,460 @@ window.questionData_N3_nouns = [
         "reading": "いらい"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "完了",
-    "meaning": "completion; conclusion",
+    "word": "価値",
+    "meaning": "value; worth; merit",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "完了",
-        "reading": "かんりょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "鼠",
-    "meaning": "mouse; rat; dark gray; slate color",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "鼠",
-        "reading": "ねずみ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "上達",
-    "meaning": "improvement; advance; progress",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "上達",
-        "reading": "じょうたつ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "考慮",
-    "meaning": "consideration; taking into account",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "考慮",
-        "reading": "こうりょ"
+        "kanji": "価値",
+        "reading": "かち"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "近代",
-    "meaning": "present day",
+    "word": "価格",
+    "meaning": "price; value; cost",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "近代",
-        "reading": "きんだい"
+        "kanji": "価格",
+        "reading": "かかく"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "許可",
-    "meaning": "permission; approval",
+    "word": "便り",
+    "meaning": "news; tidings; information; correspondence; letter",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "許可",
-        "reading": "きょか"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "活用",
-    "meaning": "conjugation; practical use",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "活用",
-        "reading": "かつよう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "実",
-    "meaning": "fruit; nut; seed; content; good result",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "実",
-        "reading": "み"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "睡眠",
-    "meaning": "sleep",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "睡眠",
-        "reading": "すいみん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "労働",
-    "meaning": "manual labor; toil; work",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "労働",
-        "reading": "ろうどう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "巣",
-    "meaning": "nest; rookery; breeding place; beehive; cobweb",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "巣",
-        "reading": "す"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "直に",
-    "meaning": "immediately; readily; directly",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "直に",
-        "reading": "じかに"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "出席",
-    "meaning": "attendance; presence",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "出席",
-        "reading": "しゅっせき"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "匂い",
-    "meaning": "odour; scent; smell; stench",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "匂い",
-        "reading": "におい"
+        "kanji": "便り",
+        "reading": "たより"
       }
     ],
     "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "大半",
-    "meaning": "majority; mostly; generally",
+    "word": "係",
+    "meaning": "charge; duty; person in charge; official; clerk",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "大半",
-        "reading": "たいはん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "単語",
-    "meaning": "word; vocabulary; (usually) single-character word",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "単語",
-        "reading": "たんご"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "一度に",
-    "meaning": "all at once",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "一度に",
-        "reading": "いちどに"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "余分",
-    "meaning": "extra; excess; surplus",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "余分",
-        "reading": "よぶん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "地方",
-    "meaning": "area; locality; district; region; the coast",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "地方",
-        "reading": "ちほう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "呼吸",
-    "meaning": "breath; respiration",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "呼吸",
-        "reading": "こきゅう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "高速",
-    "meaning": "high speed; high gear",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "高速",
-        "reading": "こうそく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "礼",
-    "meaning": "expression of gratitude",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "礼",
-        "reading": "れい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "普段",
-    "meaning": "usually; habitually; ordinarily; always",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "普段",
-        "reading": "ふだん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "格好",
-    "meaning": "shape; form; posture; suitability",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "格好",
-        "reading": "かっこう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "永遠",
-    "meaning": "eternity; perpetuity; immortality; permanence",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "永遠",
-        "reading": "えいえん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "頂上",
-    "meaning": "top; summit; peak",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "頂上",
-        "reading": "ちょうじょう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "握手",
-    "meaning": "handshake",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "握手",
-        "reading": "あくしゅ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "今に",
-    "meaning": "before long; even now",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "今に",
-        "reading": "いまに"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "女王",
-    "meaning": "queen",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "女王",
-        "reading": "じょおう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "夜",
-    "meaning": "evening; night",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "夜",
-        "reading": "よる"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "背",
-    "meaning": "height; stature",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "背",
-        "reading": "せ"
+        "kanji": "係",
+        "reading": "かかり"
       }
     ],
     "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "平等",
-    "meaning": "equality (a); impartiality; evenness",
+    "word": "保存",
+    "meaning": "preservation; conservation; storage; maintenance",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "平等",
-        "reading": "びょうどう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "感謝",
-    "meaning": "thanks; gratitude",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "感謝",
-        "reading": "かんしゃ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "部分",
-    "meaning": "portion; section; part",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "部分",
-        "reading": "ぶぶん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "性格",
-    "meaning": "character; personality",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "性格",
-        "reading": "せいかく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "劇",
-    "meaning": "drama; play",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "劇",
-        "reading": "げき"
+        "kanji": "保存",
+        "reading": "ほぞん"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "被害",
-    "meaning": "damage",
+    "word": "保証",
+    "meaning": "guarantee; security; assurance; pledge",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "被害",
-        "reading": "ひがい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "瞬間",
-    "meaning": "moment; second; instant",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "瞬間",
-        "reading": "しゅんかん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "哲学",
-    "meaning": "philosophy",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "哲学",
-        "reading": "てつがく"
+        "kanji": "保証",
+        "reading": "ほしょう"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "訪問",
-    "meaning": "call; visit",
+    "word": "保護",
+    "meaning": "protection; safeguard; guardianship; custody; patronage",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "訪問",
-        "reading": "ほうもん"
+        "kanji": "保護",
+        "reading": "ほご"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "会合",
-    "meaning": "meeting; assembly",
+    "word": "保障",
+    "meaning": "guarantee; security; warranty",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "会合",
-        "reading": "かいごう"
+        "kanji": "保障",
+        "reading": "ほしょう"
       }
     ],
-    "difficulty": "hard",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "針",
-    "meaning": "needle; hand (e.g. clock)",
+    "word": "信仰",
+    "meaning": "(religious) faith; belief; creed",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "針",
-        "reading": "はり"
+        "kanji": "信仰",
+        "reading": "しんこう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "信号",
+    "meaning": "signal; signalling; signaling",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "信号",
+        "reading": "しんごう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "信用",
+    "meaning": "confidence; trust; faith; reputation",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "信用",
+        "reading": "しんよう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "信頼",
+    "meaning": "trust (in); confidence; faith; reliance",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "信頼",
+        "reading": "しんらい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "修正",
+    "meaning": "amendment; correction; revision; modification; alteration; retouching",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "修正",
+        "reading": "しゅうせい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "修理",
+    "meaning": "repair; mending; fixing; servicing",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "修理",
+        "reading": "しゅうり"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "修飾",
+    "meaning": "ornamentation; embellishment; decoration; adornment",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "修飾",
+        "reading": "しゅうしょく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "俳優",
+    "meaning": "actor; actress; player; performer",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "俳優",
+        "reading": "はいゆう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "個人",
+    "meaning": "individual; private person; personal; private",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "個人",
+        "reading": "こじん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "倒産",
+    "meaning": "(corporate) bankruptcy; insolvency; commercial failure; failed business",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "倒産",
+        "reading": "とうさん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Mixed reading (Jūbako / Yutō)"
+  },
+  {
+    "word": "候補",
+    "meaning": "candidate; contender; prospect; pick; choice; list",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "候補",
+        "reading": "こうほ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "借り",
+    "meaning": "borrowing; debt; loan",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "借り",
+        "reading": "かり"
       }
     ],
     "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "招待",
-    "meaning": "invitation",
+    "word": "借金",
+    "meaning": "debt; loan; liabilities; borrowing money",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "招待",
-        "reading": "しょうたい"
+        "kanji": "借金",
+        "reading": "しゃっきん"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "数字",
-    "meaning": "numeral; figure",
+    "word": "停留所",
+    "meaning": "stop (bus, tram, etc.); station; stopping place",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "数字",
-        "reading": "すうじ"
+        "kanji": "停留所",
+        "reading": "ていりゅうじょ"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "数",
-    "meaning": "number; figure",
+    "word": "停電",
+    "meaning": "power outage; electricity outage; blackout; failure of electricity supply",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "数",
-        "reading": "かず"
+        "kanji": "停電",
+        "reading": "ていでん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "健康",
+    "meaning": "health",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "健康",
+        "reading": "けんこう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "偶々",
+    "meaning": "unexpectedly; accidentally; by chance",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "偶々",
+        "reading": "たまたま"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "傷",
+    "meaning": "wound; injury; cut; gash; bruise; scratch",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "傷",
+        "reading": "きず"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "傾向",
+    "meaning": "tendency; trend; inclination",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "傾向",
+        "reading": "けいこう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "働き",
+    "meaning": "work; labor; labour",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "働き",
+        "reading": "はたらき"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "像",
+    "meaning": "image; figure; statue; picture; portrait",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "像",
+        "reading": "ぞう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "僧",
+    "meaning": "monk; priest",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "僧",
+        "reading": "そう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "優",
+    "meaning": "Excellent (grade); A",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "優",
+        "reading": "ゆう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "優勝",
+    "meaning": "overall victory; championship; winning the title",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "優勝",
+        "reading": "ゆうしょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
   },
   {
     "word": "元",
-    "meaning": "origin; original; former",
+    "meaning": "origin; source; beginning",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -14488,498 +1884,358 @@ window.questionData_N3_nouns = [
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "行儀",
-    "meaning": "manners",
+    "word": "先日",
+    "meaning": "the other day; a few days ago",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "行儀",
-        "reading": "ぎょうぎ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "署名",
-    "meaning": "signature",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "署名",
-        "reading": "しょめい"
+        "kanji": "先日",
+        "reading": "せんじつ"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "中止",
-    "meaning": "suspension; stoppage; discontinuance; interruption",
+    "word": "光景",
+    "meaning": "scene; spectacle; sight; view",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "中止",
-        "reading": "ちゅうし"
+        "kanji": "光景",
+        "reading": "こうけい"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "沖",
-    "meaning": "open sea",
+    "word": "克服",
+    "meaning": "conquest (of a difficulty, illness, crisis, etc.); overcoming; surmounting; bringing under control",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "沖",
-        "reading": "おき"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "観察",
-    "meaning": "observation; survey",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "観察",
-        "reading": "かんさつ"
+        "kanji": "克服",
+        "reading": "こくふく"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "最中",
-    "meaning": "in the middle of",
+    "word": "免許",
+    "meaning": "license; licence; permission; permit; certificate",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "最中",
-        "reading": "さいちゅう"
+        "kanji": "免許",
+        "reading": "めんきょ"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "成長",
-    "meaning": "growth; grow to adulthood",
+    "word": "兎",
+    "meaning": "rabbit; hare; coney; cony; lagomorph (esp. leporids)",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "成長",
-        "reading": "せいちょう"
+        "kanji": "兎",
+        "reading": "うさぎ"
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Special or Irregular reading"
   },
   {
-    "word": "集中",
-    "meaning": "concentration; focusing the mind",
+    "word": "児童",
+    "meaning": "children; juvenile",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "集中",
-        "reading": "しゅうちゅう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "企業",
-    "meaning": "enterprise; undertaking",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "企業",
-        "reading": "きぎょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "明確",
-    "meaning": "clear up; clarify; define",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "明確",
-        "reading": "めいかく"
+        "kanji": "児童",
+        "reading": "じどう"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "機能",
-    "meaning": "function; faculty",
+    "word": "党",
+    "meaning": "party (political)",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "機能",
-        "reading": "きのう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "句",
-    "meaning": "sentence",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "句",
-        "reading": "く"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "十",
-    "meaning": "ten",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "十",
-        "reading": "じゅう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "様",
-    "meaning": "way; manner; kind",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "様",
-        "reading": "よう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "請求",
-    "meaning": "claim; demand; application; request",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "請求",
-        "reading": "せいきゅう"
+        "kanji": "党",
+        "reading": "とう"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "笛",
-    "meaning": "flute; pipe",
+    "word": "入場",
+    "meaning": "entrance; entering; admission; admittance",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "笛",
-        "reading": "ふえ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "道徳",
-    "meaning": "morals",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "道徳",
-        "reading": "どうとく"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "権利",
-    "meaning": "right; privilege",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "権利",
-        "reading": "けんり"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "発達",
-    "meaning": "development; growth",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "発達",
-        "reading": "はったつ"
+        "kanji": "入場",
+        "reading": "にゅうじょう"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "症状",
-    "meaning": "symptoms; condition",
+    "word": "全員",
+    "meaning": "all members; all hands; everyone; everybody; whole crew",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "症状",
-        "reading": "しょうじょう"
+        "kanji": "全員",
+        "reading": "ぜんいん"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "金属",
-    "meaning": "metal",
+    "word": "全国",
+    "meaning": "the whole country",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "金属",
-        "reading": "きんぞく"
+        "kanji": "全国",
+        "reading": "ぜんこく"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "同様",
-    "meaning": "identical; equal to; same (kind); like",
+    "word": "公演",
+    "meaning": "public performance",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "同様",
-        "reading": "どうよう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "製造",
-    "meaning": "manufacture; production",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "製造",
-        "reading": "せいぞう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "正直",
-    "meaning": "honesty; integrity; frankness",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "正直",
-        "reading": "しょうじき"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "論争",
-    "meaning": "controversy; dispute",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "論争",
-        "reading": "ろんそう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "灯",
-    "meaning": "light",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "灯",
-        "reading": "あかり"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "不自由",
-    "meaning": "discomfort; disability; inconvenience; destitution",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "不自由",
-        "reading": "ふじゆう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "地位",
-    "meaning": "(social) position; status",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "地位",
-        "reading": "ちい"
+        "kanji": "公演",
+        "reading": "こうえん"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "毒",
-    "meaning": "poison; toxicant",
+    "word": "具体",
+    "meaning": "concreteness; embodiment",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "毒",
-        "reading": "どく"
+        "kanji": "具体",
+        "reading": "ぐたい"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "提出",
-    "meaning": "presentation; submission; filing",
+    "word": "典型",
+    "meaning": "type; pattern; model; epitome; exemplar; archetype",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "提出",
-        "reading": "ていしゅつ"
+        "kanji": "典型",
+        "reading": "てんけい"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "外",
-    "meaning": "other place; the rest",
+    "word": "内容",
+    "meaning": "contents; content; substance; matter; detail; import",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "外",
-        "reading": "そと"
+        "kanji": "内容",
+        "reading": "ないよう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "円",
+    "meaning": "yen (Japanese monetary unit)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "円",
+        "reading": "えん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "冒険",
+    "meaning": "adventure; venture",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "冒険",
+        "reading": "ぼうけん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "冗談",
+    "meaning": "joke; jest; funny story",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "冗談",
+        "reading": "じょうだん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "処理",
+    "meaning": "processing; dealing with; treatment; disposition; disposal",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "処理",
+        "reading": "しょり"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "出",
+    "meaning": "coming out; going out; outflow; efflux; rising (of the Sun or the Moon)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "出",
+        "reading": "で"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "氏",
-    "meaning": "family name; lineage; birth",
+    "word": "出会い",
+    "meaning": "meeting; rendezvous; encounter",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "氏",
-        "reading": "し"
+        "kanji": "出会い",
+        "reading": "であい"
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "学",
-    "meaning": "learning; scholarship; erudition; knowledge",
+    "word": "出場",
+    "meaning": "participation (in a tournament, match, race, etc.); entry; taking part (in); competing (in); appearance",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "学",
-        "reading": "がく"
+        "kanji": "出場",
+        "reading": "しゅつじょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "出来事",
+    "meaning": "occurrence; happening; incident; event",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "出来事",
+        "reading": "できごと"
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "構成",
-    "meaning": "organization; composition",
+    "word": "出版",
+    "meaning": "publication",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "構成",
-        "reading": "こうせい"
+        "kanji": "出版",
+        "reading": "しゅっぱん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "出身",
+    "meaning": "one's origin (e.g. city, country, parentage, school)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "出身",
+        "reading": "しゅっしん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "刀",
+    "meaning": "sword (esp. Japanese single-edged); katana",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "刀",
+        "reading": "かたな"
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "欠陥",
-    "meaning": "defect; fault; deficiency",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "欠陥",
-        "reading": "けっかん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Kunyomi (Japanese reading)"
   },
   {
     "word": "分",
-    "meaning": "dividing; part",
+    "meaning": "part; portion; share",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -14992,73 +2248,17 @@ window.questionData_N3_nouns = [
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "努力",
-    "meaning": "great effort; exertion; endeavour; effort",
+    "word": "分析",
+    "meaning": "analysis",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "努力",
-        "reading": "どりょく"
+        "kanji": "分析",
+        "reading": "ぶんせき"
       }
     ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "食事",
-    "meaning": "meal",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "食事",
-        "reading": "しょくじ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "使用",
-    "meaning": "use; application; employment; utilization",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "使用",
-        "reading": "しよう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "宿泊",
-    "meaning": "lodging",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "宿泊",
-        "reading": "しゅくはく"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "勘定",
-    "meaning": "calculation; counting; consideration",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "勘定",
-        "reading": "かんじょう"
-      }
-    ],
-    "difficulty": "hard",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
@@ -15072,632 +2272,110 @@ window.questionData_N3_nouns = [
         "reading": "ぶんや"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "好み",
-    "meaning": "liking; taste; choice",
+    "word": "切り",
+    "meaning": "end; finish; place to stop",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "好み",
-        "reading": "このみ"
+        "kanji": "切り",
+        "reading": "きり"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "整理",
-    "meaning": "sorting; arrangement; adjustment; regulation",
+    "word": "刊行",
+    "meaning": "publication; issue",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "整理",
-        "reading": "せいり"
+        "kanji": "刊行",
+        "reading": "かんこう"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "酒",
-    "meaning": "alcohol; sake",
+    "word": "刑",
+    "meaning": "penalty; sentence; punishment",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "酒",
-        "reading": "さけ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "学問",
-    "meaning": "scholarship; study; learning",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "学問",
-        "reading": "がくもん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "曇",
-    "meaning": "cloudiness; cloudy weather; shadow",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "曇",
-        "reading": "くもり"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "無駄",
-    "meaning": "futility; uselessness",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "無駄",
-        "reading": "むだ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "大陸",
-    "meaning": "continent",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "大陸",
-        "reading": "たいりく"
+        "kanji": "刑",
+        "reading": "けい"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "灰",
-    "meaning": "ash",
+    "word": "刑事",
+    "meaning": "(police) detective",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "灰",
-        "reading": "はい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "真面目",
-    "meaning": "diligent; serious; honest",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "真面目",
-        "reading": "まじめ"
+        "kanji": "刑事",
+        "reading": "でか"
       }
     ],
     "difficulty": "medium",
     "clue": "Special or Irregular reading"
   },
   {
-    "word": "大いに",
-    "meaning": "very; much; greatly",
+    "word": "列",
+    "meaning": "row; line; file; column; queue; rank",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "大いに",
-        "reading": "おおいに"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "鎖",
-    "meaning": "chain",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "鎖",
-        "reading": "くさり"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "真っ直ぐ",
-    "meaning": "straight (ahead); direct; upright",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "真っ",
-        "reading": "まっ"
-      },
-      {
-        "kanji": "直ぐ",
-        "reading": "すぐ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "身",
-    "meaning": "body; main part; oneself; sword",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "身",
-        "reading": "み"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "不思議",
-    "meaning": "mystery; curiosity",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "不思議",
-        "reading": "ふしぎ"
+        "kanji": "列",
+        "reading": "れつ"
       }
     ],
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "国民",
-    "meaning": "national; people; citizen",
+    "word": "列車",
+    "meaning": "train; railway train",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "国民",
-        "reading": "こくみん"
+        "kanji": "列車",
+        "reading": "れっしゃ"
       }
     ],
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "勘",
-    "meaning": "perception; intuition; the sixth sense",
+    "word": "判",
+    "meaning": "seal; stamp; monogram signature",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "勘",
-        "reading": "かん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "主要",
-    "meaning": "chief; main; principal; major",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "主要",
-        "reading": "しゅよう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "典型",
-    "meaning": "type; pattern; archetypal",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "典型",
-        "reading": "てんけい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "袋",
-    "meaning": "bag; sack",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "袋",
-        "reading": "ふくろ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "秘密",
-    "meaning": "secret; secrecy",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "秘密",
-        "reading": "ひみつ"
+        "kanji": "判",
+        "reading": "はん"
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "物事",
-    "meaning": "things; everything",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "物事",
-        "reading": "ものごと"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "要求",
-    "meaning": "request; demand; requisition",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "要求",
-        "reading": "ようきゅう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "同時",
-    "meaning": "simultaneous(ly); concurrent; same time; synchronous",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "同時",
-        "reading": "どうじ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "時刻",
-    "meaning": "instant; time; moment",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "時刻",
-        "reading": "じこく"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "食料",
-    "meaning": "food",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "食料",
-        "reading": "しょくりょう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "大会",
-    "meaning": "convention; tournament; mass meeting; rally",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "大会",
-        "reading": "たいかい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "理想",
-    "meaning": "ideal",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "理想",
-        "reading": "りそう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "意志",
-    "meaning": "will; volition",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "意志",
-        "reading": "いし"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "罪",
-    "meaning": "crime; fault; indiscretion",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "罪",
-        "reading": "つみ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "要素",
-    "meaning": "element",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "要素",
-        "reading": "ようそ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "奨学金",
-    "meaning": "scholarship",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "奨学金",
-        "reading": "しょうがくきん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "時期",
-    "meaning": "time; season; period",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "時期",
-        "reading": "じき"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "愉快",
-    "meaning": "pleasant; happy",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "愉快",
-        "reading": "ゆかい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "回復",
-    "meaning": "recovery (from illness); improvement; rehabilitation; restoration",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "回復",
-        "reading": "かいふく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "慎重",
-    "meaning": "discretion; prudence",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "慎重",
-        "reading": "しんちょう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "信用",
-    "meaning": "confidence; dependence; credit; faith",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "信用",
-        "reading": "しんよう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "出身",
-    "meaning": "graduate from; come from",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "出身",
-        "reading": "しゅっしん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "金曜",
-    "meaning": "(abbr) Friday",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "金曜",
-        "reading": "きんよう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "贅沢",
-    "meaning": "luxury; extravagance",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "贅沢",
-        "reading": "ぜいたく"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "急に",
-    "meaning": "",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "急に",
-        "reading": "きゅうに"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "入学",
-    "meaning": "entry to school or university; matriculation",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "入学",
-        "reading": "にゅうがく"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "袖",
-    "meaning": "sleeve",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "袖",
-        "reading": "そで"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "皿",
-    "meaning": "plate; dish",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "皿",
-        "reading": "さら"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "貴重",
-    "meaning": "precious; valuable",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "貴重",
-        "reading": "きちょう"
-      }
-    ],
-    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
     "word": "判断",
-    "meaning": "judgement; decision",
+    "meaning": "judgment; judgement; decision; conclusion; adjudication",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -15710,101 +2388,31 @@ window.questionData_N3_nouns = [
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "成績",
-    "meaning": "results; record",
+    "word": "別れ",
+    "meaning": "parting; separation; farewell",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "成績",
-        "reading": "せいせき"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "神",
-    "meaning": "god",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "神",
-        "reading": "かみ"
+        "kanji": "別れ",
+        "reading": "わかれ"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "実に",
-    "meaning": "indeed; truly; surely",
+    "word": "利益",
+    "meaning": "profit; gains",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "実に",
-        "reading": "じつに"
+        "kanji": "利益",
+        "reading": "りえき"
       }
     ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "埃",
-    "meaning": "dust",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "埃",
-        "reading": "ほこり"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "奇妙",
-    "meaning": "strange; queer; curious",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "奇妙",
-        "reading": "きみょう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "嵐",
-    "meaning": "storm; tempest",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "嵐",
-        "reading": "あらし"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "能",
-    "meaning": "being skilled in; nicely; properly",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "能",
-        "reading": "のう"
-      }
-    ],
-    "difficulty": "medium",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
@@ -15822,140 +2430,1722 @@ window.questionData_N3_nouns = [
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "既に",
-    "meaning": "already; too late",
+    "word": "制限",
+    "meaning": "restriction; restraint; limitation; limit",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "既に",
-        "reading": "すでに"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "異常",
-    "meaning": "strangeness; abnormality; disorder",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "異常",
-        "reading": "いじょう"
+        "kanji": "制限",
+        "reading": "せいげん"
       }
     ],
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "畑",
-    "meaning": "field",
+    "word": "券",
+    "meaning": "ticket; coupon; bond; certificate",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "畑",
-        "reading": "はたけ"
+        "kanji": "券",
+        "reading": "けん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "刺激",
+    "meaning": "stimulus; stimulation; irritation (esp. of the body, e.g. skin, eyes)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "刺激",
+        "reading": "しげき"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "前者",
+    "meaning": "the former; the first",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "前者",
+        "reading": "ぜんしゃ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "前進",
+    "meaning": "advance; moving forward; progress",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "前進",
+        "reading": "ぜんしん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "創造",
+    "meaning": "creation",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "創造",
+        "reading": "そうぞう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "劇",
+    "meaning": "drama; play",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "劇",
+        "reading": "げき"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "劇場",
+    "meaning": "theatre; theater; playhouse",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "劇場",
+        "reading": "げきじょう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "加味",
+    "meaning": "seasoning; flavoring; flavouring",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "加味",
+        "reading": "かみ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "加減",
+    "meaning": "degree; extent; amount; balance; state; condition",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "加減",
+        "reading": "かげん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Mixed reading (Jūbako / Yutō)"
+  },
+  {
+    "word": "助手",
+    "meaning": "assistant; helper",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "助手",
+        "reading": "じょしゅ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "助詞",
+    "meaning": "particle; postpositional word in Japanese grammar that functions as an auxiliary to a main word",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "助詞",
+        "reading": "じょし"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "努力",
+    "meaning": "effort; exertion; endeavour; endeavor; hard work; striving",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "努力",
+        "reading": "どりょく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "労働",
+    "meaning": "labor; labour; work",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "労働",
+        "reading": "ろうどう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "勇気",
+    "meaning": "courage; bravery; valour; valor; nerve; boldness",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "勇気",
+        "reading": "ゆうき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "動揺",
+    "meaning": "shaking; trembling; pitching; rolling; oscillation",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "動揺",
+        "reading": "どうよう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "動詞",
+    "meaning": "verb",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "動詞",
+        "reading": "どうし"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "勘",
+    "meaning": "perception; intuition; the sixth sense",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "勘",
+        "reading": "かん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "勘定",
+    "meaning": "calculation; computation; counting; reckoning; count",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "勘定",
+        "reading": "かんじょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "務め",
+    "meaning": "duty",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "務め",
+        "reading": "つとめ"
       }
     ],
     "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "都市",
-    "meaning": "town; city; municipal; urban",
+    "word": "勢い",
+    "meaning": "force; vigor; vigour; energy; spirit; life",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "都市",
-        "reading": "とし"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "無",
-    "meaning": "nothing; naught; nil; zero",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "無",
-        "reading": "む"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "提案",
-    "meaning": "proposal; proposition; suggestion",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "提案",
-        "reading": "ていあん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "延期",
-    "meaning": "postponement; adjournment",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "延期",
-        "reading": "えんき"
+        "kanji": "勢い",
+        "reading": "いきおい"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "互い",
-    "meaning": "mutual; reciprocal",
+    "word": "勤め",
+    "meaning": "service; duty; business; responsibility; task",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "互い",
-        "reading": "たがい"
+        "kanji": "勤め",
+        "reading": "つとめ"
       }
     ],
-    "difficulty": "hard",
+    "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "設備",
-    "meaning": "equipment; device; facilities; installation",
+    "word": "包み",
+    "meaning": "bundle; package; parcel",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "設備",
-        "reading": "せつび"
+        "kanji": "包み",
+        "reading": "つつみ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "包装",
+    "meaning": "packing; wrapping",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "包装",
+        "reading": "ほうそう"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "解釈",
-    "meaning": "explanation; interpretation",
+    "word": "化学",
+    "meaning": "chemistry",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "解釈",
-        "reading": "かいしゃく"
+        "kanji": "化学",
+        "reading": "かがく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "化粧",
+    "meaning": "make-up; makeup; cosmetics",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "化粧",
+        "reading": "けしょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "区別",
+    "meaning": "distinction; differentiation; discrimination; difference",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "区別",
+        "reading": "くべつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "医師",
+    "meaning": "doctor; physician",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "医師",
+        "reading": "いし"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "医療",
+    "meaning": "medical treatment; medical care",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "医療",
+        "reading": "いりょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "医院",
+    "meaning": "doctor's office; doctor's surgery; clinic",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "医院",
+        "reading": "いいん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "半ば",
+    "meaning": "middle; halfway; midway",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "半ば",
+        "reading": "なかば"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "協力",
+    "meaning": "cooperation; collaboration; help; support",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "協力",
+        "reading": "きょうりょく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "協調",
+    "meaning": "cooperation; conciliation; harmony; coordination",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "協調",
+        "reading": "きょうちょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "協議",
+    "meaning": "conference; consultation; discussion; negotiation",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "協議",
+        "reading": "きょうぎ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "単位",
+    "meaning": "unit; denomination",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "単位",
+        "reading": "たんい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "単語",
+    "meaning": "word; vocabulary",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "単語",
+        "reading": "たんご"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "博士",
+    "meaning": "expert; learned person",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "博士",
+        "reading": "はかせ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "博物館",
+    "meaning": "museum",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "博物館",
+        "reading": "はくぶつかん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "印",
+    "meaning": "mark; sign",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "印",
+        "reading": "しるし"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "印刷",
+    "meaning": "printing",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "印刷",
+        "reading": "いんさつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "印象",
+    "meaning": "impression",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "印象",
+        "reading": "いんしょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "原",
+    "meaning": "field; plain; prairie; tundra; moor; wilderness",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "原",
+        "reading": "はら"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "参加",
+    "meaning": "participation; joining; entry",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "参加",
+        "reading": "さんか"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "参考",
+    "meaning": "reference; consultation",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "参考",
+        "reading": "さんこう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "友",
+    "meaning": "friend; companion; comrade; pal",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "友",
+        "reading": "とも"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "友人",
+    "meaning": "friend",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "友人",
+        "reading": "ゆうじん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "友好",
+    "meaning": "friendship",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "友好",
+        "reading": "ゆうこう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "友情",
+    "meaning": "friendship; fellowship; camaraderie",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "友情",
+        "reading": "ゆうじょう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "双子",
+    "meaning": "twins; twin",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "双子",
+        "reading": "ふたご"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "反抗",
+    "meaning": "opposition; resistance; insubordination; defiance; hostility; rebellion",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "反抗",
+        "reading": "はんこう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "反省",
+    "meaning": "reflection; reconsideration; introspection; meditation; contemplation",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "反省",
+        "reading": "はんせい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "収入",
+    "meaning": "income; earnings; revenue; proceeds; takings; receipts",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "収入",
+        "reading": "しゅうにゅう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "収穫",
+    "meaning": "harvest; crop; ingathering",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "収穫",
+        "reading": "しゅうかく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "句",
+    "meaning": "section (i.e. of text); sentence; passage; paragraph",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "句",
+        "reading": "く"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "可",
+    "meaning": "acceptable; satisfactory; allowed; permitted",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "可",
+        "reading": "か"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "可愛そう",
+    "meaning": "poor; pitiable; pathetic",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "可愛そう",
+        "reading": "かわいそう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "合図",
+    "meaning": "sign; signal; cue",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "合図",
+        "reading": "あいず"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "合格",
+    "meaning": "passing (an exam); pass; success; passing grade",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "合格",
+        "reading": "ごうかく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "合計",
+    "meaning": "sum total; total amount",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "合計",
+        "reading": "ごうけい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "同僚",
+    "meaning": "coworker; co-worker; colleague; associate",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "同僚",
+        "reading": "どうりょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "同士",
+    "meaning": "fellow; mutual; companion; comrade",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "同士",
+        "reading": "どうし"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "同志",
+    "meaning": "like-mindedness; (being of the) same mind; shared sentiment",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "同志",
+        "reading": "どうし"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "同時",
+    "meaning": "same time",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "同時",
+        "reading": "どうじ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "名人",
+    "meaning": "master; expert",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "名人",
+        "reading": "めいじん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "名刺",
+    "meaning": "business card",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "名刺",
+        "reading": "めいし"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "名詞",
+    "meaning": "noun",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "名詞",
+        "reading": "めいし"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "否定",
+    "meaning": "denial; negation; repudiation; disavowal",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "否定",
+        "reading": "ひてい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "吸収",
+    "meaning": "absorption; suction; attraction",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "吸収",
+        "reading": "きゅうしゅう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "呼吸",
+    "meaning": "breathing; respiration",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "呼吸",
+        "reading": "こきゅう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "命",
+    "meaning": "life; life force",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "命",
+        "reading": "いのち"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "命令",
+    "meaning": "order; command; decree; directive",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "命令",
+        "reading": "めいれい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "咳",
+    "meaning": "cough; coughing; tussis",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "咳",
+        "reading": "せき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "哀れ",
+    "meaning": "pity; sorrow; grief; misery; compassion; pathos",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "哀れ",
+        "reading": "あわれ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "品",
+    "meaning": "article; item; thing; goods; stock",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "品",
+        "reading": "しな"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "哲学",
+    "meaning": "philosophy",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "哲学",
+        "reading": "てつがく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "唯",
+    "meaning": "mere; sole; plain",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "唯",
+        "reading": "ただ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "商人",
+    "meaning": "merchant; trader; tradesman; dealer; shopkeeper",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "商人",
+        "reading": "しょうにん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "商品",
+    "meaning": "commodity; article of commerce; goods; stock; merchandise",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "商品",
+        "reading": "しょうひん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "商売",
+    "meaning": "trade; business; commerce",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "商売",
+        "reading": "しょうばい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Mixed reading (Jūbako / Yutō)"
+  },
+  {
+    "word": "問い",
+    "meaning": "question; query",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "問い",
+        "reading": "とい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "善",
+    "meaning": "good; goodness; right; virtue; evil; wickedness",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "善",
+        "reading": "ぜん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "喜び",
+    "meaning": "joy; delight; rapture; pleasure; gratification; rejoicing",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "喜び",
+        "reading": "よろこび"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "営業",
+    "meaning": "business; trade; operations",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "営業",
+        "reading": "えいぎょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "器官",
+    "meaning": "organ",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "器官",
+        "reading": "きかん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "器械",
+    "meaning": "instrument",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "器械",
+        "reading": "きかい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "四",
+    "meaning": "four; 4",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "四",
+        "reading": "し"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "四季",
+    "meaning": "the four seasons",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "四季",
+        "reading": "しき"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "回復",
+    "meaning": "restoration; recovery; rehabilitation; return; improvement",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "回復",
+        "reading": "かいふく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "団体",
+    "meaning": "group; party; team",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "団体",
+        "reading": "だんたい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "図",
+    "meaning": "drawing; picture; diagram; figure; illustration; chart",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "図",
+        "reading": "ず"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "図書",
+    "meaning": "books",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "図書",
+        "reading": "としょ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "国会",
+    "meaning": "National Diet; legislative assembly of Japan (1947-)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "国会",
+        "reading": "こっかい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "国境",
+    "meaning": "border (between countries); national border",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "国境",
+        "reading": "こっきょう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "国家",
+    "meaning": "state; country; nation",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "国家",
+        "reading": "こっか"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "国民",
+    "meaning": "people (of a country); nation; citizen; national",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "国民",
+        "reading": "こくみん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "国籍",
+    "meaning": "nationality; citizenship",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "国籍",
+        "reading": "こくせき"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "国語",
+    "meaning": "national language",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "国語",
+        "reading": "こくご"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "土",
+    "meaning": "earth; soil; dirt; clay; mud",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "土",
+        "reading": "つち"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "土地",
+    "meaning": "plot of land; lot; soil",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "土地",
+        "reading": "とち"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "土産",
+    "meaning": "local specialty or souvenir bought as a gift while travelling",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "土産",
+        "reading": "みやげ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "地",
+    "meaning": "ground; land; earth; soil",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "地",
+        "reading": "じ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "地位",
+    "meaning": "(social) position; status; standing",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "地位",
+        "reading": "ちい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "地区",
+    "meaning": "district; area; zone; quarter; section; region",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "地区",
+        "reading": "ちく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "地域",
+    "meaning": "area; region; district; locality",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "地域",
+        "reading": "ちいき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "地平線",
+    "meaning": "horizon (related to land)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "地平線",
+        "reading": "ちへいせん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "地方",
+    "meaning": "district; region; area; locality",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "地方",
+        "reading": "ちほう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "地球",
+    "meaning": "Earth; the globe",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "地球",
+        "reading": "ちきゅう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "型",
+    "meaning": "type; style; model; pattern",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "型",
+        "reading": "かた"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "埃",
+    "meaning": "dust",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "埃",
+        "reading": "ほこり"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "基",
+    "meaning": "basis; foundation; origin; source",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "基",
+        "reading": "もとい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "堀",
+    "meaning": "moat; fosse",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "堀",
+        "reading": "ほり"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "報告",
+    "meaning": "report; information",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "報告",
+        "reading": "ほうこく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "場面",
+    "meaning": "scene; setting; place (where something happens); scenario; case",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "場面",
+        "reading": "ばめん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "塀",
+    "meaning": "wall",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "塀",
+        "reading": "へい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "塔",
+    "meaning": "tower; steeple; spire",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "塔",
+        "reading": "とう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "境",
+    "meaning": "border; boundary",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "境",
+        "reading": "さかい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "墓",
+    "meaning": "grave; gravesite; tomb",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "墓",
+        "reading": "はか"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "増加",
+    "meaning": "increase; rise; growth; addition; increment",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "増加",
+        "reading": "ぞうか"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "墨",
+    "meaning": "sumi; India ink; Chinese ink; ink stick; ink-cake",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "墨",
+        "reading": "すみ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "声明",
+    "meaning": "declaration; statement; proclamation",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "声明",
+        "reading": "せいめい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "変化",
+    "meaning": "change; variation; alteration; mutation; transition; transformation",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "変化",
+        "reading": "へんか"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "変更",
+    "meaning": "change; modification; alteration; revision; amendment",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "変更",
+        "reading": "へんこう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "外交",
+    "meaning": "diplomacy",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "外交",
+        "reading": "がいこう"
       }
     ],
     "difficulty": "medium",
@@ -15963,13 +4153,111 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "外出",
-    "meaning": "outing; going out",
+    "meaning": "going out; outing; leaving (one's home, office, etc.)",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
         "kanji": "外出",
         "reading": "がいしゅつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "夜中",
+    "meaning": "during the night; at night",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "夜中",
+        "reading": "やちゅう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "夜明け",
+    "meaning": "dawn; daybreak",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "夜明け",
+        "reading": "よあけ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "大会",
+    "meaning": "mass meeting; convention; rally; conference; assembly; gathering",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "大会",
+        "reading": "たいかい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "大戦",
+    "meaning": "great war; great battle",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "大戦",
+        "reading": "たいせん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "大気",
+    "meaning": "atmosphere; air",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "大気",
+        "reading": "たいき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "大統領",
+    "meaning": "president (of a country)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "大統領",
+        "reading": "だいとうりょう"
+      }
+    ],
+    "difficulty": "hard",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "大臣",
+    "meaning": "cabinet minister",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "大臣",
+        "reading": "だいじん"
       }
     ],
     "difficulty": "medium",
@@ -15986,49 +4274,4911 @@ window.questionData_N3_nouns = [
         "reading": "だいぶぶん"
       }
     ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
+    "difficulty": "medium",
+    "clue": "Mixed reading (Jūbako / Yutō)"
   },
   {
-    "word": "際",
-    "meaning": "on the occasion of; circumstances",
+    "word": "天候",
+    "meaning": "weather",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "際",
-        "reading": "さい"
+        "kanji": "天候",
+        "reading": "てんこう"
       }
     ],
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "予測",
-    "meaning": "prediction; estimation",
+    "word": "太陽",
+    "meaning": "Sun",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "予測",
-        "reading": "よそく"
+        "kanji": "太陽",
+        "reading": "たいよう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "夫人",
+    "meaning": "wife; Mrs; madam",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "夫人",
+        "reading": "ふじん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "夫婦",
+    "meaning": "married couple; husband and wife; man and wife",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "夫婦",
+        "reading": "ふうふ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "失望",
+    "meaning": "disappointment; despair",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "失望",
+        "reading": "しつぼう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "失業",
+    "meaning": "unemployment",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "失業",
+        "reading": "しつぎょう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "契機",
+    "meaning": "opportunity; chance",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "契機",
+        "reading": "けいき"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "契約",
+    "meaning": "contract; compact; agreement",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "契約",
+        "reading": "けいやく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "奥",
+    "meaning": "inner part; interior; back (of a drawer, one's throat, etc.); depths (e.g. of a forest); recesses (e.g. of a cave); heart",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "奥",
+        "reading": "おく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "奨学金",
+    "meaning": "scholarship; stipend; bursary; grant-in-aid",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "奨学金",
+        "reading": "しょうがくきん"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "人物",
-    "meaning": "character; personality; person; man; personage; talented man",
+    "word": "女優",
+    "meaning": "actress; female actor",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "人物",
-        "reading": "じんぶつ"
+        "kanji": "女優",
+        "reading": "じょゆう"
       }
     ],
     "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "女史",
+    "meaning": "lady (of high social status; e.g. scholar, artist, critic, politician)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "女史",
+        "reading": "じょし"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "女子",
+    "meaning": "woman; girl; woman; girl",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "女子",
+        "reading": "おなご"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "女王",
+    "meaning": "queen",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "女王",
+        "reading": "じょおう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "姉妹",
+    "meaning": "sisters",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "姉妹",
+        "reading": "しまい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "始まり",
+    "meaning": "origin; beginning; start",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "始まり",
+        "reading": "はじまり"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "姓",
+    "meaning": "surname; family name",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "姓",
+        "reading": "せい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "姓名",
+    "meaning": "(full) name; family name and given name",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "姓名",
+        "reading": "せいめい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "委員",
+    "meaning": "committee member",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "委員",
+        "reading": "いいん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "姿",
+    "meaning": "figure; form; shape",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "姿",
+        "reading": "すがた"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "婦人",
+    "meaning": "woman; lady; adult female",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "婦人",
+        "reading": "ふじん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "嫁",
+    "meaning": "bride",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "嫁",
+        "reading": "よめ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "字体",
+    "meaning": "form of a character (e.g. simplified, traditional)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "字体",
+        "reading": "じたい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "存在",
+    "meaning": "existence; being; presence",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "存在",
+        "reading": "そんざい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "学",
+    "meaning": "learning; scholarship; study; erudition; knowledge; education",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "学",
+        "reading": "がく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "学問",
+    "meaning": "study; scholarship; learning; education; knowledge",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "学問",
+        "reading": "がくもん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "学期",
+    "meaning": "school term; semester",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "学期",
+        "reading": "がっき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "学歴",
+    "meaning": "academic background; academic credentials; academic record",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "学歴",
+        "reading": "がくれき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "学習",
+    "meaning": "learning; study",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "学習",
+        "reading": "がくしゅう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "学者",
+    "meaning": "scholar; academic; scientist",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "学者",
+        "reading": "がくしゃ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "孫",
+    "meaning": "grandchild",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "孫",
+        "reading": "まご"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "宅",
+    "meaning": "house; home",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "宅",
+        "reading": "たく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "宇宙",
+    "meaning": "universe; cosmos; space",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "宇宙",
+        "reading": "うちゅう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "安定",
+    "meaning": "stability; steadiness; consistency; equilibrium; balance; composure",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "安定",
+        "reading": "あんてい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "完了",
+    "meaning": "completion; conclusion",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "完了",
+        "reading": "かんりょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "完成",
+    "meaning": "completion; perfection; accomplishment",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "完成",
+        "reading": "かんせい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "宗教",
+    "meaning": "religion; religious affiliation; belief; faith; creed",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "宗教",
+        "reading": "しゅうきょう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "官僚",
+    "meaning": "bureaucrat; government official; bureaucracy",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "官僚",
+        "reading": "かんりょう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "定期",
+    "meaning": "fixed period; fixed term",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "定期",
+        "reading": "ていき"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "宝",
+    "meaning": "treasure",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "宝",
+        "reading": "たから"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "宝石",
+    "meaning": "gem; jewel; precious stone",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "宝石",
+        "reading": "ほうせき"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "実力",
+    "meaning": "(real) ability; true strength; merit; efficiency; competency",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "実力",
+        "reading": "じつりょく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "実施",
+    "meaning": "enforcement; implementation; putting into practice; carrying out; operation; working (e.g. working parameters)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "実施",
+        "reading": "じっし"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "実現",
+    "meaning": "implementation (e.g. of a system); materialization; materialisation; realization; realisation; actualization",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "実現",
+        "reading": "じつげん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "実行",
+    "meaning": "execution (e.g. of a plan); carrying out; (putting into) practice; action; implementation; fulfillment",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "実行",
+        "reading": "じっこう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "実験",
+    "meaning": "experiment; experimentation",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "実験",
+        "reading": "じっけん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "宣伝",
+    "meaning": "publicity; advertisement; advertising; propaganda",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "宣伝",
+        "reading": "せんでん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "害",
+    "meaning": "injury; harm; evil influence; damage",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "害",
+        "reading": "がい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "家事",
+    "meaning": "housework; domestic chores",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "家事",
+        "reading": "かじ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "家具",
+    "meaning": "furniture",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "家具",
+        "reading": "かぐ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "家賃",
+    "meaning": "rent",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "家賃",
+        "reading": "やちん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "容器",
+    "meaning": "container; receptacle; vessel; packaging",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "容器",
+        "reading": "ようき"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "宿",
+    "meaning": "lodging; inn; hotel",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "宿",
+        "reading": "やど"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "宿泊",
+    "meaning": "accommodation; lodging",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "宿泊",
+        "reading": "しゅくはく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "寄付",
+    "meaning": "contribution; donation",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "寄付",
+        "reading": "きふ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "審判",
+    "meaning": "judgement; judgment; decision; verdict; sentence",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "審判",
+        "reading": "しんぱん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "寮",
+    "meaning": "hostel; dormitory",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "寮",
+        "reading": "りょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "対",
+    "meaning": "versus; against; vs.; v.",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "対",
+        "reading": "たい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "対照",
+    "meaning": "contrast; antithesis; comparison",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "対照",
+        "reading": "たいしょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "尊敬",
+    "meaning": "respect; esteem; reverence; honour; honor",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "尊敬",
+        "reading": "そんけい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "尊重",
+    "meaning": "respect; esteem; regard",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "尊重",
+        "reading": "そんちょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "小包",
+    "meaning": "parcel; package",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "小包",
+        "reading": "こづつみ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "小屋",
+    "meaning": "hut; cabin; shed; (animal) pen",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "小屋",
+        "reading": "こや"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "小銭",
+    "meaning": "small change; coins",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "小銭",
+        "reading": "こぜに"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "小麦",
+    "meaning": "wheat",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "小麦",
+        "reading": "こむぎ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "少々",
+    "meaning": "just a minute; small quantity",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "少々",
+        "reading": "しょうしょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "少女",
+    "meaning": "girl (usu. between 7 and 17); young lady",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "少女",
+        "reading": "しょうじょ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "少年",
+    "meaning": "boy",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "少年",
+        "reading": "しょうねん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "尤も",
+    "meaning": "quite right; plausible; natural",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "尤も",
+        "reading": "もっとも"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "就職",
+    "meaning": "finding employment; getting a job",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "就職",
+        "reading": "しゅうしょく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "尻",
+    "meaning": "buttocks; behind; rump; bottom; hips",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "尻",
+        "reading": "しり"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "尾",
+    "meaning": "Chinese \"Tail\" constellation (one of the 28 mansions)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "尾",
+        "reading": "び"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "局",
+    "meaning": "bureau; department",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "局",
+        "reading": "きょく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "居眠り",
+    "meaning": "nodding off (while sitting); dozing",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "居眠り",
+        "reading": "いねむり"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "居間",
+    "meaning": "living room (Western style); sitting room",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "居間",
+        "reading": "いま"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "屋根",
+    "meaning": "roof",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "屋根",
+        "reading": "やね"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "岩",
+    "meaning": "rock; boulder",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "岩",
+        "reading": "いわ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "岸",
+    "meaning": "bank; coast; shore",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "岸",
+        "reading": "きし"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "嵐",
+    "meaning": "storm; tempest",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "嵐",
+        "reading": "あらし"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "州",
+    "meaning": "state (of the US, Australia, India, Germany, etc.); province (e.g. of Canada); county (e.g. of the UK); region (e.g. of Italy); canton; oblast",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "州",
+        "reading": "しゅう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "巣",
+    "meaning": "nest; rookery; breeding place; hive",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "巣",
+        "reading": "す"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "工場",
+    "meaning": "factory; plant; mill; workshop",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "工場",
+        "reading": "こうじょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "左右",
+    "meaning": "left and right; right and left",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "左右",
+        "reading": "さゆう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "差",
+    "meaning": "difference; variation",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "差",
+        "reading": "さ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "差別",
+    "meaning": "distinction; differentiation; discrimination",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "差別",
+        "reading": "さべつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "市",
+    "meaning": "market; fair",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "市",
+        "reading": "いち"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "布",
+    "meaning": "cloth; fabric; material; textile",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "布",
+        "reading": "ぬの"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "希望",
+    "meaning": "hope; wish; aspiration",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "希望",
+        "reading": "きぼう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "帯",
+    "meaning": "obi (kimono sash)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "帯",
+        "reading": "おび"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "帰宅",
+    "meaning": "returning home; going home; coming home; getting home",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "帰宅",
+        "reading": "きたく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "常識",
+    "meaning": "common sense; good sense; common knowledge; general knowledge; common practice; accepted practice",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "常識",
+        "reading": "じょうしき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "幅",
+    "meaning": "unit of measurement for cloth breadth (30-38 cm); after a number in the hito-, futa-, mi- counting system",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "幅",
+        "reading": "の"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "幕",
+    "meaning": "curtain",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "幕",
+        "reading": "まく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "平均",
+    "meaning": "average; mean",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "平均",
+        "reading": "へいきん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "年中",
+    "meaning": "whole year; all year round; throughout the year",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "年中",
+        "reading": "ねんじゅう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "年代",
+    "meaning": "age; era; period; date",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "年代",
+        "reading": "ねんだい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "年寄",
+    "meaning": "old people; the aged",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "年寄",
+        "reading": "としより"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "年月",
+    "meaning": "months and years",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "年月",
+        "reading": "としつき"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "年鑑",
+    "meaning": "yearbook; almanac; annual",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "年鑑",
+        "reading": "ねんかん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "年間",
+    "meaning": "(period of) a year",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "年間",
+        "reading": "ねんかん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "年齢",
+    "meaning": "age; years",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "年齢",
+        "reading": "ねんれい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "広告",
+    "meaning": "advertisement; advertising",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "広告",
+        "reading": "こうこく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "床",
+    "meaning": "bed; bedding",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "床",
+        "reading": "とこ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "底",
+    "meaning": "bottom; sole",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "底",
+        "reading": "そこ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "度",
+    "meaning": "time (three times, each time, etc.); times",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "度",
+        "reading": "たび"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "座席",
+    "meaning": "seat",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "座席",
+        "reading": "ざせき"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "延期",
+    "meaning": "postponement; deferment; adjournment",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "延期",
+        "reading": "えんき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "建築",
+    "meaning": "construction; architecture (of buildings)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "建築",
+        "reading": "けんちく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "建設",
+    "meaning": "construction; establishment",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "建設",
+        "reading": "けんせつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "弁当",
+    "meaning": "bento; Japanese box lunch",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "弁当",
+        "reading": "べんとう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "引越し",
+    "meaning": "moving; changing residence",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "引越し",
+        "reading": "ひっこし"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "引退",
+    "meaning": "retirement",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "引退",
+        "reading": "いんたい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "強盗",
+    "meaning": "robber; mugger",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "強盗",
+        "reading": "ごうとう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "強調",
+    "meaning": "emphasis; stress; highlighting; underlining; underscoring",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "強調",
+        "reading": "きょうちょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "弾",
+    "meaning": "counter for parts, stages, installments, etc. (of a story, series, project, campaign, etc.)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "弾",
+        "reading": "だん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "当り",
+    "meaning": "hit; success; reaching the mark",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "当り",
+        "reading": "あたり"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "当時",
+    "meaning": "at that time; in those days",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "当時",
+        "reading": "とうじ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "形態",
+    "meaning": "form; shape; figure",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "形態",
+        "reading": "けいたい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "影",
+    "meaning": "shadow; silhouette; figure; shape",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "影",
+        "reading": "かげ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "影響",
+    "meaning": "influence; effect; impact",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "影響",
+        "reading": "えいきょう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "役",
+    "meaning": "role; assignment; responsibility; duty; function; job",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "役",
+        "reading": "やく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "役割",
+    "meaning": "part; assigning (allotment of) parts; role; duties",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "役割",
+        "reading": "やくわり"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "後者",
+    "meaning": "the latter; the second",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "後者",
+        "reading": "こうしゃ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "後輩",
+    "meaning": "junior (at work, school, etc.); younger people; younger student",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "後輩",
+        "reading": "こうはい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "従兄弟",
+    "meaning": "cousin (male)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "従兄弟",
+        "reading": "いとこ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "従姉妹",
+    "meaning": "cousin (female)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "従姉妹",
+        "reading": "いとこ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "徹底",
+    "meaning": "thoroughness; completeness; consistency",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "徹底",
+        "reading": "てってい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "心理",
+    "meaning": "state of mind; mentality; psychology",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "心理",
+        "reading": "しんり"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "心臓",
+    "meaning": "heart",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "心臓",
+        "reading": "しんぞう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "志望",
+    "meaning": "wish; desire; ambition; choice",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "志望",
+        "reading": "しぼう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "応援",
+    "meaning": "aid; assistance; help; support; reinforcement",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "応援",
+        "reading": "おうえん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "怒り",
+    "meaning": "anger; rage; fury; wrath; indignation",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "怒り",
+        "reading": "いかり"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "思い出",
+    "meaning": "memories; recollections; reminiscence",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "思い",
+        "reading": "おもい"
+      },
+      {
+        "kanji": "出",
+        "reading": "で"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "思想",
+    "meaning": "thought; idea; ideology",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "思想",
+        "reading": "しそう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "性",
+    "meaning": "one's nature; one's destiny",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "性",
+        "reading": "さが"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "性格",
+    "meaning": "character (of a person); personality; disposition; nature",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "性格",
+        "reading": "せいかく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "性質",
+    "meaning": "nature (of a person); disposition; temperament; character",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "性質",
+        "reading": "せいしつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "恋",
+    "meaning": "(romantic) love",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "恋",
+        "reading": "こい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "恋人",
+    "meaning": "lover; sweetheart; boyfriend; girlfriend",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "恋人",
+        "reading": "こいびと"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "恐怖",
+    "meaning": "fear; dread; dismay; terror; horror; scare",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "恐怖",
+        "reading": "きょうふ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "恩",
+    "meaning": "favour; favor; obligation; debt of gratitude",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "恩",
+        "reading": "おん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "息",
+    "meaning": "breath; breathing",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "息",
+        "reading": "いき"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "患者",
+    "meaning": "patient",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "患者",
+        "reading": "かんじゃ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "悪",
+    "meaning": "evil; wickedness",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "悪",
+        "reading": "あく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "悪口",
+    "meaning": "(verbal) abuse; speaking ill of people; bad-mouthing; name-calling; slander; abusive language",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "悪口",
+        "reading": "わるぐち"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "悪魔",
+    "meaning": "devil; demon; fiend",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "悪魔",
+        "reading": "あくま"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "悲劇",
+    "meaning": "tragedy; tragic drama; tragic play",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "悲劇",
+        "reading": "ひげき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "情",
+    "meaning": "feelings; emotion; sentiment",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "情",
+        "reading": "じょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "情報",
+    "meaning": "information; news; report; intelligence",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "情報",
+        "reading": "じょうほう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "想像",
+    "meaning": "imagination; supposition; guess",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "想像",
+        "reading": "そうぞう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "意",
+    "meaning": "feelings; thoughts",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "意",
+        "reading": "い"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "意志",
+    "meaning": "will; volition; intention; intent; determination",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "意志",
+        "reading": "いし"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "意思",
+    "meaning": "intention; wish; purpose; mind (to do)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "意思",
+        "reading": "いし"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "意識",
+    "meaning": "consciousness",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "意識",
+        "reading": "いしき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "愛",
+    "meaning": "love; affection; care",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "愛",
+        "reading": "あい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "感じ",
+    "meaning": "feeling; sense; impression",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "感じ",
+        "reading": "かんじ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "感動",
+    "meaning": "being deeply moved emotionally; excitement; passion; inspiration; deep emotion; strong impression",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "感動",
+        "reading": "かんどう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "感心",
+    "meaning": "admiration; being impressed",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "感心",
+        "reading": "かんしん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "感想",
+    "meaning": "impressions; thoughts; feelings; reactions",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "感想",
+        "reading": "かんそう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "感覚",
+    "meaning": "sense; sensation; feeling; intuition",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "感覚",
+        "reading": "かんかく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "感謝",
+    "meaning": "thanks; gratitude; appreciation; thankfulness",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "感謝",
+        "reading": "かんしゃ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "態度",
+    "meaning": "attitude; manner; behaviour; demeanour; bearing",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "態度",
+        "reading": "たいど"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "憲法",
+    "meaning": "constitution",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "憲法",
+        "reading": "けんぽう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "成人",
+    "meaning": "adult; grown-up",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "成人",
+        "reading": "せいじん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "成功",
+    "meaning": "success; achievement",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "成功",
+        "reading": "せいこう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "成年",
+    "meaning": "adult age; majority",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "成年",
+        "reading": "せいねん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "成績",
+    "meaning": "results; record; grades; marks",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "成績",
+        "reading": "せいせき"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "成長",
+    "meaning": "growth; development; growing up; becoming an adult",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "成長",
+        "reading": "せいちょう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "我々",
+    "meaning": "we",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "我々",
+        "reading": "われわれ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "我慢",
+    "meaning": "endurance; patience; perseverance; bearing (with something)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "我慢",
+        "reading": "がまん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "或",
+    "meaning": "a certain...; some...",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "或",
+        "reading": "ある"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "戦い",
+    "meaning": "battle; war; fight; conflict",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "戦い",
+        "reading": "たたかい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "所為",
+    "meaning": "act; deed; one's doing",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "所為",
+        "reading": "しょい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "手伝い",
+    "meaning": "helper; assistant",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "手伝い",
+        "reading": "てつだい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "手品",
+    "meaning": "magic (illusion); conjuring; magic trick; conjuring trick; sleight of hand",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "手品",
+        "reading": "てじな"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "手段",
+    "meaning": "means; way; measure",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "手段",
+        "reading": "しゅだん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "手術",
+    "meaning": "surgery; operation; procedure",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "手術",
+        "reading": "しゅじゅつ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "手間",
+    "meaning": "time; labour; labor",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "手間",
+        "reading": "てま"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "才能",
+    "meaning": "talent; ability",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "才能",
+        "reading": "さいのう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "批判",
+    "meaning": "criticism; judgement; judgment; comment",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "批判",
+        "reading": "ひはん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "批評",
+    "meaning": "criticism; critique; review; commentary",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "批評",
+        "reading": "ひひょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "承認",
+    "meaning": "recognition; acknowledgement; acknowledgment; approval; consent; agreement",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "承認",
+        "reading": "しょうにん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "技師",
+    "meaning": "engineer; technician",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "技師",
+        "reading": "ぎし"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "投票",
+    "meaning": "voting; ballot; poll; vote",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "投票",
+        "reading": "とうひょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "抵抗",
+    "meaning": "resistance; opposition; standing up to",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "抵抗",
+        "reading": "ていこう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "担当",
+    "meaning": "being in charge (of an area of responsibility); being responsible (for a work role, etc.)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "担当",
+        "reading": "たんとう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "拍手",
+    "meaning": "clapping hands; applause",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "拍手",
+        "reading": "はくしゅ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "拘束",
+    "meaning": "restriction; restraint; binding; constraint",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "拘束",
+        "reading": "こうそく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "拡大",
+    "meaning": "expansion; extension",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "拡大",
+        "reading": "かくだい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "指導",
+    "meaning": "guidance; leadership; instruction; direction; coaching",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "指導",
+        "reading": "しどう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "指揮",
+    "meaning": "command; direction; supervision",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "指揮",
+        "reading": "しき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "挑戦",
+    "meaning": "challenge; defiance; dare; attempt; try",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "挑戦",
+        "reading": "ちょうせん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "振興",
+    "meaning": "promotion; encouragement",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "振興",
+        "reading": "しんこう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "採集",
+    "meaning": "collecting; gathering",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "採集",
+        "reading": "さいしゅう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "掲示",
+    "meaning": "notice; bulletin; post; posting; placard",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "掲示",
+        "reading": "けいじ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "提出",
+    "meaning": "presentation (of documents); submission (of an application, report, etc.); production (e.g. of evidence); introduction (e.g. of a bill); filing; turning in",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "提出",
+        "reading": "ていしゅつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "提案",
+    "meaning": "proposal; proposition; suggestion",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "提案",
+        "reading": "ていあん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "握手",
+    "meaning": "handshake",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "握手",
+        "reading": "あくしゅ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "援助",
+    "meaning": "assistance; aid; support",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "援助",
+        "reading": "えんじょ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "損害",
+    "meaning": "damage; injury; loss",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "損害",
+        "reading": "そんがい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "携帯",
+    "meaning": "carrying (on one's person or in the hand)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "携帯",
+        "reading": "けいたい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "操作",
+    "meaning": "operation; management; handling",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "操作",
+        "reading": "そうさ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "操縦",
+    "meaning": "steering; piloting; flying; control; operation; handling",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "操縦",
+        "reading": "そうじゅう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "支出",
+    "meaning": "expenditure; disbursement; expenses",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "支出",
+        "reading": "ししゅつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "支店",
+    "meaning": "branch office; branch store",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "支店",
+        "reading": "してん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "支払",
+    "meaning": "payment",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "支払",
+        "reading": "しはらい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "支給",
+    "meaning": "provision; supply; payment; allowance; grant",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "支給",
+        "reading": "しきゅう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "支配",
+    "meaning": "rule; domination; control",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "支配",
+        "reading": "しはい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "改善",
+    "meaning": "betterment; improvement",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "改善",
+        "reading": "かいぜん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "攻撃",
+    "meaning": "attack; assault; raid; onslaught; offensive",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "攻撃",
+        "reading": "こうげき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "政府",
+    "meaning": "government; administration; ministry",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "政府",
+        "reading": "せいふ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "故人",
+    "meaning": "the deceased; the departed",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "故人",
+        "reading": "こじん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "救助",
+    "meaning": "relief; aid; rescue",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "救助",
+        "reading": "きゅうじょ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "敗",
+    "meaning": "loss; defeat",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "敗",
+        "reading": "はい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "教え",
+    "meaning": "teaching; instruction; teachings; precept; lesson; doctrine",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "教え",
+        "reading": "おしえ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "教授",
+    "meaning": "professor",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "教授",
+        "reading": "きょうじゅ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "教科書",
+    "meaning": "textbook; coursebook; schoolbook",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "教科書",
+        "reading": "きょうかしょ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "敬意",
+    "meaning": "respect; honour; honor",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "敬意",
+        "reading": "けいい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "数字",
+    "meaning": "numeral; digit; numeric character",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "数字",
+        "reading": "すうじ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "整理",
+    "meaning": "sorting; arrangement; organization; putting in order; adjustment; regulation",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "整理",
+        "reading": "せいり"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "敵",
+    "meaning": "rival; opponent; adversary; competitor; enemy (esp. one with which there is longstanding enmity); foe",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "敵",
+        "reading": "かたき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "文",
+    "meaning": "letter; note; mail",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "文",
+        "reading": "ふみ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "文句",
+    "meaning": "complaint; grumbling; objection",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "文句",
+        "reading": "もんく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "文字",
+    "meaning": "letter (of an alphabet); character",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "文字",
+        "reading": "もじ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "文明",
+    "meaning": "civilization; civilisation; culture",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "文明",
+        "reading": "ぶんめい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "料金",
+    "meaning": "fee; charge; fare",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "料金",
+        "reading": "りょうきん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "方",
+    "meaning": "direction; way; side; area (in a particular direction)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "方",
+        "reading": "ほう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "方々",
+    "meaning": "here and there; this way and that way; everywhere; all over",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "方々",
+        "reading": "ほうぼう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "方向",
+    "meaning": "direction; orientation; bearing; way",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "方向",
+        "reading": "ほうこう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "方法",
+    "meaning": "method; way; manner; process; procedure; means",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "方法",
+        "reading": "ほうほう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "旅",
+    "meaning": "travel; trip; journey",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "旅",
+        "reading": "たび"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "旗",
+    "meaning": "flag",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "旗",
+        "reading": "はた"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "日中",
+    "meaning": "daytime; during the day",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "日中",
+        "reading": "にっちゅう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "日付",
+    "meaning": "date; dating",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "日付",
+        "reading": "ひづけ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "日光",
+    "meaning": "sunlight; sunshine; sunbeams",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "日光",
+        "reading": "にっこう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "日本",
+    "meaning": "Japan",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "日本",
+        "reading": "にほん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "明かり",
+    "meaning": "light; glow; gleam",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "明かり",
+        "reading": "あかり"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "明後日",
+    "meaning": "day after tomorrow",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "明後日",
+        "reading": "あさって"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "昼食",
+    "meaning": "lunch; midday meal",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "昼食",
+        "reading": "ちゅうしょく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "時刻",
+    "meaning": "time; (the) hour",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "時刻",
+        "reading": "じこく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "時期",
+    "meaning": "time; season; period; phase; stage",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "時期",
+        "reading": "じき"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "景気",
+    "meaning": "business conditions; the market; economic activity; economic climate",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "景気",
+        "reading": "けいき"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "暗記",
+    "meaning": "memorization; memorisation; learning by heart",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "暗記",
+        "reading": "あんき"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "暮らし",
+    "meaning": "(way of) life; living; livelihood; life circumstances",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "暮らし",
+        "reading": "くらし"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "曜日",
+    "meaning": "day of the week",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "曜日",
+        "reading": "ようび"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "書斎",
+    "meaning": "study; library; den; home office; reading room",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "書斎",
+        "reading": "しょさい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "書物",
+    "meaning": "book; volume",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "書物",
+        "reading": "しょもつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "書類",
+    "meaning": "document; papers",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "書類",
+        "reading": "しょるい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "有無",
+    "meaning": "existence or nonexistence; presence or absence",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "有無",
+        "reading": "うむ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "服装",
+    "meaning": "attire; dress; clothes; clothing; costume; garb",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "服装",
+        "reading": "ふくそう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "望み",
+    "meaning": "wish; desire; hope",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "望み",
+        "reading": "のぞみ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "期待",
+    "meaning": "expectation; anticipation; hope",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "期待",
+        "reading": "きたい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "期間",
+    "meaning": "period; term; interval",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "期間",
+        "reading": "きかん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "期限",
+    "meaning": "term; period; time frame",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "期限",
+        "reading": "きげん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "未来",
+    "meaning": "(distant) future",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "未来",
+        "reading": "みらい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "末",
+    "meaning": "end; tip; top",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "末",
+        "reading": "すえ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "本人",
+    "meaning": "the person in question; the person themselves; said person",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "本人",
+        "reading": "ほんにん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "材料",
+    "meaning": "materials; ingredients",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "材料",
+        "reading": "ざいりょう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "束",
+    "meaning": "bundle; bunch; sheaf",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "束",
+        "reading": "たば"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "条件",
+    "meaning": "condition; term; requirement; qualification; prerequisite",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "条件",
+        "reading": "じょうけん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "東洋",
+    "meaning": "the East; the Orient; (East) Asia",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "東洋",
+        "reading": "とうよう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "松",
+    "meaning": "pine tree (Pinus spp.)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "松",
+        "reading": "まつ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "板",
+    "meaning": "board; plank",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "板",
+        "reading": "いた"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "枠",
+    "meaning": "frame; framework",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "枠",
+        "reading": "わく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "柄",
+    "meaning": "hilt (of a sword); haft (of a dagger); handle; handgrip",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "柄",
+        "reading": "つか"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "柵",
+    "meaning": "fence; paling; railing",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "柵",
+        "reading": "さく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "栄養",
+    "meaning": "nutrition; nourishment",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "栄養",
+        "reading": "えいよう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "校舎",
+    "meaning": "school building; schoolhouse",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "校舎",
+        "reading": "こうしゃ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "株",
+    "meaning": "stock; share",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "株",
+        "reading": "かぶ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "核",
+    "meaning": "stone (of a fruit); pit; pip",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "核",
+        "reading": "かく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "根",
+    "meaning": "stick-to-itiveness; perseverance; persistence",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "根",
+        "reading": "こん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "格",
+    "meaning": "status; position; rank",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "格",
+        "reading": "かく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "案",
+    "meaning": "idea; plan; proposal; suggestion; (government) bill",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "案",
+        "reading": "あん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "桜",
+    "meaning": "cherry tree; cherry blossom",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "桜",
+        "reading": "さくら"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "梅",
+    "meaning": "Japanese apricot (Prunus mume); Japanese plum; ume; Chinese plum",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "梅",
+        "reading": "うめ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "梅雨",
+    "meaning": "(East Asian) rainy season (in Japan, usu. from early June to mid-July)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "梅雨",
+        "reading": "つゆ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "棒",
+    "meaning": "pole; rod; stick; baton",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "棒",
+        "reading": "ぼう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "棟",
+    "meaning": "ridge (of roof)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "棟",
+        "reading": "むね"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "椀",
+    "meaning": "bowl (wooden)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "椀",
+        "reading": "わん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "植物",
+    "meaning": "plant; vegetation",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "植物",
+        "reading": "しょくぶつ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "検査",
+    "meaning": "inspection (e.g. customs, factory); examination; test; check; scan (e.g. MRI, PET); audit",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "検査",
+        "reading": "けんさ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "検討",
+    "meaning": "consideration; examination; investigation; study; scrutiny; discussion",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "検討",
+        "reading": "けんとう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "極",
+    "meaning": "pole",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "極",
+        "reading": "きょく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "構成",
+    "meaning": "composition; construction; formation; makeup; structure; organization",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "構成",
+        "reading": "こうせい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "様子",
+    "meaning": "state (of affairs); situation; circumstances",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "様子",
+        "reading": "ようす"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "模様",
+    "meaning": "pattern; figure; design",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "模様",
+        "reading": "もよう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "権利",
+    "meaning": "right; privilege",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "権利",
+        "reading": "けんり"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "横断",
+    "meaning": "crossing (a road, river, etc.); cutting through (e.g. of a river through a town); cutting across; intersecting (e.g. a railway track)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "横断",
+        "reading": "おうだん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "機嫌",
+    "meaning": "humour; humor; temper; mood; spirits",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "機嫌",
+        "reading": "きげん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "機械",
+    "meaning": "machine; mechanism",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "機械",
+        "reading": "きかい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "機構",
+    "meaning": "mechanism; machinery",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "機構",
+        "reading": "きこう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "機能",
+    "meaning": "function; facility; faculty; feature",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "機能",
+        "reading": "きのう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "機関",
+    "meaning": "engine",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "機関",
+        "reading": "きかん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "欠席",
+    "meaning": "absence; non-attendance",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "欠席",
+        "reading": "けっせき"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "欠点",
+    "meaning": "fault; defect; flaw; weak point; weakness; shortcoming",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "欠点",
+        "reading": "けってん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "欠陥",
+    "meaning": "defect; fault; flaw; deformity; deficiency; shortage",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "欠陥",
+        "reading": "けっかん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "次々",
+    "meaning": "in succession; one by one",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "次々",
+        "reading": "つぎつぎ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "歌手",
+    "meaning": "singer",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "歌手",
+        "reading": "かしゅ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "歌謡",
+    "meaning": "song; ballad",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "歌謡",
+        "reading": "かよう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "歓声",
+    "meaning": "cheer; shout of joy",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "歓声",
+        "reading": "かんせい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "歓迎",
+    "meaning": "welcome; (warm) reception",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "歓迎",
+        "reading": "かんげい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "正体",
+    "meaning": "true character; true form; true colors; identity; truth (of a mystery, phenomenon, etc.); origin",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "正体",
+        "reading": "しょうたい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "正午",
+    "meaning": "noon; midday",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "正午",
+        "reading": "しょうご"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "武器",
+    "meaning": "weapon; arms; ordnance",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "武器",
+        "reading": "ぶき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "歩道",
+    "meaning": "footpath; walkway; sidewalk; pavement",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "歩道",
+        "reading": "ほどう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "死",
+    "meaning": "death",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "死",
+        "reading": "し"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "死亡",
+    "meaning": "death; dying; mortality",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "死亡",
+        "reading": "しぼう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "段",
+    "meaning": "step; stair; rung; (flight of) steps",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "段",
+        "reading": "だん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "殻",
+    "meaning": "shell; husk; hull; pod; chaff",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "殻",
+        "reading": "から"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "母親",
+    "meaning": "mother",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "母親",
+        "reading": "ははおや"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "毒",
+    "meaning": "poison; toxicant",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "毒",
+        "reading": "どく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "比較",
+    "meaning": "comparison",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "比較",
+        "reading": "ひかく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "毛布",
+    "meaning": "blanket",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "毛布",
+        "reading": "もうふ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "気体",
+    "meaning": "gas; vapour; vapor; gaseous body",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "気体",
+        "reading": "きたい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "気候",
+    "meaning": "climate",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "気候",
+        "reading": "きこう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "気温",
+    "meaning": "(air) temperature",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "気温",
+        "reading": "きおん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "水洗",
+    "meaning": "washing with water; rinsing; flushing",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "水洗",
+        "reading": "すいせん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "水準",
+    "meaning": "level; standard",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "水準",
+        "reading": "すいじゅん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "氷",
+    "meaning": "ice",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "氷",
+        "reading": "こおり"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "汗",
+    "meaning": "sweat; perspiration",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "汗",
+        "reading": "あせ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "汚染",
+    "meaning": "pollution; contamination",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "汚染",
+        "reading": "おせん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "決定",
+    "meaning": "decision; determination",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "決定",
+        "reading": "けってい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "決心",
+    "meaning": "determination; resolution",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "決心",
+        "reading": "けっしん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "決行",
+    "meaning": "doing (with resolve); carrying out (e.g. a plan)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "決行",
+        "reading": "けっこう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "沖",
+    "meaning": "open sea",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "沖",
+        "reading": "おき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "河",
+    "meaning": "discarded tiles; discards; Chinese",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "河",
+        "reading": "ホー"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "治療",
+    "meaning": "(medical) treatment; care; therapy; cure; remedy",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "治療",
+        "reading": "ちりょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "泉",
+    "meaning": "spring; fountain",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "泉",
+        "reading": "いずみ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "法",
+    "meaning": "law; act; principle",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "法",
+        "reading": "ほう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "泡",
+    "meaning": "bubble; foam; froth; suds; lather; head (on beer)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "泡",
+        "reading": "あわ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "波",
+    "meaning": "wave; billow; ripple; breaker; swell",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "波",
+        "reading": "なみ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "泥",
+    "meaning": "mud; (wet) dirt",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "泥",
+        "reading": "どろ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "注",
+    "meaning": "annotation; explanatory note; comment",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "注",
+        "reading": "ちゅう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "注文",
+    "meaning": "order (for an item)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "注文",
+        "reading": "ちゅうもん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "注目",
+    "meaning": "notice; attention; observation",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "注目",
+        "reading": "ちゅうもく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "泳ぎ",
+    "meaning": "swimming",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "泳ぎ",
+        "reading": "およぎ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "洗剤",
+    "meaning": "detergent; cleanser; cleaning agent; washing material",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "洗剤",
+        "reading": "せんざい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "活動",
+    "meaning": "activity (of a person, organization, animal, volcano, etc.); action; operation",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "活動",
+        "reading": "かつどう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "活気",
+    "meaning": "energy; vigour; vigor; liveliness; spirit; life",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "活気",
+        "reading": "かっき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "活用",
+    "meaning": "practical use; application; making good use of; putting to good use; capitalizing on",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "活用",
+        "reading": "かつよう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "活躍",
+    "meaning": "activity (esp. energetic or successful); great efforts; active participation",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "活躍",
+        "reading": "かつやく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "流れ",
+    "meaning": "flow (of a fluid or gas); stream; current",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "流れ",
+        "reading": "ながれ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "消費",
+    "meaning": "consumption; expenditure; spending",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "消費",
+        "reading": "しょうひ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "消防",
+    "meaning": "fire fighting",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "消防",
+        "reading": "しょうぼう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "涙",
+    "meaning": "tear; tears; lachrymal secretion",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "涙",
+        "reading": "なみだ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "混乱",
+    "meaning": "disorder; chaos; confusion; mayhem",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "混乱",
+        "reading": "こんらん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "混雑",
+    "meaning": "congestion; crush; crowding; jam",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "混雑",
+        "reading": "こんざつ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "渋滞",
+    "meaning": "(traffic) congestion; traffic jam; gridlock",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "渋滞",
+        "reading": "じゅうたい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "渦",
+    "meaning": "whirlpool; swirl; eddy; vortex; maelstrom",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "渦",
+        "reading": "うず"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "温度",
+    "meaning": "temperature",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "温度",
+        "reading": "おんど"
+      }
+    ],
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
@@ -16042,207 +9192,259 @@ window.questionData_N3_nouns = [
         "reading": "わん"
       }
     ],
-    "difficulty": "hard",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "週間",
-    "meaning": "week; weekly",
+    "word": "湿度",
+    "meaning": "level of humidity",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "週間",
-        "reading": "しゅうかん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "多分",
-    "meaning": "perhaps; probably",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "多分",
-        "reading": "たぶん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "徐々に",
-    "meaning": "slowly; little by little; gradually; steadily; quietly",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "徐々に",
-        "reading": "じょじょに"
+        "kanji": "湿度",
+        "reading": "しつど"
       }
     ],
     "difficulty": "medium",
-    "clue": "Special or Irregular reading"
+    "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "謎",
-    "meaning": "riddle; puzzle; enigma",
+    "word": "滞在",
+    "meaning": "stay; sojourn",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "謎",
-        "reading": "なぞ"
+        "kanji": "滞在",
+        "reading": "たいざい"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "演奏",
+    "meaning": "musical performance",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "演奏",
+        "reading": "えんそう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "演技",
+    "meaning": "acting; performance",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "演技",
+        "reading": "えんぎ"
+      }
+    ],
+    "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "親友",
-    "meaning": "close friend; buddy",
+    "word": "演説",
+    "meaning": "speech; address",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "親友",
-        "reading": "しんゆう"
+        "kanji": "演説",
+        "reading": "えんぜつ"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "支給",
-    "meaning": "payment; allowance",
+    "word": "濠",
+    "meaning": "moat",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "支給",
-        "reading": "しきゅう"
+        "kanji": "濠",
+        "reading": "ほり"
       }
     ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "住宅",
-    "meaning": "resident; housing",
+    "word": "火災",
+    "meaning": "conflagration; fire",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "住宅",
-        "reading": "じゅうたく"
+        "kanji": "火災",
+        "reading": "かさい"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "図",
-    "meaning": "figure (e.g. Fig 1); drawing; picture; illustration",
+    "word": "灯",
+    "meaning": "light (esp. as a religious offering); lamp",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "図",
-        "reading": "ず"
+        "kanji": "灯",
+        "reading": "あかし"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "灰",
+    "meaning": "ash; ashes",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "灰",
+        "reading": "はい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "炎",
+    "meaning": "flame; blaze",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "炎",
+        "reading": "ほのお"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "無",
+    "meaning": "nothing; naught; nought; nil; zero",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "無",
+        "reading": "む"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "無し",
+    "meaning": "without",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "無し",
+        "reading": "なし"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "無視",
+    "meaning": "disregarding; ignoring",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "無視",
+        "reading": "むし"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "煙",
+    "meaning": "smoke; fumes",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "煙",
+        "reading": "けむり"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "照明",
+    "meaning": "illumination; lighting",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "照明",
+        "reading": "しょうめい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "熱中",
+    "meaning": "being enthusiastic about; being wild about; being absorbed in; being engrossed in; being devoted to",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "熱中",
+        "reading": "ねっちゅう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "熱帯",
+    "meaning": "tropics",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "熱帯",
+        "reading": "ねったい"
       }
     ],
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "見送り",
-    "meaning": "seeing one off; farewell; escort",
+    "word": "爆発",
+    "meaning": "explosion; detonation; blast; blowing up; eruption",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "見送",
-        "reading": "みおく"
-      },
-      {
-        "kanji": "り",
-        "reading": "り"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "上京",
-    "meaning": "proceeding to the capital (Tokyo)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "上京",
-        "reading": "じょうきょう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "商人",
-    "meaning": "trader; shopkeeper; merchant",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "商人",
-        "reading": "しょうにん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "魅力",
-    "meaning": "charm; fascination; glamour",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "魅力",
-        "reading": "みりょく"
+        "kanji": "爆発",
+        "reading": "ばくはつ"
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "退屈",
-    "meaning": "tedium; boredom",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "退屈",
-        "reading": "たいくつ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "否定",
-    "meaning": "negation; denial; repudiation",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "否定",
-        "reading": "ひてい"
-      }
-    ],
-    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
@@ -16260,840 +9462,182 @@ window.questionData_N3_nouns = [
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "命令",
-    "meaning": "order; command; decree; directive; (software) instruction",
+    "word": "片付け",
+    "meaning": "tidying up; finishing",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "命令",
-        "reading": "めいれい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "理解",
-    "meaning": "understanding; comprehension",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "理解",
-        "reading": "りかい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "独立",
-    "meaning": "independence (e.g. Ind. Day); self-support",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "独立",
-        "reading": "どくりつ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "痛み",
-    "meaning": "pain; ache; sore; grief; distress",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "痛み",
-        "reading": "いたみ"
+        "kanji": "片付け",
+        "reading": "かたづけ"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "一生",
-    "meaning": "whole life; a lifetime; all through life",
+    "word": "版",
+    "meaning": "edition; version; printing; impression; implementation (of software)",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "一生",
-        "reading": "いっしょう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "予防",
-    "meaning": "prevention; precaution; protection against",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "予防",
-        "reading": "よぼう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "会員",
-    "meaning": "member; the membership",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "会員",
-        "reading": "かいいん"
+        "kanji": "版",
+        "reading": "はん"
       }
     ],
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "器用",
-    "meaning": "skillful; handy",
+    "word": "牛",
+    "meaning": "cattle (Bos taurus); cow; bull; ox; calf",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "器用",
-        "reading": "きよう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "職",
-    "meaning": "employment",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "職",
-        "reading": "しょく"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "差別",
-    "meaning": "discrimination; distinction; differentiation",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "差別",
-        "reading": "さべつ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "証明",
-    "meaning": "proof; verification",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "証明",
-        "reading": "しょうめい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "体育",
-    "meaning": "physical education; gymnastics; athletics",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "体育",
-        "reading": "たいいく"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "失望",
-    "meaning": "disappointment; despair",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "失望",
-        "reading": "しつぼう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "貯金",
-    "meaning": "(bank) savings",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "貯金",
-        "reading": "ちょきん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "小",
-    "meaning": "",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "小",
-        "reading": "しょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "暗記",
-    "meaning": "memorization; learning by heart",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "暗記",
-        "reading": "あんき"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "夫人",
-    "meaning": "wife; Mrs; madam",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "夫人",
-        "reading": "ふじん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "共通",
-    "meaning": "commonness; community",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "共通",
-        "reading": "きょうつう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "新鮮",
-    "meaning": "fresh",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "新鮮",
-        "reading": "しんせん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "別れ",
-    "meaning": "parting; separation; farewell",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "別れ",
-        "reading": "わかれ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "思想",
-    "meaning": "thought; idea",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "思想",
-        "reading": "しそう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "或",
-    "meaning": "a certain...; some...",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "或",
-        "reading": "ある"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "婦人",
-    "meaning": "woman; female",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "婦人",
-        "reading": "ふじん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "博士",
-    "meaning": "doctorate; PhD",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "博士",
-        "reading": "はかせ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "案",
-    "meaning": "plan; suffix meaning draft",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "案",
-        "reading": "あん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "舌",
-    "meaning": "tongue",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "舌",
-        "reading": "した"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "人生",
-    "meaning": "(human) life (i.e. conception to death)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "人生",
-        "reading": "じんせい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "中古",
-    "meaning": "used; second-hand; old",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "中古",
-        "reading": "ちゅうこ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "条件",
-    "meaning": "conditions; terms",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "条件",
-        "reading": "じょうけん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "役割",
-    "meaning": "part; assigning (allotment of) parts; role; duties",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "役割",
-        "reading": "やくわり"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "油",
-    "meaning": "oil",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "油",
-        "reading": "あぶら"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "不利",
-    "meaning": "disadvantage; handicap; unfavorable; drawback",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "不利",
-        "reading": "ふり"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "訳",
-    "meaning": "meaning; reason; circumstances; can be deduced; situation",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "訳",
-        "reading": "わけ"
+        "kanji": "牛",
+        "reading": "うし"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "偶然",
-    "meaning": "(by) chance; unexpectedly; suddenly",
+    "word": "物事",
+    "meaning": "things; everything",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "偶然",
-        "reading": "ぐうぜん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "芽",
-    "meaning": "sprout",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "芽",
-        "reading": "め"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "不足",
-    "meaning": "insufficiency; shortage; deficiency; lack; dearth",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "不足",
-        "reading": "ふそく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "方向",
-    "meaning": "direction; course; way",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "方向",
-        "reading": "ほうこう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "強調",
-    "meaning": "emphasis; stress; stressed point",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "強調",
-        "reading": "きょうちょう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "自然",
-    "meaning": "nature; spontaneous",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "自然",
-        "reading": "しぜん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "記録",
-    "meaning": "record; minutes; document",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "記録",
-        "reading": "きろく"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "操作",
-    "meaning": "operation; management; processing",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "操作",
-        "reading": "そうさ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "莫大",
-    "meaning": "enormous; vast",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "莫大",
-        "reading": "ばくだい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "重大",
-    "meaning": "serious; important; grave; weighty",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "重大",
-        "reading": "じゅうだい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "株",
-    "meaning": "share; stock; stump (of tree)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "株",
-        "reading": "かぶ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "無事",
-    "meaning": "safety; peace; quietness",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "無事",
-        "reading": "ぶじ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "違反",
-    "meaning": "violation (of law); transgression; infringement; breach",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "違反",
-        "reading": "いはん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "列",
-    "meaning": "queue; line; row",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "列",
-        "reading": "れつ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "事",
-    "meaning": "thing; matter; fact; circumstances",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "事",
-        "reading": "こと"
+        "kanji": "物事",
+        "reading": "ものごと"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "残り",
-    "meaning": "remnant; residue; remaining; left-over",
+    "word": "物価",
+    "meaning": "prices of commodities; prices (in general); cost-of-living",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "残り",
-        "reading": "のこり"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "年月",
-    "meaning": "months and years",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "年月",
-        "reading": "としつき"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "怪我",
-    "meaning": "injury (to animate object); hurt",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "怪我",
-        "reading": "けが"
+        "kanji": "物価",
+        "reading": "ぶっか"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "議論",
-    "meaning": "argument; discussion; dispute",
+    "word": "物理",
+    "meaning": "laws of nature; physical laws",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "議論",
-        "reading": "ぎろん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "事態",
-    "meaning": "situation; present state of affairs",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "事態",
-        "reading": "じたい"
+        "kanji": "物理",
+        "reading": "ぶつり"
       }
     ],
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "缶",
-    "meaning": "can; tin",
+    "word": "物語",
+    "meaning": "story; tale; narrative; account; fable; legend",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "缶",
-        "reading": "かん"
+        "kanji": "物語",
+        "reading": "ものがたり"
       }
     ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "粗末",
-    "meaning": "crude; rough; plain; humble",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "粗末",
-        "reading": "そまつ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "進学",
-    "meaning": "going on to university",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "進学",
-        "reading": "しんがく"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "加減",
-    "meaning": "addition and subtraction; allowance for",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "加減",
-        "reading": "かげん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "前者",
-    "meaning": "the former",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "前者",
-        "reading": "ぜんしゃ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "主に",
-    "meaning": "mainly; primarily",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "主に",
-        "reading": "おもに"
-      }
-    ],
-    "difficulty": "hard",
+    "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "就職",
-    "meaning": "finding employment; inauguration",
+    "word": "物質",
+    "meaning": "material; substance",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "就職",
-        "reading": "しゅうしょく"
+        "kanji": "物質",
+        "reading": "ぶっしつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "物音",
+    "meaning": "noise; sound",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "物音",
+        "reading": "ものおと"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "特徴",
+    "meaning": "feature; trait; characteristic; peculiarity; distinction",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "特徴",
+        "reading": "とくちょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "特長",
+    "meaning": "strong point; forte; merit; strength",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "特長",
+        "reading": "とくちょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "犯人",
+    "meaning": "offender; criminal; culprit",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "犯人",
+        "reading": "はんにん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "犯罪",
+    "meaning": "crime; offence; offense",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "犯罪",
+        "reading": "はんざい"
       }
     ],
     "difficulty": "medium",
@@ -17101,7 +9645,7 @@ window.questionData_N3_nouns = [
   },
   {
     "word": "状態",
-    "meaning": "condition; situation; circumstances; state",
+    "meaning": "state; condition; situation; appearance; circumstances",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -17114,320 +9658,288 @@ window.questionData_N3_nouns = [
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "秒",
-    "meaning": "second (60th min)",
+    "word": "状況",
+    "meaning": "state of affairs; situation; conditions; circumstances",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "秒",
-        "reading": "びょう"
+        "kanji": "状況",
+        "reading": "じょうきょう"
       }
     ],
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "翼",
-    "meaning": "wings",
+    "word": "狩り",
+    "meaning": "hunting; hunt; shooting",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "翼",
-        "reading": "つばさ"
+        "kanji": "狩り",
+        "reading": "かり"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "独り",
+    "meaning": "alone; unmarried",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "独り",
+        "reading": "ひとり"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "独立",
+    "meaning": "independence; self-reliance; supporting oneself; being on one's own",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "独立",
+        "reading": "どくりつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "猿",
+    "meaning": "monkey (esp. the Japanese macaque, Macaca fuscata); ape; non-human primate",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "猿",
+        "reading": "さる"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "率",
+    "meaning": "rate; ratio; proportion; percentage",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "率",
+        "reading": "りつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "玉",
+    "meaning": "precious stone (esp. jade)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "玉",
+        "reading": "ぎょく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "王",
+    "meaning": "king; ruler; sovereign; monarch",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "王",
+        "reading": "おう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "王子",
+    "meaning": "prince",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "王子",
+        "reading": "おうじ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "王様",
+    "meaning": "king",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "王様",
+        "reading": "おうさま"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "班",
+    "meaning": "group; party; team",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "班",
+        "reading": "はん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "現れ",
+    "meaning": "embodiment; manifestation; materialization; materialisation; expression; indication",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "現れ",
+        "reading": "あらわれ"
       }
     ],
     "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "馬鹿",
-    "meaning": "fool; idiot; trivial matter; folly",
+    "word": "現場",
+    "meaning": "actual spot; scene (of a crime, accident, etc.)",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "馬鹿",
-        "reading": "ばか"
+        "kanji": "現場",
+        "reading": "げんば"
       }
     ],
-    "difficulty": "easy",
-    "clue": "Mixed reading (Jūbako / Yutō)"
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "裸",
-    "meaning": "naked; nude",
+    "word": "現実",
+    "meaning": "reality; actuality; hard fact",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "裸",
-        "reading": "はだか"
+        "kanji": "現実",
+        "reading": "げんじつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "現象",
+    "meaning": "phenomenon",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "現象",
+        "reading": "げんしょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "現金",
+    "meaning": "cash; ready money; money on hand; currency",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "現金",
+        "reading": "げんきん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "球",
+    "meaning": "sphere; globe; ball; bulb",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "球",
+        "reading": "きゅう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "理解",
+    "meaning": "understanding; comprehension; appreciation",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "理解",
+        "reading": "りかい"
       }
     ],
     "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "県",
-    "meaning": "prefecture",
+    "word": "琴",
+    "meaning": "koto (13-stringed Japanese zither)",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "県",
-        "reading": "けん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "題",
-    "meaning": "title; subject; theme; topic",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "題",
-        "reading": "だい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "一体",
-    "meaning": "one object; one body; what on earth?; really?; generally",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "一体",
-        "reading": "いったい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "賞",
-    "meaning": "prize; award",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "賞",
-        "reading": "しょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "最終",
-    "meaning": "last; final; closing",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "最終",
-        "reading": "さいしゅう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "誰か",
-    "meaning": "someone; somebody",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "誰か",
-        "reading": "だれか"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "借金",
-    "meaning": "debt; loan; liabilities",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "借金",
-        "reading": "しゃっきん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "胃",
-    "meaning": "stomach",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "胃",
-        "reading": "い"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "積極的",
-    "meaning": "positive; active; proactive",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "積極",
-        "reading": "せっきょく"
-      },
-      {
-        "kanji": "的",
-        "reading": "てき"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "装置",
-    "meaning": "equipment; installation; apparatus",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "装置",
-        "reading": "そうち"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "違いない",
-    "meaning": "(phrase) sure; no mistaking it; for certain",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "違いない",
-        "reading": "ちがいない"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "州",
-    "meaning": "sandbank",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "州",
-        "reading": "しゅう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "肩",
-    "meaning": "shoulder",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "肩",
-        "reading": "かた"
+        "kanji": "琴",
+        "reading": "こと"
       }
     ],
     "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "公平",
-    "meaning": "fairness; impartial; justice",
+    "word": "環境",
+    "meaning": "environment; surroundings; circumstances",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "公平",
-        "reading": "こうへい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "温度",
-    "meaning": "temperature",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "温度",
-        "reading": "おんど"
+        "kanji": "環境",
+        "reading": "かんきょう"
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "稲",
-    "meaning": "rice-plant",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "稲",
-        "reading": "いね"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "挨拶",
-    "meaning": "greeting; salutation",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "挨拶",
-        "reading": "あいさつ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "効果",
-    "meaning": "effect; effectiveness; efficacy; result",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "効果",
-        "reading": "こうか"
-      }
-    ],
-    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
     "word": "瓶",
-    "meaning": "bottle",
+    "meaning": "bottle; jar; decanter; flagon; phial; vial",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -17436,8 +9948,258 @@ window.questionData_N3_nouns = [
         "reading": "びん"
       }
     ],
-    "difficulty": "hard",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "生き物",
+    "meaning": "living thing; living creature; animal; life",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "生き",
+        "reading": "いき"
+      },
+      {
+        "kanji": "物",
+        "reading": "もの"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "生まれ",
+    "meaning": "birth; birthplace",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "生まれ",
+        "reading": "うまれ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "生命",
+    "meaning": "life; existence",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "生命",
+        "reading": "せいめい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "生地",
+    "meaning": "cloth; fabric; material; texture",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "生地",
+        "reading": "きじ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "生年月日",
+    "meaning": "birth date; date of birth; DOB",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "生年月日",
+        "reading": "せいねんがっぴ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "生涯",
+    "meaning": "life; lifetime; career",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "生涯",
+        "reading": "しょうがい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "生物",
+    "meaning": "living thing; organism; creature; life",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "生物",
+        "reading": "せいぶつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "生理",
+    "meaning": "physiology",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "生理",
+        "reading": "せいり"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "生長",
+    "meaning": "growth (of a plant)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "生長",
+        "reading": "せいちょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "用心",
+    "meaning": "care; precaution; guarding; caution",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "用心",
+        "reading": "ようじん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "田",
+    "meaning": "rice field",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "田",
+        "reading": "た"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "申し訳",
+    "meaning": "apology; excuse",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "申し",
+        "reading": "もうし"
+      },
+      {
+        "kanji": "訳",
+        "reading": "わけ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "申告",
+    "meaning": "report; return (e.g. tax); statement; declaration; notification; filing",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "申告",
+        "reading": "しんこく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "男の人",
+    "meaning": "man",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "男の",
+        "reading": "おとこの"
+      },
+      {
+        "kanji": "人",
+        "reading": "ひと"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "男子",
+    "meaning": "boy",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "男子",
+        "reading": "だんし"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "画家",
+    "meaning": "painter; artist",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "画家",
+        "reading": "がか"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "畑",
+    "meaning": "field (for growing wheat, fruit, vegetables, etc.); cultivated land; vegetable plot; kitchen garden; plantation",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "畑",
+        "reading": "はたけ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
   },
   {
     "word": "留学",
@@ -17454,176 +10216,344 @@ window.questionData_N3_nouns = [
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "同僚",
-    "meaning": "coworker; colleague; associate",
+    "word": "異動",
+    "meaning": "(personnel) change; transfer; relocation; reassignment; reshuffle",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "同僚",
-        "reading": "どうりょう"
+        "kanji": "異動",
+        "reading": "いどう"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "連想",
-    "meaning": "association (of ideas); suggestion",
+    "word": "疑問",
+    "meaning": "doubt; question; suspicion; dubiousness",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "連想",
-        "reading": "れんそう"
+        "kanji": "疑問",
+        "reading": "ぎもん"
       }
     ],
-    "difficulty": "hard",
+    "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "攻撃",
-    "meaning": "attack; strike; offensive; criticism; censure",
+    "word": "疲れ",
+    "meaning": "weariness (from); fatigue; tiredness; exhaustion",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "攻撃",
-        "reading": "こうげき"
+        "kanji": "疲れ",
+        "reading": "づかれ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "症状",
+    "meaning": "symptoms; condition (of a patient)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "症状",
+        "reading": "しょうじょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "痛み",
+    "meaning": "pain; ache; soreness; grief; distress",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "痛み",
+        "reading": "いたみ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "癌",
+    "meaning": "cancer",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "癌",
+        "reading": "がん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "癖",
+    "meaning": "habit (usu. a bad one); tendency",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "癖",
+        "reading": "くせ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "発射",
+    "meaning": "firing (esp. a rocket or missile); launching; shooting; discharge; catapult",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "発射",
+        "reading": "はっしゃ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "発展",
+    "meaning": "development; growth; expansion; extension; flourishing",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "発展",
+        "reading": "はってん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "発明",
+    "meaning": "invention",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "発明",
+        "reading": "はつめい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "発行",
+    "meaning": "publication (of a newspaper, magazine, book, etc.); issue",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "発行",
+        "reading": "はっこう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "発表",
+    "meaning": "announcement; publication; presenting; statement; communique; making known",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "発表",
+        "reading": "はっぴょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "発見",
+    "meaning": "discovery; detection; finding",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "発見",
+        "reading": "はっけん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "発車",
+    "meaning": "departure (of a train, car, etc.); starting; leaving",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "発車",
+        "reading": "はっしゃ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "発達",
+    "meaning": "development; growth",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "発達",
+        "reading": "はったつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "登山",
+    "meaning": "mountain climbing; mountaineering; ascent of a mountain",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "登山",
+        "reading": "とざん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "皮",
+    "meaning": "skin; hide; pelt; fur",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "皮",
+        "reading": "かわ"
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "是非",
-    "meaning": "certainly; without fail",
+    "word": "皿",
+    "meaning": "plate; dish; platter; disc",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "是非",
-        "reading": "ぜひ"
+        "kanji": "皿",
+        "reading": "さら"
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "上等",
-    "meaning": "superiority; first class; very good",
+    "word": "盛り",
+    "meaning": "height (e.g. of summer); peak (e.g. of cherry blossom season); (in) season; full bloom; full swing (of a party, etc.)",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "上等",
-        "reading": "じょうとう"
+        "kanji": "盛り",
+        "reading": "さかり"
       }
     ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "事件",
-    "meaning": "event; affair; incident",
+    "word": "監督",
+    "meaning": "supervision; control; superintendence; direction",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "事件",
-        "reading": "じけん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "要点",
-    "meaning": "gist; main point",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "要点",
-        "reading": "ようてん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "得意",
-    "meaning": "pride; triumph; prosperity",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "得意",
-        "reading": "とくい"
+        "kanji": "監督",
+        "reading": "かんとく"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "王子",
-    "meaning": "prince",
+    "word": "目上",
+    "meaning": "superior; superiors; senior; subordinate; subordinates; inferior; inferiors; junior",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "王子",
-        "reading": "おうじ"
+        "kanji": "目上",
+        "reading": "めうえ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "目標",
+    "meaning": "goal; target; aim; objective",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "目標",
+        "reading": "もくひょう"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "単純",
-    "meaning": "simplicity",
+    "word": "目的",
+    "meaning": "purpose; goal; aim; objective; intention",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "単純",
-        "reading": "たんじゅん"
+        "kanji": "目的",
+        "reading": "もくてき"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "衝突",
-    "meaning": "collision; conflict",
+    "word": "相手",
+    "meaning": "companion; partner; company",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "衝突",
-        "reading": "しょうとつ"
+        "kanji": "相手",
+        "reading": "あいて"
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "勇気",
-    "meaning": "courage; bravery; valour; nerve; boldness",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "勇気",
-        "reading": "ゆうき"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
+    "clue": "Kunyomi (Japanese reading)"
   },
   {
     "word": "相続",
-    "meaning": "succession; inheritance",
+    "meaning": "succession",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -17636,410 +10566,392 @@ window.questionData_N3_nouns = [
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "選手",
-    "meaning": "player (in game); team",
+    "word": "盾",
+    "meaning": "shield; buckler; escutcheon; pretext",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "選手",
-        "reading": "せんしゅ"
+        "kanji": "盾",
+        "reading": "たて"
       }
     ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "年間",
-    "meaning": "year",
+    "word": "省略",
+    "meaning": "omission; leaving out",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "年間",
-        "reading": "ねんかん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "冷静",
-    "meaning": "calm; composure; coolness; serenity",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "冷静",
-        "reading": "れいせい"
+        "kanji": "省略",
+        "reading": "しょうりゃく"
       }
     ],
     "difficulty": "medium",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "組織",
-    "meaning": "organization; structure; construction; tissue; system",
+    "word": "県",
+    "meaning": "prefecture (of Japan); county (of China, Taiwan, Norway, etc.); department (of France); province (of Italy, Spain, etc.)",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "組織",
-        "reading": "そしき"
+        "kanji": "県",
+        "reading": "けん"
       }
     ],
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "犯罪",
-    "meaning": "crime",
+    "word": "真似",
+    "meaning": "imitating; copying; mimicry",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "犯罪",
-        "reading": "はんざい"
+        "kanji": "真似",
+        "reading": "まね"
       }
     ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "決定",
-    "meaning": "decision; determination",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "決定",
-        "reading": "けってい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "遅刻",
-    "meaning": "lateness; late coming",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "遅刻",
-        "reading": "ちこく"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "霧",
-    "meaning": "fog; mist",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "霧",
-        "reading": "きり"
-      }
-    ],
-    "difficulty": "hard",
+    "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "手段",
-    "meaning": "means; way; measure",
+    "word": "眺め",
+    "meaning": "scene; view; prospect; outlook",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "手段",
-        "reading": "しゅだん"
+        "kanji": "眺め",
+        "reading": "ながめ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "瞬間",
+    "meaning": "moment; instant; second",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "瞬間",
+        "reading": "しゅんかん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "知らせ",
+    "meaning": "news; word; tidings; notice; notification; information",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "知らせ",
+        "reading": "しらせ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "知事",
+    "meaning": "prefectural governor",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "知事",
+        "reading": "ちじ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "知恵",
+    "meaning": "wisdom; wit; sagacity; sense; intelligence",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "知恵",
+        "reading": "ちえ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "知能",
+    "meaning": "intelligence; intellect; brains",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "知能",
+        "reading": "ちのう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "知識",
+    "meaning": "knowledge; information",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "知識",
+        "reading": "ちしき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "石油",
+    "meaning": "oil; petroleum",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "石油",
+        "reading": "せきゆ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "石炭",
+    "meaning": "coal",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "石炭",
+        "reading": "せきたん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "砂漠",
+    "meaning": "desert",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "砂漠",
+        "reading": "さばく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "破産",
+    "meaning": "bankruptcy; insolvency",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "破産",
+        "reading": "はさん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "硬貨",
+    "meaning": "coin",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "硬貨",
+        "reading": "こうか"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "碁",
+    "meaning": "go (board game)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "碁",
+        "reading": "ご"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "碑",
+    "meaning": "stone monument bearing an inscription (esp. memorial for future generations); stele; stela",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "碑",
+        "reading": "いしぶみ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "碗",
+    "meaning": "bowl (ceramic, porcelain)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "碗",
+        "reading": "わん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "確認",
+    "meaning": "confirmation; verification; validation; review; check; affirmation",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "確認",
+        "reading": "かくにん"
       }
     ],
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "粗",
-    "meaning": "defect; flaw; blemish; weak point",
+    "word": "磁器",
+    "meaning": "porcelain; china; chinaware",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "粗",
-        "reading": "ほぼ"
+        "kanji": "磁器",
+        "reading": "じき"
       }
     ],
-    "difficulty": "hard",
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "磁気",
+    "meaning": "magnetism",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "磁気",
+        "reading": "じき"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "礼",
+    "meaning": "thanks; gratitude",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "礼",
+        "reading": "れい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "礼儀",
+    "meaning": "manners; courtesy; etiquette",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "礼儀",
+        "reading": "れいぎ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "祝い",
+    "meaning": "congratulation; congratulations; celebration; festival",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "祝い",
+        "reading": "いわい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "神",
+    "meaning": "god; deity; divinity; spirit; kami",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "神",
+        "reading": "かみ"
+      }
+    ],
+    "difficulty": "easy",
     "clue": "Special or Irregular reading"
   },
   {
-    "word": "化学",
-    "meaning": "chemistry",
+    "word": "神経",
+    "meaning": "nerve",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "化学",
-        "reading": "かがく"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "作曲",
-    "meaning": "composition; setting (of music)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "作曲",
-        "reading": "さっきょく"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "現場",
-    "meaning": "actual spot; scene; scene of the crime",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "現場",
-        "reading": "げんば"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "営業",
-    "meaning": "business; trade; management",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "営業",
-        "reading": "えいぎょう"
+        "kanji": "神経",
+        "reading": "しんけい"
       }
     ],
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "太陽",
-    "meaning": "sun; solar",
+    "word": "票",
+    "meaning": "vote; ballot",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "太陽",
-        "reading": "たいよう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "一瞬",
-    "meaning": "a moment; an instant",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "一瞬",
-        "reading": "いっしゅん"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "地域",
-    "meaning": "area; region",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "地域",
-        "reading": "ちいき"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "種",
-    "meaning": "seed; material; cause; source",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "種",
-        "reading": "たね"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "医療",
-    "meaning": "medical care; medical treatment",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "医療",
-        "reading": "いりょう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "夢中",
-    "meaning": "daze; (in a) trance; ecstasy; delirium; engrossment",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "夢中",
-        "reading": "むちゅう"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "一人一人",
-    "meaning": "one by one; each; one at a time",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "一人一人",
-        "reading": "いちにんいちにん"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "動詞",
-    "meaning": "verb",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "動詞",
-        "reading": "どうし"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "最高",
-    "meaning": "highest; supreme; the most",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "最高",
-        "reading": "さいこう"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "事実",
-    "meaning": "fact; truth; reality",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "事実",
-        "reading": "じじつ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "手品",
-    "meaning": "sleight of hand; conjuring trick; magic; juggling",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "手品",
-        "reading": "てじな"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "学期",
-    "meaning": "term (school)",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "学期",
-        "reading": "がっき"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "椅子",
-    "meaning": "chair",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "椅子",
-        "reading": "いす"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "金持ち",
-    "meaning": "rich man",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "金持",
-        "reading": "かねも"
-      },
-      {
-        "kanji": "ち",
-        "reading": "ち"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "経験",
-    "meaning": "experience",
-    "level": "N3",
-    "category": "noun",
-    "parts": [
-      {
-        "kanji": "経験",
-        "reading": "けいけん"
+        "kanji": "票",
+        "reading": "ひょう"
       }
     ],
     "difficulty": "easy",
@@ -18060,8 +10972,960 @@ window.questionData_N3_nouns = [
     "clue": "Kunyomi (Japanese reading)"
   },
   {
+    "word": "禁止",
+    "meaning": "prohibition; inhibition; ban",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "禁止",
+        "reading": "きんし"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "禁煙",
+    "meaning": "abstaining from smoking; quitting smoking",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "禁煙",
+        "reading": "きんえん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "禅",
+    "meaning": "dhyana (profound meditation)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "禅",
+        "reading": "ぜん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "福",
+    "meaning": "good fortune; happiness; blessing; good luck",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "福",
+        "reading": "ふく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "科目",
+    "meaning": "(school) subject; curriculum; course",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "科目",
+        "reading": "かもく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "秒",
+    "meaning": "second (unit of time)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "秒",
+        "reading": "びょう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "移動",
+    "meaning": "movement; transfer; migration; removal; travel",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "移動",
+        "reading": "いどう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "程度",
+    "meaning": "degree; amount; grade; standard; of the order of (following a number); about",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "程度",
+        "reading": "ていど"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "税",
+    "meaning": "tax",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "税",
+        "reading": "ぜい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "税金",
+    "meaning": "tax; duty",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "税金",
+        "reading": "ぜいきん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "種類",
+    "meaning": "variety; kind; type; category",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "種類",
+        "reading": "しゅるい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "稲",
+    "meaning": "rice plant (Oryza sativa)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "稲",
+        "reading": "いね"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "穴",
+    "meaning": "hole; opening; orifice; perforation",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "穴",
+        "reading": "あな"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "空き",
+    "meaning": "space; room; gap; emptiness",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "空き",
+        "reading": "あき"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "立場",
+    "meaning": "position; situation",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "立場",
+        "reading": "たちば"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "章",
+    "meaning": "chapter; section",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "章",
+        "reading": "しょう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "童謡",
+    "meaning": "children's song; nursery rhyme",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "童謡",
+        "reading": "どうよう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "端",
+    "meaning": "end (e.g. of street); tip; point; edge; margin",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "端",
+        "reading": "はし"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "競技",
+    "meaning": "game; match; contest; competition; sport; (sporting) event",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "競技",
+        "reading": "きょうぎ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "笑い",
+    "meaning": "laugh; laughter",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "笑い",
+        "reading": "わらい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "笑顔",
+    "meaning": "smiling face; smile",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "笑顔",
+        "reading": "えがお"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "笛",
+    "meaning": "flute; fife; pipe; recorder; flageolet; shakuhachi",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "笛",
+        "reading": "ふえ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "筆",
+    "meaning": "writing brush; paintbrush; pen",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "筆",
+        "reading": "ふで"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "筋",
+    "meaning": "muscle; tendon; sinew",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "筋",
+        "reading": "すじ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "筋肉",
+    "meaning": "muscle",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "筋肉",
+        "reading": "きんにく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "答案",
+    "meaning": "examination paper; examination script; answer sheet",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "答案",
+        "reading": "とうあん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "策",
+    "meaning": "plan; policy; means; measure; stratagem; scheme",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "策",
+        "reading": "さく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "管",
+    "meaning": "pipe; tube",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "管",
+        "reading": "かん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "管理",
+    "meaning": "control; management (e.g. of a business)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "管理",
+        "reading": "かんり"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "節",
+    "meaning": "occasion; time",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "節",
+        "reading": "せつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "節約",
+    "meaning": "economising; saving",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "節約",
+        "reading": "せつやく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "範囲",
+    "meaning": "extent; scope; sphere; range; span",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "範囲",
+        "reading": "はんい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "籠",
+    "meaning": "basket (shopping, etc.); hamper; cage",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "籠",
+        "reading": "かご"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "粉",
+    "meaning": "flour; meal; powder; dust",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "粉",
+        "reading": "こな"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "精神",
+    "meaning": "mind; spirit; soul; heart; ethos",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "精神",
+        "reading": "せいしん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "精算",
+    "meaning": "exact calculation; squaring of accounts; adjustment",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "精算",
+        "reading": "せいさん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "納得",
+    "meaning": "consent; agreement; acceptance",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "納得",
+        "reading": "なっとく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "紐",
+    "meaning": "string; cord",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "紐",
+        "reading": "ひも"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "級",
+    "meaning": "(school) grade; year; class",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "級",
+        "reading": "きゅう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "素",
+    "meaning": "one's nature; one's feelings; oneself",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "素",
+        "reading": "す"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "組",
+    "meaning": "class (of students)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "組",
+        "reading": "くみ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "組合",
+    "meaning": "association; union; guild",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "組合",
+        "reading": "くみあい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "組織",
+    "meaning": "organization; organisation; formation",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "組織",
+        "reading": "そしき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "経営",
+    "meaning": "management; administration; operation; running (a business); conducting",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "経営",
+        "reading": "けいえい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "経由",
+    "meaning": "going through; going via; going by way of",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "経由",
+        "reading": "けいゆ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "経緯",
+    "meaning": "details; particulars; sequence of events; circumstances; situation; how things got this way",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "経緯",
+        "reading": "けいい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "結果",
+    "meaning": "result; consequence; outcome; effect",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "結果",
+        "reading": "けっか"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "結論",
+    "meaning": "conclusion (of an argument, discussion, study, etc.)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "結論",
+        "reading": "けつろん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "給料",
+    "meaning": "salary; wages; pay",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "給料",
+        "reading": "きゅうりょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "絵画",
+    "meaning": "painting; picture",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "絵画",
+        "reading": "かいが"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "絶滅",
+    "meaning": "extinction; extermination",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "絶滅",
+        "reading": "ぜつめつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "続き",
+    "meaning": "continuation; rest (of the story, work, etc.); next installment; sequel",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "続き",
+        "reading": "つづき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "維持",
+    "meaning": "maintenance; preservation; improvement",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "維持",
+        "reading": "いじ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "綿",
+    "meaning": "cotton plant (Gossypium spp.)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "綿",
+        "reading": "わた"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "緊張",
+    "meaning": "tension; strain; nervousness; stress",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "緊張",
+        "reading": "きんちょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "縄",
+    "meaning": "rope; cord",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "縄",
+        "reading": "なわ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "缶",
+    "meaning": "can; tin; kan",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "缶",
+        "reading": "かん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "署名",
+    "meaning": "signature",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "署名",
+        "reading": "しょめい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "美人",
+    "meaning": "beautiful woman; (a) beauty",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "美人",
+        "reading": "びじん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "群",
+    "meaning": "group; bunch; crowd; throng; swarm; band",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "群",
+        "reading": "ぐん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "義務",
+    "meaning": "duty; obligation; responsibility",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "義務",
+        "reading": "ぎむ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "羽根",
+    "meaning": "feather",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "羽根",
+        "reading": "はね"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "翼",
+    "meaning": "wing",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "翼",
+        "reading": "つばさ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "老い",
+    "meaning": "old age; old person; the old; the aged",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "老い",
+        "reading": "おい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "老人",
+    "meaning": "old person; senior citizen; the aged; the elderly",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "老人",
+        "reading": "ろうじん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "考え",
+    "meaning": "thinking; thought; view; opinion; concept",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "考え",
+        "reading": "かんがえ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "考慮",
+    "meaning": "consideration; taking into account",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "考慮",
+        "reading": "こうりょ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "職",
+    "meaning": "job; work; employment; occupation; position",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "職",
+        "reading": "しょく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
     "word": "職業",
-    "meaning": "occupation; business",
+    "meaning": "occupation; profession; job; vocation; trade; calling",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -18074,8 +11938,3746 @@ window.questionData_N3_nouns = [
     "clue": "Onyomi (Chinese reading)"
   },
   {
+    "word": "肌",
+    "meaning": "skin",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "肌",
+        "reading": "はだ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "肩",
+    "meaning": "shoulder",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "肩",
+        "reading": "かた"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "肺",
+    "meaning": "lung",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "肺",
+        "reading": "はい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "胃",
+    "meaning": "stomach",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "胃",
+        "reading": "い"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "胡椒",
+    "meaning": "pepper",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "胡椒",
+        "reading": "こしょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "胸",
+    "meaning": "chest; breast",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "胸",
+        "reading": "むね"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "能",
+    "meaning": "talent; gift; function",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "能",
+        "reading": "のう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "能力",
+    "meaning": "low-ranking priest who does manual labour at a temple; male temple employee",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "能力",
+        "reading": "のうりき"
+      }
+    ],
+    "difficulty": "hard",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "脂",
+    "meaning": "fat; tallow; lard; grease",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "脂",
+        "reading": "あぶら"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "脂肪",
+    "meaning": "fat; grease; blubber; lard; suet",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "脂肪",
+        "reading": "しぼう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "脇",
+    "meaning": "armpit; under one's arm; side; flank",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "脇",
+        "reading": "わき"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "脳",
+    "meaning": "brain; skull; head",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "脳",
+        "reading": "なずき"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "腰",
+    "meaning": "lower back; waist; hips; lumbar region",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "腰",
+        "reading": "こし"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "腹",
+    "meaning": "abdomen; belly; stomach",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "腹",
+        "reading": "はら"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "膜",
+    "meaning": "membrane; film",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "膜",
+        "reading": "まく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "膝",
+    "meaning": "knee",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "膝",
+        "reading": "ひざ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "膳",
+    "meaning": "small dining table (usu. for a single person); serving tray (with legs)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "膳",
+        "reading": "ぜん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "自殺",
+    "meaning": "suicide",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "自殺",
+        "reading": "じさつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "自然",
+    "meaning": "nature",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "自然",
+        "reading": "しぜん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "自身",
+    "meaning": "(one's) self; oneself; yourself; himself; herself",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "自身",
+        "reading": "じしん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "興奮",
+    "meaning": "excitement; stimulation; agitation; arousal",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "興奮",
+        "reading": "こうふん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "舌",
+    "meaning": "tongue",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "舌",
+        "reading": "した"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "舞台",
+    "meaning": "stage (of a theatre, concert hall, etc.); (stage) performance",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "舞台",
+        "reading": "ぶたい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "航海",
+    "meaning": "(sea) voyage; navigation; sailing; passage; cruise",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "航海",
+        "reading": "こうかい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "航空",
+    "meaning": "aviation; flying",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "航空",
+        "reading": "こうくう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "芝居",
+    "meaning": "play; drama",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "芝居",
+        "reading": "しばい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "芝生",
+    "meaning": "lawn; grass",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "芝生",
+        "reading": "しばふ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "芸術",
+    "meaning": "art; the arts",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "芸術",
+        "reading": "げいじゅつ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "芽",
+    "meaning": "sprout; shoot; bud",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "芽",
+        "reading": "め"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "苦",
+    "meaning": "pain; anguish; suffering; distress; anxiety; worry",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "苦",
+        "reading": "く"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "苦労",
+    "meaning": "trouble; hardship; difficulty; labour; labor; toil",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "苦労",
+        "reading": "くろう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "苦痛",
+    "meaning": "pain; agony; suffering; distress; torment",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "苦痛",
+        "reading": "くつう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "茶",
+    "meaning": "tea",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "茶",
+        "reading": "ちゃ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "荒廃",
+    "meaning": "ruin; destruction; devastation; waste; decay",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "荒廃",
+        "reading": "こうはい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "菌",
+    "meaning": "fungus",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "菌",
+        "reading": "きん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "菓子",
+    "meaning": "confectionery; sweets; candy; cake",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "菓子",
+        "reading": "かし"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "著者",
+    "meaning": "author (usu. of a particular book); writer",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "著者",
+        "reading": "ちょしゃ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "蕎麦",
+    "meaning": "buckwheat (Fagopyrum esculentum)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "蕎麦",
+        "reading": "そば"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "虎",
+    "meaning": "tiger (Panthera tigris)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "虎",
+        "reading": "とら"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "虫歯",
+    "meaning": "tooth decay; decayed tooth; dental cavity; dental caries",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "虫歯",
+        "reading": "むしば"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "蚊",
+    "meaning": "mosquito",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "蚊",
+        "reading": "か"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "血液",
+    "meaning": "blood",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "血液",
+        "reading": "けつえき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "血管",
+    "meaning": "blood vessel; vein",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "血管",
+        "reading": "けっかん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "衆",
+    "meaning": "great numbers (of people); numerical superiority; masses; minority; small numbers",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "衆",
+        "reading": "しゅう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "行き",
+    "meaning": "the way there; outbound leg; outbound trip; departing leg",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "行き",
+        "reading": "いき"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "行儀",
+    "meaning": "manners; behavior; behaviour",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "行儀",
+        "reading": "ぎょうぎ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "衛星",
+    "meaning": "(natural) satellite; moon",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "衛星",
+        "reading": "えいせい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "衝突",
+    "meaning": "collision; crash; impact; running into",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "衝突",
+        "reading": "しょうとつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "衣料",
+    "meaning": "clothing",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "衣料",
+        "reading": "いりょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "衣服",
+    "meaning": "clothes",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "衣服",
+        "reading": "いふく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "表",
+    "meaning": "table; chart; list",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "表",
+        "reading": "ひょう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "表情",
+    "meaning": "facial expression; countenance",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "表情",
+        "reading": "ひょうじょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "表現",
+    "meaning": "expression; representation; description",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "表現",
+        "reading": "ひょうげん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "袋",
+    "meaning": "bag; sack; pouch",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "袋",
+        "reading": "ふくろ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "袖",
+    "meaning": "sleeve",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "袖",
+        "reading": "そで"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "被害",
+    "meaning": "(suffering) damage; injury; harm",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "被害",
+        "reading": "ひがい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "装置",
+    "meaning": "equipment; device; installation; apparatus",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "装置",
+        "reading": "そうち"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "補償",
+    "meaning": "compensation; reparation",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "補償",
+        "reading": "ほしょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "製品",
+    "meaning": "manufactured goods; finished goods; product",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "製品",
+        "reading": "せいひん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "要求",
+    "meaning": "demand; firm request; requisition; requirement; desire",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "要求",
+        "reading": "ようきゅう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "要点",
+    "meaning": "gist; main point",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "要点",
+        "reading": "ようてん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "要素",
+    "meaning": "component; factor; item (e.g. in list)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "要素",
+        "reading": "ようそ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "見当",
+    "meaning": "estimate; guess; conjecture; aim",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "見当",
+        "reading": "けんとう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "見舞い",
+    "meaning": "visit (to someone affected by illness or misfortune); call; inquiry (about someone's health); expression of sympathy",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "見舞い",
+        "reading": "みまい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "見解",
+    "meaning": "opinion; point of view",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "見解",
+        "reading": "けんかい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "見送り",
+    "meaning": "seeing (someone) off; send-off",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "見送り",
+        "reading": "みおくり"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "規制",
+    "meaning": "regulation; (traffic) policing; control; restriction",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "規制",
+        "reading": "きせい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "視点",
+    "meaning": "point of view; viewpoint; angle; perspective",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "視点",
+        "reading": "してん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "視覚",
+    "meaning": "(sense of) sight; eyesight; vision",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "視覚",
+        "reading": "しかく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "覚悟",
+    "meaning": "readiness; (mental) preparedness",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "覚悟",
+        "reading": "かくご"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "親友",
+    "meaning": "close friend; bosom friend; buddy; crony; chum",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "親友",
+        "reading": "しんゆう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "親戚",
+    "meaning": "relative; relation; kin",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "親戚",
+        "reading": "しんせき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "観",
+    "meaning": "look; appearance",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "観",
+        "reading": "かん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "観光",
+    "meaning": "sightseeing; tourism",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "観光",
+        "reading": "かんこう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "観客",
+    "meaning": "spectator; audience",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "観客",
+        "reading": "かんきゃく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "観察",
+    "meaning": "observation; survey; watching",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "観察",
+        "reading": "かんさつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "解決",
+    "meaning": "settlement; solution; resolution",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "解決",
+        "reading": "かいけつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "解釈",
+    "meaning": "interpretation; explanation; reading; construction",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "解釈",
+        "reading": "かいしゃく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "言語",
+    "meaning": "language",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "言語",
+        "reading": "げんご"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "計",
+    "meaning": "plan",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "計",
+        "reading": "けい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "計器",
+    "meaning": "meter; gauge",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "計器",
+        "reading": "けいき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "計算",
+    "meaning": "calculation; computation; reckoning; counting; adding up; working out",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "計算",
+        "reading": "けいさん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "訓",
+    "meaning": "native Japanese reading of a Chinese character",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "訓",
+        "reading": "くん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "訓練",
+    "meaning": "training; drill; practice; discipline",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "訓練",
+        "reading": "くんれん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "記事",
+    "meaning": "article; news story; report; account",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "記事",
+        "reading": "きじ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "記入",
+    "meaning": "entry (in a form, register, diary, etc.); filling in; filling out",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "記入",
+        "reading": "きにゅう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "記念",
+    "meaning": "commemoration; celebration; remembrance; memory; honoring the memory of",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "記念",
+        "reading": "きねん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "記憶",
+    "meaning": "memory; recollection; remembrance",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "記憶",
+        "reading": "きおく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "記者",
+    "meaning": "reporter; journalist",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "記者",
+        "reading": "きしゃ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "記録",
+    "meaning": "record; document; minutes; recording; putting on record; keeping a record (of)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "記録",
+        "reading": "きろく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "設備",
+    "meaning": "equipment; facilities; installation; accommodations; conveniences; arrangements",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "設備",
+        "reading": "せつび"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "設計",
+    "meaning": "plan; design; layout",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "設計",
+        "reading": "せっけい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "許可",
+    "meaning": "permission; approval; authorization; license",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "許可",
+        "reading": "きょか"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "訳",
+    "meaning": "reason; cause; grounds",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "訳",
+        "reading": "わけ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "診察",
+    "meaning": "medical examination; checkup; consultation",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "診察",
+        "reading": "しんさつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "証明",
+    "meaning": "proof; testimony; demonstration; verification; certification",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "証明",
+        "reading": "しょうめい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "評価",
+    "meaning": "valuation; appraisal; evaluation; assessment; estimation; rating",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "評価",
+        "reading": "ひょうか"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "試し",
+    "meaning": "trial; test",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "試し",
+        "reading": "ためし"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "詩",
+    "meaning": "poem; poetry; verse",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "詩",
+        "reading": "し"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "詩人",
+    "meaning": "poet",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "詩人",
+        "reading": "しじん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "話題",
+    "meaning": "topic; subject",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "話題",
+        "reading": "わだい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "誇り",
+    "meaning": "pride; boast; credit (to)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "誇り",
+        "reading": "ほこり"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "誕生",
+    "meaning": "birth; creation; formation",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "誕生",
+        "reading": "たんじょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "語句",
+    "meaning": "words and phrases; words",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "語句",
+        "reading": "ごく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "語学",
+    "meaning": "study of foreign languages",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "語学",
+        "reading": "ごがく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "誤り",
+    "meaning": "error; mistake; slip; bug",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "誤り",
+        "reading": "あやまり"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "誤解",
+    "meaning": "misunderstanding",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "誤解",
+        "reading": "ごかい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "説",
+    "meaning": "theory; doctrine",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "説",
+        "reading": "せつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "読み",
+    "meaning": "reading",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "読み",
+        "reading": "よみ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "読書",
+    "meaning": "reading (books)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "読書",
+        "reading": "どくしょ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "課",
+    "meaning": "lesson",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "課",
+        "reading": "か"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "課程",
+    "meaning": "course; curriculum",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "課程",
+        "reading": "かてい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "課題",
+    "meaning": "subject; theme; issue; matter",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "課題",
+        "reading": "かだい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "調子",
+    "meaning": "tune; tone; key; pitch; time; rhythm",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "調子",
+        "reading": "ちょうし"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "調査",
+    "meaning": "investigation; examination; inquiry; enquiry; survey",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "調査",
+        "reading": "ちょうさ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "請求",
+    "meaning": "claim; demand; charge; application; request; billing (for a service)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "請求",
+        "reading": "せいきゅう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "論争",
+    "meaning": "dispute; controversy; debate; argument; taking issue",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "論争",
+        "reading": "ろんそう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "論文",
+    "meaning": "thesis; essay; treatise; paper; article",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "論文",
+        "reading": "ろんぶん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "諺",
+    "meaning": "proverb; saying; aphorism; maxim",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "諺",
+        "reading": "ことわざ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "謎",
+    "meaning": "riddle; puzzle; enigma; mystery",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "謎",
+        "reading": "なぞ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "講演",
+    "meaning": "lecture; address; speech",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "講演",
+        "reading": "こうえん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "警告",
+    "meaning": "warning; caution; admonition",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "警告",
+        "reading": "けいこく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "議会",
+    "meaning": "congress; parliament; diet; legislative assembly",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "議会",
+        "reading": "ぎかい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "議員",
+    "meaning": "member of an assembly; member of the Diet; member of parliament; member of Congress",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "議員",
+        "reading": "ぎいん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "議論",
+    "meaning": "argument; discussion; dispute; controversy",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "議論",
+        "reading": "ぎろん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "議長",
+    "meaning": "chair; chairman; chairperson; speaker (of an assembly); president (of a council, senate, etc.)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "議長",
+        "reading": "ぎちょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "谷",
+    "meaning": "valley",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "谷",
+        "reading": "たに"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "豆",
+    "meaning": "legume (esp. edible legumes or their seeds, e.g. beans, peas, pulses); bean; pea",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "豆",
+        "reading": "まめ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "象",
+    "meaning": "form; shape; figure; appearance; phenomenon",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "象",
+        "reading": "しょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "貝",
+    "meaning": "shellfish",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "貝",
+        "reading": "かい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "負け",
+    "meaning": "defeat; loss; losing (a game); win; victory",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "負け",
+        "reading": "まけ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "財産",
+    "meaning": "property; fortune; assets",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "財産",
+        "reading": "ざいさん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "貢献",
+    "meaning": "contribution (furthering a goal or cause); services (to a cause)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "貢献",
+        "reading": "こうけん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "販売",
+    "meaning": "sale; sales; selling; marketing",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "販売",
+        "reading": "はんばい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "責任",
+    "meaning": "duty; responsibility (incl. supervision of staff)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "責任",
+        "reading": "せきにん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "貯金",
+    "meaning": "putting money aside; savings; deposit (e.g. in a bank)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "貯金",
+        "reading": "ちょきん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "貸し",
+    "meaning": "loan; lending; hire; rental; lease",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "貸し",
+        "reading": "かし"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "費用",
+    "meaning": "cost; expense",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "費用",
+        "reading": "ひよう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "資本",
+    "meaning": "funds; capital",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "資本",
+        "reading": "しほん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "資格",
+    "meaning": "qualifications; requirements; capabilities",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "資格",
+        "reading": "しかく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "資源",
+    "meaning": "resources",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "資源",
+        "reading": "しげん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "賞",
+    "meaning": "prize; award",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "賞",
+        "reading": "しょう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "賞品",
+    "meaning": "prize; trophy",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "賞品",
+        "reading": "しょうひん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "質",
+    "meaning": "pawn; pawned article",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "質",
+        "reading": "しち"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "起源",
+    "meaning": "origin; beginning; source",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "起源",
+        "reading": "きげん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "足袋",
+    "meaning": "tabi; traditional split-toe socks",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "足袋",
+        "reading": "たび"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "跡",
+    "meaning": "trace; tracks; mark; sign",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "跡",
+        "reading": "あと"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "身",
+    "meaning": "one's body; one's person",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "身",
+        "reading": "み"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "身体",
+    "meaning": "body; physical system; (the) person",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "身体",
+        "reading": "しんたい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "身長",
+    "meaning": "height (of a person); stature",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "身長",
+        "reading": "しんちょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "軍",
+    "meaning": "army; armed forces; troops",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "軍",
+        "reading": "ぐん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "軍隊",
+    "meaning": "armed forces; military; troops",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "軍隊",
+        "reading": "ぐんたい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "軒",
+    "meaning": "eaves",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "軒",
+        "reading": "のき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "転校",
+    "meaning": "changing schools",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "転校",
+        "reading": "てんこう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "輪",
+    "meaning": "ring; circle; loop",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "輪",
+        "reading": "わ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "辞退",
+    "meaning": "declining; refusal; nonacceptance; turning down; withdrawal (e.g. of candidacy); pulling out (e.g. of a race)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "辞退",
+        "reading": "じたい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "農家",
+    "meaning": "farmer; farming family",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "農家",
+        "reading": "のうか"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "農業",
+    "meaning": "agriculture; farming",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "農業",
+        "reading": "のうぎょう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "辺り",
+    "meaning": "(in the) neighbourhood; neighborhood; vicinity; nearby; surroundings",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "辺り",
+        "reading": "あたり"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "迎え",
+    "meaning": "meeting; greeting; welcome",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "迎え",
+        "reading": "むかえ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "近代",
+    "meaning": "present day; modern times; recent times",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "近代",
+        "reading": "きんだい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "迷子",
+    "meaning": "lost child; lost person; stray child; missing child",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "迷子",
+        "reading": "まいご"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "退学",
+    "meaning": "dropping out of school; withdrawal from school",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "退学",
+        "reading": "たいがく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "途端",
+    "meaning": "just (now, at the moment, etc.); just as; in the act of; as soon as; at the moment that",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "途端",
+        "reading": "とたん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "通信",
+    "meaning": "correspondence; communication; transmission; news; signal; telecommunications",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "通信",
+        "reading": "つうしん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "通勤",
+    "meaning": "commuting to work",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "通勤",
+        "reading": "つうきん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "通学",
+    "meaning": "commuting to school; school commute",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "通学",
+        "reading": "つうがく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "通行",
+    "meaning": "passage (of people or vehicles); passing (through); traffic",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "通行",
+        "reading": "つうこう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "通訳",
+    "meaning": "interpretation (i.e. oral translation)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "通訳",
+        "reading": "つうやく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "通貨",
+    "meaning": "currency",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "通貨",
+        "reading": "つうか"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "通過",
+    "meaning": "passing through (a tunnel, station, town, etc.); passing by (e.g. of a typhoon); transit",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "通過",
+        "reading": "つうか"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "速度",
+    "meaning": "speed; velocity; pace; rate",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "速度",
+        "reading": "そくど"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "連れ",
+    "meaning": "companion; company",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "連れ",
+        "reading": "つれ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "連想",
+    "meaning": "association (of ideas); being reminded (of something); suggestion",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "連想",
+        "reading": "れんそう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "連続",
+    "meaning": "continuation; succession; series",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "連続",
+        "reading": "れんぞく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "逮捕",
+    "meaning": "arrest; apprehension; capture",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "逮捕",
+        "reading": "たいほ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "週",
+    "meaning": "week",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "週",
+        "reading": "しゅう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "進学",
+    "meaning": "advancing to the next stage of education; going on to (high school, college, etc.)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "進学",
+        "reading": "しんがく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "進歩",
+    "meaning": "progress; advance; improvement; development",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "進歩",
+        "reading": "しんぽ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "進行",
+    "meaning": "moving forward (e.g. of a vehicle); onward movement",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "進行",
+        "reading": "しんこう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "遅れ",
+    "meaning": "delay; lag; postponement; falling behind",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "遅れ",
+        "reading": "おくれ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "遅刻",
+    "meaning": "lateness; tardiness; arriving late",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "遅刻",
+        "reading": "ちこく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "運",
+    "meaning": "fortune; luck; chance",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "運",
+        "reading": "うん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "運転",
+    "meaning": "operation (of a machine); running; working",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "運転",
+        "reading": "うんてん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "過程",
+    "meaning": "process; course; mechanism",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "過程",
+        "reading": "かてい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "道徳",
+    "meaning": "morals; morality",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "道徳",
+        "reading": "どうとく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "道路",
+    "meaning": "road; highway",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "道路",
+        "reading": "どうろ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "違い",
+    "meaning": "difference; distinction; discrepancy",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "違い",
+        "reading": "ちがい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "違反",
+    "meaning": "violation; offense; offence; breach; transgression; infringement",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "違反",
+        "reading": "いはん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "適用",
+    "meaning": "application (of a rule, law, method, etc.)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "適用",
+        "reading": "てきよう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "選手",
+    "meaning": "player (of a sport); athlete; team member",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "選手",
+        "reading": "せんしゅ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "選択",
+    "meaning": "choice; selection; option",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "選択",
+        "reading": "せんたく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "選挙",
+    "meaning": "election",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "選挙",
+        "reading": "せんきょ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "選考",
+    "meaning": "selection; choice; screening",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "選考",
+        "reading": "せんこう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "郡",
+    "meaning": "district; county",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "郡",
+        "reading": "ぐん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "部分",
+    "meaning": "portion; section; part",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "部分",
+        "reading": "ぶぶん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "郵便",
+    "meaning": "mail service; postal service; mail; post",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "郵便",
+        "reading": "ゆうびん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "都",
+    "meaning": "Metropolis (of Tokyo); (Tokyo) Metropolitan District; metropolitan prefecture",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "都",
+        "reading": "と"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "配達",
+    "meaning": "delivery",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "配達",
+        "reading": "はいたつ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "酢",
+    "meaning": "vinegar",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "酢",
+        "reading": "す"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "酸化",
+    "meaning": "oxidation; oxidization",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "酸化",
+        "reading": "さんか"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "酸性",
+    "meaning": "acidity",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "酸性",
+        "reading": "さんせい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "酸素",
+    "meaning": "oxygen (O)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "酸素",
+        "reading": "さんそ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "重体",
+    "meaning": "serious condition; critical condition",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "重体",
+        "reading": "じゅうたい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Mixed reading (Jūbako / Yutō)"
+  },
+  {
+    "word": "重視",
+    "meaning": "regarding as important; attaching importance to; taking a serious view of; putting emphasis on",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "重視",
+        "reading": "じゅうし"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "野",
+    "meaning": "plain; field",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "野",
+        "reading": "の"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "野党",
+    "meaning": "opposition party; the opposition",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "野党",
+        "reading": "やとう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "量",
+    "meaning": "quantity; amount; volume; capacity; portion (of food)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "量",
+        "reading": "りょう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "金",
+    "meaning": "money",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "金",
+        "reading": "かね"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "金属",
+    "meaning": "metal",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "金属",
+        "reading": "きんぞく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "金庫",
+    "meaning": "safe; strongbox; cashbox; vault; strongroom",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "金庫",
+        "reading": "きんこ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "金融",
+    "meaning": "finance; financing; credit transacting; loaning of money; circulation of money",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "金融",
+        "reading": "きんゆう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "金額",
+    "meaning": "amount of money; sum",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "金額",
+        "reading": "きんがく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "針",
+    "meaning": "needle; pin",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "針",
+        "reading": "はり"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "釣",
+    "meaning": "fishing",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "釣",
+        "reading": "つり"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "鉄",
+    "meaning": "iron (Fe)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "鉄",
+        "reading": "てつ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "鉄道",
+    "meaning": "railroad; railway; rail transport",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "鉄道",
+        "reading": "てつどう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "銀",
+    "meaning": "silver; silver (Ag)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "銀",
+        "reading": "しろがね"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "銃",
+    "meaning": "gun; rifle; small arms",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "銃",
+        "reading": "じゅう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "銅貨",
+    "meaning": "copper coin",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "銅貨",
+        "reading": "どうか"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "鍋",
+    "meaning": "pan; pot; saucepan",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "鍋",
+        "reading": "なべ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "鎖",
+    "meaning": "chain; chains",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "鎖",
+        "reading": "くさり"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "鐘",
+    "meaning": "bell (often a large hanging bell); chime",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "鐘",
+        "reading": "かね"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "開始",
+    "meaning": "start; commencement; beginning; initiation",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "開始",
+        "reading": "かいし"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "間違い",
+    "meaning": "mistake; error; blunder",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "間違い",
+        "reading": "まちがい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "間隔",
+    "meaning": "space; interval",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "間隔",
+        "reading": "かんかく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "関心",
+    "meaning": "concern; interest",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "関心",
+        "reading": "かんしん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "関連",
+    "meaning": "relation; connection; relevance",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "関連",
+        "reading": "かんれん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "降伏",
+    "meaning": "surrender; capitulation; submission",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "降伏",
+        "reading": "こうふく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "陰",
+    "meaning": "shade; shadow",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "陰",
+        "reading": "かげ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "陸",
+    "meaning": "land; shore",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "陸",
+        "reading": "りく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "隊",
+    "meaning": "party; group; crew; team; body",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "隊",
+        "reading": "たい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "際",
+    "meaning": "occasion; time; circumstances; (in) case (of); when",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "際",
+        "reading": "さい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "障害",
+    "meaning": "obstacle; impediment; hindrance; barrier; difficulty",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "障害",
+        "reading": "しょうがい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "集まり",
+    "meaning": "gathering; meeting; assembly; collection; attendance",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "集まり",
+        "reading": "あつまり"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "集中",
+    "meaning": "concentration (on a task); focusing one's attention",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "集中",
+        "reading": "しゅうちゅう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "集団",
+    "meaning": "group; mass",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "集団",
+        "reading": "しゅうだん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "離婚",
+    "meaning": "divorce",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "離婚",
+        "reading": "りこん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "難",
+    "meaning": "difficulty; trouble; hardship; shortage",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "難",
+        "reading": "なん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "雰囲気",
+    "meaning": "atmosphere; mood; ambience; ambiance; aura; feel",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "雰囲気",
+        "reading": "ふんいき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "雷",
+    "meaning": "lightning; thunder; thunderbolt",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "雷",
+        "reading": "かみなり"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "電子",
+    "meaning": "electron",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "電子",
+        "reading": "でんし"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "需要",
+    "meaning": "demand; request",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "需要",
+        "reading": "じゅよう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "霜",
+    "meaning": "frost",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "霜",
+        "reading": "しも"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "霧",
+    "meaning": "fog; mist",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "霧",
+        "reading": "きり"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "青年",
+    "meaning": "youth; young man",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "青年",
+        "reading": "せいねん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "非常",
+    "meaning": "emergency",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "非常",
+        "reading": "ひじょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "面",
+    "meaning": "face; mug; often derog. or vulg.; face; visage",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "面",
+        "reading": "つら"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "面接",
+    "meaning": "interview (e.g. for a job)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "面接",
+        "reading": "めんせつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "革",
+    "meaning": "leather",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "革",
+        "reading": "かわ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "音",
+    "meaning": "sound; tone; note; ring; chirp",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "音",
+        "reading": "ね"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "順",
+    "meaning": "order; turn; sorting",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "順",
+        "reading": "じゅん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "順番",
+    "meaning": "order; turn",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "順番",
+        "reading": "じゅんばん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "頬",
+    "meaning": "cheek (of the face)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "頬",
+        "reading": "ほお"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "頭痛",
+    "meaning": "headache",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "頭痛",
+        "reading": "ずつう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "題",
+    "meaning": "title; subject; theme; topic",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "題",
+        "reading": "だい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "題名",
+    "meaning": "title; caption; heading",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "題名",
+        "reading": "だいめい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "額",
+    "meaning": "(picture) frame; framed picture",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "額",
+        "reading": "がく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "願い",
+    "meaning": "desire; wish; hope",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "願い",
+        "reading": "ねがい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "飛行",
+    "meaning": "flight; flying; aviation",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "飛行",
+        "reading": "ひこう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "食品",
+    "meaning": "food; food products; foodstuffs",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "食品",
+        "reading": "しょくひん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "食料",
+    "meaning": "food",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "食料",
+        "reading": "しょくりょう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "食欲",
+    "meaning": "appetite (for food)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "食欲",
+        "reading": "しょくよく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "食物",
+    "meaning": "food; foodstuff",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "食物",
+        "reading": "しょくもつ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "食糧",
+    "meaning": "food (esp. staple food such as rice or wheat); provisions; rations; food supply",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "食糧",
+        "reading": "しょくりょう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "飯",
+    "meaning": "cooked rice",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "飯",
+        "reading": "めし"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "飾り",
+    "meaning": "decoration; ornament; trimmings",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "飾り",
+        "reading": "かざり"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
     "word": "餌",
-    "meaning": "feed; bait",
+    "meaning": "(animal) feed; fodder; pet food",
     "level": "N3",
     "category": "noun",
     "parts": [
@@ -18088,17 +15690,245 @@ window.questionData_N3_nouns = [
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "発車",
-    "meaning": "departure of a vehicle",
+    "word": "首相",
+    "meaning": "prime minister; chancellor (Germany, Austria, etc.); premier",
     "level": "N3",
     "category": "noun",
     "parts": [
       {
-        "kanji": "発車",
-        "reading": "はっしゃ"
+        "kanji": "首相",
+        "reading": "しゅしょう"
       }
     ],
-    "difficulty": "hard",
+    "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "首都",
+    "meaning": "capital (city); metropolis",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "首都",
+        "reading": "しゅと"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "香り",
+    "meaning": "aroma; fragrance; scent; smell",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "香り",
+        "reading": "かおり"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "馬",
+    "meaning": "horse",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "馬",
+        "reading": "うま"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "馬鹿",
+    "meaning": "idiot; moron; fool",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "馬鹿",
+        "reading": "ばか"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "駐車",
+    "meaning": "parking (a vehicle)",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "駐車",
+        "reading": "ちゅうしゃ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "騒ぎ",
+    "meaning": "uproar; disturbance",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "騒ぎ",
+        "reading": "さわぎ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "騒音",
+    "meaning": "noise; din",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "騒音",
+        "reading": "そうおん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "驚き",
+    "meaning": "surprise; astonishment; wonder; amazement",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "驚き",
+        "reading": "おどろき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "骨",
+    "meaning": "knack; skill; trick; secret; know-how; the ropes",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "骨",
+        "reading": "こつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "骨折",
+    "meaning": "bone fracture",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "骨折",
+        "reading": "こっせつ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "髪の毛",
+    "meaning": "hair (on the head); (a) hair",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "髪の",
+        "reading": "かみの"
+      },
+      {
+        "kanji": "毛",
+        "reading": "け"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "鬼",
+    "meaning": "ogre; demon; oni",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "鬼",
+        "reading": "おに"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "魅力",
+    "meaning": "charm; fascination; glamour; glamor; attraction; appeal",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "魅力",
+        "reading": "みりょく"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "魚",
+    "meaning": "fish",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "魚",
+        "reading": "さかな"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "黒板",
+    "meaning": "blackboard",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "黒板",
+        "reading": "こくばん"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "鼠",
+    "meaning": "mouse; rat",
+    "level": "N3",
+    "category": "noun",
+    "parts": [
+      {
+        "kanji": "鼠",
+        "reading": "ねず"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
   }
 ];

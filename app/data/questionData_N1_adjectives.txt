@@ -1,127 +1,991 @@
 window.questionData_N1_adjectives = [
   {
-    "word": "可愛がる",
-    "meaning": "to love; to be affectionate",
+    "word": "いい加減",
+    "meaning": "irresponsible; perfunctory; careless",
     "level": "N1",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "可愛",
-        "reading": "かわい"
+        "kanji": "いい",
+        "reading": "いい"
       },
       {
-        "kanji": "がる",
-        "reading": "がる"
+        "kanji": "加減",
+        "reading": "かげん"
       }
     ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "喧しい",
-    "meaning": "noisy; strict; fussy",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "喧しい",
-        "reading": "やかましい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "馬鹿馬鹿しい",
-    "meaning": "stupid",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "馬鹿馬鹿しい",
-        "reading": "ばかばかしい"
-      }
-    ],
-    "difficulty": "hard",
+    "difficulty": "medium",
     "clue": "Mixed reading (Jūbako / Yutō)"
   },
   {
-    "word": "五月蝿い",
-    "meaning": "noisy; loud; fussy",
+    "word": "つかの間",
+    "meaning": "moment; brief space of time",
     "level": "N1",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "五月蝿",
-        "reading": "うるさ"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "酷い",
-    "meaning": "cruel; awful; severe; very bad; serious; terrible; heavy; violent",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "酷い",
-        "reading": "ひどい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "良い",
-    "meaning": "good",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "良い",
-        "reading": "よい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "名高い",
-    "meaning": "famous; celebrated; well-known",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "名高い",
-        "reading": "なだかい"
+        "kanji": "つかの間",
+        "reading": "つかのま"
       }
     ],
     "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "長",
-    "meaning": "chief; head",
+    "word": "一切",
+    "meaning": "all; everything; entirety; the whole",
     "level": "N1",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "長",
-        "reading": "なが"
+        "kanji": "一切",
+        "reading": "いっさい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "一律",
+    "meaning": "uniform; even; across-the-board; equal",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "一律",
+        "reading": "いちりつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "一様",
+    "meaning": "uniform; equal; even; the same; identical",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "一様",
+        "reading": "いちよう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "一連",
+    "meaning": "series; chain; sequence",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "一連",
+        "reading": "いちれん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "万能",
+    "meaning": "all-purpose; utility; universal",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "万能",
+        "reading": "ばんのう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "上位",
+    "meaning": "superior (in rank); top; ranking",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "上位",
+        "reading": "じょうい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "上昇",
+    "meaning": "rising; ascending; climbing",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "上昇",
+        "reading": "じょうしょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "不可欠",
+    "meaning": "indispensable; essential",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "不可欠",
+        "reading": "ふかけつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "不吉",
+    "meaning": "ominous; sinister; unlucky; inauspicious",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "不吉",
+        "reading": "ふきつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "不在",
+    "meaning": "absence",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "不在",
+        "reading": "ふざい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "不審",
+    "meaning": "doubt; suspicion; question; strangeness",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "不審",
+        "reading": "ふしん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "不当",
+    "meaning": "unfair; unjust; wrongful; improper; unreasonable; unwarranted",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "不当",
+        "reading": "ふとう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "不意",
+    "meaning": "sudden; abrupt; unexpected; unforeseen",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "不意",
+        "reading": "ふい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "不振",
+    "meaning": "dullness; slump; stagnation; inactivity; depression",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "不振",
+        "reading": "ふしん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "不明",
+    "meaning": "unclear; indistinct; uncertain; ambiguous",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "不明",
+        "reading": "ふめい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "不景気",
+    "meaning": "economic slump; hard times; depression; recession",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "不景気",
+        "reading": "ふけいき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Mixed reading (Jūbako / Yutō)"
+  },
+  {
+    "word": "不服",
+    "meaning": "dissatisfaction; discontent; disapproval; objection; complaint; protest",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "不服",
+        "reading": "ふふく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "不良",
+    "meaning": "bad; poor; inferior; defective",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "不良",
+        "reading": "ふりょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "不評",
+    "meaning": "bad reputation; poor reception; unpopularity; disrepute",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "不評",
+        "reading": "ふひょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "不調",
+    "meaning": "bad condition; poor condition; disorder; slump; being out of form",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "不調",
+        "reading": "ふちょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "不順",
+    "meaning": "irregular; unseasonable; changeable; unsettled; abnormal",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "不順",
+        "reading": "ふじゅん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "丸々",
+    "meaning": "plump; rotund; chubby",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "丸々",
+        "reading": "まるまる"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
+    "word": "主",
+    "meaning": "chief; main; principal; important",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "主",
+        "reading": "おも"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "久しい",
+    "meaning": "long (time that has passed); old (story)",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "久しい",
+        "reading": "ひさしい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "乏しい",
+    "meaning": "meagre; meager; scarce; limited; destitute; hard up",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "乏しい",
+        "reading": "とぼしい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "予て",
+    "meaning": "previously; already; for some time; for quite a while",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "予て",
+        "reading": "かねて"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "事前",
+    "meaning": "prior; beforehand; in advance; before the fact; ex ante",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "事前",
+        "reading": "じぜん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "交互",
+    "meaning": "alternate; alternating",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "交互",
+        "reading": "こうご"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "人柄",
+    "meaning": "personality; character; personal appearance; gentility",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "人柄",
+        "reading": "ひとがら"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "他方",
+    "meaning": "one (esp. of two); the other; one way; the other way; one direction; the other direction",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "他方",
+        "reading": "たほう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "代用",
+    "meaning": "substitution",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "代用",
+        "reading": "だいよう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "任命",
+    "meaning": "appointment; nomination; ordination; commission; designation",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "任命",
+        "reading": "にんめい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "伝説",
+    "meaning": "legend; folklore; tradition",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "伝説",
+        "reading": "でんせつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "何気ない",
+    "meaning": "casual; unconcerned; nonchalant; indifferent; offhand",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "何気ない",
+        "reading": "なにげない"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "余暇",
+    "meaning": "leisure; leisure time; spare time",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "余暇",
+        "reading": "よか"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "余程",
+    "meaning": "very; greatly; much; to a large extent; quite",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "余程",
+        "reading": "よほど"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "促進",
+    "meaning": "promotion; acceleration; encouragement; facilitation; spurring on",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "促進",
+        "reading": "そくしん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "個別",
+    "meaning": "individual; separate; personal; case-by-case",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "個別",
+        "reading": "こべつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "倹約",
+    "meaning": "thrift; economy; frugality",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "倹約",
+        "reading": "けんやく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "健やか",
+    "meaning": "vigorous; healthy; sound",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "健やか",
+        "reading": "すこやか"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "健全",
+    "meaning": "healthy; sound; wholesome",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "健全",
+        "reading": "けんぜん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "健在",
+    "meaning": "in good health; alive and well; going strong",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "健在",
+        "reading": "けんざい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "偽造",
+    "meaning": "forgery; counterfeiting; fabrication; falsification",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "偽造",
+        "reading": "ぎぞう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "傍ら",
+    "meaning": "side; edge; beside; besides; nearby",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "傍ら",
+        "reading": "かたわら"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "優位",
+    "meaning": "predominance; superiority; ascendancy; advantage; supremacy",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "優位",
+        "reading": "ゆうい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "優先",
+    "meaning": "preference; priority; precedence",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "優先",
+        "reading": "ゆうせん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "優勢",
+    "meaning": "superiority; superior power; predominance; preponderance",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "優勢",
+        "reading": "ゆうせい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "優美",
+    "meaning": "grace; refinement; elegance; daintiness",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "優美",
+        "reading": "ゆうび"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "先天的",
+    "meaning": "inborn; innate; inherent; congenital; hereditary",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "先天的",
+        "reading": "せんてんてき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "全盛",
+    "meaning": "height of prosperity",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "全盛",
+        "reading": "ぜんせい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "公然",
+    "meaning": "open; public; official; overt",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "公然",
+        "reading": "こうぜん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "公認",
+    "meaning": "official recognition; official approval; certification; authorization; authorisation",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "公認",
+        "reading": "こうにん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "共働き",
+    "meaning": "(husband and wife) both working; dual income",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "共働き",
+        "reading": "ともばたらき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "共稼ぎ",
+    "meaning": "(husband and wife) earning a living together",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "共稼ぎ",
+        "reading": "ともかせぎ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "兼用",
+    "meaning": "multi-use; combined use; combination; serving two purposes",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "兼用",
+        "reading": "けんよう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "内心",
+    "meaning": "inner thoughts; real intention; inmost heart; one's mind",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "内心",
+        "reading": "ないしん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "内緒",
+    "meaning": "secrecy; confidentiality; privacy; secret",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "内緒",
+        "reading": "ないしょ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "内蔵",
+    "meaning": "internal (e.g. disk); built-in; equipped (with)",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "内蔵",
+        "reading": "ないぞう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "内部",
+    "meaning": "interior; inside; internal",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "内部",
+        "reading": "ないぶ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "内陸",
+    "meaning": "inland",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "内陸",
+        "reading": "ないりく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "円満",
+    "meaning": "harmonious; peaceful; happy; amicable; smooth; free from trouble",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "円満",
+        "reading": "えんまん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "円滑",
+    "meaning": "smooth; undisturbed; uninterrupted; harmonious",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "円滑",
+        "reading": "えんかつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "再現",
+    "meaning": "reappearance; reemergence; return; revival",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "再現",
+        "reading": "さいげん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "冷淡",
+    "meaning": "cool; indifferent; apathetic; half-hearted",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "冷淡",
+        "reading": "れいたん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "冷酷",
+    "meaning": "cruelty; coldheartedness; relentless; ruthless",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "冷酷",
+        "reading": "れいこく"
+      }
+    ],
+    "difficulty": "hard",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "几帳面",
+    "meaning": "methodical; precise; meticulous; scrupulous; regular; punctual",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "几帳面",
+        "reading": "きちょうめん"
+      }
+    ],
+    "difficulty": "hard",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "凶作",
+    "meaning": "bad harvest; poor crop",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "凶作",
+        "reading": "きょうさく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "分担",
+    "meaning": "taking on one's share (e.g. of work); dividing (work, expenses, etc.) between; apportionment; allotment; allocation; assignment",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "分担",
+        "reading": "ぶんたん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
     "word": "切ない",
-    "meaning": "painful; trying; oppressive; suffocating",
+    "meaning": "painful; heartrending; trying",
     "level": "N1",
     "category": "adjective",
     "parts": [
@@ -131,241 +995,837 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Onyomi (Chinese reading)"
-  },
-  {
-    "word": "何気ない",
-    "meaning": "casual; unconcerned",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "何気ない",
-        "reading": "なにげない"
-      }
-    ],
-    "difficulty": "hard",
     "clue": "Mixed reading (Jūbako / Yutō)"
   },
   {
-    "word": "難い",
-    "meaning": "difficult; hard",
+    "word": "切実",
+    "meaning": "earnest; sincere; acute; keen; fervent",
     "level": "N1",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "難い",
-        "reading": "かたい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "若し",
-    "meaning": "if; in case; supposing",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "若し",
-        "reading": "わかし"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "慌ただしい",
-    "meaning": "busy; hurried; confused; flurried",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "慌ただしい",
-        "reading": "あわただしい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "久しい",
-    "meaning": "long; long-continued; old (story)",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "久しい",
-        "reading": "ひさしい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "荒っぽい",
-    "meaning": "rough; rude",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "荒っぽい",
-        "reading": "あらっぽい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "生温い",
-    "meaning": "lukewarm; halfhearted",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "生温",
-        "reading": "なまぬる"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "清々しい",
-    "meaning": "fresh; refreshing",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "清々しい",
-        "reading": "すがすがしい"
+        "kanji": "切実",
+        "reading": "せつじつ"
       }
     ],
     "difficulty": "medium",
-    "clue": "Special or Irregular reading"
+    "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "馴れ馴れしい",
-    "meaning": "over-familiar",
+    "word": "勇敢",
+    "meaning": "brave; courageous; gallant; valiant; heroic",
     "level": "N1",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "馴れ",
-        "reading": "なれ"
-      },
-      {
-        "kanji": "馴れしい",
-        "reading": "なれしい"
+        "kanji": "勇敢",
+        "reading": "ゆうかん"
       }
     ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "明るい",
-    "meaning": "bright; cheerful",
+    "word": "動的",
+    "meaning": "dynamic; kinetic",
     "level": "N1",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "明るい",
-        "reading": "あかるい"
+        "kanji": "動的",
+        "reading": "どうてき"
       }
     ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "悪",
-    "meaning": "evil; wickedness",
+    "word": "勝手",
+    "meaning": "one's own convenience; one's way; selfishness",
     "level": "N1",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "悪",
-        "reading": "わる"
+        "kanji": "勝手",
+        "reading": "かって"
       }
     ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "待ち遠しい",
-    "meaning": "looking forward to",
+    "word": "勤勉",
+    "meaning": "diligent; hard-working; industrious",
     "level": "N1",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "待ち",
-        "reading": "まち"
-      },
+        "kanji": "勤勉",
+        "reading": "きんべん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "勧告",
+    "meaning": "advice; counsel; remonstrance; recommendation",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
       {
-        "kanji": "遠しい",
-        "reading": "どおしい"
+        "kanji": "勧告",
+        "reading": "かんこく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "半端",
+    "meaning": "remnant; fragment; incomplete set; incompleteness",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "半端",
+        "reading": "はんぱ"
       }
     ],
     "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "相応しい",
-    "meaning": "appropriate",
+    "word": "卑しい",
+    "meaning": "lowborn; humble; lowly",
     "level": "N1",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "相応",
-        "reading": "ふさわ"
-      },
-      {
-        "kanji": "しい",
-        "reading": "しい"
+        "kanji": "卑しい",
+        "reading": "いやしい"
       }
     ],
     "difficulty": "medium",
-    "clue": "Special or Irregular reading"
+    "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "可愛い",
-    "meaning": "pretty; cute; lovely; charming; dear; darling; pet",
+    "word": "単一",
+    "meaning": "single; simple; sole; individual; unitary",
     "level": "N1",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "可愛",
-        "reading": "かわい"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "単一",
+        "reading": "たんいつ"
       }
     ],
-    "difficulty": "easy",
-    "clue": "Special or Irregular reading"
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "心細い",
-    "meaning": "helpless; forlorn; hopeless; unpromising; lonely; discouraging; disheartening",
+    "word": "単独",
+    "meaning": "sole; single; solo",
     "level": "N1",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "心細",
-        "reading": "こころぼそ"
-      },
+        "kanji": "単独",
+        "reading": "たんどく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "単調",
+    "meaning": "monotony; monotone; dullness",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
       {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "単調",
+        "reading": "たんちょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "原作",
+    "meaning": "original work",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "原作",
+        "reading": "げんさく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "原型",
+    "meaning": "prototype; model; pattern; archetypal",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "原型",
+        "reading": "げんけい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "厳か",
+    "meaning": "solemn (ceremony, atmosphere, etc.); austere; grave; majestic; dignified; stately",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "厳か",
+        "reading": "おごそか"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Mixed reading (Jūbako / Yutō)"
+  },
+  {
+    "word": "厳密",
+    "meaning": "strict; close; precise; scrupulous",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "厳密",
+        "reading": "げんみつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "受身",
+    "meaning": "the defensive",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "受身",
+        "reading": "うけみ"
       }
     ],
     "difficulty": "hard",
-    "clue": "Special or Irregular reading"
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "口述",
+    "meaning": "dictation; verbal statement",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "口述",
+        "reading": "こうじゅつ"
+      }
+    ],
+    "difficulty": "hard",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "口頭",
+    "meaning": "oral; verbal; spoken; parol",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "口頭",
+        "reading": "こうとう"
+      }
+    ],
+    "difficulty": "hard",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "古代",
+    "meaning": "ancient times; distant past; antiquity",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "古代",
+        "reading": "こだい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "台無し",
+    "meaning": "spoiled; spoilt; ruined; wasted (chance, etc.); messed up; destroyed",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "台無し",
+        "reading": "だいなし"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "各種",
+    "meaning": "every kind; all sorts",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "各種",
+        "reading": "かくしゅ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "合成",
+    "meaning": "composition; synthesis; compounding; combining",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "合成",
+        "reading": "ごうせい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "合間",
+    "meaning": "interval; break; pause; spare moment",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "合間",
+        "reading": "あいま"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "同い年",
+    "meaning": "the same age",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "同い",
+        "reading": "おない"
+      },
+      {
+        "kanji": "年",
+        "reading": "どし"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "同封",
+    "meaning": "enclosing (e.g. with a letter)",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "同封",
+        "reading": "どうふう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "同等",
+    "meaning": "equality; equal; same rights; same rank; equivalence",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "同等",
+        "reading": "どうとう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "名誉",
+    "meaning": "honor; honour; credit; glory; fame; distinction",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "名誉",
+        "reading": "めいよ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "名高い",
+    "meaning": "famous; noted; renowned; celebrated; well-known",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "名高い",
+        "reading": "なだかい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Mixed reading (Jūbako / Yutō)"
+  },
+  {
+    "word": "呆気ない",
+    "meaning": "unsatisfying; disappointing; abrupt; not enough; too quick; too short",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "呆気ない",
+        "reading": "あっけない"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Mixed reading (Jūbako / Yutō)"
+  },
+  {
+    "word": "呆然",
+    "meaning": "dumbfounded; overcome with surprise; in blank amazement; in a daze",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "呆然",
+        "reading": "ぼうぜん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "味わい",
+    "meaning": "flavour; flavor; taste",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "味わい",
+        "reading": "あじわい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "和やか",
+    "meaning": "mild; calm; gentle; quiet; congenial; amicable",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "和やか",
+        "reading": "なごやか"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "善良",
+    "meaning": "good (person, nature, etc.); good-natured; virtuous; honest",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "善良",
+        "reading": "ぜんりょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "回覧",
+    "meaning": "circulation (esp. documents); sending round",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "回覧",
+        "reading": "かいらん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "固有",
+    "meaning": "characteristic; traditional; peculiar; inherent; native; eigen-",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "固有",
+        "reading": "こゆう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "国定",
+    "meaning": "state-sponsored; national",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "国定",
+        "reading": "こくてい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "国有",
+    "meaning": "national ownership; state ownership; government ownership",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "国有",
+        "reading": "こくゆう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "国産",
+    "meaning": "domestically produced; domestic; Japanese-made",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "国産",
+        "reading": "こくさん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "基金",
+    "meaning": "fund; foundation",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "基金",
+        "reading": "ききん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "堂々",
+    "meaning": "magnificent; grand; impressive; dignified; majestic; imposing",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "堂々",
+        "reading": "どうどう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "増し",
+    "meaning": "better; preferable; less objectionable; least-worst",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "増し",
+        "reading": "まし"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "壮大",
+    "meaning": "magnificent; grand; majestic; splendid",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "壮大",
+        "reading": "そうだい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "外来",
+    "meaning": "foreign; imported",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "外来",
+        "reading": "がいらい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "多忙",
+    "meaning": "being very busy; busyness",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "多忙",
+        "reading": "たぼう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "多様",
+    "meaning": "diverse; varied",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "多様",
+        "reading": "たよう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "大幅",
+    "meaning": "big; large; drastic; substantial",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "大幅",
+        "reading": "おおはば"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "大方",
+    "meaning": "large part; greater part; majority",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "大方",
+        "reading": "おおかた"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "大柄",
+    "meaning": "arrogant; haughty; insolent",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "大柄",
+        "reading": "おおへい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "大水",
+    "meaning": "flood",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "大水",
+        "reading": "おおみず"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "大胆",
+    "meaning": "bold; daring; audacious",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "大胆",
+        "reading": "だいたん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "大衆",
+    "meaning": "general public; the masses",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "大衆",
+        "reading": "たいしゅう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "大部",
+    "meaning": "lengthy (of a book, etc.); voluminous",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "大部",
+        "reading": "たいぶ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "好ましい",
+    "meaning": "nice; likeable; desirable",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "好ましい",
+        "reading": "このましい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "好評",
+    "meaning": "favorable reception; good reputation; popularity",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "好評",
+        "reading": "こうひょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "好調",
+    "meaning": "favourable; favorable; promising; satisfactory; in good shape",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "好調",
+        "reading": "こうちょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "婉曲",
+    "meaning": "euphemistic; circumlocutory; roundabout; indirect",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "婉曲",
+        "reading": "えんきょく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "孤児",
+    "meaning": "orphan",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "孤児",
+        "reading": "こじ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "孤独",
+    "meaning": "solitude; loneliness; isolation",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "孤独",
+        "reading": "こどく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "守備",
+    "meaning": "defense; defence",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "守備",
+        "reading": "しゅび"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
   },
   {
     "word": "安っぽい",
@@ -382,294 +1842,134 @@ window.questionData_N1_adjectives = [
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "煙たい",
-    "meaning": "smoky; feeling awkward",
+    "word": "安静",
+    "meaning": "rest; quiet; repose",
     "level": "N1",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "煙たい",
-        "reading": "けむたい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "平たい",
-    "meaning": "flat; even; level; simple; plain",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "平たい",
-        "reading": "ひらたい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "容易い",
-    "meaning": "easy; simple; light",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "容易",
-        "reading": "たやす"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "丸っきり",
-    "meaning": "completely; perfectly; just as if",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "丸っきり",
-        "reading": "まるっきり"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "馬鹿らしい",
-    "meaning": "absurd",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "馬鹿らしい",
-        "reading": "ばからしい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "逞しい",
-    "meaning": "burly; strong; sturdy",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "逞しい",
-        "reading": "たくましい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "面白い",
-    "meaning": "interesting; amusing",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "面白い",
-        "reading": "おもしろい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "渋い",
-    "meaning": "tasteful (clothing); cool; an aura of refined masculinity; astringent; sullen; bitter (taste)",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "渋い",
-        "reading": "しぶい"
+        "kanji": "安静",
+        "reading": "あんせい"
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "悪い",
-    "meaning": "hateful; abominable; poor-looking",
+    "word": "客観",
+    "meaning": "objectivity; objective; object (philosophical)",
     "level": "N1",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "悪い",
-        "reading": "わるい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "空しい",
-    "meaning": "vacant; futile; vain; void; empty; ineffective; lifeless",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "空しい",
-        "reading": "むなしい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "美味しい",
-    "meaning": "delicious; tasty",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "美味",
-        "reading": "おい"
-      },
-      {
-        "kanji": "しい",
-        "reading": "しい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "易い",
-    "meaning": "easy",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "易い",
-        "reading": "やすい"
+        "kanji": "客観",
+        "reading": "きゃっかん"
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "華々しい",
-    "meaning": "brilliant; magnificent; spectacular",
+    "word": "密か",
+    "meaning": "secret; private; surreptitious",
     "level": "N1",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "華々しい",
-        "reading": "はなばなしい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "明くる",
-    "meaning": "next; following",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "明くる",
-        "reading": "あかくる"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "可笑しい",
-    "meaning": "strange; funny; amusing; ridiculous",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "可笑",
-        "reading": "おか"
-      },
-      {
-        "kanji": "しい",
-        "reading": "しい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "浅ましい",
-    "meaning": "wretched; miserable; shameful; mean; despicable; abject",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "浅ましい",
-        "reading": "あさましい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "物足りない",
-    "meaning": "unsatisfied; unsatisfactory",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "物足",
-        "reading": "ものた"
-      },
-      {
-        "kanji": "りない",
-        "reading": "りない"
+        "kanji": "密か",
+        "reading": "ひそか"
       }
     ],
     "difficulty": "medium",
-    "clue": "Special or Irregular reading"
+    "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "鬱陶しい",
-    "meaning": "gloomy; depressing",
+    "word": "密接",
+    "meaning": "close (relationship, connection, etc.); intimate; near",
     "level": "N1",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "鬱陶しい",
-        "reading": "うっとうしい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)"
-  },
-  {
-    "word": "不味い",
-    "meaning": "unappetising; unpleasant (taste appearance situation); ugly; unskilful; awkward; bungling; unwise; untime",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "不味",
-        "reading": "まず"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "密接",
+        "reading": "みっせつ"
       }
     ],
     "difficulty": "medium",
-    "clue": "Special or Irregular reading"
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "寛容",
+    "meaning": "tolerance; open-mindedness; forbearance; generosity; magnanimity",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "寛容",
+        "reading": "かんよう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "対等",
+    "meaning": "equality (esp. of status); equal footing; equal terms",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "対等",
+        "reading": "たいとう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "封建",
+    "meaning": "feudalistic",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "封建",
+        "reading": "ほうけん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "専ら",
+    "meaning": "wholly; solely; entirely; exclusively; devotedly; fixedly",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "専ら",
+        "reading": "もっぱら"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "専用",
+    "meaning": "(one's) exclusive use; private use; personal use",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "専用",
+        "reading": "せんよう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
   },
   {
     "word": "尊い",
-    "meaning": "precious; valuable; priceless; noble; exalted; sacred",
+    "meaning": "precious; valuable; priceless",
     "level": "N1",
     "category": "adjective",
     "parts": [
@@ -682,32 +1982,246 @@ window.questionData_N1_adjectives = [
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "貴い",
-    "meaning": "precious; valuable; priceless; noble; exalted; sacred",
+    "word": "小柄",
+    "meaning": "small build; small stature; petite; large build",
     "level": "N1",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "貴い",
-        "reading": "とうとい"
+        "kanji": "小柄",
+        "reading": "こがら"
       }
     ],
-    "difficulty": "hard",
+    "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "甘い",
-    "meaning": "delicious",
+    "word": "左利き",
+    "meaning": "left-handedness; left-handed person; left-hander",
     "level": "N1",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "甘い",
-        "reading": "あまい"
+        "kanji": "左利き",
+        "reading": "ひだりきき"
       }
     ],
-    "difficulty": "easy",
+    "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "巧み",
+    "meaning": "skillful; adroit; dexterous; masterful; clever; ingenious",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "巧み",
+        "reading": "たくみ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "巧妙",
+    "meaning": "ingenious; skillful; clever; deft",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "巧妙",
+        "reading": "こうみょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "平たい",
+    "meaning": "flat; even; level",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "平たい",
+        "reading": "ひらたい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Mixed reading (Jūbako / Yutō)"
+  },
+  {
+    "word": "平常",
+    "meaning": "normal; usual; ordinary; everyday",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "平常",
+        "reading": "へいじょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "年長",
+    "meaning": "senior; older",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "年長",
+        "reading": "ねんちょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Mixed reading (Jūbako / Yutō)"
+  },
+  {
+    "word": "幹線",
+    "meaning": "main line; trunk line",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "幹線",
+        "reading": "かんせん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "幾多",
+    "meaning": "many; numerous",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "幾多",
+        "reading": "いくた"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "座標",
+    "meaning": "coordinate; coordinates",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "座標",
+        "reading": "ざひょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "弁論",
+    "meaning": "discussion; debate; argument",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "弁論",
+        "reading": "べんろん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "強烈",
+    "meaning": "strong; intense; severe",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "強烈",
+        "reading": "きょうれつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "強硬",
+    "meaning": "firm; strong; unbending; unyielding; uncompromising; stubborn",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "強硬",
+        "reading": "きょうこう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "待ち遠しい",
+    "meaning": "longed-for; anxiously awaited",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "待ち",
+        "reading": "まち"
+      },
+      {
+        "kanji": "遠しい",
+        "reading": "どおしい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Mixed reading (Jūbako / Yutō)"
+  },
+  {
+    "word": "徒歩",
+    "meaning": "walking; going on foot",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "徒歩",
+        "reading": "とほ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "微か",
+    "meaning": "faint; dim; weak; slight; vague; indistinct",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "微か",
+        "reading": "かすか"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "微量",
+    "meaning": "minuscule amount; extremely small quantity",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "微量",
+        "reading": "びりょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
   },
   {
     "word": "心強い",
@@ -716,34 +2230,72 @@ window.questionData_N1_adjectives = [
     "category": "adjective",
     "parts": [
       {
-        "kanji": "心強",
-        "reading": "こころづよ"
-      },
-      {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "心強い",
+        "reading": "こころづよい"
       }
     ],
     "difficulty": "medium",
-    "clue": "Special or Irregular reading"
+    "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "卑しい",
-    "meaning": "greedy; vulgar; shabby; humble; base; mean; vile",
+    "word": "心細い",
+    "meaning": "helpless; forlorn; hopeless; unpromising; lonely; discouraging",
     "level": "N1",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "卑しい",
-        "reading": "いやしい"
+        "kanji": "心細い",
+        "reading": "こころぼそい"
       }
     ],
     "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Special or Irregular reading"
+  },
+  {
+    "word": "必修",
+    "meaning": "required (subject)",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "必修",
+        "reading": "ひっしゅう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "必然",
+    "meaning": "inevitable; necessary; certain; sure",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "必然",
+        "reading": "ひつぜん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "応急",
+    "meaning": "emergency; first-aid",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "応急",
+        "reading": "おうきゅう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
   },
   {
     "word": "快い",
-    "meaning": "pleasant; agreeable",
+    "meaning": "pleasant; agreeable; comfortable; refreshing",
     "level": "N1",
     "category": "adjective",
     "parts": [
@@ -753,253 +2305,1389 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Special or Irregular reading"
   },
   {
-    "word": "乏しい",
-    "meaning": "meagre; scarce; limited; destitute; hard up; scanty; poor",
+    "word": "念願",
+    "meaning": "one's heart's desire; one's dearest wish",
     "level": "N1",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "乏しい",
-        "reading": "とぼしい"
+        "kanji": "念願",
+        "reading": "ねんがん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "思考",
+    "meaning": "thought; consideration; thinking",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "思考",
+        "reading": "しこう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "怠慢",
+    "meaning": "negligence; neglect; carelessness; procrastination",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "怠慢",
+        "reading": "たいまん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "恋愛",
+    "meaning": "love; love-making; passion; emotion; affections",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "恋愛",
+        "reading": "れんあい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "悩ましい",
+    "meaning": "seductive; carnal; enchanting",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "悩ましい",
+        "reading": "なやましい"
       }
     ],
     "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "強いて",
-    "meaning": "by force",
+    "word": "悲惨",
+    "meaning": "disastrous; tragic; miserable; wretched; pitiful; woeful",
     "level": "N1",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "強いて",
-        "reading": "つよいて"
+        "kanji": "悲惨",
+        "reading": "ひさん"
       }
     ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "情け深い",
+    "word": "情深い",
     "meaning": "tender-hearted; compassionate",
     "level": "N1",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "情け",
-        "reading": "なさけ"
-      },
-      {
-        "kanji": "深い",
-        "reading": "ぶかい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "痒い",
-    "meaning": "itchy; itching",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "痒い",
-        "reading": "かゆい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "大人しい",
-    "meaning": "obedient; docile; quiet",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "大人",
-        "reading": "おとな"
-      },
-      {
-        "kanji": "しい",
-        "reading": "しい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "汚らわしい",
-    "meaning": "filthy; unfair",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "汚らわしい",
-        "reading": "けがらわしい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "好い",
-    "meaning": "good",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "好い",
-        "reading": "よい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "酸っぱい",
-    "meaning": "sour; acid",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "酸っぱい",
-        "reading": "すっぱい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "下らない",
-    "meaning": "good-for-nothing; stupid; trivial; worthless",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "下らない",
-        "reading": "くだらない"
+        "kanji": "情深い",
+        "reading": "なさけぶかい"
       }
     ],
     "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "重",
-    "meaning": "-fold; -ply",
+    "word": "情無い",
+    "meaning": "miserable; pitiable; shameful",
     "level": "N1",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "重",
-        "reading": "おも"
+        "kanji": "情無い",
+        "reading": "なさけない"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "情緒",
+    "meaning": "emotion; feeling",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "情緒",
+        "reading": "じょうちょ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "愚か",
+    "meaning": "foolish; stupid; silly",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "愚か",
+        "reading": "おろか"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "感無量",
+    "meaning": "deep emotion; being filled with emotion",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "感無量",
+        "reading": "かんむりょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "憂鬱",
+    "meaning": "depression; melancholy; dejection; gloom; despondency",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "憂鬱",
+        "reading": "ゆううつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "憧れ",
+    "meaning": "yearning; longing; aspiration; adoration; admiration",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "憧れ",
+        "reading": "あこがれ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "戦術",
+    "meaning": "tactics",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "戦術",
+        "reading": "せんじゅつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "所定",
+    "meaning": "prescribed; designated; appointed; fixed",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "所定",
+        "reading": "しょてい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "所属",
+    "meaning": "belonging to (a group, organization, etc.); affiliation (with); being attached to; being under the control of; serving (in the military, congress, etc.)",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "所属",
+        "reading": "しょぞく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "手回し",
+    "meaning": "turning by hand; hand-turned; hand-cranked",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "手回し",
+        "reading": "てまわし"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "手軽",
+    "meaning": "easy; simple; informal; offhand; cheap",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "手軽",
+        "reading": "てがる"
       }
     ],
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "図々しい",
-    "meaning": "impudent; shameless",
+    "word": "手近",
+    "meaning": "near; close by; within reach; handy",
     "level": "N1",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "図々しい",
-        "reading": "ずうずうしい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "眠たい",
-    "meaning": "sleepy",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "眠たい",
-        "reading": "ねむたい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "夥しい",
-    "meaning": "abundantly; innumerably",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "夥しい",
-        "reading": "おびただしい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "古",
-    "meaning": "antiquity; ancient times",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "古",
-        "reading": "ふる"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "可愛らしい",
-    "meaning": "lovely; sweet",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "可愛",
-        "reading": "かわい"
-      },
-      {
-        "kanji": "らしい",
-        "reading": "らしい"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "好ましい",
-    "meaning": "nice; likeable; desirable",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "好ましい",
-        "reading": "このましい"
+        "kanji": "手近",
+        "reading": "てぢか"
       }
     ],
     "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "素早い",
-    "meaning": "fast; quick; prompt; agile",
+    "word": "抗議",
+    "meaning": "protest; objection",
     "level": "N1",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "素早い",
-        "reading": "すばやい"
+        "kanji": "抗議",
+        "reading": "こうぎ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "折衷",
+    "meaning": "compromise; cross; blending; eclecticism",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "折衷",
+        "reading": "せっちゅう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "推測",
+    "meaning": "guess; conjecture",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "推測",
+        "reading": "すいそく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "揃い",
+    "meaning": "set; suit; uniform collection; matching items",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "揃い",
+        "reading": "そろい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "改訂",
+    "meaning": "revision (of text); alteration; change",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "改訂",
+        "reading": "かいてい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "敏感",
+    "meaning": "alert; aware; susceptible",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "敏感",
+        "reading": "びんかん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "整然",
+    "meaning": "orderly; regular; systematic; well-organized; well-organised; trim",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "整然",
+        "reading": "せいぜん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "断然",
+    "meaning": "firmly; flatly; resolutely; decisively; absolutely; definitely",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "断然",
+        "reading": "だんぜん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "新婚",
+    "meaning": "newly-wed; newly married",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "新婚",
+        "reading": "しんこん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "新築",
+    "meaning": "new building; new construction",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "新築",
+        "reading": "しんちく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "既婚",
+    "meaning": "married",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "既婚",
+        "reading": "きこん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "早急",
+    "meaning": "immediate; prompt; quick; rapid; urgent; pressing",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "早急",
+        "reading": "そうきゅう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "昆虫",
+    "meaning": "insect; bug",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "昆虫",
+        "reading": "こんちゅう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "明朗",
+    "meaning": "cheerful; bright",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "明朗",
+        "reading": "めいろう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "明白",
+    "meaning": "obvious; clear; plain; evident; apparent; explicit",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "明白",
+        "reading": "めいはく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "明瞭",
+    "meaning": "clear; plain; distinct; obvious; evident; articulate",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "明瞭",
+        "reading": "めいりょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "映写",
+    "meaning": "projection",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "映写",
+        "reading": "えいしゃ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "普遍",
+    "meaning": "universal; general; ubiquitous; omnipresent",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "普遍",
+        "reading": "ふへん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "最善",
+    "meaning": "the very best; utmost",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "最善",
+        "reading": "さいぜん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "有力",
+    "meaning": "influential; prominent; leading",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "有力",
+        "reading": "ゆうりょく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "有望",
+    "meaning": "promising; hopeful; full of promise",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "有望",
+        "reading": "ゆうぼう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "有益",
+    "meaning": "beneficial; profitable; useful; helpful; instructive",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "有益",
+        "reading": "ゆうえき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "望ましい",
+    "meaning": "desirable; hoped for; preferable; advisable",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "望ましい",
+        "reading": "のぞましい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "期末",
+    "meaning": "end of term",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "期末",
+        "reading": "きまつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "未婚",
+    "meaning": "unmarried; not yet married",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "未婚",
+        "reading": "みこん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "未定",
+    "meaning": "not yet fixed; undecided; pending; TBD",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "未定",
+        "reading": "みてい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "未熟",
+    "meaning": "unripe; green; immature",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "未熟",
+        "reading": "みじゅく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "未知",
+    "meaning": "not yet known; unknown; strange",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "未知",
+        "reading": "みち"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "未練",
+    "meaning": "lingering attachment; lingering affection; regret; reluctance; ruefulness",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "未練",
+        "reading": "みれん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "未開",
+    "meaning": "uncivilized; uncivilised; primitive; savage",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "未開",
+        "reading": "みかい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "本場",
+    "meaning": "home (of something); place famous for its ...; center (e.g. of manufacture); best place (for)",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "本場",
+        "reading": "ほんば"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "本格",
+    "meaning": "original method; original procedure; genuine way (of doing something)",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "本格",
+        "reading": "ほんかく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "本気",
+    "meaning": "seriousness; earnestness; truth; sanctity",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "本気",
+        "reading": "ほんき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "本能",
+    "meaning": "instinct",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "本能",
+        "reading": "ほんのう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "本質",
+    "meaning": "essence; true nature; substance; reality",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "本質",
+        "reading": "ほんしつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "来る",
+    "meaning": "next (e.g. \"next April\"); forthcoming; coming",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "来る",
+        "reading": "きたる"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "柔軟",
+    "meaning": "flexible; lithe; soft; pliable",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "柔軟",
+        "reading": "じゅうなん"
+      }
+    ],
+    "difficulty": "hard",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "極端",
+    "meaning": "extreme; extremity",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "極端",
+        "reading": "きょくたん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "模倣",
+    "meaning": "imitation; copying",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "模倣",
+        "reading": "もほう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "模型",
+    "meaning": "model; dummy; maquette",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "模型",
+        "reading": "もけい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "権力",
+    "meaning": "(political) power; authority; influence",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "権力",
+        "reading": "けんりょく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "欲深い",
+    "meaning": "greedy",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "欲深い",
+        "reading": "よくぶかい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Mixed reading (Jūbako / Yutō)"
+  },
+  {
+    "word": "正常",
+    "meaning": "normal; regular",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "正常",
+        "reading": "せいじょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "正当",
+    "meaning": "just; justifiable; right; due; proper; equitable",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "正当",
+        "reading": "せいとう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "残酷",
+    "meaning": "cruel; brutal; ruthless; merciless; inhuman",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "残酷",
+        "reading": "ざんこく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "民族",
+    "meaning": "people; race; nation; ethnic group; ethnos",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "民族",
+        "reading": "みんぞく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "気軽",
+    "meaning": "carefree; buoyant; lighthearted; sprightly",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "気軽",
+        "reading": "きがる"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "気障",
+    "meaning": "affected; smug; pompous; conceited; snobby; pretentious",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "気障",
+        "reading": "きざ"
+      }
+    ],
+    "difficulty": "hard",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "決算",
+    "meaning": "settlement of accounts; closing accounts; financial results; reporting (of accounts)",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "決算",
+        "reading": "けっさん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "沿線",
+    "meaning": "places alongside a railway line, bus route, major thoroughfare, etc.",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "沿線",
+        "reading": "えんせん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "洋風",
+    "meaning": "Western style",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "洋風",
+        "reading": "ようふう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "活発",
+    "meaning": "lively; active; vigorous; animated; brisk",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "活発",
+        "reading": "かっぱつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "浅ましい",
+    "meaning": "wretched; miserable; shameful; mean; despicable; abject",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "浅ましい",
+        "reading": "あさましい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "浪費",
+    "meaning": "waste; extravagance",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "浪費",
+        "reading": "ろうひ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "浮気",
+    "meaning": "extramarital sex; affair; fooling around",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "浮気",
+        "reading": "うわき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "淑やか",
+    "meaning": "graceful; ladylike; modest; gentle; polite; quiet",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "淑やか",
+        "reading": "しとやか"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "混血",
+    "meaning": "mixed race; mixed parentage",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "混血",
+        "reading": "こんけつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "清らか",
+    "meaning": "clean; clear",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "清らか",
+        "reading": "きよらか"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "清純",
+    "meaning": "purity; innocence",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "清純",
+        "reading": "せいじゅん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "温和",
+    "meaning": "mild (climate); temperate; clement; pleasant; agreeable",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "温和",
+        "reading": "おんわ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "満場",
+    "meaning": "whole house; whole audience",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "満場",
+        "reading": "まんじょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "満月",
+    "meaning": "full moon",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "満月",
+        "reading": "まんげつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "滑らか",
+    "meaning": "smooth (of a surface); glassy; velvety; soft",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "滑らか",
+        "reading": "なめらか"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "滑稽",
+    "meaning": "funny; comical; humorous; laughable",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "滑稽",
+        "reading": "こっけい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "漠然",
+    "meaning": "vague; indistinct; hazy; ambiguous",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "漠然",
+        "reading": "ばくぜん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "激励",
+    "meaning": "encouragement; spurring (on); cheering (on)",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "激励",
+        "reading": "げきれい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "無効",
+    "meaning": "invalid; void; ineffective; unavailable",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "無効",
+        "reading": "むこう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "無口",
+    "meaning": "taciturn; reticent; quiet; silent; untalkative",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "無口",
+        "reading": "むくち"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "無念",
+    "meaning": "regret; chagrin; mortification",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "無念",
+        "reading": "むねん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "無意味",
+    "meaning": "nonsense; no meaning; meaningless",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "無意味",
+        "reading": "むいみ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "無用",
+    "meaning": "useless; futile",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "無用",
+        "reading": "むよう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "無知",
+    "meaning": "ignorance; innocence; stupidity",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "無知",
+        "reading": "むち"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "無礼",
+    "meaning": "rudeness; impoliteness; discourtesy; insolence",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "無礼",
+        "reading": "ぶれい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "無能",
+    "meaning": "incompetence; inefficiency; inability; incapacity",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "無能",
+        "reading": "むのう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "無茶",
+    "meaning": "absurd; unreasonable; ridiculous",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "無茶",
+        "reading": "むちゃ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "無茶苦茶",
+    "meaning": "nonsensical; unreasonable; absurd; unrealistic",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "無茶苦茶",
+        "reading": "むちゃくちゃ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "無言",
+    "meaning": "silence (not speaking); muteness",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "無言",
+        "reading": "むごん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "無邪気",
+    "meaning": "innocent; simple-minded",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "無邪気",
+        "reading": "むじゃき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "無難",
+    "meaning": "safe (e.g. choice); secure; innocuous; inoffensive",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "無難",
+        "reading": "ぶなん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "煙たい",
+    "meaning": "smoky",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "煙たい",
+        "reading": "けむたい"
       }
     ],
     "difficulty": "medium",
@@ -1016,30 +3704,878 @@ window.questionData_N1_adjectives = [
         "reading": "わずらわしい"
       }
     ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
+    "difficulty": "medium",
+    "clue": "Mixed reading (Jūbako / Yutō)"
   },
   {
-    "word": "呆気ない",
-    "meaning": "not enough; too quick (short long etc.)",
+    "word": "片言",
+    "meaning": "prattle; broken language; halting language; baby talk; imperfect speech; smattering",
     "level": "N1",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "呆気",
-        "reading": "あっけ"
-      },
+        "kanji": "片言",
+        "reading": "かたこと"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "牧師",
+    "meaning": "pastor; minister; clergyman; reverend",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
       {
-        "kanji": "ない",
-        "reading": "ない"
+        "kanji": "牧師",
+        "reading": "ぼくし"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "物好き",
+    "meaning": "(idle) curiosity; fancifulness; whimsy; (having) strange tastes",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "物好き",
+        "reading": "ものずき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Mixed reading (Jūbako / Yutō)"
+  },
+  {
+    "word": "物足りない",
+    "meaning": "unsatisfied; unsatisfactory; insufficient in some way; lacking something",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "物足りない",
+        "reading": "ものたりない"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "特有",
+    "meaning": "characteristic (of); peculiar (to)",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "特有",
+        "reading": "とくゆう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "特権",
+    "meaning": "privilege; special right",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "特権",
+        "reading": "とっけん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "独自",
+    "meaning": "original; unique; distinctive; characteristic; peculiar",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "独自",
+        "reading": "どくじ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "猛烈",
+    "meaning": "fierce; intense; severe; violent; strong; vehement",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "猛烈",
+        "reading": "もうれつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "獲得",
+    "meaning": "acquisition; possession",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "獲得",
+        "reading": "かくとく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "現行",
+    "meaning": "present; current; in operation",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "現行",
+        "reading": "げんこう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "球根",
+    "meaning": "(plant) bulb",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "球根",
+        "reading": "きゅうこん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "甘口",
+    "meaning": "sweet flavour; sweet flavor; mildness",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "甘口",
+        "reading": "あまくち"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "生まれつき",
+    "meaning": "by nature; by birth; naturally; natural; innate",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "生まれつき",
+        "reading": "うまれつき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "生温い",
+    "meaning": "lukewarm; halfhearted",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "生温い",
+        "reading": "なまぬるい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "生真面目",
+    "meaning": "overserious; deeply sincere; very earnest",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "生真面目",
+        "reading": "きまじめ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "生臭い",
+    "meaning": "smelling of fish; fishy; smelling of blood; bloody",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "生臭い",
+        "reading": "なまぐさい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "生身",
+    "meaning": "living flesh; flesh and blood",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "生身",
+        "reading": "なまみ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "産後",
+    "meaning": "after childbirth; postpartum",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "産後",
+        "reading": "さんご"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "異性",
+    "meaning": "the opposite sex",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "異性",
+        "reading": "いせい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "疑惑",
+    "meaning": "doubt; misgivings; distrust; suspicion",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "疑惑",
+        "reading": "ぎわく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "痛切",
+    "meaning": "keen; acute; heartfelt",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "痛切",
+        "reading": "つうせつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "盛大",
+    "meaning": "grand; magnificent; lavish; large scale; prosperous; thriving",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "盛大",
+        "reading": "せいだい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "目覚しい",
+    "meaning": "brilliant; remarkable",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "目覚しい",
+        "reading": "めざましい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Mixed reading (Jūbako / Yutō)"
+  },
+  {
+    "word": "直面",
+    "meaning": "performing without a mask (noh)",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "直面",
+        "reading": "ひためん"
       }
     ],
     "difficulty": "hard",
-    "clue": "Special or Irregular reading"
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "相応",
+    "meaning": "suitable; appropriate; befitting; becoming; adequate; reasonable",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "相応",
+        "reading": "そうおう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "真ん丸い",
+    "meaning": "perfectly round; perfectly circular",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "真ん",
+        "reading": "まん"
+      },
+      {
+        "kanji": "丸い",
+        "reading": "まるい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "真ん円い",
+    "meaning": "perfectly round",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "真ん",
+        "reading": "まん"
+      },
+      {
+        "kanji": "円い",
+        "reading": "まるい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "真ん前",
+    "meaning": "right in front; just opposite; under the nose",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "真ん",
+        "reading": "まん"
+      },
+      {
+        "kanji": "前",
+        "reading": "まえ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "真上",
+    "meaning": "right above; just above; directly above; directly overhead",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "真上",
+        "reading": "まうえ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "真下",
+    "meaning": "right under; directly below; right beneath",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "真下",
+        "reading": "ました"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "真実",
+    "meaning": "truth; reality",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "真実",
+        "reading": "しんじつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "真心",
+    "meaning": "sincerity; true heart; devotion",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "真心",
+        "reading": "まごころ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "眠たい",
+    "meaning": "sleepy; drowsy",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "眠たい",
+        "reading": "ねむたい"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "眼球",
+    "meaning": "eyeball",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "眼球",
+        "reading": "がんきゅう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "眼科",
+    "meaning": "ophthalmology",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "眼科",
+        "reading": "がんか"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "着色",
+    "meaning": "colouring; coloring; colorant",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "着色",
+        "reading": "ちゃくしょく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "知的",
+    "meaning": "intellectual",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "知的",
+        "reading": "ちてき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "短気",
+    "meaning": "short temper; quick temper; hot temper; impatience; irritability",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "短気",
+        "reading": "たんき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "短波",
+    "meaning": "short wave",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "短波",
+        "reading": "たんぱ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "砂利",
+    "meaning": "gravel; ballast; pebbles",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "砂利",
+        "reading": "じゃり"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "社交",
+    "meaning": "social life; social intercourse",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "社交",
+        "reading": "しゃこう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "祝賀",
+    "meaning": "celebration; congratulations",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "祝賀",
+        "reading": "しゅくが"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "神秘",
+    "meaning": "mystery; mysteriousness; secret",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "神秘",
+        "reading": "しんぴ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "神聖",
+    "meaning": "holiness; sacredness; sanctity; dignity",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "神聖",
+        "reading": "しんせい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "私有",
+    "meaning": "private ownership",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "私有",
+        "reading": "しゆう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "秘書",
+    "meaning": "(private) secretary",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "秘書",
+        "reading": "ひしょ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "種々",
+    "meaning": "various; a variety of; all kinds of; many; diverse",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "種々",
+        "reading": "しゅじゅ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "究極",
+    "meaning": "ultimate; final; last; eventual",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "究極",
+        "reading": "きゅうきょく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "空しい",
+    "meaning": "vacant; futile; vain",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "空しい",
+        "reading": "むなしい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "空腹",
+    "meaning": "empty stomach; hunger",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "空腹",
+        "reading": "くうふく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "突如",
+    "meaning": "suddenly; all of a sudden; unexpectedly",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "突如",
+        "reading": "とつじょ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "窒息",
+    "meaning": "suffocation; choking; asphyxia",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "窒息",
+        "reading": "ちっそく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "窮屈",
+    "meaning": "narrow; tight; cramped",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "窮屈",
+        "reading": "きゅうくつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "立体",
+    "meaning": "solid body; three-dimensional object",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "立体",
+        "reading": "りったい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "簡易",
+    "meaning": "simple; simplified",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "簡易",
+        "reading": "かんい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "簡潔",
+    "meaning": "concise; brief; succinct; compact (style)",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "簡潔",
+        "reading": "かんけつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "簡素",
+    "meaning": "simple; plain; modest",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "簡素",
+        "reading": "かんそ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "粉々",
+    "meaning": "in very small pieces",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "粉々",
+        "reading": "こなごな"
+      }
+    ],
+    "difficulty": "hard",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "粉末",
+    "meaning": "fine powder",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "粉末",
+        "reading": "ふんまつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "粋",
+    "meaning": "chic; smart; stylish; tasteful; refined; sophisticated",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "粋",
+        "reading": "いき"
+      }
+    ],
+    "difficulty": "hard",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "精密",
+    "meaning": "precise; exact; detailed; accurate; minute; close",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "精密",
+        "reading": "せいみつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
   },
   {
     "word": "紛らわしい",
-    "meaning": "confusing; misleading; equivocal; ambiguous",
+    "meaning": "easily mixed up (e.g. similar words); easily mistaken; confusing; misleading; equivocal; ambiguous",
     "level": "N1",
     "category": "adjective",
     "parts": [
@@ -1048,72 +4584,184 @@ window.questionData_N1_adjectives = [
         "reading": "まぎらわしい"
       }
     ],
-    "difficulty": "hard",
-    "clue": "Kunyomi (Japanese reading)"
-  },
-  {
-    "word": "悩ましい",
-    "meaning": "seductive; melancholy; languid",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "悩ましい",
-        "reading": "なやましい"
-      }
-    ],
     "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "見苦しい",
-    "meaning": "unsightly; ugly",
+    "word": "素っ気無い",
+    "meaning": "cold; short; curt; blunt",
     "level": "N1",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "見苦",
-        "reading": "みぐる"
+        "kanji": "素っ",
+        "reading": "そっ"
       },
       {
-        "kanji": "しい",
-        "reading": "しい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
-  },
-  {
-    "word": "眩しい",
-    "meaning": "dazzling; radiant",
-    "level": "N1",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "眩しい",
-        "reading": "まぶしい"
+        "kanji": "気無い",
+        "reading": "けない"
       }
     ],
     "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "著",
-    "meaning": "counter for suits of clothing; arriving at ..",
+    "word": "素早い",
+    "meaning": "quick; swift; nimble; agile",
     "level": "N1",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "著",
-        "reading": "しる"
+        "kanji": "素早い",
+        "reading": "すばやい"
       }
     ],
-    "difficulty": "easy",
-    "clue": "Special or Irregular reading"
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "素朴",
+    "meaning": "simple; artless; naive; unsophisticated",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "素朴",
+        "reading": "そぼく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "細やか",
+    "meaning": "small; little; tiny; insignificant; humble; modest",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "細やか",
+        "reading": "ささやか"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "絶版",
+    "meaning": "out of print",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "絶版",
+        "reading": "ぜっぱん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "緊急",
+    "meaning": "urgency; emergency",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "緊急",
+        "reading": "きんきゅう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "緩やか",
+    "meaning": "loose; slack",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "緩やか",
+        "reading": "ゆるやか"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "義理",
+    "meaning": "duty; sense of duty; honor; honour; decency; courtesy",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "義理",
+        "reading": "ぎり"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "老衰",
+    "meaning": "senility; senile decay; infirmity (through age)",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "老衰",
+        "reading": "ろうすい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "考古学",
+    "meaning": "archaeology; archeology",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "考古学",
+        "reading": "こうこがく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "肝心",
+    "meaning": "essential; important; crucial; vital; main",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "肝心",
+        "reading": "かんじん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "背後",
+    "meaning": "back; rear",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "背後",
+        "reading": "はいご"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
   },
   {
     "word": "脆い",
-    "meaning": "brittle; fragile; tender-hearted",
+    "meaning": "brittle; fragile; weak; frail",
     "level": "N1",
     "category": "adjective",
     "parts": [
@@ -1122,18 +4770,158 @@ window.questionData_N1_adjectives = [
         "reading": "もろい"
       }
     ],
-    "difficulty": "hard",
+    "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "望ましい",
-    "meaning": "desirable; hoped for",
+    "word": "臆病",
+    "meaning": "cowardly; timid; easily frightened",
     "level": "N1",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "望ましい",
-        "reading": "のぞましい"
+        "kanji": "臆病",
+        "reading": "おくびょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "自在",
+    "meaning": "being able to do as one pleases; doing at will",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "自在",
+        "reading": "じざい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "自立",
+    "meaning": "independence; self-reliance",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "自立",
+        "reading": "じりつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "良し",
+    "meaning": "good; excellent; fine; nice; pleasant; agreeable",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "良し",
+        "reading": "よし"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "良好",
+    "meaning": "good; fine; excellent; favorable; favourable; satisfactory",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "良好",
+        "reading": "りょうこう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "良質",
+    "meaning": "good quality; fine quality; superior quality; high quality",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "良質",
+        "reading": "りょうしつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "若干",
+    "meaning": "some; few; a number of; a little (bit)",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "若干",
+        "reading": "じゃっかん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "荒っぽい",
+    "meaning": "wild; violent; rough-mannered; rude",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "荒っぽい",
+        "reading": "あらっぽい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "華々しい",
+    "meaning": "brilliant; splendid; glorious; magnificent; spectacular",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "華々しい",
+        "reading": "はなばなしい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "華やか",
+    "meaning": "bright and beautiful; gorgeous; showy; brilliant; splendid; gay",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "華やか",
+        "reading": "はなやか"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "華奢",
+    "meaning": "dainty; delicate; slender; slim and elegant",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "華奢",
+        "reading": "きゃしゃ"
       }
     ],
     "difficulty": "medium",
@@ -1141,7 +4929,7 @@ window.questionData_N1_adjectives = [
   },
   {
     "word": "著しい",
-    "meaning": "remarkable; considerable",
+    "meaning": "striking; remarkable; considerable",
     "level": "N1",
     "category": "adjective",
     "parts": [
@@ -1151,56 +4939,1018 @@ window.questionData_N1_adjectives = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)"
+    "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "目覚しい",
-    "meaning": "brilliant; splendid; striking; remarkable",
+    "word": "著名",
+    "meaning": "famous; noted; eminent; prominent; distinguished; celebrated",
     "level": "N1",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "目覚",
-        "reading": "めざま"
-      },
-      {
-        "kanji": "しい",
-        "reading": "しい"
+        "kanji": "著名",
+        "reading": "ちょめい"
       }
     ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading"
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
   },
   {
-    "word": "済まない",
-    "meaning": "sorry (phrase)",
+    "word": "薄弱",
+    "meaning": "feebleness; weakness; weak",
     "level": "N1",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "済まない",
-        "reading": "すまない"
+        "kanji": "薄弱",
+        "reading": "はくじゃく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "装飾",
+    "meaning": "ornament; decoration",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "装飾",
+        "reading": "そうしょく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "補足",
+    "meaning": "supplement; complement",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "補足",
+        "reading": "ほそく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "裸足",
+    "meaning": "barefoot",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "裸足",
+        "reading": "はだし"
       }
     ],
     "difficulty": "medium",
     "clue": "Kunyomi (Japanese reading)"
   },
   {
-    "word": "生臭い",
-    "meaning": "smelling of fish or blood; fish or meat",
+    "word": "製鉄",
+    "meaning": "iron manufacture",
     "level": "N1",
     "category": "adjective",
     "parts": [
       {
-        "kanji": "生臭",
-        "reading": "なまぐさ"
+        "kanji": "製鉄",
+        "reading": "せいてつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "複合",
+    "meaning": "composite; combined; complex",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "複合",
+        "reading": "ふくごう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "要因",
+    "meaning": "main cause; primary factor",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "要因",
+        "reading": "よういん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "覆面",
+    "meaning": "mask; veil; disguise",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "覆面",
+        "reading": "ふくめん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "見苦しい",
+    "meaning": "unsightly; ugly; unseemly; indecent; deplorable; disgraceful",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "見苦しい",
+        "reading": "みぐるしい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "訂正",
+    "meaning": "correction; revision; amendment",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "訂正",
+        "reading": "ていせい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "誠実",
+    "meaning": "sincere; honest; faithful",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "誠実",
+        "reading": "せいじつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "課外",
+    "meaning": "extracurricular",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "課外",
+        "reading": "かがい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "調停",
+    "meaning": "arbitration; conciliation; mediation",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "調停",
+        "reading": "ちょうてい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "調和",
+    "meaning": "harmony; accord; reconciliation; agreement",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "調和",
+        "reading": "ちょうわ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "譲歩",
+    "meaning": "concession; conciliation; compromise",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "譲歩",
+        "reading": "じょうほ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "貧乏",
+    "meaning": "poverty-stricken; destitute; poor; penurious",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "貧乏",
+        "reading": "びんぼう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "貧困",
+    "meaning": "poverty; penury; need; destitution",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "貧困",
+        "reading": "ひんこん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "貧弱",
+    "meaning": "poor; meagre; meager; feeble; scanty; shabby",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "貧弱",
+        "reading": "ひんじゃく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "貴い",
+    "meaning": "precious; valuable; noble",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "貴い",
+        "reading": "とうとい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Mixed reading (Jūbako / Yutō)"
+  },
+  {
+    "word": "貴族",
+    "meaning": "nobility; aristocracy; peerage",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "貴族",
+        "reading": "きぞく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "賢明",
+    "meaning": "wise; sensible; well-advised; intelligent; sagacious; prudent",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "賢明",
+        "reading": "けんめい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "質素",
+    "meaning": "simple; plain",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "質素",
+        "reading": "しっそ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "購読",
+    "meaning": "buying and reading (book, magazine, etc.); subscribing (incl. free subscriptions); taking (e.g. newspaper)",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "購読",
+        "reading": "こうどく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "身の回り",
+    "meaning": "one's personal belongings; one's vicinity; one's daily life; everyday necessities",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "身の",
+        "reading": "みの"
       },
       {
-        "kanji": "い",
-        "reading": "い"
+        "kanji": "回り",
+        "reading": "まわり"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "身近",
+    "meaning": "near oneself; close to one",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "身近",
+        "reading": "みぢか"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "転換",
+    "meaning": "conversion; diversion; changeover; commutation; switchover",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "転換",
+        "reading": "てんかん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "軽快",
+    "meaning": "light (of movements); nimble; sprightly; springy",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "軽快",
+        "reading": "けいかい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "軽率",
+    "meaning": "rash; thoughtless; careless; hasty; imprudent",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "軽率",
+        "reading": "けいそつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "迅速",
+    "meaning": "quick; fast; rapid; swift; prompt; streamlined",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "迅速",
+        "reading": "じんそく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "近眼",
+    "meaning": "nearsightedness; shortsightedness; myopia",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "近眼",
+        "reading": "きんがん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "追跡",
+    "meaning": "chase; pursuit; tracking; stalking",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "追跡",
+        "reading": "ついせき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "逃走",
+    "meaning": "flight; desertion; escape",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "逃走",
+        "reading": "とうそう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "通常",
+    "meaning": "usual; ordinary; normal; regular; general; common",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "通常",
+        "reading": "つうじょう"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "連日",
+    "meaning": "day after day; every day",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "連日",
+        "reading": "れんじつ"
+      }
+    ],
+    "difficulty": "easy",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "遊牧",
+    "meaning": "nomadism",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "遊牧",
+        "reading": "ゆうぼく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "運命",
+    "meaning": "fate; destiny; lot",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "運命",
+        "reading": "うんめい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "過労",
+    "meaning": "overwork; strain",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "過労",
+        "reading": "かろう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "過密",
+    "meaning": "overcrowding; congestion; overpopulation",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "過密",
+        "reading": "かみつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "過疎",
+    "meaning": "underpopulation; low population density; depopulation",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "過疎",
+        "reading": "かそ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "達者",
+    "meaning": "in good health; healthy; well; fit; robust; strong",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "達者",
+        "reading": "たっしゃ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "遥か",
+    "meaning": "far away; far off; far; distant; in the distance",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "遥か",
+        "reading": "はるか"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "適宜",
+    "meaning": "suitable; appropriate; fitting; proper",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "適宜",
+        "reading": "てきぎ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "部門",
+    "meaning": "division (of a larger group); branch; field; class (subclass); group; category",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "部門",
+        "reading": "ぶもん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "配分",
+    "meaning": "distribution; allotment",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "配分",
+        "reading": "はいぶん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "配布",
+    "meaning": "distribution",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "配布",
+        "reading": "はいふ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "重宝",
+    "meaning": "convenient; useful; handy; helpful",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "重宝",
+        "reading": "ちょうほう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "重複",
+    "meaning": "duplication; repetition; overlapping; redundancy; restoration",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "重複",
+        "reading": "ちょうふく"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "野外",
+    "meaning": "outdoors; outside; open air",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "野外",
+        "reading": "やがい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "野生",
+    "meaning": "wild",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "野生",
+        "reading": "やせい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "鈍感",
+    "meaning": "thickheaded; insensitive; dull; thick-skinned",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "鈍感",
+        "reading": "どんかん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "長官",
+    "meaning": "director (highest of the four administrative positions of the ritsuryō system); chief",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "長官",
+        "reading": "かみ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "長編",
+    "meaning": "long (e.g. novel, film)",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "長編",
+        "reading": "ちょうへん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "閉口",
+    "meaning": "to be stumped; to be at a loss; to be at one's wits' end; to be nonplussed",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "閉口",
+        "reading": "へいこう"
       }
     ],
     "difficulty": "hard",
-    "clue": "Special or Irregular reading"
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "闇",
+    "meaning": "darkness; the dark",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "闇",
+        "reading": "やみ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "限定",
+    "meaning": "limit; restriction",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "限定",
+        "reading": "げんてい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "陰気",
+    "meaning": "gloomy; dismal; miserable; melancholy",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "陰気",
+        "reading": "いんき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "隔週",
+    "meaning": "every other week; every two weeks",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "隔週",
+        "reading": "かくしゅう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "雄",
+    "meaning": "male (animal, plant)",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "雄",
+        "reading": "おす"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "雌",
+    "meaning": "female (animal, plant)",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "雌",
+        "reading": "めす"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "雑",
+    "meaning": "rough; crude; sloppy; messy",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "雑",
+        "reading": "ざつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "露骨",
+    "meaning": "open; unconcealed; undisguised; blatant; plain; frank",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "露骨",
+        "reading": "ろこつ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "静的",
+    "meaning": "static",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "静的",
+        "reading": "せいてき"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "頑丈",
+    "meaning": "solid; firm; stout; burly; strong; sturdy",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "頑丈",
+        "reading": "がんじょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "頑固",
+    "meaning": "stubborn; obstinate; pigheaded",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "頑固",
+        "reading": "がんこ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "領地",
+    "meaning": "territory; dominion; grounds (e.g. school)",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "領地",
+        "reading": "りょうち"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "頻繁",
+    "meaning": "frequent; incessant",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "頻繁",
+        "reading": "ひんぱん"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "類似",
+    "meaning": "resemblance; similarity; likeness; analogy",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "類似",
+        "reading": "るいじ"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "馴々しい",
+    "meaning": "familiar; make free with",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "馴々しい",
+        "reading": "なれなれしい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
+  },
+  {
+    "word": "驚異",
+    "meaning": "wonder; miracle; amazement; prodigy",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "驚異",
+        "reading": "きょうい"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "高尚",
+    "meaning": "high; noble; refined; advanced",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "高尚",
+        "reading": "こうしょう"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Onyomi (Chinese reading)"
+  },
+  {
+    "word": "鮮やか",
+    "meaning": "vivid; bright; brilliant; clear; fresh; vibrant",
+    "level": "N1",
+    "category": "adjective",
+    "parts": [
+      {
+        "kanji": "鮮やか",
+        "reading": "あざやか"
+      }
+    ],
+    "difficulty": "medium",
+    "clue": "Kunyomi (Japanese reading)"
   }
 ];

@@ -1,0 +1,10 @@
+# --- Generated pipeline data (106 MB; rebuild from tools/gen/src + the scripts) ---
+# Regenerate with:
+#   python tools/gen/build_wordlist.py     (needs the dictionary parts from
+#                                           github.com/AnchorI/jlpt-kanji-dictionary
+#                                           placed in tools/gen/out/dict_all.json)
+#   python tools/gen/generate.py           (needs a local llama-server on :8080)
+tools/gen/out/
+
+# --- Session/agent scratch ---
+.hermes/scratch/
