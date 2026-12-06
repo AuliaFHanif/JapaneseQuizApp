@@ -8,3 +8,10 @@ tools/gen/out/
 
 # --- Session/agent scratch ---
 .hermes/scratch/
+
+tools/gen/__pycache__/
+*.pyc
+
+/dist/
+.hermes/
+

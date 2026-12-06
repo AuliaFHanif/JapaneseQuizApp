@@ -44,8 +44,10 @@ More than just a quiz app, this includes built-in reference tools:
 JapaneseQuizApp/
 ├── index.html            # Main entry point / Home screen for quiz configuration
 ├── README.md             # Project documentation
-├── scripts/
-│   └── chunk_database.js # ETL Node.js script to split lexicon arrays
+├── tools/
+│   └── gen/              # Deterministic data generation and test pipeline
+├── mail-copies/
+│   └── *.txt             # 16 mail-safe copies of the app data banks
 └── app/
     ├── dictionary.html   # Vocabulary dictionary and search
     ├── kanjidetail.html  # Detailed view for individual Kanji characters
@@ -54,10 +56,17 @@ JapaneseQuizApp/
     ├── quiz-meaning.html # Quiz interface for Reading + Meaning mode
     ├── stats.html        # User statistics and progress tracking
     ├── dataManager.js    # Handles asynchronous, chunked fetching of data modules
-    ├── data/             # Dynamically loaded data chunks (split by level and category)
-    ├── KanjiBank.js      # Main dataset for individual Kanji details
-    └── KanjiBank.txt     # Raw text format of the Kanji bank
+    ├── data/             # Dynamically loaded data chunks (15 .js banks; split by level and category)
+    └── KanjiBank.js      # Main dataset for individual Kanji details
 ```
+
+### Why the mail copies live in `mail-copies/`
+
+**Do not delete the `.txt` files.** `mail-copies/` contains 15 `questionData_<LEVEL>_<CATEGORY>.txt`
+files and `KanjiBank.txt`, each a byte-identical copy of its canonical source in `app/data/*.js`
+or `app/KanjiBank.js`. Mail providers reject `.js` attachments, so these copies are the transferable
+form. Nothing in the app loads them — they are for people, not for code — so "referenced by no
+code" is expected and is **not** a reason to remove them. Verify with `python3 tools/sync_mail_copies.py --check`.
 
 ---
 
