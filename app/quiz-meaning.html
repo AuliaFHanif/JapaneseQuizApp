@@ -458,7 +458,12 @@
             }
 
             save() {
-                localStorage.setItem(this.storageKey, JSON.stringify(this.data));
+                try {
+                    localStorage.setItem(this.storageKey, JSON.stringify(this.data));
+                } catch (err) {
+                    // A full quota must never break the quiz mid-answer.
+                    console.warn('Could not save SRS progress', err);
+                }
             }
         }
         const tracker = new KanjiTracker();
@@ -473,8 +478,6 @@
         }
 
         (async function init() {
-            const kanjiElementForLoading = document.getElementById('kanji');
-            if (kanjiElementForLoading) kanjiElementForLoading.textContent = "Loading Data...";
             const urlParams = new URLSearchParams(window.location.search);
             const selectedLevel = urlParams.get('level') || 'N5';
             const customSetId = urlParams.get('customSet');
@@ -491,8 +494,6 @@
             }
 
             // Remove loading text
-            if (kanjiElementForLoading) kanjiElementForLoading.textContent = "";
-
             const requestedLength = parseInt(urlParams.get('length')) || 20;
 
             let sessionDeck = [];
@@ -711,10 +712,26 @@
                 const normalizedExpected = normalizeReading(primaryExpected);
 
                 // 1. Meaning Evaluation (Done first so it can be used in fast path)
-                const actualMeanings = currentWordData.meaning.toLowerCase().split(/[,;]/).map(s => s.trim());
+                // Meanings are compared as plain words: parenthetical glosses are dropped and a
+                // leading article/preposition is stripped on BOTH sides. 1,290 of the shipped
+                // meanings carry a note like "superior (in rank)", so a learner who typed just
+                // "superior" for 上位 used to be marked wrong.
                 const stripPrefix = str => str.replace(/^(a|an|the|to)\s+/i, '').trim();
                 const normalizeSpaces = str => str.replace(/\s+/g, ' ').trim();
-                const userM = normalizeSpaces(stripPrefix(userMeaning));
+                const canonicalMeaning = str => normalizeSpaces(stripPrefix(
+                    String(str || '')
+                        .toLowerCase()
+                        .replace(/[（(][^)）]*[)）]/g, ' ')   // drop "(in rank)", "（〜する）"
+                        .replace(/[.,!?、。]/g, ' ')          // punctuation carries no meaning
+                        .replace(/[-\u2010-\u2015]/g, ' ')   // "grown-up" == "grown up"
+                        .trim()
+                        .replace(/\s+/g, ' ')
+                ));
+                const actualMeanings = currentWordData.meaning
+                    .split(/[,;、，\/]/)
+                    .map(canonicalMeaning)
+                    .filter(Boolean);
+                const userM = canonicalMeaning(userMeaning);
 
                 let isMeaningCorrect = false;
                 if (userM.length > 0) {
@@ -790,19 +807,24 @@
 
                 html += `<div style="max-height: 250px; overflow-y: auto; text-align: left; margin: 20px 0; border-top: 1px solid var(--border-sepia); padding-top: 15px;">`;
 
-                // Save session log for replay proof (anti-cheat) — only for regular SRS-tracked sessions
+                // The session log is write-only (nothing reads it back); keep it bounded and
+                // never let a quota error take down the summary screen.
                 if (!isCustomMode) {
-                    const existingSessions = JSON.parse(localStorage.getItem('kanji_session_logs') || '[]');
-                    existingSessions.push({
-                        level: selectedLevel,
-                        date: new Date().toISOString(),
-                        questions: sessionLog
-                    });
-                    // Keep only the last 50 sessions to prevent localStorage overflow
-                    if (existingSessions.length > 50) {
-                        existingSessions.splice(0, existingSessions.length - 50);
+                    try {
+                        const existingSessions = JSON.parse(localStorage.getItem('kanji_session_logs') || '[]');
+                        existingSessions.push({
+                            level: selectedLevel,
+                            date: new Date().toISOString(),
+                            questions: sessionLog
+                        });
+                        // Keep only the last 50 sessions to prevent localStorage overflow
+                        if (existingSessions.length > 50) {
+                            existingSessions.splice(0, existingSessions.length - 50);
+                        }
+                        localStorage.setItem('kanji_session_logs', JSON.stringify(existingSessions));
+                    } catch (err) {
+                        console.warn('Could not save session log', err);
                     }
-                    localStorage.setItem('kanji_session_logs', JSON.stringify(existingSessions));
                 }
 
 

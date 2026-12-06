@@ -452,7 +452,12 @@
             }
 
             save() {
-                localStorage.setItem(this.storageKey, JSON.stringify(this.data));
+                try {
+                    localStorage.setItem(this.storageKey, JSON.stringify(this.data));
+                } catch (err) {
+                    // A full quota must never break the quiz mid-answer.
+                    console.warn('Could not save SRS progress', err);
+                }
             }
         }
         const tracker = new KanjiTracker();
@@ -467,8 +472,6 @@
         }
 
         (async function init() {
-            const kanjiElementForLoading = document.getElementById('kanji');
-            if (kanjiElementForLoading) kanjiElementForLoading.textContent = "Loading Data...";
             const urlParams = new URLSearchParams(window.location.search);
             const selectedLevel = urlParams.get('level') || 'N5';
             const customSetId = urlParams.get('customSet');
@@ -485,8 +488,6 @@
             }
 
             // Remove loading text
-            if (kanjiElementForLoading) kanjiElementForLoading.textContent = "";
-
             const requestedLength = parseInt(urlParams.get('length')) || 20;
 
             let sessionDeck = [];
@@ -672,6 +673,14 @@
                 awaitingNext = false;
             }
 
+            // Word/meaning text comes from the dataset and is interpolated into innerHTML all
+            // over this page; escape it like the other two quiz pages already do.
+            function escapeHtml(str) {
+                const div = document.createElement('div');
+                div.textContent = str == null ? '' : str;
+                return div.innerHTML;
+            }
+
             // Katakana readings (主体 = チュチェ) must compare equal to their hiragana form,
             // and user input arrives as hiragana, so both sides are normalised first.
             function toHiragana(str) {
@@ -748,15 +757,23 @@
 
                 html += `<div style="max-height: 250px; overflow-y: auto; text-align: left; margin: 20px 0; border-top: 1px solid var(--border-sepia); padding-top: 15px;">`;
 
-                // Save session log for replay proof (anti-cheat) — only for regular SRS-tracked sessions
+                // The session log is write-only (nothing reads it back), so keep it bounded and
+                // never let a quota error take down the summary screen.
                 if (!isCustomMode) {
-                    const existingSessions = JSON.parse(localStorage.getItem('kanji_session_logs') || '[]');
-                    existingSessions.push({
-                        level: selectedLevel,
-                        date: new Date().toISOString(),
-                        questions: sessionLog
-                    });
-                    localStorage.setItem('kanji_session_logs', JSON.stringify(existingSessions));
+                    try {
+                        const existingSessions = JSON.parse(localStorage.getItem('kanji_session_logs') || '[]');
+                        existingSessions.push({
+                            level: selectedLevel,
+                            date: new Date().toISOString(),
+                            questions: sessionLog
+                        });
+                        if (existingSessions.length > 50) {
+                            existingSessions.splice(0, existingSessions.length - 50);
+                        }
+                        localStorage.setItem('kanji_session_logs', JSON.stringify(existingSessions));
+                    } catch (err) {
+                        console.warn('Could not save session log', err);
+                    }
                 }
 
 
@@ -765,7 +782,7 @@
                     if (!q.evalResults) return; // skipped or errored
 
                     html += `<div style="margin-bottom: 15px; padding: 12px; background: rgba(0,0,0,0.02); border-radius: 4px; border-left: 3px solid ${q.isFullyCorrect ? 'var(--success)' : 'var(--error)'};">
-            <div style="font-size: 1.4rem; font-family: var(--font-jp); margin-bottom: 4px;">${q.word} <span style="font-size:0.9rem; color:var(--text-light)">(${q.meaning})</span></div>`;
+            <div style="font-size: 1.4rem; font-family: var(--font-jp); margin-bottom: 4px;">${escapeHtml(q.word)} <span style="font-size:0.9rem; color:var(--text-light)">(${escapeHtml(q.meaning)})</span></div>`;
 
                     if (!isCustomMode) {
                         const wordData = tracker.data[q.word] || {};
@@ -788,7 +805,7 @@
 
                     q.evalResults.forEach(res => {
                         const partIcon = res.isCorrect ? "✅" : "❌";
-                        html += `<div style="font-size: 0.8rem; margin-top: 2px; margin-left: 20px; color: var(--text-light);">${partIcon} ${res.kanji} (${res.reading})</div>`;
+                        html += `<div style="font-size: 0.8rem; margin-top: 2px; margin-left: 20px; color: var(--text-light);">${partIcon} ${escapeHtml(res.kanji)} (${escapeHtml(res.reading)})</div>`;
                     });
                     html += `</div>`;
                 });
@@ -819,9 +836,9 @@
                 // Log for replay proof (anti-cheat)
                 sessionLog.push({ word: currentWordData.word, answer: userAnswer });
 
-                let feedbackHtml = `<div style="text-align: center; margin-bottom: 10px; font-weight: bold; font-size: 1.2rem; color: var(--text-sepia);">${currentWordData.meaning}</div>`;
+                let feedbackHtml = `<div style="text-align: center; margin-bottom: 10px; font-weight: bold; font-size: 1.2rem; color: var(--text-sepia);">${escapeHtml(currentWordData.meaning)}</div>`;
                 if (evalObj.isAlternate) {
-                    feedbackHtml += `<div style="text-align: center; font-size: 0.85rem; color: var(--success); margin: -4px 0 8px;">&#10003; accepted alternate reading: ${evalObj.matchedReading}</div>`;
+                    feedbackHtml += `<div style="text-align: center; font-size: 0.85rem; color: var(--success); margin: -4px 0 8px;">&#10003; accepted alternate reading: ${escapeHtml(evalObj.matchedReading)}</div>`;
                 }
 
                 // Record attempt for the full word — skipped entirely in custom-set mode,
@@ -836,8 +853,8 @@
                     const classStr = res.isCorrect ? 'correct' : 'incorrect';
                     const icon = res.isCorrect ? "✅" : "❌";
                     feedbackHtml += `<div class="feedback-part ${classStr}">
-            <span><strong>${res.kanji}</strong></span>
-            <span>${res.reading} ${icon}</span>
+            <span><strong>${escapeHtml(res.kanji)}</strong></span>
+            <span>${escapeHtml(res.reading)} ${icon}</span>
         </div>`;
                 });
 

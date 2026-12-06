@@ -229,6 +229,9 @@ button:hover, .btn:hover {
             </div>
             <div class="actions">
                 <a href="../index.html" class="btn">Return Home</a>
+                <button id="exportStatsBtn" class="btn" title="Download your progress as a JSON file">Export</button>
+                <button id="importStatsBtn" class="btn" title="Restore progress from a backup file">Import</button>
+                <input type="file" id="importFile" accept="application/json,.json" style="display: none;">
                 <button id="clearStatsBtn" class="btn" style="color: var(--error); border-color: var(--error);">Clear Stats</button>
             </div>
         </header>
@@ -429,6 +432,75 @@ button:hover, .btn:hover {
         rememberedEl.textContent = rememberedCount;
         learningEl.textContent = learningCount;
         neverEl.textContent = neverCount;
+
+        // ---- Backup ----
+        // All progress lives in localStorage and a cleared cache takes it with it, so make it
+        // portable: one JSON file with the SRS store, session logs and custom sets.
+        const BACKUP_KEYS = ['kanji_srs_data', 'kanji_session_logs', 'kanji_custom_sets'];
+        const BACKUP_APP = 'kanji-quiz';
+
+        function readBackup() {
+            const data = {};
+            BACKUP_KEYS.forEach(key => {
+                const raw = localStorage.getItem(key);
+                if (raw === null) return;
+                try { data[key] = JSON.parse(raw); } catch (_) { data[key] = raw; }
+            });
+            return data;
+        }
+
+        document.getElementById('exportStatsBtn').addEventListener('click', () => {
+            const payload = {
+                app: BACKUP_APP,
+                version: 1,
+                exportedAt: new Date().toISOString(),
+                data: readBackup()
+            };
+            const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'kanji-quiz-backup-' + new Date().toISOString().slice(0, 10) + '.json';
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+            setTimeout(() => URL.revokeObjectURL(url), 2000);
+        });
+
+        document.getElementById('importStatsBtn').addEventListener('click', () => {
+            document.getElementById('importFile').click();
+        });
+
+        document.getElementById('importFile').addEventListener('change', async (e) => {
+            const file = e.target.files && e.target.files[0];
+            e.target.value = '';
+            if (!file) return;
+
+            let payload;
+            try {
+                payload = JSON.parse(await file.text());
+            } catch (err) {
+                alert('That file is not valid JSON.');
+                return;
+            }
+
+            const data = (payload && payload.data) ? payload.data : payload;
+            const keys = Object.keys(data || {}).filter(k => BACKUP_KEYS.includes(k));
+            if (keys.length === 0) {
+                alert('No Kanji Quiz data found in that file.');
+                return;
+            }
+            if (!confirm('Replace your current ' + keys.join(', ') + ' with the backup? This cannot be undone.')) return;
+
+            try {
+                keys.forEach(k => localStorage.setItem(k, JSON.stringify(data[k])));
+            } catch (err) {
+                alert('Import failed while writing to localStorage: ' + err.message);
+                return;
+            }
+            alert('Imported ' + keys.length + ' data set(s). Reloading.');
+            location.reload();
+        });
 
         // Clear Stats Logic
         document.getElementById('clearStatsBtn').addEventListener('click', () => {

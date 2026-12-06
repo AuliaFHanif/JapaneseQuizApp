@@ -602,7 +602,12 @@
             }
 
             save() {
-                localStorage.setItem(this.storageKey, JSON.stringify(this.data));
+                try {
+                    localStorage.setItem(this.storageKey, JSON.stringify(this.data));
+                } catch (err) {
+                    // A full quota must never break the session mid-card.
+                    console.warn('Could not save SRS progress', err);
+                }
             }
         }
         const tracker = new KanjiTracker();
@@ -955,15 +960,23 @@
             });
             html += '</div>';
 
-            // Anti-cheat session log — only for non-custom
+            // Session log — only for non-custom runs. Nothing reads it back, so keep it bounded
+            // and never let a quota error take down the summary screen.
             if (!isCustomMode) {
-                const existingSessions = JSON.parse(localStorage.getItem('kanji_session_logs') || '[]');
-                existingSessions.push({
-                    level: (new URLSearchParams(window.location.search).get('level') || 'N5'),
-                    date: new Date().toISOString(),
-                    questions: sessionLog
-                });
-                localStorage.setItem('kanji_session_logs', JSON.stringify(existingSessions));
+                try {
+                    const existingSessions = JSON.parse(localStorage.getItem('kanji_session_logs') || '[]');
+                    existingSessions.push({
+                        level: (new URLSearchParams(window.location.search).get('level') || 'N5'),
+                        date: new Date().toISOString(),
+                        questions: sessionLog
+                    });
+                    if (existingSessions.length > 50) {
+                        existingSessions.splice(0, existingSessions.length - 50);
+                    }
+                    localStorage.setItem('kanji_session_logs', JSON.stringify(existingSessions));
+                } catch (err) {
+                    console.warn('Could not save session log', err);
+                }
             }
 
             const homeHref = isCustomMode ? 'customsets.html' : '../index.html';

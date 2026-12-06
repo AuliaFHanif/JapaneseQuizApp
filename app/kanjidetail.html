@@ -230,10 +230,16 @@
 
             const urlParams = new URLSearchParams(window.location.search);
             const targetKanji = urlParams.get('kanji');
+            // `kanji` comes from the URL and is interpolated into innerHTML below.
+            const escapeHtml = str => {
+                const div = document.createElement('div');
+                div.textContent = str == null ? '' : str;
+                return div.innerHTML;
+            };
             const contentDiv = document.getElementById('content');
 
             if (!targetKanji || !kanjiDictionary[targetKanji]) {
-                contentDiv.innerHTML = `<div class="error-state">Kanji details not found for "${targetKanji || 'Unknown'}"</div>`;
+                contentDiv.innerHTML = `<div class="error-state">Kanji details not found for "${escapeHtml(targetKanji || 'Unknown')}"</div>`;
             } else {
                 const data = kanjiDictionary[targetKanji];
 
@@ -261,7 +267,7 @@
 
                 contentDiv.innerHTML = `
                 <div class="detail-card">
-                    <div class="kanji-display">${targetKanji}</div>
+                    <div class="kanji-display">${escapeHtml(targetKanji)}</div>
                     <div class="level-badge" style="font-size: 0.9rem; color: var(--bg-sepia); background: var(--text-light); padding: 4px 12px; border-radius: 12px; display: inline-block; margin-bottom: 20px; font-weight: 600; letter-spacing: 0.05em;">${level}</div>
                     <div class="meaning">${data.meaning}</div>
                     
@@ -281,34 +287,37 @@
                 ${wordsHtml}
             `;
 
-                // Show SRS score from localStorage
+                // SRS progress is stored per vocabulary WORD, so looking up the bare kanji never
+                // matched anything. Aggregate the words that contain this kanji instead.
                 const srsData = JSON.parse(localStorage.getItem('kanji_srs_data') || '{}');
                 const srsSection = document.getElementById('srsScore');
-                const kanjiStats = srsData[targetKanji];
+                const isRemembered = st => {
+                    const t = (st.correctCount || 0) + (st.wrongCount || 0);
+                    return t >= 10 && (st.correctCount / t) >= 0.8;
+                };
+                const practised = relatedWords.filter(q => srsData[q.word]);
+                const rememberedWords = practised.filter(q => isRemembered(srsData[q.word]));
+                const totalAttempts = practised.reduce((n, q) =>
+                    n + (srsData[q.word].correctCount || 0) + (srsData[q.word].wrongCount || 0), 0);
+                const totalCorrect = practised.reduce((n, q) => n + (srsData[q.word].correctCount || 0), 0);
+                const accuracy = totalAttempts ? Math.round((totalCorrect / totalAttempts) * 100) : 0;
+                const wordCount = relatedWords.length;
+                const masteryPct = wordCount ? Math.round((rememberedWords.length / wordCount) * 100) : 0;
 
-                if (kanjiStats) {
-                    const correctCount = kanjiStats.correctCount || 0;
-                    const wrongCount = kanjiStats.wrongCount || 0;
-                    const total = correctCount + wrongCount;
-                    const acc = total > 0 ? Math.round((correctCount / total) * 100) : 0;
-                    const isRemembered = total >= 10 && (correctCount / total) >= 0.8;
-
-                    const statusColor = isRemembered ? 'var(--success)' : 'var(--error)';
-                    const statusText = isRemembered ? 'Remembered' : 'Learning';
-
+                if (practised.length > 0) {
                     srsSection.innerHTML = `
                     <div style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-light);">Your Progress</div>
-                    <div style="margin-top: 10px; margin-bottom: 5px; font-weight: 500;">Accuracy: ${acc}%</div>
+                    <div style="margin-top: 10px; margin-bottom: 5px; font-weight: 500;">${rememberedWords.length} of ${wordCount} words with ${escapeHtml(targetKanji)} remembered</div>
                     <div style="background: rgba(0,0,0,0.1); height: 8px; border-radius: 4px; overflow: hidden; margin-bottom: 10px;">
-                        <div style="background: ${statusColor}; height: 100%; width: ${acc}%;"></div>
+                        <div style="background: var(--success); height: 100%; width: ${masteryPct}%;"></div>
                     </div>
-                    <div style="font-size: 0.9rem; color: var(--text-light); margin-bottom: 5px;">Total Attempts: ${total} ${total < 10 ? '(Needs 10)' : ''}</div>
-                    <div class="status-text" style="color: ${statusColor}; font-weight: bold;">${statusText}</div>
+                    <div style="font-size: 0.9rem; color: var(--text-light); margin-bottom: 5px;">${practised.length} of ${wordCount} words practised &middot; ${totalAttempts} attempts at ${accuracy}% accuracy</div>
+                    <div class="status-text" style="color: var(--text-sepia); font-weight: bold;">${masteryPct}% of these words mastered</div>
                 `;
                 } else {
                     srsSection.innerHTML = `
                     <div style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-light);">Your Progress</div>
-                    <div style="margin-top: 8px; font-size: 0.9rem; color: var(--text-light); font-style: italic;">Not yet encountered in a quiz</div>
+                    <div style="margin-top: 8px; font-size: 0.9rem; color: var(--text-light); font-style: italic;">None of the ${wordCount} words with this kanji quizzed yet</div>
                 `;
                 }
             }
