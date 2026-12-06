@@ -377,6 +377,7 @@
 
     <!-- Include the shared data containing questionData and kanjiDictionary -->
     <script src="KanjiBank.js"></script>
+    <script src="srs.js"></script>
     <script src="dataManager.js"></script>
     <script src="customSetManager.js"></script>
     <script>
@@ -537,17 +538,17 @@
                         picker.classList.toggle('open');
                     });
 
-                    // Show SRS score from localStorage
-                    const srsData = JSON.parse(localStorage.getItem('kanji_srs_data') || '{}');
+                    // Show SRS score (the scheduling state lives in srs.js)
+                    const srsData = SRS.load();
                     const srsSection = document.getElementById('srsScore');
-                    const wordStats = srsData[targetWord];
+                    const wordStats = SRS.normalize(srsData[targetWord]);
 
-                    if (wordStats) {
+                    if (wordStats && wordStats.lastAttempt) {
                         const correctCount = wordStats.correctCount || 0;
                         const wrongCount = wordStats.wrongCount || 0;
                         const total = correctCount + wrongCount;
                         const acc = total > 0 ? Math.round((correctCount / total) * 100) : 0;
-                        const isRemembered = total >= 10 && (correctCount / total) >= 0.8;
+                        const isRemembered = SRS.isRemembered(wordStats);
 
                         const statusColor = isRemembered ? 'var(--success)' : 'var(--error)';
                         const statusText = isRemembered ? 'Remembered' : 'Learning';
@@ -558,7 +559,7 @@
                         <div style="background: rgba(0,0,0,0.1); height: 8px; border-radius: 4px; overflow: hidden; margin-bottom: 10px;">
                             <div style="background: ${statusColor}; height: 100%; width: ${acc}%;"></div>
                         </div>
-                        <div style="font-size: 0.9rem; color: var(--text-light); margin-bottom: 5px;">Total Attempts: ${total} ${total < 10 ? '(Needs 10)' : ''}</div>
+                        <div style="font-size: 0.9rem; color: var(--text-light); margin-bottom: 5px;">${total} attempts &middot; next review ${SRS.dueLabel(wordStats)} &middot; ${wordStats.intervalDays || 0}d interval</div>
                         <div class="status-text" style="color: ${statusColor}; font-weight: bold;">${statusText}</div>
                     `;
                     } else {

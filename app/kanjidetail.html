@@ -222,6 +222,7 @@
 
     <!-- Include the shared data containing questionData and kanjiDictionary -->
     <script src="KanjiBank.js"></script>
+    <script src="srs.js"></script>
     <script src="dataManager.js"></script>
     <script>
         (async function init() {
@@ -291,10 +292,7 @@
                 // matched anything. Aggregate the words that contain this kanji instead.
                 const srsData = JSON.parse(localStorage.getItem('kanji_srs_data') || '{}');
                 const srsSection = document.getElementById('srsScore');
-                const isRemembered = st => {
-                    const t = (st.correctCount || 0) + (st.wrongCount || 0);
-                    return t >= 10 && (st.correctCount / t) >= 0.8;
-                };
+                const isRemembered = st => SRS.isRemembered(SRS.normalize(st));
                 const practised = relatedWords.filter(q => srsData[q.word]);
                 const rememberedWords = practised.filter(q => isRemembered(srsData[q.word]));
                 const totalAttempts = practised.reduce((n, q) =>

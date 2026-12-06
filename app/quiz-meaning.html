@@ -315,6 +315,7 @@
     </div>
 
     <script src="KanjiBank.js"></script>
+    <script src="srs.js"></script>
     <script src="dataManager.js"></script>
     <script src="customSetManager.js"></script>
     <script>
@@ -428,44 +429,7 @@
             return div.innerHTML;
         }
 
-        // SRS Tracker Logic
-        class KanjiTracker {
-            constructor() {
-                this.storageKey = 'kanji_srs_data';
-                this.data = JSON.parse(localStorage.getItem(this.storageKey)) || {};
-            }
-
-            recordAttempt(kanji, level, meaning, isCorrect) {
-                if (!this.data[kanji]) {
-                    this.data[kanji] = {
-                        level: level,
-                        meaning: meaning,
-                        correctCount: 0,
-                        wrongCount: 0,
-                        lastAttempt: null
-                    };
-                }
-                if (this.data[kanji].correctCount === undefined) this.data[kanji].correctCount = 0;
-                if (this.data[kanji].wrongCount === undefined) this.data[kanji].wrongCount = 0;
-
-                if (isCorrect) {
-                    this.data[kanji].correctCount++;
-                } else {
-                    this.data[kanji].wrongCount++;
-                }
-                this.data[kanji].lastAttempt = new Date().toISOString();
-                this.save();
-            }
-
-            save() {
-                try {
-                    localStorage.setItem(this.storageKey, JSON.stringify(this.data));
-                } catch (err) {
-                    // A full quota must never break the quiz mid-answer.
-                    console.warn('Could not save SRS progress', err);
-                }
-            }
-        }
+        // KanjiTracker — and the whole scheduler — comes from srs.js.
         const tracker = new KanjiTracker();
 
         function shuffleArray(arr) {
@@ -539,61 +503,10 @@
                     if (quizDeck.length === 0) quizDeck = questionData;
                 }
 
-                // Calculate weights for the SRS adaptive algorithm
-                let weightedDeck = quizDeck.map(wordObj => {
-                    let weight = 1; // base weight
-                    // Look up SRS data by the full word (matches how recordAttempt stores it)
-                    let wordSrsData = tracker.data[wordObj.word];
-                    let correctCount = wordSrsData ? (wordSrsData.correctCount || 0) : 0;
-                    let wrongCount = wordSrsData ? (wordSrsData.wrongCount || 0) : 0;
-                    let total = correctCount + wrongCount;
-
-                    if (total >= 10 && (correctCount / total) >= 0.8) {
-                        // Remembered, keep base weight only
-                    } else {
-                        // Prioritize words with fewer attempts (to reach the 10-attempt calibration).
-                        let missingAttempts = Math.max(0, 10 - total);
-                        weight += missingAttempts;
-                        // Give a slight bump to words that have low accuracy but enough attempts
-                        if (total >= 10 && (correctCount / total) < 0.8) {
-                            weight += 2;
-                        }
-                    }
-                    return { wordObj, weight: weight };
-                });
-
-                const maxWords = Math.min(requestedLength, weightedDeck.length);
-
-                while (sessionDeck.length < maxWords) {
-                    let totalWeight = weightedDeck.reduce((sum, item) => sum + item.weight, 0);
-
-                    if (totalWeight <= 0) {
-                        // All remaining words have 0 weight (perfectly remembered)
-                        let randomIndex = Math.floor(Math.random() * weightedDeck.length);
-                        sessionDeck.push(weightedDeck[randomIndex].wordObj);
-                        weightedDeck.splice(randomIndex, 1);
-                        continue;
-                    }
-
-                    let randomNum = Math.random() * totalWeight;
-                    let weightSum = 0;
-
-                    let picked = false;
-                    for (let i = 0; i < weightedDeck.length; i++) {
-                        weightSum += weightedDeck[i].weight;
-                        if (randomNum <= weightSum) {
-                            sessionDeck.push(weightedDeck[i].wordObj);
-                            weightedDeck.splice(i, 1);
-                            picked = true;
-                            break;
-                        }
-                    }
-                    // Safety fallback for floating-point edge cases
-                    if (!picked && weightedDeck.length > 0) {
-                        sessionDeck.push(weightedDeck[weightedDeck.length - 1].wordObj);
-                        weightedDeck.splice(weightedDeck.length - 1, 1);
-                    }
-                }
+                // Priority scheduling from srs.js: due reviews first (most overdue first), then
+                // unseen words, then not-yet-due ones. Replaces the old lifetime-accuracy
+                // weighting, which ranked a word failed eight times BELOW a word never seen.
+                sessionDeck = SRS.buildDeck(tracker.data, quizDeck, Math.min(requestedLength, quizDeck.length));
             }
 
             let currentQuestionIndex = 0;
@@ -836,15 +749,10 @@
             <div style="font-size: 1.4rem; font-family: var(--font-jp); margin-bottom: 4px;">${escapeHtml(q.word)} <span style="font-size:0.9rem; color:var(--text-light)">(${escapeHtml(q.meaning)})</span></div>`;
 
                     if (!isCustomMode) {
-                        const wordData = tracker.data[q.word] || {};
-                        const correctCount = wordData.correctCount || 0;
-                        const wrongCount = wordData.wrongCount || 0;
-                        const total = correctCount + wrongCount;
-                        const acc = total > 0 ? Math.round((correctCount / total) * 100) : 0;
-
-                        let status = `(Total: ${total}, Acc: ${acc}%)`;
-                        if (total >= 10 && (correctCount / total) >= 0.8) {
-                            status = `<span style="color:var(--success)">[Remembered! ${acc}%]</span>`;
+                        const s = tracker.stats(q.word);
+                        let status = `(Total: ${s.total}, Acc: ${s.accuracy}%, ${s.due})`;
+                        if (s.remembered) {
+                            status = `<span style="color:var(--success)">[Remembered! ${s.accuracy}%]</span>`;
                         }
 
                         const icon = q.isFullyCorrect ? "✅" : "❌";

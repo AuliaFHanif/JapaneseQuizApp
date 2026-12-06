@@ -265,6 +265,7 @@ button:hover, .btn:hover {
     </div>
 
     <script src="KanjiBank.js"></script>
+    <script src="srs.js"></script>
     <script src="dataManager.js"></script>
     <script>
         (async function () {
@@ -314,7 +315,8 @@ button:hover, .btn:hover {
             const wrongCount = stats.wrongCount || 0;
             const total = correctCount + wrongCount;
             const acc = total > 0 ? Math.round((correctCount / total) * 100) : 0;
-            const isRemembered = total >= 10 && (correctCount / total) >= 0.8;
+            const srsRec = SRS.normalize(stats);
+            const isRemembered = SRS.isRemembered(srsRec);
             
             const qData = questionData.find(q => q.word === word);
             const wordMeaning = qData ? qData.meaning : stats.meaning;
@@ -323,7 +325,7 @@ button:hover, .btn:hover {
                 kanji: word,
                 href: `worddetail.html?word=${word}`,
                 className: `kanji-box ${isRemembered ? 'remembered' : 'learning'}` + (word.length > 1 ? ' wide' : ''),
-                title: `${word} - ${wordMeaning} (Total: ${total}, Acc: ${acc}%)`
+                title: `${word} - ${wordMeaning} (Total: ${total}, Acc: ${acc}%, ${SRS.dueLabel(srsRec)})`
             };
 
             if (isRemembered) {
