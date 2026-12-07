@@ -10454,6 +10454,101 @@ const kanjiDictionary = {
         "kunyomi": "く.ちる",
         "meaning": "decay, rot, remain in seclusion"
     },
+    "嘲": {
+        "onyomi": "ちょう, とう",
+        "kunyomi": "あざけ.る",
+        "meaning": "ridicule, insult"
+    },
+    "庇": {
+        "onyomi": "ひ",
+        "kunyomi": "ひさし, おお.う, かば.う",
+        "meaning": "protect, shield, defend, eaves, canopy, penthouse, visor"
+    },
+    "斐": {
+        "onyomi": "ひ, い",
+        "kunyomi": "",
+        "meaning": "beautiful, patterned"
+    },
+    "斡": {
+        "onyomi": "あつ, かん, わつ",
+        "kunyomi": "めぐ.る, めぐ.らす",
+        "meaning": "go around, rule, administer"
+    },
+    "旋": {
+        "onyomi": "せん",
+        "kunyomi": "め.ぐる, いばり",
+        "meaning": "rotation, go around"
+    },
+    "涯": {
+        "onyomi": "がい",
+        "kunyomi": "はて",
+        "meaning": "horizon, shore, limit, bound"
+    },
+    "淑": {
+        "onyomi": "しゅく",
+        "kunyomi": "しと.やか",
+        "meaning": "graceful, gentle, pure"
+    },
+    "渚": {
+        "onyomi": "しょ",
+        "kunyomi": "なぎさ",
+        "meaning": "strand, beach, shore"
+    },
+    "漑": {
+        "onyomi": "がい, かい",
+        "kunyomi": "そそ.ぐ",
+        "meaning": "pour"
+    },
+    "灌": {
+        "onyomi": "かん",
+        "kunyomi": "そそ.ぐ",
+        "meaning": "pour"
+    },
+    "狩": {
+        "onyomi": "しゅ",
+        "kunyomi": "か.る, か.り, -が.り",
+        "meaning": "hunt, raid, gather"
+    },
+    "綺": {
+        "onyomi": "き",
+        "kunyomi": "あや",
+        "meaning": "figured cloth, beautiful"
+    },
+    "耽": {
+        "onyomi": "たん",
+        "kunyomi": "ふけ.る",
+        "meaning": "addicted, absorbed in"
+    },
+    "腎": {
+        "onyomi": "じん",
+        "kunyomi": "",
+        "meaning": "kidney"
+    },
+    "艘": {
+        "onyomi": "しょう, しゅう, そう",
+        "kunyomi": "ふね",
+        "meaning": "counter for small boats"
+    },
+    "謹": {
+        "onyomi": "きん",
+        "kunyomi": "つつし.む",
+        "meaning": "discreet, reverently, humbly"
+    },
+    "陣": {
+        "onyomi": "じん",
+        "kunyomi": "",
+        "meaning": "camp, battle array, ranks, position, sudden, brief time"
+    },
+    "霰": {
+        "onyomi": "せん, さん",
+        "kunyomi": "あられ",
+        "meaning": "hail, hailstones, small cubes"
+    },
+    "鶏": {
+        "onyomi": "けい",
+        "kunyomi": "にわとり, とり",
+        "meaning": "chicken"
+    },
     "滲": {
         "onyomi": "しん",
         "kunyomi": "し.みる, にじ.む",

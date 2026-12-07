@@ -80,6 +80,10 @@ See `mail-copies/RESTORE-INSTRUCTIONS.md` for use instructions. Verify with
 
 ---
 
+## Data sources
+
+Kanji readings and meanings in `app/KanjiBank.js` are derived from [KANJIDIC2](https://www.edrdg.org/kanjidic/kanjidic2.xml.gz), maintained by the Electronic Dictionary Research and Development Group (EDRDG). KANJIDIC2 is available under the [Creative Commons Attribution-ShareAlike 4.0 International license (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
+
 ## Technologies Used
 
 - **HTML5**: Semantic markup for the application structure.

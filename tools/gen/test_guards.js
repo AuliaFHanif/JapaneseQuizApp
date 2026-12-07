@@ -10,7 +10,31 @@ function check(label, ok, detail) {
 
 const app = path.join(root, 'app');
 
-// 1: listed localStorage JSON.parse sites must route through StorageUtils
+// 1: every kanji used by a shipped word must have a KanjiBank entry
+const dataDir = path.join(app, 'data');
+const shippedKanji = new Set();
+for (const name of fs.readdirSync(dataDir).filter(name => name.endsWith('.js')).sort()) {
+    const text = fs.readFileSync(path.join(dataDir, name), 'utf8');
+    const wordRe = /"word"\s*:\s*"((?:\\.|[^"\\])*)"/g;
+    let match;
+    while ((match = wordRe.exec(text))) {
+        for (const character of match[1]) {
+            if (/^[\u3400-\u4dbf\u4e00-\u9fff]$/.test(character)) shippedKanji.add(character);
+        }
+    }
+}
+const bankText = fs.readFileSync(path.join(app, 'KanjiBank.js'), 'utf8');
+const bankKanji = new Set();
+const bankEntryRe = /^    "([^"]+)": \{\r?$/gm;
+let bankMatch;
+while ((bankMatch = bankEntryRe.exec(bankText))) {
+    if (/^[\u3400-\u4dbf\u4e00-\u9fff]$/.test(bankMatch[1])) bankKanji.add(bankMatch[1]);
+}
+const missingBankKanji = [...shippedKanji].filter(character => !bankKanji.has(character)).sort();
+check('every shipped-word kanji has a KanjiBank entry', missingBankKanji.length === 0,
+    missingBankKanji.length ? `missing ${missingBankKanji.length}: ${missingBankKanji.join(' ')}` : `${shippedKanji.size} shipped kanji, ${bankKanji.size} bank entries`);
+
+// 2: listed localStorage JSON.parse sites must route through StorageUtils
 const parseSites = [
     ['app/customSetManager.js', 'customSetManager.js'],
     ['app/stats.html', 'stats.html'],
