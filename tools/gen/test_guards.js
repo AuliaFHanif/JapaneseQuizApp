@@ -308,4 +308,62 @@ check(`all ${mailPairs.length} mail copies are valid base64 of their sources`,
     mailFailures.length === 0,
     mailFailures.length ? mailFailures.join(', ') : `${mailPairs.length}/${mailPairs.length} pairs`);
 
+// 8: README.md is documentation and intentionally excluded; it must not force an app artifact rebuild.
+const distRoot = process.env.DIST_ROOT ? path.resolve(process.env.DIST_ROOT) : path.join(root, 'dist');
+const distMailSets = [];
+if (fs.existsSync(distRoot)) {
+    for (const entry of fs.readdirSync(distRoot, { withFileTypes: true })) {
+        if (!entry.isDirectory()) continue;
+        const folder = path.join(distRoot, entry.name);
+        const mailSet = path.join(folder, 'mail-set');
+        if (fs.existsSync(mailSet) && fs.statSync(mailSet).isDirectory()) {
+            distMailSets.push({ name: entry.name, mailSet });
+        }
+    }
+}
+distMailSets.sort((a, b) => {
+    const mtimes = fs.statSync(b.mailSet).mtimeMs - fs.statSync(a.mailSet).mtimeMs;
+    return mtimes || b.name.localeCompare(a.name);
+});
+
+const shippedAppFiles = [
+    path.join(root, 'index.html'),
+    ...fs.readdirSync(app).filter(name => name.endsWith('.html')).sort().map(name => path.join(app, name)),
+    ...fs.readdirSync(app).filter(name => name.endsWith('.js')).sort().map(name => path.join(app, name)),
+    ...fs.readdirSync(path.join(app, 'data')).filter(name => name.endsWith('.js')).sort().map(name => path.join(app, 'data', name))
+];
+
+const distFailures = [];
+if (distMailSets.length === 0) {
+    distFailures.push('no dist/*/mail-set/ folder exists; run python3 tools/package.py --mail-set');
+} else {
+    const newest = distMailSets[0];
+    for (const source of shippedAppFiles) {
+        const sourceName = path.basename(source);
+        const copy = path.join(newest.mailSet, `${sourceName}.txt`);
+        if (!fs.existsSync(copy)) {
+            distFailures.push(`${path.relative(root, source).replace(/\\/g, '/')} missing dist/${newest.name}/mail-set/${sourceName}.txt; remedy: run python3 tools/package.py --mail-set`);
+            continue;
+        }
+        const text = fs.readFileSync(copy, 'ascii').replace(/\s/g, '');
+        let decoded;
+        try {
+            decoded = Buffer.from(text, 'base64');
+        } catch (_) {
+            decoded = Buffer.alloc(0);
+        }
+        if (!text || !/^[A-Za-z0-9+/]*={0,2}$/.test(text) || decoded.toString('base64') !== text) {
+            distFailures.push(`${path.relative(root, source).replace(/\\/g, '/')} has invalid base64 in dist/${newest.name}/mail-set/${sourceName}.txt; remedy: run python3 tools/package.py --mail-set`);
+            continue;
+        }
+        const sourceSha = crypto.createHash('sha256').update(fs.readFileSync(source)).digest('hex');
+        const distSha = crypto.createHash('sha256').update(decoded).digest('hex');
+        if (sourceSha !== distSha) {
+            distFailures.push(`${path.relative(root, source).replace(/\\/g, '/')} differs from dist/${newest.name}/mail-set/${sourceName}.txt; remedy: run python3 tools/package.py --mail-set`);
+        }
+    }
+}
+check('dist mail-set matches the shipped app', distFailures.length === 0,
+    distFailures.length ? distFailures.join('; ') : `${shippedAppFiles.length} files, dist/${distMailSets[0].name}/mail-set`);
+
 if (failures) process.exit(1);
