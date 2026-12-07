@@ -191,7 +191,40 @@ check('.gitignore lists Python cache entries',
     gitignore.split(/\r?\n/).includes('tools/gen/__pycache__/') && gitignore.split(/\r?\n/).includes('*.pyc'),
     '.gitignore');
 
-// 6: app/data is JS-only; mail-safe copies belong in mail-copies/
+// 6: local HTML script references and the aggregate data chunk version stay hash-current
+const stampFiles = [path.join(root, 'index.html'), ...fs.readdirSync(app).filter(name => name.endsWith('.html')).sort().map(name => path.join(app, name))];
+let staleStamps = [];
+for (const file of stampFiles) {
+    const text = fs.readFileSync(file, 'utf8');
+    const srcRe = /<script\b[^>]*?\bsrc\s*=\s*(["'])([^"']+)\1[^>]*>/gi;
+    let match;
+    while ((match = srcRe.exec(text))) {
+        const src = match[2].trim();
+        if (/^https?:\/\//i.test(src) || src.startsWith('//')) continue;
+        const pathPart = src.split('#', 1)[0].split('?', 1)[0];
+        if (!pathPart) continue;
+        const target = path.resolve(path.dirname(file), pathPart);
+        if (!fs.existsSync(target) || !fs.statSync(target).isFile()) continue;
+        const stamp = crypto.createHash('sha256').update(fs.readFileSync(target)).digest('hex').slice(0, 8);
+        const versionMatch = src.match(/[?&]v=([^&#]*)/);
+        if (!versionMatch || versionMatch[1] !== stamp) {
+            staleStamps.push(`${path.relative(root, file)}: ${src} -> v=${stamp}`);
+        }
+    }
+}
+check('local HTML script references carry current ?v= stamps', staleStamps.length === 0,
+    staleStamps.length ? staleStamps.join(', ') : `${stampFiles.length} HTML files`);
+
+const dataNames = fs.readdirSync(path.join(app, 'data')).filter(name => name.endsWith('.js')).sort();
+const dataLines = dataNames.map(name => `${name}:${crypto.createHash('sha256').update(fs.readFileSync(path.join(app, 'data', name))).digest('hex')}`);
+const currentDataVersion = crypto.createHash('sha256').update(dataLines.join('\n')).digest('hex').slice(0, 8);
+const dataManagerText = fs.readFileSync(path.join(app, 'dataManager.js'), 'utf8');
+const dataVersionMatch = dataManagerText.match(/^const\s+DATA_VERSION\s*=\s*['"]([^'"]+)['"]\s*;/m);
+check('DATA_VERSION matches the aggregate app/data hash',
+    dataVersionMatch && dataVersionMatch[1] === currentDataVersion,
+    dataVersionMatch ? `found ${dataVersionMatch[1]}, expected ${currentDataVersion}` : `missing DATA_VERSION, expected ${currentDataVersion}`);
+
+// 7: app/data is JS-only; mail-safe copies belong in mail-copies/
 const dataTxt = fs.readdirSync(path.join(app, 'data')).filter(name => name.endsWith('.txt'));
 check('app/data contains no .txt files', dataTxt.length === 0,
     dataTxt.length ? dataTxt.join(', ') : 'app/data/*.txt absent');
