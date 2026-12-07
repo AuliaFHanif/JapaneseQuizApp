@@ -309,6 +309,7 @@
         .mode-card {
             display: flex;
             position: relative;
+            z-index: 1;
             cursor: pointer;
             width: 100%;
         }
@@ -368,6 +369,14 @@
             outline-offset: 2px;
         }
 
+        .flashcard-options-slot {
+            position: relative;
+            z-index: 0;
+            height: 118px;
+            margin: -8px 0 8px;
+            overflow: hidden;
+        }
+
         .flashcard-options {
             display: flex;
             flex-direction: column;
@@ -376,6 +385,9 @@
             background: var(--accent-soft);
             border: 1px solid rgba(178, 93, 56, 0.22);
             border-radius: 10px;
+            transform: translateY(0);
+            opacity: 1;
+            transition: transform .28s cubic-bezier(.2,.8,.2,1), opacity .18s ease;
         }
 
         .flashcard-options .form-group {
@@ -401,8 +413,15 @@
         }
 
         .flashcard-options.inactive {
-            opacity: 0.45;
+            transform: translateY(calc(-100% - 2px));
+            opacity: 0;
             pointer-events: none;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .flashcard-options {
+                transition: none;
+            }
         }
 
         .panel-footer {
@@ -626,36 +645,38 @@
                     </div>
                 </div>
 
-                <div class="flashcard-options inactive" id="flashcard-options" aria-disabled="true">
-                    <div class="form-group" id="flashcard-style-group">
-                        <label>Flashcard Style</label>
-                        <div class="radio-group">
-                            <label class="radio-btn">
-                                <input type="radio" name="style" value="flip" checked>
-                                <span>Flip Card</span>
-                            </label>
-                            <label class="radio-btn">
-                                <input type="radio" name="style" value="mcq">
-                                <span>Multiple Choice</span>
-                            </label>
+                <div class="flashcard-options-slot" id="flashcard-options-slot">
+                    <div class="flashcard-options inactive" id="flashcard-options" aria-disabled="true" aria-hidden="true">
+                        <div class="form-group" id="flashcard-style-group">
+                            <label>Flashcard Style</label>
+                            <div class="radio-group">
+                                <label class="radio-btn">
+                                    <input type="radio" name="style" value="flip" checked>
+                                    <span>Flip Card</span>
+                                </label>
+                                <label class="radio-btn">
+                                    <input type="radio" name="style" value="mcq">
+                                    <span>Multiple Choice</span>
+                                </label>
+                            </div>
                         </div>
-                    </div>
 
-                    <div class="form-group" id="flashcard-front-group">
-                        <label>Practice Direction</label>
-                        <div class="radio-group">
-                            <label class="radio-btn">
-                                <input type="radio" name="front" value="word" checked>
-                                <span>日 &rarr; En</span>
-                            </label>
-                            <label class="radio-btn">
-                                <input type="radio" name="front" value="meaning">
-                                <span>En &rarr; 日</span>
-                            </label>
-                            <label class="radio-btn">
-                                <input type="radio" name="front" value="mixed">
-                                <span>Mixed</span>
-                            </label>
+                        <div class="form-group" id="flashcard-front-group">
+                            <label>Practice Direction</label>
+                            <div class="radio-group">
+                                <label class="radio-btn">
+                                    <input type="radio" name="front" value="word" checked>
+                                    <span>日 &rarr; En</span>
+                                </label>
+                                <label class="radio-btn">
+                                    <input type="radio" name="front" value="meaning">
+                                    <span>En &rarr; 日</span>
+                                </label>
+                                <label class="radio-btn">
+                                    <input type="radio" name="front" value="mixed">
+                                    <span>Mixed</span>
+                                </label>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -682,6 +703,7 @@
             const isFlash = mode === 'flashcards';
             flashcardOptions.classList.toggle('inactive', !isFlash);
             flashcardOptions.setAttribute('aria-disabled', isFlash ? 'false' : 'true');
+            flashcardOptions.setAttribute('aria-hidden', isFlash ? 'false' : 'true');
             flashcardOptions.querySelectorAll('input').forEach(input => {
                 input.tabIndex = isFlash ? 0 : -1;
             });
