@@ -12,6 +12,8 @@ tools/gen/out/
 tools/gen/__pycache__/
 *.pyc
 
-/dist/
+# dist/ is TRACKED on purpose: the delivery artifacts are published with the repo.
+# Older builds accumulate history at roughly the zip's own size (~2.5 MB each), so
+# delete superseded dist/<version>/ folders rather than letting them pile up.
 .hermes/
 

@@ -1,0 +1,12 @@
+# Delivery artifacts are byte-exact and their integrity is published alongside them
+# (SHA256SUMS.txt hashes the .zip.b64.txt attachment itself). Git must therefore never
+# touch them: with core.autocrlf on, a text-mode checkout would rewrite the base64
+# payload's line endings and every published hash would fail on a fresh clone.
+dist/** -text -diff
+dist/**/*.zip binary
+dist/**/*.b64.txt -text
+
+# The mail copies are base64 too. It is safe for git to normalise their line endings
+# (the restore script strips all whitespace before decoding), but keeping them binary
+# avoids pointless churn in diffs.
+mail-copies/*.txt -text -diff
