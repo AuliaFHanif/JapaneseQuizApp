@@ -101,6 +101,106 @@ def write_deterministic_zip(zip_path: Path, files: list[Path], repo: Path) -> No
             archive.writestr(info, path.read_bytes(), compress_type=zipfile.ZIP_DEFLATED, compresslevel=9)
 
 
+def wrap_ascii(text: str, width: int = 78) -> str:
+    import textwrap
+
+    output: list[str] = []
+    for line in text.split("\n"):
+        if not line:
+            output.append("")
+        elif line.startswith("   ") or (len(line) >= 66 and line[64:66] == "  "):
+            output.append(line)
+        else:
+            output.extend(textwrap.wrap(line, width=width, break_long_words=False,
+                                        break_on_hyphens=False) or [""])
+    return "\n".join(output)
+
+
+def write_send_instructions(path: Path, attachments: list[Path], file_count: int) -> None:
+    table_lines = [f"{sha256(item)}  {item.name}" for item in sorted(attachments, key=lambda item: item.name)]
+    total_attachment_size = sum(item.stat().st_size for item in attachments)
+    send_size = 0
+
+    decode_command = '$b64 = (Get-Content -Raw .\\rebuild-app.ps1.txt) -replace \'\\s\',\'\'; [IO.File]::WriteAllBytes("$PWD\\rebuild-app.ps1", [Convert]::FromBase64String($b64))'
+    run_command = 'powershell -ExecutionPolicy Bypass -File .\\rebuild-app.ps1'
+    integrity_lines = [
+        "$table = @'",
+        *table_lines,
+        "'@",
+        'foreach ($line in ($table -split "`r?`n")) {',
+        "  $parts = $line -split '  ', 2",
+        "  $actual = (Get-FileHash -LiteralPath $parts[1] -Algorithm SHA256).Hash.ToLower()",
+        '  if ($actual -ne $parts[0].ToLower()) { throw "MISMATCH: $($parts[1])" }',
+        "}",
+        "Write-Host 'All mail attachments passed SHA-256 verification.'",
+    ]
+
+    for _ in range(20):
+        total_size = total_attachment_size + send_size
+        largest = max(attachments, key=lambda item: item.stat().st_size)
+        if send_size > largest.stat().st_size:
+            largest_name, largest_size = path.name, send_size
+        else:
+            largest_name, largest_size = largest.name, largest.stat().st_size
+
+        blocks: list[tuple[str, list[str]]] = [
+            ("PROSE", [
+                "This is the offline mail delivery set for the Kanji Quiz app.",
+                "Attachments are separate files, not a zip, because mail providers block archives and .js files.",
+                f"The mail set has {file_count} attach-ready files totaling {total_size} bytes.",
+                f"The largest file is {largest_name} at {largest_size} bytes.",
+            ]),
+            ("PROSE", [
+                "Recipient procedure (no internet required):",
+                "1. Save all 33 mail-copies attachments and SEND-THIS.txt into one empty Windows folder.",
+                "2. Open Windows PowerShell in that folder. Do not rename the attachments.",
+                "3. Decode rebuild-app.ps1.txt into rebuild-app.ps1. Copy and run this one command:",
+            ]),
+            ("CODE", [decode_command]),
+            ("PROSE", [
+                "4. Run the restorer with this one command:",
+            ]),
+            ("CODE", [run_command]),
+            ("PROSE", [
+                "5. Success looks like verified 31 | mismatch 0 | missing 0. The restorer also reports Files restored, its Destination, and creates app/ and app/data/ below that destination.",
+                "If it reports mismatch instead of mismatch 0, re-download the named attachment listed in the hash table below and return to step 3 or step 4 as appropriate.",
+                "6. Open index.html inside the Destination reported by the restorer. No install, server, or internet connection is needed.",
+            ]),
+            ("PROSE", [
+                "Offline integrity check (built-in Windows PowerShell):",
+                "This table has one <sha256>  <filename> line for each of the 33 .txt mail attachments. Copy and run this block unchanged:",
+            ]),
+            ("CODE", integrity_lines),
+            ("PROSE", [
+                "A successful check prints All mail attachments passed SHA-256 verification.",
+                "A mismatch throws MISMATCH: filename; re-download that attachment and keep the filename unchanged.",
+                "Manual fallback: the restorer is rebuild-app.ps1.txt, and all attachment names are preserved in the table above.",
+            ]),
+        ]
+
+        rendered: list[str] = []
+        for kind, lines in blocks:
+            if kind == "CODE":
+                rendered.append("```powershell")
+                rendered.extend(lines)
+                rendered.append("```")
+            else:
+                rendered.extend(wrap_ascii("\n".join(lines), width=78).split("\n"))
+            rendered.append("")
+        text = "\n".join(rendered)
+
+        try:
+            text.encode("ascii")
+        except UnicodeEncodeError as exc:
+            raise RuntimeError("SEND-THIS.txt contains non-ASCII text") from exc
+
+        new_size = len(text.encode("ascii"))
+        if new_size == send_size:
+            break
+        send_size = new_size
+    path.write_text(text, encoding="ascii", newline="\n")
+
+
 def write_unpack(path: Path, zip_name: str, staging_name: str) -> None:
     text = (
         "Kanji Quiz delivery artifact\n"
@@ -131,6 +231,8 @@ def main() -> int:
                         help="package version (for example 1.0.0)")
     parser.add_argument("--out", dest="out_dir", default=None,
                         help="release output directory (default: <repo>/dist)")
+    parser.add_argument("--mail-set", action="store_true",
+                        help="stage dist/<version>/mail-set with 33 base64 .txt attachments plus SEND-THIS.txt")
     parser.add_argument("--allow-dirty", action="store_true",
                         help="build even when shipped files have local changes")
     args = parser.parse_args()
@@ -207,6 +309,27 @@ def main() -> int:
         sums_path.unlink(missing_ok=True)
         sums_path.write_text("".join(f"{digest}  {relative}\n" for relative, digest in sum_entries),
                              encoding="utf-8", newline="\n")
+        if args.mail_set:
+            mail_set_dir = staging / "mail-set"
+            if mail_set_dir.exists():
+                shutil.rmtree(mail_set_dir)
+            mail_set_dir.mkdir(parents=True)
+
+            mail_copies = sorted((REPO / "mail-copies").glob("*.txt"),
+                                 key=lambda item: item.name)
+            if len(mail_copies) != 33:
+                raise RuntimeError(f"expected 33 mail-copies/*.txt attachments, found {len(mail_copies)}")
+            for copy in mail_copies:
+                shutil.copyfile(copy, mail_set_dir / copy.name)
+
+            send_path = mail_set_dir / "SEND-THIS.txt"
+            staged_copies = [mail_set_dir / copy.name for copy in mail_copies]
+            write_send_instructions(send_path, staged_copies, file_count=34)
+
+            mail_files = sorted((item for item in mail_set_dir.iterdir() if item.is_file()),
+                                key=lambda item: item.name)
+            mail_total = sum(item.stat().st_size for item in mail_files)
+            mail_largest = max(mail_files, key=lambda item: item.stat().st_size)
     except (OSError, RuntimeError, zipfile.BadZipFile) as exc:
         print(f"error: packaging failed: {exc}", file=sys.stderr)
         return 1
@@ -218,6 +341,10 @@ def main() -> int:
 
     print(f"{version} | files={len(files)} | zip={zip_path.stat().st_size} bytes"
           f" | b64={b64_path.stat().st_size} bytes | send={b64_path}")
+    if args.mail_set:
+        print(f"attach these, do not zip | files={len(mail_files)} | total={mail_total} bytes"
+              f" | largest={mail_largest.name} ({mail_largest.stat().st_size} bytes)"
+              f" | path={mail_set_dir}")
     return 0
 
 
