@@ -1,1340 +1,499 @@
-window.questionData_N5_adjectives = [
-  {
-    "word": "丈夫",
-    "meaning": "healthy; robust; strong; solid; durable",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "丈夫",
-        "reading": "じょうぶ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "じょうぶ",
-      "じょうふ"
-    ]
-  },
-  {
-    "word": "上手",
-    "meaning": "skillful; skilled; proficient; good (at); adept; clever",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "上手",
-        "reading": "じょうず"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "じょうず",
-      "うわて"
-    ]
-  },
-  {
-    "word": "下手",
-    "meaning": "unskillful; poor; awkward; skillful; skilled; proficient; good (at); adept; clever",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "下手",
-        "reading": "へた"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "へた",
-      "したて",
-      "しもて"
-    ]
-  },
-  {
-    "word": "丸い",
-    "meaning": "round; circular; spherical",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "丸い",
-        "reading": "まるい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "まるい"
-    ]
-  },
-  {
-    "word": "低い",
-    "meaning": "low (rank, degree, value, content, quality, etc.)",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "低い",
-        "reading": "ひくい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "ひくい"
-    ]
-  },
-  {
-    "word": "便利",
-    "meaning": "convenient; handy; useful",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "便利",
-        "reading": "べんり"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
-    "readings": [
-      "べんり"
-    ]
-  },
-  {
-    "word": "元気",
-    "meaning": "lively; full of spirit; energetic; vigorous; vital; spirited",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "元気",
-        "reading": "げんき"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "げんき"
-    ]
-  },
-  {
-    "word": "冷たい",
-    "meaning": "cold (to the touch); chilly; icy; freezing",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "冷たい",
-        "reading": "つめたい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "つめたい"
-    ]
-  },
-  {
-    "word": "初めて",
-    "meaning": "for the first time",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "初めて",
-        "reading": "はじめて"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "はじめて"
-    ]
-  },
-  {
-    "word": "危ない",
-    "meaning": "dangerous; risky; hazardous; perilous; precarious",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "危ない",
-        "reading": "あぶない"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)",
-    "readings": [
-      "あぶない"
-    ]
-  },
-  {
-    "word": "厚い",
-    "meaning": "thick; deep; heavy",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "厚い",
-        "reading": "あつい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "あつい"
-    ]
-  },
-  {
-    "word": "古い",
-    "meaning": "old; aged; ancient; antiquated; antique; timeworn",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "古い",
-        "reading": "ふるい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "ふるい"
-    ]
-  },
-  {
-    "word": "可愛い",
-    "meaning": "cute; adorable; charming; lovely; pretty",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "可愛い",
-        "reading": "かわいい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "かわいい"
-    ]
-  },
-  {
-    "word": "同じ",
-    "meaning": "same; identical; equal; alike; equivalent",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "同じ",
-        "reading": "おなじ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "おなじ"
-    ]
-  },
-  {
-    "word": "多い",
-    "meaning": "many; numerous; a lot",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "多い",
-        "reading": "おおい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "おおい"
-    ]
-  },
-  {
-    "word": "大きい",
-    "meaning": "big; large; great",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "大きい",
-        "reading": "おおきい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "おおきい"
-    ]
-  },
-  {
-    "word": "大きな",
-    "meaning": "big; large; great",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "大きな",
-        "reading": "おおきな"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "おおきな"
-    ]
-  },
-  {
-    "word": "大丈夫",
-    "meaning": "safe; secure; sound; problem-free; without fear; all right",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "大丈夫",
-        "reading": "だいじょうぶ"
-      }
-    ],
-    "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "だいじょうぶ",
-      "だいじょうふ"
-    ]
-  },
-  {
-    "word": "大切",
-    "meaning": "important; significant; serious; crucial",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "大切",
-        "reading": "たいせつ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
-    "readings": [
-      "たいせつ"
-    ]
-  },
-  {
-    "word": "大好き",
-    "meaning": "liking very much; loving (something or someone); adoring; being very fond of",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "大好き",
-        "reading": "だいすき"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "だいすき"
-    ]
-  },
-  {
-    "word": "太い",
-    "meaning": "fat; thick",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "太い",
-        "reading": "ふとい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "ふとい"
-    ]
-  },
-  {
-    "word": "好き",
-    "meaning": "liking; being fond of; to one's liking; to one's taste; preferred; favourite",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "好き",
-        "reading": "すき"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "すき",
-      "ずき"
-    ]
-  },
-  {
-    "word": "嫌",
-    "meaning": "disliking; not wanting; unwilling (to do); reluctant",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "嫌",
-        "reading": "いや"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "いや"
-    ]
-  },
-  {
-    "word": "嫌い",
-    "meaning": "disliked; hated; disagreeable; liking; being fond of; to one's liking; to one's taste; preferred; favourite",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "嫌い",
-        "reading": "きらい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "きらい",
-      "ぎらい"
-    ]
-  },
-  {
-    "word": "安い",
-    "meaning": "cheap; inexpensive",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "安い",
-        "reading": "やすい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "やすい"
-    ]
-  },
-  {
-    "word": "寒い",
-    "meaning": "cold (e.g. weather)",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "寒い",
-        "reading": "さむい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "さむい"
-    ]
-  },
-  {
-    "word": "小さい",
-    "meaning": "small; little; tiny",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "小さい",
-        "reading": "ちいさい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading",
-    "readings": [
-      "ちいさい"
-    ]
-  },
-  {
-    "word": "小さな",
-    "meaning": "small; little; tiny",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "小さな",
-        "reading": "ちいさな"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading",
-    "readings": [
-      "ちいさな"
-    ]
-  },
-  {
-    "word": "少ない",
-    "meaning": "few; little; small (amount); low; scarce; insufficient",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "少ない",
-        "reading": "すくない"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading",
-    "readings": [
-      "すくない"
-    ]
-  },
-  {
-    "word": "広い",
-    "meaning": "spacious; vast; wide",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "広い",
-        "reading": "ひろい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading",
-    "readings": [
-      "ひろい"
-    ]
-  },
-  {
-    "word": "弱い",
-    "meaning": "weak; frail; delicate; tender; unskilled; weak (wine)",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "弱い",
-        "reading": "よわい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading",
-    "readings": [
-      "よわい"
-    ]
-  },
-  {
-    "word": "強い",
-    "meaning": "strong; potent; competent; domineering; tough",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "強い",
-        "reading": "つよい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading",
-    "readings": [
-      "つよい",
-      "こわい"
-    ]
-  },
-  {
-    "word": "忙しい",
-    "meaning": "busy; occupied; hectic",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "忙しい",
-        "reading": "いそがしい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading",
-    "readings": [
-      "いそがしい",
-      "せわしい"
-    ]
-  },
-  {
-    "word": "悪い",
-    "meaning": "bad; poor; undesirable",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "悪い",
-        "reading": "わるい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading",
-    "readings": [
-      "わるい"
-    ]
-  },
-  {
-    "word": "新しい",
-    "meaning": "new; novel; fresh; recent; latest; up-to-date",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "新しい",
-        "reading": "あたらしい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "あたらしい"
-    ]
-  },
-  {
-    "word": "早い",
-    "meaning": "fast; quick; rapid; swift; speedy; brisk",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "早い",
-        "reading": "はやい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "はやい"
-    ]
-  },
-  {
-    "word": "明るい",
-    "meaning": "light; bright; well-lit; well-lighted",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "明るい",
-        "reading": "あかるい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "あかるい"
-    ]
-  },
-  {
-    "word": "易しい",
-    "meaning": "easy; plain; simple; difficult; hard; troublesome; complicated; serious (disease, problem, etc.)",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "易しい",
-        "reading": "やさしい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "やさしい"
-    ]
-  },
-  {
-    "word": "時々",
-    "meaning": "occasionally; at times; from time to time; now and then; once in a while; at intervals",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "時々",
-        "reading": "ときどき"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "ときどき"
-    ]
-  },
-  {
-    "word": "暑い",
-    "meaning": "hot; warm; sultry; heated",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "暑い",
-        "reading": "あつい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "あつい"
-    ]
-  },
-  {
-    "word": "暖かい",
-    "meaning": "warm; mild; (pleasantly) hot",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "暖かい",
-        "reading": "あたたかい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "あたたかい"
-    ]
-  },
-  {
-    "word": "暗い",
-    "meaning": "dark; gloomy; murky",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "暗い",
-        "reading": "くらい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "くらい"
-    ]
-  },
-  {
-    "word": "有名",
-    "meaning": "famous; well-known",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "有名",
-        "reading": "ゆうめい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
-    "readings": [
-      "ゆうめい"
-    ]
-  },
-  {
-    "word": "楽しい",
-    "meaning": "enjoyable; fun; pleasant; happy; delightful",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "楽しい",
-        "reading": "たのしい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "たのしい"
-    ]
-  },
-  {
-    "word": "欲しい",
-    "meaning": "wanting (to have); desiring; wishing for",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "欲しい",
-        "reading": "ほしい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "ほしい"
-    ]
-  },
-  {
-    "word": "汚い",
-    "meaning": "dirty; filthy; foul; unclean",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "汚い",
-        "reading": "きたない"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "きたない"
-    ]
-  },
-  {
-    "word": "沢山",
-    "meaning": "a lot; lots; plenty; many; a large number; much",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "沢山",
-        "reading": "たくさん"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "たくさん",
-      "だくさん"
-    ]
-  },
-  {
-    "word": "涼しい",
-    "meaning": "cool; refreshing",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "涼しい",
-        "reading": "すずしい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "すずしい"
-    ]
-  },
-  {
-    "word": "温い",
-    "meaning": "lukewarm",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "温い",
-        "reading": "ぬるい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "ぬるい",
-      "ぬくい"
-    ]
-  },
-  {
-    "word": "熱い",
-    "meaning": "hot (to the touch)",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "熱い",
-        "reading": "あつい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "あつい"
-    ]
-  },
-  {
-    "word": "狭い",
-    "meaning": "narrow; confined; small; cramped",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "狭い",
-        "reading": "せまい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "せまい"
-    ]
-  },
-  {
-    "word": "甘い",
-    "meaning": "sweet-tasting; sweet; sugary; sugared",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "甘い",
-        "reading": "あまい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "あまい"
-    ]
-  },
-  {
-    "word": "痛い",
-    "meaning": "painful; sore",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "痛い",
-        "reading": "いたい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "いたい"
-    ]
-  },
-  {
-    "word": "白い",
-    "meaning": "white",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "白い",
-        "reading": "しろい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "しろい"
-    ]
-  },
-  {
-    "word": "短い",
-    "meaning": "short",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "短い",
-        "reading": "みじかい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "みじかい"
-    ]
-  },
-  {
-    "word": "細い",
-    "meaning": "thin; slender; fine",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "細い",
-        "reading": "ほそい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "ほそい",
-      "こまい"
-    ]
-  },
-  {
-    "word": "結構",
-    "meaning": "splendid; nice; wonderful; delightful; lovely; excellent",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "結構",
-        "reading": "けっこう"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)",
-    "readings": [
-      "けっこう"
-    ]
-  },
-  {
-    "word": "綺麗",
-    "meaning": "pretty; lovely; beautiful; fair",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "綺麗",
-        "reading": "きれい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading",
-    "readings": [
-      "きれい"
-    ]
-  },
-  {
-    "word": "美味しい",
-    "meaning": "good(-tasting); nice; delicious; tasty",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "美味しい",
-        "reading": "おいしい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading",
-    "readings": [
-      "おいしい"
-    ]
-  },
-  {
-    "word": "色々",
-    "meaning": "various; a variety of; all sorts of; many (different)",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "色々",
-        "reading": "いろいろ"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading",
-    "readings": [
-      "いろいろ"
-    ]
-  },
-  {
-    "word": "若い",
-    "meaning": "young; youthful",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "若い",
-        "reading": "わかい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "わかい"
-    ]
-  },
-  {
-    "word": "薄い",
-    "meaning": "thin (of an object)",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "薄い",
-        "reading": "うすい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "うすい"
-    ]
-  },
-  {
-    "word": "赤い",
-    "meaning": "red; crimson; scarlet; vermilion",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "赤い",
-        "reading": "あかい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "あかい"
-    ]
-  },
-  {
-    "word": "軽い",
-    "meaning": "light (i.e. not heavy); feeling light (i.e. offering little resistance, moving easily)",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "軽い",
-        "reading": "かるい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "かるい"
-    ]
-  },
-  {
-    "word": "近い",
-    "meaning": "near; close; short (distance)",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "近い",
-        "reading": "ちかい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "ちかい"
-    ]
-  },
-  {
-    "word": "速い",
-    "meaning": "fast; quick",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "速い",
-        "reading": "はやい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "はやい"
-    ]
-  },
-  {
-    "word": "遅い",
-    "meaning": "slow",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "遅い",
-        "reading": "おそい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "おそい"
-    ]
-  },
-  {
-    "word": "遠い",
-    "meaning": "far; distant; far away; a long way off; in the distance",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "遠い",
-        "reading": "とおい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading",
-    "readings": [
-      "とおい"
-    ]
-  },
-  {
-    "word": "重い",
-    "meaning": "heavy; weighty",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "重い",
-        "reading": "おもい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading",
-    "readings": [
-      "おもい"
-    ]
-  },
-  {
-    "word": "長い",
-    "meaning": "long (distance, length)",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "長い",
-        "reading": "ながい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading",
-    "readings": [
-      "ながい"
-    ]
-  },
-  {
-    "word": "難しい",
-    "meaning": "difficult; hard; troublesome; complicated; serious (disease, problem, etc.)",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "難しい",
-        "reading": "むずかしい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "むずかしい"
-    ]
-  },
-  {
-    "word": "青い",
-    "meaning": "blue; azure",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "青い",
-        "reading": "あおい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "あおい"
-    ]
-  },
-  {
-    "word": "静か",
-    "meaning": "quiet; silent",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "静か",
-        "reading": "しずか"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "しずか"
-    ]
-  },
-  {
-    "word": "面白い",
-    "meaning": "interesting; fascinating; intriguing; enthralling",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "面白い",
-        "reading": "おもしろい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "おもしろい"
-    ]
-  },
-  {
-    "word": "高い",
-    "meaning": "high; tall",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "高い",
-        "reading": "たかい"
-      }
-    ],
-    "difficulty": "hard",
-    "clue": "Special or Irregular reading",
-    "readings": [
-      "たかい"
-    ]
-  },
-  {
-    "word": "黄色",
-    "meaning": "yellow; amber",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "黄色",
-        "reading": "きいろ"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "きいろ"
-    ]
-  },
-  {
-    "word": "黄色い",
-    "meaning": "yellow",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "黄色い",
-        "reading": "きいろい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "きいろい"
-    ]
-  },
-  {
-    "word": "黒い",
-    "meaning": "black",
-    "level": "N5",
-    "category": "adjective",
-    "parts": [
-      {
-        "kanji": "黒い",
-        "reading": "くろい"
-      }
-    ],
-    "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
-    "readings": [
-      "くろい"
-    ]
-  }
-];
+d2luZG93LnF1ZXN0aW9uRGF0YV9ONV9hZGplY3RpdmVzID0gWw0KICB7DQogICAgIndvcmQiOiAi
+5LiI5aSrIiwNCiAgICAibWVhbmluZyI6ICJoZWFsdGh5OyByb2J1c3Q7IHN0cm9uZzsgc29saWQ7
+IGR1cmFibGUiLA0KICAgICJsZXZlbCI6ICJONSIsDQogICAgImNhdGVnb3J5IjogImFkamVjdGl2
+ZSIsDQogICAgInBhcnRzIjogWw0KICAgICAgew0KICAgICAgICAia2FuamkiOiAi5LiI5aSrIiwN
+CiAgICAgICAgInJlYWRpbmciOiAi44GY44KH44GG44G2Ig0KICAgICAgfQ0KICAgIF0sDQogICAg
+ImRpZmZpY3VsdHkiOiAiZWFzeSIsDQogICAgImNsdWUiOiAiS3VueW9taSAoSmFwYW5lc2UgcmVh
+ZGluZykiLA0KICAgICJyZWFkaW5ncyI6IFsNCiAgICAgICLjgZjjgofjgYbjgbYiLA0KICAgICAg
+IuOBmOOCh+OBhuOBtSINCiAgICBdDQogIH0sDQogIHsNCiAgICAid29yZCI6ICLkuIrmiYsiLA0K
+ICAgICJtZWFuaW5nIjogInNraWxsZnVsOyBza2lsbGVkOyBwcm9maWNpZW50OyBnb29kIChhdCk7
+IGFkZXB0OyBjbGV2ZXIiLA0KICAgICJsZXZlbCI6ICJONSIsDQogICAgImNhdGVnb3J5IjogImFk
+amVjdGl2ZSIsDQogICAgInBhcnRzIjogWw0KICAgICAgew0KICAgICAgICAia2FuamkiOiAi5LiK
+5omLIiwNCiAgICAgICAgInJlYWRpbmciOiAi44GY44KH44GG44GaIg0KICAgICAgfQ0KICAgIF0s
+DQogICAgImRpZmZpY3VsdHkiOiAiZWFzeSIsDQogICAgImNsdWUiOiAiS3VueW9taSAoSmFwYW5l
+c2UgcmVhZGluZykiLA0KICAgICJyZWFkaW5ncyI6IFsNCiAgICAgICLjgZjjgofjgYbjgZoiLA0K
+ICAgICAgIuOBhuOCj+OBpiINCiAgICBdDQogIH0sDQogIHsNCiAgICAid29yZCI6ICLkuIvmiYsi
+LA0KICAgICJtZWFuaW5nIjogInVuc2tpbGxmdWw7IHBvb3I7IGF3a3dhcmQ7IHNraWxsZnVsOyBz
+a2lsbGVkOyBwcm9maWNpZW50OyBnb29kIChhdCk7IGFkZXB0OyBjbGV2ZXIiLA0KICAgICJsZXZl
+bCI6ICJONSIsDQogICAgImNhdGVnb3J5IjogImFkamVjdGl2ZSIsDQogICAgInBhcnRzIjogWw0K
+ICAgICAgew0KICAgICAgICAia2FuamkiOiAi5LiL5omLIiwNCiAgICAgICAgInJlYWRpbmciOiAi
+44G444GfIg0KICAgICAgfQ0KICAgIF0sDQogICAgImRpZmZpY3VsdHkiOiAiZWFzeSIsDQogICAg
+ImNsdWUiOiAiS3VueW9taSAoSmFwYW5lc2UgcmVhZGluZykiLA0KICAgICJyZWFkaW5ncyI6IFsN
+CiAgICAgICLjgbjjgZ8iLA0KICAgICAgIuOBl+OBn+OBpiIsDQogICAgICAi44GX44KC44GmIg0K
+ICAgIF0NCiAgfSwNCiAgew0KICAgICJ3b3JkIjogIuS4uOOBhCIsDQogICAgIm1lYW5pbmciOiAi
+cm91bmQ7IGNpcmN1bGFyOyBzcGhlcmljYWwiLA0KICAgICJsZXZlbCI6ICJONSIsDQogICAgImNh
+dGVnb3J5IjogImFkamVjdGl2ZSIsDQogICAgInBhcnRzIjogWw0KICAgICAgew0KICAgICAgICAi
+a2FuamkiOiAi5Li444GEIiwNCiAgICAgICAgInJlYWRpbmciOiAi44G+44KL44GEIg0KICAgICAg
+fQ0KICAgIF0sDQogICAgImRpZmZpY3VsdHkiOiAiZWFzeSIsDQogICAgImNsdWUiOiAiS3VueW9t
+aSAoSmFwYW5lc2UgcmVhZGluZykiLA0KICAgICJyZWFkaW5ncyI6IFsNCiAgICAgICLjgb7jgovj
+gYQiDQogICAgXQ0KICB9LA0KICB7DQogICAgIndvcmQiOiAi5L2O44GEIiwNCiAgICAibWVhbmlu
+ZyI6ICJsb3cgKHJhbmssIGRlZ3JlZSwgdmFsdWUsIGNvbnRlbnQsIHF1YWxpdHksIGV0Yy4pIiwN
+CiAgICAibGV2ZWwiOiAiTjUiLA0KICAgICJjYXRlZ29yeSI6ICJhZGplY3RpdmUiLA0KICAgICJw
+YXJ0cyI6IFsNCiAgICAgIHsNCiAgICAgICAgImthbmppIjogIuS9juOBhCIsDQogICAgICAgICJy
+ZWFkaW5nIjogIuOBsuOBj+OBhCINCiAgICAgIH0NCiAgICBdLA0KICAgICJkaWZmaWN1bHR5Ijog
+ImVhc3kiLA0KICAgICJjbHVlIjogIkt1bnlvbWkgKEphcGFuZXNlIHJlYWRpbmcpIiwNCiAgICAi
+cmVhZGluZ3MiOiBbDQogICAgICAi44Gy44GP44GEIg0KICAgIF0NCiAgfSwNCiAgew0KICAgICJ3
+b3JkIjogIuS+v+WIqSIsDQogICAgIm1lYW5pbmciOiAiY29udmVuaWVudDsgaGFuZHk7IHVzZWZ1
+bCIsDQogICAgImxldmVsIjogIk41IiwNCiAgICAiY2F0ZWdvcnkiOiAiYWRqZWN0aXZlIiwNCiAg
+ICAicGFydHMiOiBbDQogICAgICB7DQogICAgICAgICJrYW5qaSI6ICLkvr/liKkiLA0KICAgICAg
+ICAicmVhZGluZyI6ICLjgbnjgpPjgooiDQogICAgICB9DQogICAgXSwNCiAgICAiZGlmZmljdWx0
+eSI6ICJlYXN5IiwNCiAgICAiY2x1ZSI6ICJPbnlvbWkgKENoaW5lc2UgcmVhZGluZykiLA0KICAg
+ICJyZWFkaW5ncyI6IFsNCiAgICAgICLjgbnjgpPjgooiDQogICAgXQ0KICB9LA0KICB7DQogICAg
+IndvcmQiOiAi5YWD5rCXIiwNCiAgICAibWVhbmluZyI6ICJsaXZlbHk7IGZ1bGwgb2Ygc3Bpcml0
+OyBlbmVyZ2V0aWM7IHZpZ29yb3VzOyB2aXRhbDsgc3Bpcml0ZWQiLA0KICAgICJsZXZlbCI6ICJO
+NSIsDQogICAgImNhdGVnb3J5IjogImFkamVjdGl2ZSIsDQogICAgInBhcnRzIjogWw0KICAgICAg
+ew0KICAgICAgICAia2FuamkiOiAi5YWD5rCXIiwNCiAgICAgICAgInJlYWRpbmciOiAi44GS44KT
+44GNIg0KICAgICAgfQ0KICAgIF0sDQogICAgImRpZmZpY3VsdHkiOiAiZWFzeSIsDQogICAgImNs
+dWUiOiAiS3VueW9taSAoSmFwYW5lc2UgcmVhZGluZykiLA0KICAgICJyZWFkaW5ncyI6IFsNCiAg
+ICAgICLjgZLjgpPjgY0iDQogICAgXQ0KICB9LA0KICB7DQogICAgIndvcmQiOiAi5Ya344Gf44GE
+IiwNCiAgICAibWVhbmluZyI6ICJjb2xkICh0byB0aGUgdG91Y2gpOyBjaGlsbHk7IGljeTsgZnJl
+ZXppbmciLA0KICAgICJsZXZlbCI6ICJONSIsDQogICAgImNhdGVnb3J5IjogImFkamVjdGl2ZSIs
+DQogICAgInBhcnRzIjogWw0KICAgICAgew0KICAgICAgICAia2FuamkiOiAi5Ya344Gf44GEIiwN
+CiAgICAgICAgInJlYWRpbmciOiAi44Gk44KB44Gf44GEIg0KICAgICAgfQ0KICAgIF0sDQogICAg
+ImRpZmZpY3VsdHkiOiAiZWFzeSIsDQogICAgImNsdWUiOiAiS3VueW9taSAoSmFwYW5lc2UgcmVh
+ZGluZykiLA0KICAgICJyZWFkaW5ncyI6IFsNCiAgICAgICLjgaTjgoHjgZ/jgYQiDQogICAgXQ0K
+ICB9LA0KICB7DQogICAgIndvcmQiOiAi5Yid44KB44GmIiwNCiAgICAibWVhbmluZyI6ICJmb3Ig
+dGhlIGZpcnN0IHRpbWUiLA0KICAgICJsZXZlbCI6ICJONSIsDQogICAgImNhdGVnb3J5IjogImFk
+amVjdGl2ZSIsDQogICAgInBhcnRzIjogWw0KICAgICAgew0KICAgICAgICAia2FuamkiOiAi5Yid
+44KB44GmIiwNCiAgICAgICAgInJlYWRpbmciOiAi44Gv44GY44KB44GmIg0KICAgICAgfQ0KICAg
+IF0sDQogICAgImRpZmZpY3VsdHkiOiAiZWFzeSIsDQogICAgImNsdWUiOiAiS3VueW9taSAoSmFw
+YW5lc2UgcmVhZGluZykiLA0KICAgICJyZWFkaW5ncyI6IFsNCiAgICAgICLjga/jgZjjgoHjgaYi
+DQogICAgXQ0KICB9LA0KICB7DQogICAgIndvcmQiOiAi5Y2x44Gq44GEIiwNCiAgICAibWVhbmlu
+ZyI6ICJkYW5nZXJvdXM7IHJpc2t5OyBoYXphcmRvdXM7IHBlcmlsb3VzOyBwcmVjYXJpb3VzIiwN
+CiAgICAibGV2ZWwiOiAiTjUiLA0KICAgICJjYXRlZ29yeSI6ICJhZGplY3RpdmUiLA0KICAgICJw
+YXJ0cyI6IFsNCiAgICAgIHsNCiAgICAgICAgImthbmppIjogIuWNseOBquOBhCIsDQogICAgICAg
+ICJyZWFkaW5nIjogIuOBguOBtuOBquOBhCINCiAgICAgIH0NCiAgICBdLA0KICAgICJkaWZmaWN1
+bHR5IjogImhhcmQiLA0KICAgICJjbHVlIjogIk1peGVkIHJlYWRpbmcgKErFq2Jha28gLyBZdXTF
+jSkiLA0KICAgICJyZWFkaW5ncyI6IFsNCiAgICAgICLjgYLjgbbjgarjgYQiDQogICAgXQ0KICB9
+LA0KICB7DQogICAgIndvcmQiOiAi5Y6a44GEIiwNCiAgICAibWVhbmluZyI6ICJ0aGljazsgZGVl
+cDsgaGVhdnkiLA0KICAgICJsZXZlbCI6ICJONSIsDQogICAgImNhdGVnb3J5IjogImFkamVjdGl2
+ZSIsDQogICAgInBhcnRzIjogWw0KICAgICAgew0KICAgICAgICAia2FuamkiOiAi5Y6a44GEIiwN
+CiAgICAgICAgInJlYWRpbmciOiAi44GC44Gk44GEIg0KICAgICAgfQ0KICAgIF0sDQogICAgImRp
+ZmZpY3VsdHkiOiAiZWFzeSIsDQogICAgImNsdWUiOiAiS3VueW9taSAoSmFwYW5lc2UgcmVhZGlu
+ZykiLA0KICAgICJyZWFkaW5ncyI6IFsNCiAgICAgICLjgYLjgaTjgYQiDQogICAgXQ0KICB9LA0K
+ICB7DQogICAgIndvcmQiOiAi5Y+k44GEIiwNCiAgICAibWVhbmluZyI6ICJvbGQ7IGFnZWQ7IGFu
+Y2llbnQ7IGFudGlxdWF0ZWQ7IGFudGlxdWU7IHRpbWV3b3JuIiwNCiAgICAibGV2ZWwiOiAiTjUi
+LA0KICAgICJjYXRlZ29yeSI6ICJhZGplY3RpdmUiLA0KICAgICJwYXJ0cyI6IFsNCiAgICAgIHsN
+CiAgICAgICAgImthbmppIjogIuWPpOOBhCIsDQogICAgICAgICJyZWFkaW5nIjogIuOBteOCi+OB
+hCINCiAgICAgIH0NCiAgICBdLA0KICAgICJkaWZmaWN1bHR5IjogImVhc3kiLA0KICAgICJjbHVl
+IjogIkt1bnlvbWkgKEphcGFuZXNlIHJlYWRpbmcpIiwNCiAgICAicmVhZGluZ3MiOiBbDQogICAg
+ICAi44G144KL44GEIg0KICAgIF0NCiAgfSwNCiAgew0KICAgICJ3b3JkIjogIuWPr+aEm+OBhCIs
+DQogICAgIm1lYW5pbmciOiAiY3V0ZTsgYWRvcmFibGU7IGNoYXJtaW5nOyBsb3ZlbHk7IHByZXR0
+eSIsDQogICAgImxldmVsIjogIk41IiwNCiAgICAiY2F0ZWdvcnkiOiAiYWRqZWN0aXZlIiwNCiAg
+ICAicGFydHMiOiBbDQogICAgICB7DQogICAgICAgICJrYW5qaSI6ICLlj6/mhJvjgYQiLA0KICAg
+ICAgICAicmVhZGluZyI6ICLjgYvjgo/jgYTjgYQiDQogICAgICB9DQogICAgXSwNCiAgICAiZGlm
+ZmljdWx0eSI6ICJlYXN5IiwNCiAgICAiY2x1ZSI6ICJLdW55b21pIChKYXBhbmVzZSByZWFkaW5n
+KSIsDQogICAgInJlYWRpbmdzIjogWw0KICAgICAgIuOBi+OCj+OBhOOBhCINCiAgICBdDQogIH0s
+DQogIHsNCiAgICAid29yZCI6ICLlkIzjgZgiLA0KICAgICJtZWFuaW5nIjogInNhbWU7IGlkZW50
+aWNhbDsgZXF1YWw7IGFsaWtlOyBlcXVpdmFsZW50IiwNCiAgICAibGV2ZWwiOiAiTjUiLA0KICAg
+ICJjYXRlZ29yeSI6ICJhZGplY3RpdmUiLA0KICAgICJwYXJ0cyI6IFsNCiAgICAgIHsNCiAgICAg
+ICAgImthbmppIjogIuWQjOOBmCIsDQogICAgICAgICJyZWFkaW5nIjogIuOBiuOBquOBmCINCiAg
+ICAgIH0NCiAgICBdLA0KICAgICJkaWZmaWN1bHR5IjogImVhc3kiLA0KICAgICJjbHVlIjogIkt1
+bnlvbWkgKEphcGFuZXNlIHJlYWRpbmcpIiwNCiAgICAicmVhZGluZ3MiOiBbDQogICAgICAi44GK
+44Gq44GYIg0KICAgIF0NCiAgfSwNCiAgew0KICAgICJ3b3JkIjogIuWkmuOBhCIsDQogICAgIm1l
+YW5pbmciOiAibWFueTsgbnVtZXJvdXM7IGEgbG90IiwNCiAgICAibGV2ZWwiOiAiTjUiLA0KICAg
+ICJjYXRlZ29yeSI6ICJhZGplY3RpdmUiLA0KICAgICJwYXJ0cyI6IFsNCiAgICAgIHsNCiAgICAg
+ICAgImthbmppIjogIuWkmuOBhCIsDQogICAgICAgICJyZWFkaW5nIjogIuOBiuOBiuOBhCINCiAg
+ICAgIH0NCiAgICBdLA0KICAgICJkaWZmaWN1bHR5IjogImVhc3kiLA0KICAgICJjbHVlIjogIkt1
+bnlvbWkgKEphcGFuZXNlIHJlYWRpbmcpIiwNCiAgICAicmVhZGluZ3MiOiBbDQogICAgICAi44GK
+44GK44GEIg0KICAgIF0NCiAgfSwNCiAgew0KICAgICJ3b3JkIjogIuWkp+OBjeOBhCIsDQogICAg
+Im1lYW5pbmciOiAiYmlnOyBsYXJnZTsgZ3JlYXQiLA0KICAgICJsZXZlbCI6ICJONSIsDQogICAg
+ImNhdGVnb3J5IjogImFkamVjdGl2ZSIsDQogICAgInBhcnRzIjogWw0KICAgICAgew0KICAgICAg
+ICAia2FuamkiOiAi5aSn44GN44GEIiwNCiAgICAgICAgInJlYWRpbmciOiAi44GK44GK44GN44GE
+Ig0KICAgICAgfQ0KICAgIF0sDQogICAgImRpZmZpY3VsdHkiOiAiZWFzeSIsDQogICAgImNsdWUi
+OiAiS3VueW9taSAoSmFwYW5lc2UgcmVhZGluZykiLA0KICAgICJyZWFkaW5ncyI6IFsNCiAgICAg
+ICLjgYrjgYrjgY3jgYQiDQogICAgXQ0KICB9LA0KICB7DQogICAgIndvcmQiOiAi5aSn44GN44Gq
+IiwNCiAgICAibWVhbmluZyI6ICJiaWc7IGxhcmdlOyBncmVhdCIsDQogICAgImxldmVsIjogIk41
+IiwNCiAgICAiY2F0ZWdvcnkiOiAiYWRqZWN0aXZlIiwNCiAgICAicGFydHMiOiBbDQogICAgICB7
+DQogICAgICAgICJrYW5qaSI6ICLlpKfjgY3jgaoiLA0KICAgICAgICAicmVhZGluZyI6ICLjgYrj
+gYrjgY3jgaoiDQogICAgICB9DQogICAgXSwNCiAgICAiZGlmZmljdWx0eSI6ICJlYXN5IiwNCiAg
+ICAiY2x1ZSI6ICJLdW55b21pIChKYXBhbmVzZSByZWFkaW5nKSIsDQogICAgInJlYWRpbmdzIjog
+Ww0KICAgICAgIuOBiuOBiuOBjeOBqiINCiAgICBdDQogIH0sDQogIHsNCiAgICAid29yZCI6ICLl
+pKfkuIjlpKsiLA0KICAgICJtZWFuaW5nIjogInNhZmU7IHNlY3VyZTsgc291bmQ7IHByb2JsZW0t
+ZnJlZTsgd2l0aG91dCBmZWFyOyBhbGwgcmlnaHQiLA0KICAgICJsZXZlbCI6ICJONSIsDQogICAg
+ImNhdGVnb3J5IjogImFkamVjdGl2ZSIsDQogICAgInBhcnRzIjogWw0KICAgICAgew0KICAgICAg
+ICAia2FuamkiOiAi5aSn5LiI5aSrIiwNCiAgICAgICAgInJlYWRpbmciOiAi44Gg44GE44GY44KH
+44GG44G2Ig0KICAgICAgfQ0KICAgIF0sDQogICAgImRpZmZpY3VsdHkiOiAibWVkaXVtIiwNCiAg
+ICAiY2x1ZSI6ICJLdW55b21pIChKYXBhbmVzZSByZWFkaW5nKSIsDQogICAgInJlYWRpbmdzIjog
+Ww0KICAgICAgIuOBoOOBhOOBmOOCh+OBhuOBtiIsDQogICAgICAi44Gg44GE44GY44KH44GG44G1
+Ig0KICAgIF0NCiAgfSwNCiAgew0KICAgICJ3b3JkIjogIuWkp+WIhyIsDQogICAgIm1lYW5pbmci
+OiAiaW1wb3J0YW50OyBzaWduaWZpY2FudDsgc2VyaW91czsgY3J1Y2lhbCIsDQogICAgImxldmVs
+IjogIk41IiwNCiAgICAiY2F0ZWdvcnkiOiAiYWRqZWN0aXZlIiwNCiAgICAicGFydHMiOiBbDQog
+ICAgICB7DQogICAgICAgICJrYW5qaSI6ICLlpKfliIciLA0KICAgICAgICAicmVhZGluZyI6ICLj
+gZ/jgYTjgZvjgaQiDQogICAgICB9DQogICAgXSwNCiAgICAiZGlmZmljdWx0eSI6ICJlYXN5IiwN
+CiAgICAiY2x1ZSI6ICJPbnlvbWkgKENoaW5lc2UgcmVhZGluZykiLA0KICAgICJyZWFkaW5ncyI6
+IFsNCiAgICAgICLjgZ/jgYTjgZvjgaQiDQogICAgXQ0KICB9LA0KICB7DQogICAgIndvcmQiOiAi
+5aSn5aW944GNIiwNCiAgICAibWVhbmluZyI6ICJsaWtpbmcgdmVyeSBtdWNoOyBsb3ZpbmcgKHNv
+bWV0aGluZyBvciBzb21lb25lKTsgYWRvcmluZzsgYmVpbmcgdmVyeSBmb25kIG9mIiwNCiAgICAi
+bGV2ZWwiOiAiTjUiLA0KICAgICJjYXRlZ29yeSI6ICJhZGplY3RpdmUiLA0KICAgICJwYXJ0cyI6
+IFsNCiAgICAgIHsNCiAgICAgICAgImthbmppIjogIuWkp+WlveOBjSIsDQogICAgICAgICJyZWFk
+aW5nIjogIuOBoOOBhOOBmeOBjSINCiAgICAgIH0NCiAgICBdLA0KICAgICJkaWZmaWN1bHR5Ijog
+ImVhc3kiLA0KICAgICJjbHVlIjogIkt1bnlvbWkgKEphcGFuZXNlIHJlYWRpbmcpIiwNCiAgICAi
+cmVhZGluZ3MiOiBbDQogICAgICAi44Gg44GE44GZ44GNIg0KICAgIF0NCiAgfSwNCiAgew0KICAg
+ICJ3b3JkIjogIuWkquOBhCIsDQogICAgIm1lYW5pbmciOiAiZmF0OyB0aGljayIsDQogICAgImxl
+dmVsIjogIk41IiwNCiAgICAiY2F0ZWdvcnkiOiAiYWRqZWN0aXZlIiwNCiAgICAicGFydHMiOiBb
+DQogICAgICB7DQogICAgICAgICJrYW5qaSI6ICLlpKrjgYQiLA0KICAgICAgICAicmVhZGluZyI6
+ICLjgbXjgajjgYQiDQogICAgICB9DQogICAgXSwNCiAgICAiZGlmZmljdWx0eSI6ICJlYXN5IiwN
+CiAgICAiY2x1ZSI6ICJLdW55b21pIChKYXBhbmVzZSByZWFkaW5nKSIsDQogICAgInJlYWRpbmdz
+IjogWw0KICAgICAgIuOBteOBqOOBhCINCiAgICBdDQogIH0sDQogIHsNCiAgICAid29yZCI6ICLl
+pb3jgY0iLA0KICAgICJtZWFuaW5nIjogImxpa2luZzsgYmVpbmcgZm9uZCBvZjsgdG8gb25lJ3Mg
+bGlraW5nOyB0byBvbmUncyB0YXN0ZTsgcHJlZmVycmVkOyBmYXZvdXJpdGUiLA0KICAgICJsZXZl
+bCI6ICJONSIsDQogICAgImNhdGVnb3J5IjogImFkamVjdGl2ZSIsDQogICAgInBhcnRzIjogWw0K
+ICAgICAgew0KICAgICAgICAia2FuamkiOiAi5aW944GNIiwNCiAgICAgICAgInJlYWRpbmciOiAi
+44GZ44GNIg0KICAgICAgfQ0KICAgIF0sDQogICAgImRpZmZpY3VsdHkiOiAiZWFzeSIsDQogICAg
+ImNsdWUiOiAiS3VueW9taSAoSmFwYW5lc2UgcmVhZGluZykiLA0KICAgICJyZWFkaW5ncyI6IFsN
+CiAgICAgICLjgZnjgY0iLA0KICAgICAgIuOBmuOBjSINCiAgICBdDQogIH0sDQogIHsNCiAgICAi
+d29yZCI6ICLlq4wiLA0KICAgICJtZWFuaW5nIjogImRpc2xpa2luZzsgbm90IHdhbnRpbmc7IHVu
+d2lsbGluZyAodG8gZG8pOyByZWx1Y3RhbnQiLA0KICAgICJsZXZlbCI6ICJONSIsDQogICAgImNh
+dGVnb3J5IjogImFkamVjdGl2ZSIsDQogICAgInBhcnRzIjogWw0KICAgICAgew0KICAgICAgICAi
+a2FuamkiOiAi5auMIiwNCiAgICAgICAgInJlYWRpbmciOiAi44GE44KEIg0KICAgICAgfQ0KICAg
+IF0sDQogICAgImRpZmZpY3VsdHkiOiAiZWFzeSIsDQogICAgImNsdWUiOiAiS3VueW9taSAoSmFw
+YW5lc2UgcmVhZGluZykiLA0KICAgICJyZWFkaW5ncyI6IFsNCiAgICAgICLjgYTjgoQiDQogICAg
+XQ0KICB9LA0KICB7DQogICAgIndvcmQiOiAi5auM44GEIiwNCiAgICAibWVhbmluZyI6ICJkaXNs
+aWtlZDsgaGF0ZWQ7IGRpc2FncmVlYWJsZTsgbGlraW5nOyBiZWluZyBmb25kIG9mOyB0byBvbmUn
+cyBsaWtpbmc7IHRvIG9uZSdzIHRhc3RlOyBwcmVmZXJyZWQ7IGZhdm91cml0ZSIsDQogICAgImxl
+dmVsIjogIk41IiwNCiAgICAiY2F0ZWdvcnkiOiAiYWRqZWN0aXZlIiwNCiAgICAicGFydHMiOiBb
+DQogICAgICB7DQogICAgICAgICJrYW5qaSI6ICLlq4zjgYQiLA0KICAgICAgICAicmVhZGluZyI6
+ICLjgY3jgonjgYQiDQogICAgICB9DQogICAgXSwNCiAgICAiZGlmZmljdWx0eSI6ICJlYXN5IiwN
+CiAgICAiY2x1ZSI6ICJLdW55b21pIChKYXBhbmVzZSByZWFkaW5nKSIsDQogICAgInJlYWRpbmdz
+IjogWw0KICAgICAgIuOBjeOCieOBhCIsDQogICAgICAi44GO44KJ44GEIg0KICAgIF0NCiAgfSwN
+CiAgew0KICAgICJ3b3JkIjogIuWuieOBhCIsDQogICAgIm1lYW5pbmciOiAiY2hlYXA7IGluZXhw
+ZW5zaXZlIiwNCiAgICAibGV2ZWwiOiAiTjUiLA0KICAgICJjYXRlZ29yeSI6ICJhZGplY3RpdmUi
+LA0KICAgICJwYXJ0cyI6IFsNCiAgICAgIHsNCiAgICAgICAgImthbmppIjogIuWuieOBhCIsDQog
+ICAgICAgICJyZWFkaW5nIjogIuOChOOBmeOBhCINCiAgICAgIH0NCiAgICBdLA0KICAgICJkaWZm
+aWN1bHR5IjogImVhc3kiLA0KICAgICJjbHVlIjogIkt1bnlvbWkgKEphcGFuZXNlIHJlYWRpbmcp
+IiwNCiAgICAicmVhZGluZ3MiOiBbDQogICAgICAi44KE44GZ44GEIg0KICAgIF0NCiAgfSwNCiAg
+ew0KICAgICJ3b3JkIjogIuWvkuOBhCIsDQogICAgIm1lYW5pbmciOiAiY29sZCAoZS5nLiB3ZWF0
+aGVyKSIsDQogICAgImxldmVsIjogIk41IiwNCiAgICAiY2F0ZWdvcnkiOiAiYWRqZWN0aXZlIiwN
+CiAgICAicGFydHMiOiBbDQogICAgICB7DQogICAgICAgICJrYW5qaSI6ICLlr5LjgYQiLA0KICAg
+ICAgICAicmVhZGluZyI6ICLjgZXjgoDjgYQiDQogICAgICB9DQogICAgXSwNCiAgICAiZGlmZmlj
+dWx0eSI6ICJlYXN5IiwNCiAgICAiY2x1ZSI6ICJLdW55b21pIChKYXBhbmVzZSByZWFkaW5nKSIs
+DQogICAgInJlYWRpbmdzIjogWw0KICAgICAgIuOBleOCgOOBhCINCiAgICBdDQogIH0sDQogIHsN
+CiAgICAid29yZCI6ICLlsI/jgZXjgYQiLA0KICAgICJtZWFuaW5nIjogInNtYWxsOyBsaXR0bGU7
+IHRpbnkiLA0KICAgICJsZXZlbCI6ICJONSIsDQogICAgImNhdGVnb3J5IjogImFkamVjdGl2ZSIs
+DQogICAgInBhcnRzIjogWw0KICAgICAgew0KICAgICAgICAia2FuamkiOiAi5bCP44GV44GEIiwN
+CiAgICAgICAgInJlYWRpbmciOiAi44Gh44GE44GV44GEIg0KICAgICAgfQ0KICAgIF0sDQogICAg
+ImRpZmZpY3VsdHkiOiAiaGFyZCIsDQogICAgImNsdWUiOiAiU3BlY2lhbCBvciBJcnJlZ3VsYXIg
+cmVhZGluZyIsDQogICAgInJlYWRpbmdzIjogWw0KICAgICAgIuOBoeOBhOOBleOBhCINCiAgICBd
+DQogIH0sDQogIHsNCiAgICAid29yZCI6ICLlsI/jgZXjgaoiLA0KICAgICJtZWFuaW5nIjogInNt
+YWxsOyBsaXR0bGU7IHRpbnkiLA0KICAgICJsZXZlbCI6ICJONSIsDQogICAgImNhdGVnb3J5Ijog
+ImFkamVjdGl2ZSIsDQogICAgInBhcnRzIjogWw0KICAgICAgew0KICAgICAgICAia2FuamkiOiAi
+5bCP44GV44GqIiwNCiAgICAgICAgInJlYWRpbmciOiAi44Gh44GE44GV44GqIg0KICAgICAgfQ0K
+ICAgIF0sDQogICAgImRpZmZpY3VsdHkiOiAiaGFyZCIsDQogICAgImNsdWUiOiAiU3BlY2lhbCBv
+ciBJcnJlZ3VsYXIgcmVhZGluZyIsDQogICAgInJlYWRpbmdzIjogWw0KICAgICAgIuOBoeOBhOOB
+leOBqiINCiAgICBdDQogIH0sDQogIHsNCiAgICAid29yZCI6ICLlsJHjgarjgYQiLA0KICAgICJt
+ZWFuaW5nIjogImZldzsgbGl0dGxlOyBzbWFsbCAoYW1vdW50KTsgbG93OyBzY2FyY2U7IGluc3Vm
+ZmljaWVudCIsDQogICAgImxldmVsIjogIk41IiwNCiAgICAiY2F0ZWdvcnkiOiAiYWRqZWN0aXZl
+IiwNCiAgICAicGFydHMiOiBbDQogICAgICB7DQogICAgICAgICJrYW5qaSI6ICLlsJHjgarjgYQi
+LA0KICAgICAgICAicmVhZGluZyI6ICLjgZnjgY/jgarjgYQiDQogICAgICB9DQogICAgXSwNCiAg
+ICAiZGlmZmljdWx0eSI6ICJoYXJkIiwNCiAgICAiY2x1ZSI6ICJTcGVjaWFsIG9yIElycmVndWxh
+ciByZWFkaW5nIiwNCiAgICAicmVhZGluZ3MiOiBbDQogICAgICAi44GZ44GP44Gq44GEIg0KICAg
+IF0NCiAgfSwNCiAgew0KICAgICJ3b3JkIjogIuW6g+OBhCIsDQogICAgIm1lYW5pbmciOiAic3Bh
+Y2lvdXM7IHZhc3Q7IHdpZGUiLA0KICAgICJsZXZlbCI6ICJONSIsDQogICAgImNhdGVnb3J5Ijog
+ImFkamVjdGl2ZSIsDQogICAgInBhcnRzIjogWw0KICAgICAgew0KICAgICAgICAia2FuamkiOiAi
+5bqD44GEIiwNCiAgICAgICAgInJlYWRpbmciOiAi44Gy44KN44GEIg0KICAgICAgfQ0KICAgIF0s
+DQogICAgImRpZmZpY3VsdHkiOiAiaGFyZCIsDQogICAgImNsdWUiOiAiU3BlY2lhbCBvciBJcnJl
+Z3VsYXIgcmVhZGluZyIsDQogICAgInJlYWRpbmdzIjogWw0KICAgICAgIuOBsuOCjeOBhCINCiAg
+ICBdDQogIH0sDQogIHsNCiAgICAid29yZCI6ICLlvLHjgYQiLA0KICAgICJtZWFuaW5nIjogIndl
+YWs7IGZyYWlsOyBkZWxpY2F0ZTsgdGVuZGVyOyB1bnNraWxsZWQ7IHdlYWsgKHdpbmUpIiwNCiAg
+ICAibGV2ZWwiOiAiTjUiLA0KICAgICJjYXRlZ29yeSI6ICJhZGplY3RpdmUiLA0KICAgICJwYXJ0
+cyI6IFsNCiAgICAgIHsNCiAgICAgICAgImthbmppIjogIuW8seOBhCIsDQogICAgICAgICJyZWFk
+aW5nIjogIuOCiOOCj+OBhCINCiAgICAgIH0NCiAgICBdLA0KICAgICJkaWZmaWN1bHR5IjogImhh
+cmQiLA0KICAgICJjbHVlIjogIlNwZWNpYWwgb3IgSXJyZWd1bGFyIHJlYWRpbmciLA0KICAgICJy
+ZWFkaW5ncyI6IFsNCiAgICAgICLjgojjgo/jgYQiDQogICAgXQ0KICB9LA0KICB7DQogICAgIndv
+cmQiOiAi5by344GEIiwNCiAgICAibWVhbmluZyI6ICJzdHJvbmc7IHBvdGVudDsgY29tcGV0ZW50
+OyBkb21pbmVlcmluZzsgdG91Z2giLA0KICAgICJsZXZlbCI6ICJONSIsDQogICAgImNhdGVnb3J5
+IjogImFkamVjdGl2ZSIsDQogICAgInBhcnRzIjogWw0KICAgICAgew0KICAgICAgICAia2Fuamki
+OiAi5by344GEIiwNCiAgICAgICAgInJlYWRpbmciOiAi44Gk44KI44GEIg0KICAgICAgfQ0KICAg
+IF0sDQogICAgImRpZmZpY3VsdHkiOiAiaGFyZCIsDQogICAgImNsdWUiOiAiU3BlY2lhbCBvciBJ
+cnJlZ3VsYXIgcmVhZGluZyIsDQogICAgInJlYWRpbmdzIjogWw0KICAgICAgIuOBpOOCiOOBhCIs
+DQogICAgICAi44GT44KP44GEIg0KICAgIF0NCiAgfSwNCiAgew0KICAgICJ3b3JkIjogIuW/meOB
+l+OBhCIsDQogICAgIm1lYW5pbmciOiAiYnVzeTsgb2NjdXBpZWQ7IGhlY3RpYyIsDQogICAgImxl
+dmVsIjogIk41IiwNCiAgICAiY2F0ZWdvcnkiOiAiYWRqZWN0aXZlIiwNCiAgICAicGFydHMiOiBb
+DQogICAgICB7DQogICAgICAgICJrYW5qaSI6ICLlv5njgZfjgYQiLA0KICAgICAgICAicmVhZGlu
+ZyI6ICLjgYTjgZ3jgYzjgZfjgYQiDQogICAgICB9DQogICAgXSwNCiAgICAiZGlmZmljdWx0eSI6
+ICJoYXJkIiwNCiAgICAiY2x1ZSI6ICJTcGVjaWFsIG9yIElycmVndWxhciByZWFkaW5nIiwNCiAg
+ICAicmVhZGluZ3MiOiBbDQogICAgICAi44GE44Gd44GM44GX44GEIiwNCiAgICAgICLjgZvjgo/j
+gZfjgYQiDQogICAgXQ0KICB9LA0KICB7DQogICAgIndvcmQiOiAi5oKq44GEIiwNCiAgICAibWVh
+bmluZyI6ICJiYWQ7IHBvb3I7IHVuZGVzaXJhYmxlIiwNCiAgICAibGV2ZWwiOiAiTjUiLA0KICAg
+ICJjYXRlZ29yeSI6ICJhZGplY3RpdmUiLA0KICAgICJwYXJ0cyI6IFsNCiAgICAgIHsNCiAgICAg
+ICAgImthbmppIjogIuaCquOBhCIsDQogICAgICAgICJyZWFkaW5nIjogIuOCj+OCi+OBhCINCiAg
+ICAgIH0NCiAgICBdLA0KICAgICJkaWZmaWN1bHR5IjogImhhcmQiLA0KICAgICJjbHVlIjogIlNw
+ZWNpYWwgb3IgSXJyZWd1bGFyIHJlYWRpbmciLA0KICAgICJyZWFkaW5ncyI6IFsNCiAgICAgICLj
+go/jgovjgYQiDQogICAgXQ0KICB9LA0KICB7DQogICAgIndvcmQiOiAi5paw44GX44GEIiwNCiAg
+ICAibWVhbmluZyI6ICJuZXc7IG5vdmVsOyBmcmVzaDsgcmVjZW50OyBsYXRlc3Q7IHVwLXRvLWRh
+dGUiLA0KICAgICJsZXZlbCI6ICJONSIsDQogICAgImNhdGVnb3J5IjogImFkamVjdGl2ZSIsDQog
+ICAgInBhcnRzIjogWw0KICAgICAgew0KICAgICAgICAia2FuamkiOiAi5paw44GX44GEIiwNCiAg
+ICAgICAgInJlYWRpbmciOiAi44GC44Gf44KJ44GX44GEIg0KICAgICAgfQ0KICAgIF0sDQogICAg
+ImRpZmZpY3VsdHkiOiAiZWFzeSIsDQogICAgImNsdWUiOiAiS3VueW9taSAoSmFwYW5lc2UgcmVh
+ZGluZykiLA0KICAgICJyZWFkaW5ncyI6IFsNCiAgICAgICLjgYLjgZ/jgonjgZfjgYQiDQogICAg
+XQ0KICB9LA0KICB7DQogICAgIndvcmQiOiAi5pep44GEIiwNCiAgICAibWVhbmluZyI6ICJmYXN0
+OyBxdWljazsgcmFwaWQ7IHN3aWZ0OyBzcGVlZHk7IGJyaXNrIiwNCiAgICAibGV2ZWwiOiAiTjUi
+LA0KICAgICJjYXRlZ29yeSI6ICJhZGplY3RpdmUiLA0KICAgICJwYXJ0cyI6IFsNCiAgICAgIHsN
+CiAgICAgICAgImthbmppIjogIuaXqeOBhCIsDQogICAgICAgICJyZWFkaW5nIjogIuOBr+OChOOB
+hCINCiAgICAgIH0NCiAgICBdLA0KICAgICJkaWZmaWN1bHR5IjogImVhc3kiLA0KICAgICJjbHVl
+IjogIkt1bnlvbWkgKEphcGFuZXNlIHJlYWRpbmcpIiwNCiAgICAicmVhZGluZ3MiOiBbDQogICAg
+ICAi44Gv44KE44GEIg0KICAgIF0NCiAgfSwNCiAgew0KICAgICJ3b3JkIjogIuaYjuOCi+OBhCIs
+DQogICAgIm1lYW5pbmciOiAibGlnaHQ7IGJyaWdodDsgd2VsbC1saXQ7IHdlbGwtbGlnaHRlZCIs
+DQogICAgImxldmVsIjogIk41IiwNCiAgICAiY2F0ZWdvcnkiOiAiYWRqZWN0aXZlIiwNCiAgICAi
+cGFydHMiOiBbDQogICAgICB7DQogICAgICAgICJrYW5qaSI6ICLmmI7jgovjgYQiLA0KICAgICAg
+ICAicmVhZGluZyI6ICLjgYLjgYvjgovjgYQiDQogICAgICB9DQogICAgXSwNCiAgICAiZGlmZmlj
+dWx0eSI6ICJlYXN5IiwNCiAgICAiY2x1ZSI6ICJLdW55b21pIChKYXBhbmVzZSByZWFkaW5nKSIs
+DQogICAgInJlYWRpbmdzIjogWw0KICAgICAgIuOBguOBi+OCi+OBhCINCiAgICBdDQogIH0sDQog
+IHsNCiAgICAid29yZCI6ICLmmJPjgZfjgYQiLA0KICAgICJtZWFuaW5nIjogImVhc3k7IHBsYWlu
+OyBzaW1wbGU7IGRpZmZpY3VsdDsgaGFyZDsgdHJvdWJsZXNvbWU7IGNvbXBsaWNhdGVkOyBzZXJp
+b3VzIChkaXNlYXNlLCBwcm9ibGVtLCBldGMuKSIsDQogICAgImxldmVsIjogIk41IiwNCiAgICAi
+Y2F0ZWdvcnkiOiAiYWRqZWN0aXZlIiwNCiAgICAicGFydHMiOiBbDQogICAgICB7DQogICAgICAg
+ICJrYW5qaSI6ICLmmJPjgZfjgYQiLA0KICAgICAgICAicmVhZGluZyI6ICLjgoTjgZXjgZfjgYQi
+DQogICAgICB9DQogICAgXSwNCiAgICAiZGlmZmljdWx0eSI6ICJlYXN5IiwNCiAgICAiY2x1ZSI6
+ICJLdW55b21pIChKYXBhbmVzZSByZWFkaW5nKSIsDQogICAgInJlYWRpbmdzIjogWw0KICAgICAg
+IuOChOOBleOBl+OBhCINCiAgICBdDQogIH0sDQogIHsNCiAgICAid29yZCI6ICLmmYLjgIUiLA0K
+ICAgICJtZWFuaW5nIjogIm9jY2FzaW9uYWxseTsgYXQgdGltZXM7IGZyb20gdGltZSB0byB0aW1l
+OyBub3cgYW5kIHRoZW47IG9uY2UgaW4gYSB3aGlsZTsgYXQgaW50ZXJ2YWxzIiwNCiAgICAibGV2
+ZWwiOiAiTjUiLA0KICAgICJjYXRlZ29yeSI6ICJhZGplY3RpdmUiLA0KICAgICJwYXJ0cyI6IFsN
+CiAgICAgIHsNCiAgICAgICAgImthbmppIjogIuaZguOAhSIsDQogICAgICAgICJyZWFkaW5nIjog
+IuOBqOOBjeOBqeOBjSINCiAgICAgIH0NCiAgICBdLA0KICAgICJkaWZmaWN1bHR5IjogImVhc3ki
+LA0KICAgICJjbHVlIjogIkt1bnlvbWkgKEphcGFuZXNlIHJlYWRpbmcpIiwNCiAgICAicmVhZGlu
+Z3MiOiBbDQogICAgICAi44Go44GN44Gp44GNIg0KICAgIF0NCiAgfSwNCiAgew0KICAgICJ3b3Jk
+IjogIuaakeOBhCIsDQogICAgIm1lYW5pbmciOiAiaG90OyB3YXJtOyBzdWx0cnk7IGhlYXRlZCIs
+DQogICAgImxldmVsIjogIk41IiwNCiAgICAiY2F0ZWdvcnkiOiAiYWRqZWN0aXZlIiwNCiAgICAi
+cGFydHMiOiBbDQogICAgICB7DQogICAgICAgICJrYW5qaSI6ICLmmpHjgYQiLA0KICAgICAgICAi
+cmVhZGluZyI6ICLjgYLjgaTjgYQiDQogICAgICB9DQogICAgXSwNCiAgICAiZGlmZmljdWx0eSI6
+ICJlYXN5IiwNCiAgICAiY2x1ZSI6ICJLdW55b21pIChKYXBhbmVzZSByZWFkaW5nKSIsDQogICAg
+InJlYWRpbmdzIjogWw0KICAgICAgIuOBguOBpOOBhCINCiAgICBdDQogIH0sDQogIHsNCiAgICAi
+d29yZCI6ICLmmpbjgYvjgYQiLA0KICAgICJtZWFuaW5nIjogIndhcm07IG1pbGQ7IChwbGVhc2Fu
+dGx5KSBob3QiLA0KICAgICJsZXZlbCI6ICJONSIsDQogICAgImNhdGVnb3J5IjogImFkamVjdGl2
+ZSIsDQogICAgInBhcnRzIjogWw0KICAgICAgew0KICAgICAgICAia2FuamkiOiAi5pqW44GL44GE
+IiwNCiAgICAgICAgInJlYWRpbmciOiAi44GC44Gf44Gf44GL44GEIg0KICAgICAgfQ0KICAgIF0s
+DQogICAgImRpZmZpY3VsdHkiOiAiZWFzeSIsDQogICAgImNsdWUiOiAiS3VueW9taSAoSmFwYW5l
+c2UgcmVhZGluZykiLA0KICAgICJyZWFkaW5ncyI6IFsNCiAgICAgICLjgYLjgZ/jgZ/jgYvjgYQi
+DQogICAgXQ0KICB9LA0KICB7DQogICAgIndvcmQiOiAi5pqX44GEIiwNCiAgICAibWVhbmluZyI6
+ICJkYXJrOyBnbG9vbXk7IG11cmt5IiwNCiAgICAibGV2ZWwiOiAiTjUiLA0KICAgICJjYXRlZ29y
+eSI6ICJhZGplY3RpdmUiLA0KICAgICJwYXJ0cyI6IFsNCiAgICAgIHsNCiAgICAgICAgImthbmpp
+IjogIuaal+OBhCIsDQogICAgICAgICJyZWFkaW5nIjogIuOBj+OCieOBhCINCiAgICAgIH0NCiAg
+ICBdLA0KICAgICJkaWZmaWN1bHR5IjogImVhc3kiLA0KICAgICJjbHVlIjogIkt1bnlvbWkgKEph
+cGFuZXNlIHJlYWRpbmcpIiwNCiAgICAicmVhZGluZ3MiOiBbDQogICAgICAi44GP44KJ44GEIg0K
+ICAgIF0NCiAgfSwNCiAgew0KICAgICJ3b3JkIjogIuacieWQjSIsDQogICAgIm1lYW5pbmciOiAi
+ZmFtb3VzOyB3ZWxsLWtub3duIiwNCiAgICAibGV2ZWwiOiAiTjUiLA0KICAgICJjYXRlZ29yeSI6
+ICJhZGplY3RpdmUiLA0KICAgICJwYXJ0cyI6IFsNCiAgICAgIHsNCiAgICAgICAgImthbmppIjog
+IuacieWQjSIsDQogICAgICAgICJyZWFkaW5nIjogIuOChuOBhuOCgeOBhCINCiAgICAgIH0NCiAg
+ICBdLA0KICAgICJkaWZmaWN1bHR5IjogImVhc3kiLA0KICAgICJjbHVlIjogIk9ueW9taSAoQ2hp
+bmVzZSByZWFkaW5nKSIsDQogICAgInJlYWRpbmdzIjogWw0KICAgICAgIuOChuOBhuOCgeOBhCIN
+CiAgICBdDQogIH0sDQogIHsNCiAgICAid29yZCI6ICLmpb3jgZfjgYQiLA0KICAgICJtZWFuaW5n
+IjogImVuam95YWJsZTsgZnVuOyBwbGVhc2FudDsgaGFwcHk7IGRlbGlnaHRmdWwiLA0KICAgICJs
+ZXZlbCI6ICJONSIsDQogICAgImNhdGVnb3J5IjogImFkamVjdGl2ZSIsDQogICAgInBhcnRzIjog
+Ww0KICAgICAgew0KICAgICAgICAia2FuamkiOiAi5qW944GX44GEIiwNCiAgICAgICAgInJlYWRp
+bmciOiAi44Gf44Gu44GX44GEIg0KICAgICAgfQ0KICAgIF0sDQogICAgImRpZmZpY3VsdHkiOiAi
+ZWFzeSIsDQogICAgImNsdWUiOiAiS3VueW9taSAoSmFwYW5lc2UgcmVhZGluZykiLA0KICAgICJy
+ZWFkaW5ncyI6IFsNCiAgICAgICLjgZ/jga7jgZfjgYQiDQogICAgXQ0KICB9LA0KICB7DQogICAg
+IndvcmQiOiAi5qyy44GX44GEIiwNCiAgICAibWVhbmluZyI6ICJ3YW50aW5nICh0byBoYXZlKTsg
+ZGVzaXJpbmc7IHdpc2hpbmcgZm9yIiwNCiAgICAibGV2ZWwiOiAiTjUiLA0KICAgICJjYXRlZ29y
+eSI6ICJhZGplY3RpdmUiLA0KICAgICJwYXJ0cyI6IFsNCiAgICAgIHsNCiAgICAgICAgImthbmpp
+IjogIuassuOBl+OBhCIsDQogICAgICAgICJyZWFkaW5nIjogIuOBu+OBl+OBhCINCiAgICAgIH0N
+CiAgICBdLA0KICAgICJkaWZmaWN1bHR5IjogImVhc3kiLA0KICAgICJjbHVlIjogIkt1bnlvbWkg
+KEphcGFuZXNlIHJlYWRpbmcpIiwNCiAgICAicmVhZGluZ3MiOiBbDQogICAgICAi44G744GX44GE
+Ig0KICAgIF0NCiAgfSwNCiAgew0KICAgICJ3b3JkIjogIuaxmuOBhCIsDQogICAgIm1lYW5pbmci
+OiAiZGlydHk7IGZpbHRoeTsgZm91bDsgdW5jbGVhbiIsDQogICAgImxldmVsIjogIk41IiwNCiAg
+ICAiY2F0ZWdvcnkiOiAiYWRqZWN0aXZlIiwNCiAgICAicGFydHMiOiBbDQogICAgICB7DQogICAg
+ICAgICJrYW5qaSI6ICLmsZrjgYQiLA0KICAgICAgICAicmVhZGluZyI6ICLjgY3jgZ/jgarjgYQi
+DQogICAgICB9DQogICAgXSwNCiAgICAiZGlmZmljdWx0eSI6ICJlYXN5IiwNCiAgICAiY2x1ZSI6
+ICJLdW55b21pIChKYXBhbmVzZSByZWFkaW5nKSIsDQogICAgInJlYWRpbmdzIjogWw0KICAgICAg
+IuOBjeOBn+OBquOBhCINCiAgICBdDQogIH0sDQogIHsNCiAgICAid29yZCI6ICLmsqLlsbEiLA0K
+ICAgICJtZWFuaW5nIjogImEgbG90OyBsb3RzOyBwbGVudHk7IG1hbnk7IGEgbGFyZ2UgbnVtYmVy
+OyBtdWNoIiwNCiAgICAibGV2ZWwiOiAiTjUiLA0KICAgICJjYXRlZ29yeSI6ICJhZGplY3RpdmUi
+LA0KICAgICJwYXJ0cyI6IFsNCiAgICAgIHsNCiAgICAgICAgImthbmppIjogIuayouWxsSIsDQog
+ICAgICAgICJyZWFkaW5nIjogIuOBn+OBj+OBleOCkyINCiAgICAgIH0NCiAgICBdLA0KICAgICJk
+aWZmaWN1bHR5IjogImVhc3kiLA0KICAgICJjbHVlIjogIkt1bnlvbWkgKEphcGFuZXNlIHJlYWRp
+bmcpIiwNCiAgICAicmVhZGluZ3MiOiBbDQogICAgICAi44Gf44GP44GV44KTIiwNCiAgICAgICLj
+gaDjgY/jgZXjgpMiDQogICAgXQ0KICB9LA0KICB7DQogICAgIndvcmQiOiAi5ra844GX44GEIiwN
+CiAgICAibWVhbmluZyI6ICJjb29sOyByZWZyZXNoaW5nIiwNCiAgICAibGV2ZWwiOiAiTjUiLA0K
+ICAgICJjYXRlZ29yeSI6ICJhZGplY3RpdmUiLA0KICAgICJwYXJ0cyI6IFsNCiAgICAgIHsNCiAg
+ICAgICAgImthbmppIjogIua2vOOBl+OBhCIsDQogICAgICAgICJyZWFkaW5nIjogIuOBmeOBmuOB
+l+OBhCINCiAgICAgIH0NCiAgICBdLA0KICAgICJkaWZmaWN1bHR5IjogImVhc3kiLA0KICAgICJj
+bHVlIjogIkt1bnlvbWkgKEphcGFuZXNlIHJlYWRpbmcpIiwNCiAgICAicmVhZGluZ3MiOiBbDQog
+ICAgICAi44GZ44Ga44GX44GEIg0KICAgIF0NCiAgfSwNCiAgew0KICAgICJ3b3JkIjogIua4qeOB
+hCIsDQogICAgIm1lYW5pbmciOiAibHVrZXdhcm0iLA0KICAgICJsZXZlbCI6ICJONSIsDQogICAg
+ImNhdGVnb3J5IjogImFkamVjdGl2ZSIsDQogICAgInBhcnRzIjogWw0KICAgICAgew0KICAgICAg
+ICAia2FuamkiOiAi5rip44GEIiwNCiAgICAgICAgInJlYWRpbmciOiAi44Gs44KL44GEIg0KICAg
+ICAgfQ0KICAgIF0sDQogICAgImRpZmZpY3VsdHkiOiAiZWFzeSIsDQogICAgImNsdWUiOiAiS3Vu
+eW9taSAoSmFwYW5lc2UgcmVhZGluZykiLA0KICAgICJyZWFkaW5ncyI6IFsNCiAgICAgICLjgazj
+govjgYQiLA0KICAgICAgIuOBrOOBj+OBhCINCiAgICBdDQogIH0sDQogIHsNCiAgICAid29yZCI6
+ICLnhrHjgYQiLA0KICAgICJtZWFuaW5nIjogImhvdCAodG8gdGhlIHRvdWNoKSIsDQogICAgImxl
+dmVsIjogIk41IiwNCiAgICAiY2F0ZWdvcnkiOiAiYWRqZWN0aXZlIiwNCiAgICAicGFydHMiOiBb
+DQogICAgICB7DQogICAgICAgICJrYW5qaSI6ICLnhrHjgYQiLA0KICAgICAgICAicmVhZGluZyI6
+ICLjgYLjgaTjgYQiDQogICAgICB9DQogICAgXSwNCiAgICAiZGlmZmljdWx0eSI6ICJlYXN5IiwN
+CiAgICAiY2x1ZSI6ICJLdW55b21pIChKYXBhbmVzZSByZWFkaW5nKSIsDQogICAgInJlYWRpbmdz
+IjogWw0KICAgICAgIuOBguOBpOOBhCINCiAgICBdDQogIH0sDQogIHsNCiAgICAid29yZCI6ICLn
+i63jgYQiLA0KICAgICJtZWFuaW5nIjogIm5hcnJvdzsgY29uZmluZWQ7IHNtYWxsOyBjcmFtcGVk
+IiwNCiAgICAibGV2ZWwiOiAiTjUiLA0KICAgICJjYXRlZ29yeSI6ICJhZGplY3RpdmUiLA0KICAg
+ICJwYXJ0cyI6IFsNCiAgICAgIHsNCiAgICAgICAgImthbmppIjogIueLreOBhCIsDQogICAgICAg
+ICJyZWFkaW5nIjogIuOBm+OBvuOBhCINCiAgICAgIH0NCiAgICBdLA0KICAgICJkaWZmaWN1bHR5
+IjogImVhc3kiLA0KICAgICJjbHVlIjogIkt1bnlvbWkgKEphcGFuZXNlIHJlYWRpbmcpIiwNCiAg
+ICAicmVhZGluZ3MiOiBbDQogICAgICAi44Gb44G+44GEIg0KICAgIF0NCiAgfSwNCiAgew0KICAg
+ICJ3b3JkIjogIueUmOOBhCIsDQogICAgIm1lYW5pbmciOiAic3dlZXQtdGFzdGluZzsgc3dlZXQ7
+IHN1Z2FyeTsgc3VnYXJlZCIsDQogICAgImxldmVsIjogIk41IiwNCiAgICAiY2F0ZWdvcnkiOiAi
+YWRqZWN0aXZlIiwNCiAgICAicGFydHMiOiBbDQogICAgICB7DQogICAgICAgICJrYW5qaSI6ICLn
+lJjjgYQiLA0KICAgICAgICAicmVhZGluZyI6ICLjgYLjgb7jgYQiDQogICAgICB9DQogICAgXSwN
+CiAgICAiZGlmZmljdWx0eSI6ICJlYXN5IiwNCiAgICAiY2x1ZSI6ICJLdW55b21pIChKYXBhbmVz
+ZSByZWFkaW5nKSIsDQogICAgInJlYWRpbmdzIjogWw0KICAgICAgIuOBguOBvuOBhCINCiAgICBd
+DQogIH0sDQogIHsNCiAgICAid29yZCI6ICLnl5vjgYQiLA0KICAgICJtZWFuaW5nIjogInBhaW5m
+dWw7IHNvcmUiLA0KICAgICJsZXZlbCI6ICJONSIsDQogICAgImNhdGVnb3J5IjogImFkamVjdGl2
+ZSIsDQogICAgInBhcnRzIjogWw0KICAgICAgew0KICAgICAgICAia2FuamkiOiAi55eb44GEIiwN
+CiAgICAgICAgInJlYWRpbmciOiAi44GE44Gf44GEIg0KICAgICAgfQ0KICAgIF0sDQogICAgImRp
+ZmZpY3VsdHkiOiAiZWFzeSIsDQogICAgImNsdWUiOiAiS3VueW9taSAoSmFwYW5lc2UgcmVhZGlu
+ZykiLA0KICAgICJyZWFkaW5ncyI6IFsNCiAgICAgICLjgYTjgZ/jgYQiDQogICAgXQ0KICB9LA0K
+ICB7DQogICAgIndvcmQiOiAi55m944GEIiwNCiAgICAibWVhbmluZyI6ICJ3aGl0ZSIsDQogICAg
+ImxldmVsIjogIk41IiwNCiAgICAiY2F0ZWdvcnkiOiAiYWRqZWN0aXZlIiwNCiAgICAicGFydHMi
+OiBbDQogICAgICB7DQogICAgICAgICJrYW5qaSI6ICLnmb3jgYQiLA0KICAgICAgICAicmVhZGlu
+ZyI6ICLjgZfjgo3jgYQiDQogICAgICB9DQogICAgXSwNCiAgICAiZGlmZmljdWx0eSI6ICJlYXN5
+IiwNCiAgICAiY2x1ZSI6ICJLdW55b21pIChKYXBhbmVzZSByZWFkaW5nKSIsDQogICAgInJlYWRp
+bmdzIjogWw0KICAgICAgIuOBl+OCjeOBhCINCiAgICBdDQogIH0sDQogIHsNCiAgICAid29yZCI6
+ICLnn63jgYQiLA0KICAgICJtZWFuaW5nIjogInNob3J0IiwNCiAgICAibGV2ZWwiOiAiTjUiLA0K
+ICAgICJjYXRlZ29yeSI6ICJhZGplY3RpdmUiLA0KICAgICJwYXJ0cyI6IFsNCiAgICAgIHsNCiAg
+ICAgICAgImthbmppIjogIuefreOBhCIsDQogICAgICAgICJyZWFkaW5nIjogIuOBv+OBmOOBi+OB
+hCINCiAgICAgIH0NCiAgICBdLA0KICAgICJkaWZmaWN1bHR5IjogImVhc3kiLA0KICAgICJjbHVl
+IjogIkt1bnlvbWkgKEphcGFuZXNlIHJlYWRpbmcpIiwNCiAgICAicmVhZGluZ3MiOiBbDQogICAg
+ICAi44G/44GY44GL44GEIg0KICAgIF0NCiAgfSwNCiAgew0KICAgICJ3b3JkIjogIue0sOOBhCIs
+DQogICAgIm1lYW5pbmciOiAidGhpbjsgc2xlbmRlcjsgZmluZSIsDQogICAgImxldmVsIjogIk41
+IiwNCiAgICAiY2F0ZWdvcnkiOiAiYWRqZWN0aXZlIiwNCiAgICAicGFydHMiOiBbDQogICAgICB7
+DQogICAgICAgICJrYW5qaSI6ICLntLDjgYQiLA0KICAgICAgICAicmVhZGluZyI6ICLjgbvjgZ3j
+gYQiDQogICAgICB9DQogICAgXSwNCiAgICAiZGlmZmljdWx0eSI6ICJlYXN5IiwNCiAgICAiY2x1
+ZSI6ICJLdW55b21pIChKYXBhbmVzZSByZWFkaW5nKSIsDQogICAgInJlYWRpbmdzIjogWw0KICAg
+ICAgIuOBu+OBneOBhCIsDQogICAgICAi44GT44G+44GEIg0KICAgIF0NCiAgfSwNCiAgew0KICAg
+ICJ3b3JkIjogIue1kOaniyIsDQogICAgIm1lYW5pbmciOiAic3BsZW5kaWQ7IG5pY2U7IHdvbmRl
+cmZ1bDsgZGVsaWdodGZ1bDsgbG92ZWx5OyBleGNlbGxlbnQiLA0KICAgICJsZXZlbCI6ICJONSIs
+DQogICAgImNhdGVnb3J5IjogImFkamVjdGl2ZSIsDQogICAgInBhcnRzIjogWw0KICAgICAgew0K
+ICAgICAgICAia2FuamkiOiAi57WQ5qeLIiwNCiAgICAgICAgInJlYWRpbmciOiAi44GR44Gj44GT
+44GGIg0KICAgICAgfQ0KICAgIF0sDQogICAgImRpZmZpY3VsdHkiOiAiaGFyZCIsDQogICAgImNs
+dWUiOiAiTWl4ZWQgcmVhZGluZyAoSsWrYmFrbyAvIFl1dMWNKSIsDQogICAgInJlYWRpbmdzIjog
+Ww0KICAgICAgIuOBkeOBo+OBk+OBhiINCiAgICBdDQogIH0sDQogIHsNCiAgICAid29yZCI6ICLn
+trrpupciLA0KICAgICJtZWFuaW5nIjogInByZXR0eTsgbG92ZWx5OyBiZWF1dGlmdWw7IGZhaXIi
+LA0KICAgICJsZXZlbCI6ICJONSIsDQogICAgImNhdGVnb3J5IjogImFkamVjdGl2ZSIsDQogICAg
+InBhcnRzIjogWw0KICAgICAgew0KICAgICAgICAia2FuamkiOiAi57a66bqXIiwNCiAgICAgICAg
+InJlYWRpbmciOiAi44GN44KM44GEIg0KICAgICAgfQ0KICAgIF0sDQogICAgImRpZmZpY3VsdHki
+OiAiaGFyZCIsDQogICAgImNsdWUiOiAiU3BlY2lhbCBvciBJcnJlZ3VsYXIgcmVhZGluZyIsDQog
+ICAgInJlYWRpbmdzIjogWw0KICAgICAgIuOBjeOCjOOBhCINCiAgICBdDQogIH0sDQogIHsNCiAg
+ICAid29yZCI6ICLnvo7lkbPjgZfjgYQiLA0KICAgICJtZWFuaW5nIjogImdvb2QoLXRhc3Rpbmcp
+OyBuaWNlOyBkZWxpY2lvdXM7IHRhc3R5IiwNCiAgICAibGV2ZWwiOiAiTjUiLA0KICAgICJjYXRl
+Z29yeSI6ICJhZGplY3RpdmUiLA0KICAgICJwYXJ0cyI6IFsNCiAgICAgIHsNCiAgICAgICAgImth
+bmppIjogIue+juWRs+OBl+OBhCIsDQogICAgICAgICJyZWFkaW5nIjogIuOBiuOBhOOBl+OBhCIN
+CiAgICAgIH0NCiAgICBdLA0KICAgICJkaWZmaWN1bHR5IjogImhhcmQiLA0KICAgICJjbHVlIjog
+IlNwZWNpYWwgb3IgSXJyZWd1bGFyIHJlYWRpbmciLA0KICAgICJyZWFkaW5ncyI6IFsNCiAgICAg
+ICLjgYrjgYTjgZfjgYQiDQogICAgXQ0KICB9LA0KICB7DQogICAgIndvcmQiOiAi6Imy44CFIiwN
+CiAgICAibWVhbmluZyI6ICJ2YXJpb3VzOyBhIHZhcmlldHkgb2Y7IGFsbCBzb3J0cyBvZjsgbWFu
+eSAoZGlmZmVyZW50KSIsDQogICAgImxldmVsIjogIk41IiwNCiAgICAiY2F0ZWdvcnkiOiAiYWRq
+ZWN0aXZlIiwNCiAgICAicGFydHMiOiBbDQogICAgICB7DQogICAgICAgICJrYW5qaSI6ICLoibLj
+gIUiLA0KICAgICAgICAicmVhZGluZyI6ICLjgYTjgo3jgYTjgo0iDQogICAgICB9DQogICAgXSwN
+CiAgICAiZGlmZmljdWx0eSI6ICJoYXJkIiwNCiAgICAiY2x1ZSI6ICJTcGVjaWFsIG9yIElycmVn
+dWxhciByZWFkaW5nIiwNCiAgICAicmVhZGluZ3MiOiBbDQogICAgICAi44GE44KN44GE44KNIg0K
+ICAgIF0NCiAgfSwNCiAgew0KICAgICJ3b3JkIjogIuiLpeOBhCIsDQogICAgIm1lYW5pbmciOiAi
+eW91bmc7IHlvdXRoZnVsIiwNCiAgICAibGV2ZWwiOiAiTjUiLA0KICAgICJjYXRlZ29yeSI6ICJh
+ZGplY3RpdmUiLA0KICAgICJwYXJ0cyI6IFsNCiAgICAgIHsNCiAgICAgICAgImthbmppIjogIuiL
+peOBhCIsDQogICAgICAgICJyZWFkaW5nIjogIuOCj+OBi+OBhCINCiAgICAgIH0NCiAgICBdLA0K
+ICAgICJkaWZmaWN1bHR5IjogImVhc3kiLA0KICAgICJjbHVlIjogIkt1bnlvbWkgKEphcGFuZXNl
+IHJlYWRpbmcpIiwNCiAgICAicmVhZGluZ3MiOiBbDQogICAgICAi44KP44GL44GEIg0KICAgIF0N
+CiAgfSwNCiAgew0KICAgICJ3b3JkIjogIuiWhOOBhCIsDQogICAgIm1lYW5pbmciOiAidGhpbiAo
+b2YgYW4gb2JqZWN0KSIsDQogICAgImxldmVsIjogIk41IiwNCiAgICAiY2F0ZWdvcnkiOiAiYWRq
+ZWN0aXZlIiwNCiAgICAicGFydHMiOiBbDQogICAgICB7DQogICAgICAgICJrYW5qaSI6ICLoloTj
+gYQiLA0KICAgICAgICAicmVhZGluZyI6ICLjgYbjgZnjgYQiDQogICAgICB9DQogICAgXSwNCiAg
+ICAiZGlmZmljdWx0eSI6ICJlYXN5IiwNCiAgICAiY2x1ZSI6ICJLdW55b21pIChKYXBhbmVzZSBy
+ZWFkaW5nKSIsDQogICAgInJlYWRpbmdzIjogWw0KICAgICAgIuOBhuOBmeOBhCINCiAgICBdDQog
+IH0sDQogIHsNCiAgICAid29yZCI6ICLotaTjgYQiLA0KICAgICJtZWFuaW5nIjogInJlZDsgY3Jp
+bXNvbjsgc2NhcmxldDsgdmVybWlsaW9uIiwNCiAgICAibGV2ZWwiOiAiTjUiLA0KICAgICJjYXRl
+Z29yeSI6ICJhZGplY3RpdmUiLA0KICAgICJwYXJ0cyI6IFsNCiAgICAgIHsNCiAgICAgICAgImth
+bmppIjogIui1pOOBhCIsDQogICAgICAgICJyZWFkaW5nIjogIuOBguOBi+OBhCINCiAgICAgIH0N
+CiAgICBdLA0KICAgICJkaWZmaWN1bHR5IjogImVhc3kiLA0KICAgICJjbHVlIjogIkt1bnlvbWkg
+KEphcGFuZXNlIHJlYWRpbmcpIiwNCiAgICAicmVhZGluZ3MiOiBbDQogICAgICAi44GC44GL44GE
+Ig0KICAgIF0NCiAgfSwNCiAgew0KICAgICJ3b3JkIjogIui7veOBhCIsDQogICAgIm1lYW5pbmci
+OiAibGlnaHQgKGkuZS4gbm90IGhlYXZ5KTsgZmVlbGluZyBsaWdodCAoaS5lLiBvZmZlcmluZyBs
+aXR0bGUgcmVzaXN0YW5jZSwgbW92aW5nIGVhc2lseSkiLA0KICAgICJsZXZlbCI6ICJONSIsDQog
+ICAgImNhdGVnb3J5IjogImFkamVjdGl2ZSIsDQogICAgInBhcnRzIjogWw0KICAgICAgew0KICAg
+ICAgICAia2FuamkiOiAi6Lu944GEIiwNCiAgICAgICAgInJlYWRpbmciOiAi44GL44KL44GEIg0K
+ICAgICAgfQ0KICAgIF0sDQogICAgImRpZmZpY3VsdHkiOiAiZWFzeSIsDQogICAgImNsdWUiOiAi
+S3VueW9taSAoSmFwYW5lc2UgcmVhZGluZykiLA0KICAgICJyZWFkaW5ncyI6IFsNCiAgICAgICLj
+gYvjgovjgYQiDQogICAgXQ0KICB9LA0KICB7DQogICAgIndvcmQiOiAi6L+R44GEIiwNCiAgICAi
+bWVhbmluZyI6ICJuZWFyOyBjbG9zZTsgc2hvcnQgKGRpc3RhbmNlKSIsDQogICAgImxldmVsIjog
+Ik41IiwNCiAgICAiY2F0ZWdvcnkiOiAiYWRqZWN0aXZlIiwNCiAgICAicGFydHMiOiBbDQogICAg
+ICB7DQogICAgICAgICJrYW5qaSI6ICLov5HjgYQiLA0KICAgICAgICAicmVhZGluZyI6ICLjgaHj
+gYvjgYQiDQogICAgICB9DQogICAgXSwNCiAgICAiZGlmZmljdWx0eSI6ICJlYXN5IiwNCiAgICAi
+Y2x1ZSI6ICJLdW55b21pIChKYXBhbmVzZSByZWFkaW5nKSIsDQogICAgInJlYWRpbmdzIjogWw0K
+ICAgICAgIuOBoeOBi+OBhCINCiAgICBdDQogIH0sDQogIHsNCiAgICAid29yZCI6ICLpgJ/jgYQi
+LA0KICAgICJtZWFuaW5nIjogImZhc3Q7IHF1aWNrIiwNCiAgICAibGV2ZWwiOiAiTjUiLA0KICAg
+ICJjYXRlZ29yeSI6ICJhZGplY3RpdmUiLA0KICAgICJwYXJ0cyI6IFsNCiAgICAgIHsNCiAgICAg
+ICAgImthbmppIjogIumAn+OBhCIsDQogICAgICAgICJyZWFkaW5nIjogIuOBr+OChOOBhCINCiAg
+ICAgIH0NCiAgICBdLA0KICAgICJkaWZmaWN1bHR5IjogImVhc3kiLA0KICAgICJjbHVlIjogIkt1
+bnlvbWkgKEphcGFuZXNlIHJlYWRpbmcpIiwNCiAgICAicmVhZGluZ3MiOiBbDQogICAgICAi44Gv
+44KE44GEIg0KICAgIF0NCiAgfSwNCiAgew0KICAgICJ3b3JkIjogIumBheOBhCIsDQogICAgIm1l
+YW5pbmciOiAic2xvdyIsDQogICAgImxldmVsIjogIk41IiwNCiAgICAiY2F0ZWdvcnkiOiAiYWRq
+ZWN0aXZlIiwNCiAgICAicGFydHMiOiBbDQogICAgICB7DQogICAgICAgICJrYW5qaSI6ICLpgYXj
+gYQiLA0KICAgICAgICAicmVhZGluZyI6ICLjgYrjgZ3jgYQiDQogICAgICB9DQogICAgXSwNCiAg
+ICAiZGlmZmljdWx0eSI6ICJlYXN5IiwNCiAgICAiY2x1ZSI6ICJLdW55b21pIChKYXBhbmVzZSBy
+ZWFkaW5nKSIsDQogICAgInJlYWRpbmdzIjogWw0KICAgICAgIuOBiuOBneOBhCINCiAgICBdDQog
+IH0sDQogIHsNCiAgICAid29yZCI6ICLpgaDjgYQiLA0KICAgICJtZWFuaW5nIjogImZhcjsgZGlz
+dGFudDsgZmFyIGF3YXk7IGEgbG9uZyB3YXkgb2ZmOyBpbiB0aGUgZGlzdGFuY2UiLA0KICAgICJs
+ZXZlbCI6ICJONSIsDQogICAgImNhdGVnb3J5IjogImFkamVjdGl2ZSIsDQogICAgInBhcnRzIjog
+Ww0KICAgICAgew0KICAgICAgICAia2FuamkiOiAi6YGg44GEIiwNCiAgICAgICAgInJlYWRpbmci
+OiAi44Go44GK44GEIg0KICAgICAgfQ0KICAgIF0sDQogICAgImRpZmZpY3VsdHkiOiAiaGFyZCIs
+DQogICAgImNsdWUiOiAiU3BlY2lhbCBvciBJcnJlZ3VsYXIgcmVhZGluZyIsDQogICAgInJlYWRp
+bmdzIjogWw0KICAgICAgIuOBqOOBiuOBhCINCiAgICBdDQogIH0sDQogIHsNCiAgICAid29yZCI6
+ICLph43jgYQiLA0KICAgICJtZWFuaW5nIjogImhlYXZ5OyB3ZWlnaHR5IiwNCiAgICAibGV2ZWwi
+OiAiTjUiLA0KICAgICJjYXRlZ29yeSI6ICJhZGplY3RpdmUiLA0KICAgICJwYXJ0cyI6IFsNCiAg
+ICAgIHsNCiAgICAgICAgImthbmppIjogIumHjeOBhCIsDQogICAgICAgICJyZWFkaW5nIjogIuOB
+iuOCguOBhCINCiAgICAgIH0NCiAgICBdLA0KICAgICJkaWZmaWN1bHR5IjogImhhcmQiLA0KICAg
+ICJjbHVlIjogIlNwZWNpYWwgb3IgSXJyZWd1bGFyIHJlYWRpbmciLA0KICAgICJyZWFkaW5ncyI6
+IFsNCiAgICAgICLjgYrjgoLjgYQiDQogICAgXQ0KICB9LA0KICB7DQogICAgIndvcmQiOiAi6ZW3
+44GEIiwNCiAgICAibWVhbmluZyI6ICJsb25nIChkaXN0YW5jZSwgbGVuZ3RoKSIsDQogICAgImxl
+dmVsIjogIk41IiwNCiAgICAiY2F0ZWdvcnkiOiAiYWRqZWN0aXZlIiwNCiAgICAicGFydHMiOiBb
+DQogICAgICB7DQogICAgICAgICJrYW5qaSI6ICLplbfjgYQiLA0KICAgICAgICAicmVhZGluZyI6
+ICLjgarjgYzjgYQiDQogICAgICB9DQogICAgXSwNCiAgICAiZGlmZmljdWx0eSI6ICJoYXJkIiwN
+CiAgICAiY2x1ZSI6ICJTcGVjaWFsIG9yIElycmVndWxhciByZWFkaW5nIiwNCiAgICAicmVhZGlu
+Z3MiOiBbDQogICAgICAi44Gq44GM44GEIg0KICAgIF0NCiAgfSwNCiAgew0KICAgICJ3b3JkIjog
+Iumbo+OBl+OBhCIsDQogICAgIm1lYW5pbmciOiAiZGlmZmljdWx0OyBoYXJkOyB0cm91Ymxlc29t
+ZTsgY29tcGxpY2F0ZWQ7IHNlcmlvdXMgKGRpc2Vhc2UsIHByb2JsZW0sIGV0Yy4pIiwNCiAgICAi
+bGV2ZWwiOiAiTjUiLA0KICAgICJjYXRlZ29yeSI6ICJhZGplY3RpdmUiLA0KICAgICJwYXJ0cyI6
+IFsNCiAgICAgIHsNCiAgICAgICAgImthbmppIjogIumbo+OBl+OBhCIsDQogICAgICAgICJyZWFk
+aW5nIjogIuOCgOOBmuOBi+OBl+OBhCINCiAgICAgIH0NCiAgICBdLA0KICAgICJkaWZmaWN1bHR5
+IjogImVhc3kiLA0KICAgICJjbHVlIjogIkt1bnlvbWkgKEphcGFuZXNlIHJlYWRpbmcpIiwNCiAg
+ICAicmVhZGluZ3MiOiBbDQogICAgICAi44KA44Ga44GL44GX44GEIg0KICAgIF0NCiAgfSwNCiAg
+ew0KICAgICJ3b3JkIjogIumdkuOBhCIsDQogICAgIm1lYW5pbmciOiAiYmx1ZTsgYXp1cmUiLA0K
+ICAgICJsZXZlbCI6ICJONSIsDQogICAgImNhdGVnb3J5IjogImFkamVjdGl2ZSIsDQogICAgInBh
+cnRzIjogWw0KICAgICAgew0KICAgICAgICAia2FuamkiOiAi6Z2S44GEIiwNCiAgICAgICAgInJl
+YWRpbmciOiAi44GC44GK44GEIg0KICAgICAgfQ0KICAgIF0sDQogICAgImRpZmZpY3VsdHkiOiAi
+ZWFzeSIsDQogICAgImNsdWUiOiAiS3VueW9taSAoSmFwYW5lc2UgcmVhZGluZykiLA0KICAgICJy
+ZWFkaW5ncyI6IFsNCiAgICAgICLjgYLjgYrjgYQiDQogICAgXQ0KICB9LA0KICB7DQogICAgIndv
+cmQiOiAi6Z2Z44GLIiwNCiAgICAibWVhbmluZyI6ICJxdWlldDsgc2lsZW50IiwNCiAgICAibGV2
+ZWwiOiAiTjUiLA0KICAgICJjYXRlZ29yeSI6ICJhZGplY3RpdmUiLA0KICAgICJwYXJ0cyI6IFsN
+CiAgICAgIHsNCiAgICAgICAgImthbmppIjogIumdmeOBiyIsDQogICAgICAgICJyZWFkaW5nIjog
+IuOBl+OBmuOBiyINCiAgICAgIH0NCiAgICBdLA0KICAgICJkaWZmaWN1bHR5IjogImVhc3kiLA0K
+ICAgICJjbHVlIjogIkt1bnlvbWkgKEphcGFuZXNlIHJlYWRpbmcpIiwNCiAgICAicmVhZGluZ3Mi
+OiBbDQogICAgICAi44GX44Ga44GLIg0KICAgIF0NCiAgfSwNCiAgew0KICAgICJ3b3JkIjogIumd
+oueZveOBhCIsDQogICAgIm1lYW5pbmciOiAiaW50ZXJlc3Rpbmc7IGZhc2NpbmF0aW5nOyBpbnRy
+aWd1aW5nOyBlbnRocmFsbGluZyIsDQogICAgImxldmVsIjogIk41IiwNCiAgICAiY2F0ZWdvcnki
+OiAiYWRqZWN0aXZlIiwNCiAgICAicGFydHMiOiBbDQogICAgICB7DQogICAgICAgICJrYW5qaSI6
+ICLpnaLnmb3jgYQiLA0KICAgICAgICAicmVhZGluZyI6ICLjgYrjgoLjgZfjgo3jgYQiDQogICAg
+ICB9DQogICAgXSwNCiAgICAiZGlmZmljdWx0eSI6ICJlYXN5IiwNCiAgICAiY2x1ZSI6ICJLdW55
+b21pIChKYXBhbmVzZSByZWFkaW5nKSIsDQogICAgInJlYWRpbmdzIjogWw0KICAgICAgIuOBiuOC
+guOBl+OCjeOBhCINCiAgICBdDQogIH0sDQogIHsNCiAgICAid29yZCI6ICLpq5jjgYQiLA0KICAg
+ICJtZWFuaW5nIjogImhpZ2g7IHRhbGwiLA0KICAgICJsZXZlbCI6ICJONSIsDQogICAgImNhdGVn
+b3J5IjogImFkamVjdGl2ZSIsDQogICAgInBhcnRzIjogWw0KICAgICAgew0KICAgICAgICAia2Fu
+amkiOiAi6auY44GEIiwNCiAgICAgICAgInJlYWRpbmciOiAi44Gf44GL44GEIg0KICAgICAgfQ0K
+ICAgIF0sDQogICAgImRpZmZpY3VsdHkiOiAiaGFyZCIsDQogICAgImNsdWUiOiAiU3BlY2lhbCBv
+ciBJcnJlZ3VsYXIgcmVhZGluZyIsDQogICAgInJlYWRpbmdzIjogWw0KICAgICAgIuOBn+OBi+OB
+hCINCiAgICBdDQogIH0sDQogIHsNCiAgICAid29yZCI6ICLpu4ToibIiLA0KICAgICJtZWFuaW5n
+IjogInllbGxvdzsgYW1iZXIiLA0KICAgICJsZXZlbCI6ICJONSIsDQogICAgImNhdGVnb3J5Ijog
+ImFkamVjdGl2ZSIsDQogICAgInBhcnRzIjogWw0KICAgICAgew0KICAgICAgICAia2FuamkiOiAi
+6buE6ImyIiwNCiAgICAgICAgInJlYWRpbmciOiAi44GN44GE44KNIg0KICAgICAgfQ0KICAgIF0s
+DQogICAgImRpZmZpY3VsdHkiOiAiZWFzeSIsDQogICAgImNsdWUiOiAiS3VueW9taSAoSmFwYW5l
+c2UgcmVhZGluZykiLA0KICAgICJyZWFkaW5ncyI6IFsNCiAgICAgICLjgY3jgYTjgo0iDQogICAg
+XQ0KICB9LA0KICB7DQogICAgIndvcmQiOiAi6buE6Imy44GEIiwNCiAgICAibWVhbmluZyI6ICJ5
+ZWxsb3ciLA0KICAgICJsZXZlbCI6ICJONSIsDQogICAgImNhdGVnb3J5IjogImFkamVjdGl2ZSIs
+DQogICAgInBhcnRzIjogWw0KICAgICAgew0KICAgICAgICAia2FuamkiOiAi6buE6Imy44GEIiwN
+CiAgICAgICAgInJlYWRpbmciOiAi44GN44GE44KN44GEIg0KICAgICAgfQ0KICAgIF0sDQogICAg
+ImRpZmZpY3VsdHkiOiAiZWFzeSIsDQogICAgImNsdWUiOiAiS3VueW9taSAoSmFwYW5lc2UgcmVh
+ZGluZykiLA0KICAgICJyZWFkaW5ncyI6IFsNCiAgICAgICLjgY3jgYTjgo3jgYQiDQogICAgXQ0K
+ICB9LA0KICB7DQogICAgIndvcmQiOiAi6buS44GEIiwNCiAgICAibWVhbmluZyI6ICJibGFjayIs
+DQogICAgImxldmVsIjogIk41IiwNCiAgICAiY2F0ZWdvcnkiOiAiYWRqZWN0aXZlIiwNCiAgICAi
+cGFydHMiOiBbDQogICAgICB7DQogICAgICAgICJrYW5qaSI6ICLpu5LjgYQiLA0KICAgICAgICAi
+cmVhZGluZyI6ICLjgY/jgo3jgYQiDQogICAgICB9DQogICAgXSwNCiAgICAiZGlmZmljdWx0eSI6
+ICJlYXN5IiwNCiAgICAiY2x1ZSI6ICJLdW55b21pIChKYXBhbmVzZSByZWFkaW5nKSIsDQogICAg
+InJlYWRpbmdzIjogWw0KICAgICAgIuOBj+OCjeOBhCINCiAgICBdDQogIH0NCl07DQo=

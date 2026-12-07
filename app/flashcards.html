@@ -13,7 +13,7 @@
             --surface-sepia: #fdfbf7;
             --surface-card: #ffffff;
             --text-sepia: #4a3f35;
-            --text-light: #8c7e71;
+            --text-light: #796c60;
             --border-sepia: #dcd3c6;
             --border-light: #ece5da;
             --accent: #b25d38;
@@ -675,7 +675,7 @@
                 // a (word, direction) pair whenever deck.length is even: with 10 cards, i=0 and
                 // i=10 were the same word asked the same way.
                 const lap = Math.floor(i / deck.length);
-                const type = types.length === 1 ? types[0] : types[(lap + i) % types.length];
+                const type = types.length === 1 ? types[0] : types[(lap + (i % deck.length)) % types.length];
 
                 let correctText, candidates, isJp;
                 if (type === 'meaning') {

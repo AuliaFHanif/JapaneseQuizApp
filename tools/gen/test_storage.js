@@ -6,13 +6,15 @@ const root = path.join(__dirname, '..', '..');
 const code = fs.readFileSync(path.join(root, 'app', 'storage.js'), 'utf8');
 const store = {};
 const warnings = [];
+let shouldThrow = false;
 const sandbox = {
     localStorage: {
         getItem: k => (k in store ? store[k] : null),
-        setItem: (k, v) => { store[k] = String(v); }
+        setItem: (k, v) => { if (shouldThrow) throw new Error('quota'); store[k] = String(v); }
     },
     console: { warn: msg => warnings.push(String(msg)) }
 };
+sandbox.StorageUtils = { parse: (k, fallback) => ({ value: k in store ? JSON.parse(store[k]) : fallback, corrupt: false }) };
 sandbox.window = sandbox;
 vm.createContext(sandbox);
 
@@ -47,6 +49,31 @@ try {
 } catch (err) {
     fail++;
     console.log(`FAIL  load storage.js - ${err.message}`);
+}
+
+try {
+    const customCode = fs.readFileSync(path.join(root, 'app', 'customSetManager.js'), 'utf8');
+    vm.runInContext(customCode, sandbox);
+    const manager = vm.runInContext('customSetManager', sandbox);
+
+    shouldThrow = false;
+    const created = manager.createSet('Test');
+    check('custom-set create succeeds on normal storage', created !== null && created.name === 'Test', 'create');
+
+    shouldThrow = true;
+    let threw = false;
+    let failedSave = true;
+    try { failedSave = manager.saveAllSets([{ id: 'x', name: 'X', words: [] }]); } catch (_) { threw = true; }
+    check('custom-set save catches quota failure and returns false', !threw && failedSave === false, 'saveAllSets');
+
+    shouldThrow = true;
+    threw = false;
+    let createdOnFailure = null;
+    try { createdOnFailure = manager.createSet('No Save'); } catch (_) { threw = true; }
+    check('custom-set create never throws on write failure', !threw && createdOnFailure === null, 'create');
+} catch (err) {
+    fail++;
+    console.log(`FAIL  load customSetManager.js - ${err.message}`);
 }
 
 if (fail) process.exit(1);

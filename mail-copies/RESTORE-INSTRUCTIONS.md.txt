@@ -1,51 +1,59 @@
-# Reconstruct the Japanese Kanji Quiz App
-
-This folder is a flat, mail-safe attachment set for the app. Every shipped app file is stored with a final `.txt` suffix, and all 32 mail-safe copies sit directly in this folder so they can be attached together. The additional `RESTORE-INSTRUCTIONS.md.txt` copy carries these instructions to the recipient.
-
-There are no `app/` or `app/data/` subdirectories here. The included restore script performs the placement automatically. The manual placement table below is the fallback when PowerShell restoration is unavailable.
-
-## Recreate the app automatically
-
-1. Download every attachment, including `RESTORE-INSTRUCTIONS.md.txt`.
-2. From the folder containing `rebuild-app.ps1.txt`, run:
-
-```text
-powershell -ExecutionPolicy Bypass -File .\rebuild-app.ps1
-```
-
-If your mail application did not expose the script as a runnable file, reconstruct `rebuild-app.ps1.txt` as `rebuild-app.ps1` first. The script detects this flat layout and restores app content to `restored-app` by default. It ignores `RESTORE-INSTRUCTIONS.md.txt` because that delivery document is not app content, and it verifies the app files against `MANIFEST.txt`.
-
-Use `-Source`, `-Destination`, `-Force`, or `-NoVerify` when needed.
-
-## Manual fallback placement
-
-If the script cannot run:
-
-1. Download every app `.txt` attachment.
-2. Strip the trailing `.txt` from each app filename.
-3. Place each reconstructed app file in the directory shown below. Do not strip or place `RESTORE-INSTRUCTIONS.md.txt`; it is a delivery document only.
-
-## Placement table
-
-| Reconstructed file or pattern | Place in |
-|---|---|
-| `index.html` | repository root |
-| `README.md` | repository root |
-| `rebuild-app.ps1` | repository root |
-| `quiz.html`, `customsets.html`, `dictionary.html`, `flashcards.html`, `kanjidetail.html`, `quiz-meaning.html`, `stats.html`, `worddetail.html` | `app/` |
-| `srs.js`, `storage.js`, `dataManager.js`, `customSetManager.js`, `KanjiBank.js` | `app/` |
-| `questionData_N1_adjectives.js`, `questionData_N1_nouns.js`, `questionData_N1_verbs.js` | `app/data/` |
-| `questionData_N2_adjectives.js`, `questionData_N2_nouns.js`, `questionData_N2_verbs.js` | `app/data/` |
-| `questionData_N3_adjectives.js`, `questionData_N3_nouns.js`, `questionData_N3_verbs.js` | `app/data/` |
-| `questionData_N4_adjectives.js`, `questionData_N4_nouns.js`, `questionData_N4_verbs.js` | `app/data/` |
-| `questionData_N5_adjectives.js`, `questionData_N5_nouns.js`, `questionData_N5_verbs.js` | `app/data/` |
-
-After reconstruction, open `index.html` in a browser.
-
-Verify the 32 app-and-tool copies from a repository checkout with:
-
-```text
-python3 tools/sync_mail_copies.py --check
-```
-
-For the single-attachment zip-and-base64 option, see `docs/DELIVERY.md`.
+IyBSZWNvbnN0cnVjdCB0aGUgSmFwYW5lc2UgS2FuamkgUXVpeiBBcHAKClRoaXMgZm9sZGVyIGlz
+IGEgZmxhdCwgbWFpbC1wcm9vZiBhdHRhY2htZW50IHNldCBmb3IgdGhlIGFwcC4gRXZlcnkgc2hp
+cHBlZCBhcHAgZmlsZSBpcyBzdG9yZWQgd2l0aCBhIGZpbmFsIGAudHh0YCBzdWZmaXgsIGFuZCBh
+bGwgMzIgY29waWVzIHNpdCBkaXJlY3RseSBpbiB0aGlzIGZvbGRlciBzbyB0aGV5IGNhbiBiZSBh
+dHRhY2hlZCB0b2dldGhlci4gVGhlICoqY29udGVudCoqIG9mIGVhY2ggYC50eHRgIGZpbGUgaXMg
+YmFzZTY0IG9mIHRoZSBleGFjdCBzb3VyY2UgYnl0ZXMsIG5vdCByYXcgSFRNTCwgSmF2YVNjcmlw
+dCwgb3IgTWFya2Rvd24uIFRoaXMgaXMgZGVsaWJlcmF0ZSBiZWNhdXNlIG1haWwgcHJvdmlkZXJz
+IHJlcGxhY2UgSFRNTC90ZXh0IGF0dGFjaG1lbnQgcGF5bG9hZHMgdGhhdCB0cmlnZ2VyIGNvbnRl
+bnQgc2Nhbm5lcnMgd2l0aCB3YXJuaW5nIG9yIHJlcGxhY2VtZW50IHRleHQuIEJhc2U2NCBjb250
+YWlucyBubyBIVE1MIHRhZ3Mgb3Igc2NyaXB0IHNpZ25hdHVyZXMgYW5kIHN1cnZpdmVzIENSTEYv
+d2hpdGVzcGFjZSBtYW5nbGluZy4gVGhlIGFkZGl0aW9uYWwgYFJFU1RPUkUtSU5TVFJVQ1RJT05T
+Lm1kLnR4dGAgY29weSBjYXJyaWVzIHRoZXNlIGluc3RydWN0aW9ucyB0byB0aGUgcmVjaXBpZW50
+LgoKVGhlcmUgYXJlIG5vIGBhcHAvYCBvciBgYXBwL2RhdGEvYCBzdWJkaXJlY3RvcmllcyBoZXJl
+LiBUaGUgaW5jbHVkZWQgcmVzdG9yZSBzY3JpcHQgcGVyZm9ybXMgdGhlIHBsYWNlbWVudCBhdXRv
+bWF0aWNhbGx5LiBUaGUgbWFudWFsIHBsYWNlbWVudCB0YWJsZSBiZWxvdyBpcyB0aGUgZmFsbGJh
+Y2sgd2hlbiBQb3dlclNoZWxsIHJlc3RvcmF0aW9uIGlzIHVuYXZhaWxhYmxlLgoKIyMgUmVjcmVh
+dGUgdGhlIGFwcCBhdXRvbWF0aWNhbGx5CgoxLiBEb3dubG9hZCBldmVyeSBhdHRhY2htZW50LCBp
+bmNsdWRpbmcgYFJFU1RPUkUtSU5TVFJVQ1RJT05TLm1kLnR4dGAuCjIuIEZyb20gdGhlIGZvbGRl
+ciBjb250YWluaW5nIGByZWJ1aWxkLWFwcC5wczEudHh0YCwgcnVuOgoKYGBgdGV4dApwb3dlcnNo
+ZWxsIC1FeGVjdXRpb25Qb2xpY3kgQnlwYXNzIC1GaWxlIC5ccmVidWlsZC1hcHAucHMxCmBgYAoK
+SWYgeW91ciBtYWlsIGFwcGxpY2F0aW9uIGRpZCBub3QgZXhwb3NlIHRoZSBzY3JpcHQgYXMgYSBy
+dW5uYWJsZSBmaWxlLCByZWNvbnN0cnVjdCBgcmVidWlsZC1hcHAucHMxLnR4dGAgYXMgYHJlYnVp
+bGQtYXBwLnBzMWAgZmlyc3QuIFRoZSBzY3JpcHQgc3RyaXBzIHdoaXRlc3BhY2UgYW5kIGJhc2U2
+NC1kZWNvZGVzIGV2ZXJ5IGNvcHkgdG8gZXhhY3QgYnl0ZXMsIGRldGVjdHMgdGhpcyBmbGF0IGxh
+eW91dCwgYW5kIHJlc3RvcmVzIGFwcCBjb250ZW50IHRvIGByZXN0b3JlZC1hcHBgIGJ5IGRlZmF1
+bHQuIEl0IGlnbm9yZXMgYFJFU1RPUkUtSU5TVFJVQ1RJT05TLm1kLnR4dGAgYmVjYXVzZSB0aGF0
+IGRlbGl2ZXJ5IGRvY3VtZW50IGlzIG5vdCBhcHAgY29udGVudCwgYW5kIGl0IHZlcmlmaWVzIHRo
+ZSBhcHAgZmlsZXMgYWdhaW5zdCBgTUFOSUZFU1QudHh0YC4gVGhlIHNpbmdsZS1maWxlIGB0b29s
+cy9wYWNrYWdlLnB5YCB6aXAtYW5kLWJhc2U2NCByb3V0ZSBpcyByZWNvbW1lbmRlZCBmb3Igc2Vu
+ZGluZy4KClVzZSBgLVNvdXJjZWAsIGAtRGVzdGluYXRpb25gLCBgLUZvcmNlYCwgb3IgYC1Ob1Zl
+cmlmeWAgd2hlbiBuZWVkZWQuCgojIyBNYW51YWwgZmFsbGJhY2sgcGxhY2VtZW50CgpJZiB0aGUg
+c2NyaXB0IGNhbm5vdCBydW46CgoxLiBEb3dubG9hZCBldmVyeSBhcHAgYC50eHRgIGF0dGFjaG1l
+bnQuCjIuIEJhc2U2NC1kZWNvZGUgZWFjaCBjb3B5IHRvIHJlY292ZXIgdGhlIG9yaWdpbmFsIGV4
+YWN0IGZpbGUgYnl0ZXMuCjMuIFN0cmlwIHRoZSB0cmFpbGluZyBgLnR4dGAgZnJvbSBlYWNoIGRl
+Y29kZWQgZmlsZW5hbWUuCjQuIFBsYWNlIGVhY2ggcmVjb25zdHJ1Y3RlZCBhcHAgZmlsZSBpbiB0
+aGUgZGlyZWN0b3J5IHNob3duIGJlbG93LiBEbyBub3Qgc3RyaXAgb3IgcGxhY2UgYFJFU1RPUkUt
+SU5TVFJVQ1RJT05TLm1kLnR4dGA7IGl0IGlzIGEgZGVsaXZlcnkgZG9jdW1lbnQgb25seS4KCiMj
+IFBsYWNlbWVudCB0YWJsZQoKfCBSZWNvbnN0cnVjdGVkIGZpbGUgb3IgcGF0dGVybiB8IFBsYWNl
+IGluIHwKfC0tLXwtLS18CnwgYGluZGV4Lmh0bWxgIHwgcmVwb3NpdG9yeSByb290IHwKfCBgUkVB
+RE1FLm1kYCB8IHJlcG9zaXRvcnkgcm9vdCB8CnwgYHJlYnVpbGQtYXBwLnBzMWAgfCByZXBvc2l0
+b3J5IHJvb3QgfAp8IGBxdWl6Lmh0bWxgLCBgY3VzdG9tc2V0cy5odG1sYCwgYGRpY3Rpb25hcnku
+aHRtbGAsIGBmbGFzaGNhcmRzLmh0bWxgLCBga2FuamlkZXRhaWwuaHRtbGAsIGBxdWl6LW1lYW5p
+bmcuaHRtbGAsIGBzdGF0cy5odG1sYCwgYHdvcmRkZXRhaWwuaHRtbGAgfCBgYXBwL2AgfAp8IGBz
+cnMuanNgLCBgc3RvcmFnZS5qc2AsIGBkYXRhTWFuYWdlci5qc2AsIGBjdXN0b21TZXRNYW5hZ2Vy
+LmpzYCwgYEthbmppQmFuay5qc2AgfCBgYXBwL2AgfAp8IGBxdWVzdGlvbkRhdGFfTjFfYWRqZWN0
+aXZlcy5qc2AsIGBxdWVzdGlvbkRhdGFfTjFfbm91bnMuanNgLCBgcXVlc3Rpb25EYXRhX04xX3Zl
+cmJzLmpzYCB8IGBhcHAvZGF0YS9gIHwKfCBgcXVlc3Rpb25EYXRhX04yX2FkamVjdGl2ZXMuanNg
+LCBgcXVlc3Rpb25EYXRhX04yX25vdW5zLmpzYCwgYHF1ZXN0aW9uRGF0YV9OMl92ZXJicy5qc2Ag
+fCBgYXBwL2RhdGEvYCB8CnwgYHF1ZXN0aW9uRGF0YV9OM19hZGplY3RpdmVzLmpzYCwgYHF1ZXN0
+aW9uRGF0YV9OM19ub3Vucy5qc2AsIGBxdWVzdGlvbkRhdGFfTjNfdmVyYnMuanNgIHwgYGFwcC9k
+YXRhL2AgfAp8IGBxdWVzdGlvbkRhdGFfTjRfYWRqZWN0aXZlcy5qc2AsIGBxdWVzdGlvbkRhdGFf
+TjRfbm91bnMuanNgLCBgcXVlc3Rpb25EYXRhX040X3ZlcmJzLmpzYCB8IGBhcHAvZGF0YS9gIHwK
+fCBgcXVlc3Rpb25EYXRhX041X2FkamVjdGl2ZXMuanNgLCBgcXVlc3Rpb25EYXRhX041X25vdW5z
+LmpzYCwgYHF1ZXN0aW9uRGF0YV9ONV92ZXJicy5qc2AgfCBgYXBwL2RhdGEvYCB8CgpBZnRlciBy
+ZWNvbnN0cnVjdGlvbiwgb3BlbiBgaW5kZXguaHRtbGAgaW4gYSBicm93c2VyLgoKVmVyaWZ5IHRo
+ZSAzMiBhcHAtYW5kLXRvb2wgY29waWVzIGZyb20gYSByZXBvc2l0b3J5IGNoZWNrb3V0IHdpdGg6
+CgpgYGB0ZXh0CnB5dGhvbjMgdG9vbHMvc3luY19tYWlsX2NvcGllcy5weSAtLWNoZWNrCmBgYAoK
+Rm9yIHRoZSBzaW5nbGUtYXR0YWNobWVudCB6aXAtYW5kLWJhc2U2NCBvcHRpb24sIHNlZSBgZG9j
+cy9ERUxJVkVSWS5tZGAuCg==

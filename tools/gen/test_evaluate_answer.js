@@ -22,6 +22,9 @@ const cases = [
   ['落ち着き', [{ kanji: '落ち', reading: 'おち' }, { kanji: '着き', reading: 'つき' }], ['おちつき'], 'おちとき', false, false],
   ['大人', [{ kanji: '大人', reading: 'おとな' }], ['おとな', 'たいじん'], 'おとな', true, false],
   ['大人', [{ kanji: '大人', reading: 'おとな' }], ['おとな', 'たいじん'], 'たいじん', true, true],
+  ['チー', [{ kanji: 'チー', reading: 'チー' }], ['チー'], 'ち', true, false],
+  ['チー', [{ kanji: 'チー', reading: 'チー' }], ['チー'], 'ちー', true, false],
+  ['ち', [{ kanji: 'ち', reading: 'ち' }], ['ち'], 'つ', false, false],
 ];
 
 let pass = 0, fail = 0;

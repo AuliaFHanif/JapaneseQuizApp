@@ -10,7 +10,12 @@ const customSetManager = (function () {
     }
 
     function saveAllSets(sets) {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(sets));
+        try {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(sets));
+            return true;
+        } catch (_) {
+            return false;
+        }
     }
 
     function generateId() {
@@ -26,13 +31,12 @@ const customSetManager = (function () {
             createdAt: new Date().toISOString()
         };
         sets.push(newSet);
-        saveAllSets(sets);
-        return newSet;
+        return saveAllSets(sets) ? newSet : null;
     }
 
     function deleteSet(id) {
         const sets = getAllSets().filter(s => s.id !== id);
-        saveAllSets(sets);
+        return saveAllSets(sets);
     }
 
     function getSet(id) {
@@ -44,8 +48,7 @@ const customSetManager = (function () {
         const set = sets.find(s => s.id === id);
         if (!set) return false;
         set.name = (newName || '').trim() || set.name;
-        saveAllSets(sets);
-        return true;
+        return saveAllSets(sets);
     }
 
     function addWordToSet(id, word) {
@@ -54,7 +57,7 @@ const customSetManager = (function () {
         if (!set) return false;
         if (!set.words.includes(word)) {
             set.words.push(word);
-            saveAllSets(sets);
+            return saveAllSets(sets);
         }
         return true;
     }
@@ -64,8 +67,7 @@ const customSetManager = (function () {
         const set = sets.find(s => s.id === id);
         if (!set) return false;
         set.words = set.words.filter(w => w !== word);
-        saveAllSets(sets);
-        return true;
+        return saveAllSets(sets);
     }
 
     function addWordsToSet(id, wordsArray) {
@@ -81,7 +83,7 @@ const customSetManager = (function () {
             }
         });
         if (addedCount > 0) {
-            saveAllSets(sets);
+            return saveAllSets(sets) ? addedCount : 0;
         }
         return addedCount;
     }
@@ -91,8 +93,7 @@ const customSetManager = (function () {
         const set = sets.find(s => s.id === id);
         if (!set) return false;
         set.words = [];
-        saveAllSets(sets);
-        return true;
+        return saveAllSets(sets);
     }
 
     return {

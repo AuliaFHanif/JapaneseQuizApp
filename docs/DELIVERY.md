@@ -1,6 +1,6 @@
 # Delivery packaging
 
-`tools/package.py` builds a complete mail-safe release of the static Japanese quiz app. It exists because the app uses `.js` data banks and mail providers may reject `.js` attachments; a `.txt` base64 wrapper carries the entire app in one attachment.
+`tools/package.py` builds a complete mail-proof release of the static Japanese quiz app. It exists because the app uses `.js` data banks and mail providers may replace HTML or reject `.js` attachments with warning text. The recommended route is one `.zip.b64.txt` attachment containing the entire app. The flat `mail-copies/` set is also provided as base64-encoded `.txt` attachments for fallback delivery.
 
 ## Build
 
@@ -42,11 +42,11 @@ The staging directory contains:
 - `MANIFEST.txt` - shipped paths, byte sizes, SHA-256 hashes, and a total count/size footer.
 - `UNPACK.txt` - copy-pasteable recipient instructions.
 
-The zip includes `app/data/*.js`, `app/KanjiBank.js`, and the complete 32-file flat mail-safe attachment set in `mail-copies/` (every shipped product file plus `mail-copies/RESTORE-INSTRUCTIONS.md.txt`). The copies are single-folder `.txt` attachments; the restore script or `mail-copies/RESTORE-INSTRUCTIONS.md` reconstructs the `app/` and `app/data/` placement. The delivery instructions remain outside the restored app tree. It excludes `.git`, `.hermes`, `tools/gen/out`, `dist`, `node_modules`, `__pycache__`, and `*.pyc`.
+The zip includes `app/data/*.js`, `app/KanjiBank.js`, and the complete 32-file flat mail-safe attachment set in `mail-copies/` (every shipped product file plus `mail-copies/RESTORE-INSTRUCTIONS.md.txt`). The copies are single-folder `.txt` attachments whose contents are base64; mail providers do not see raw HTML or script payloads. The restore script decodes every copy, then reconstructs the `app/` and `app/data/` placement. Manual fallback also requires base64-decoding each file before filename and placement reconstruction. The delivery instructions remain outside the restored app tree. It excludes `.git`, `.hermes`, `tools/gen/out`, `dist`, `node_modules`, `__pycache__`, and `*.pyc`.
 
 ## Recipient use
 
-Email only `KanjiQuiz-<version>.zip.b64.txt` rather than the zip itself. The recipient should save `SHA256SUMS.txt` alongside the attachment and follow `UNPACK.txt`.
+Email only `KanjiQuiz-<version>.zip.b64.txt` rather than the zip itself; this single attachment route is recommended. The separate 32-file `mail-copies/*.txt` set is a fallback, and each of those attachments contains base64 text rather than raw source.
 
 A Windows PowerShell line decodes and expands the attachment. A Python 3 fallback works on other platforms. On Windows, the hash check can use `Get-FileHash`; on Unix-like shells, `sha256sum -c SHA256SUMS.txt` verifies the listed files.
 

@@ -1,103 +1,113 @@
-# Japanese Kanji Quiz App
-
-A comprehensive, minimalist, web-based Japanese Kanji reading and meaning quiz application. Designed to help learners of all levels practice their Kanji skills, ranging from complete beginners (JLPT N5) to advanced learners (JLPT N1).
-
----
-
-## Key Features
-
-### Complete JLPT Coverage
-Practice Kanji vocabulary across all Japanese Language Proficiency Test (JLPT) levels:
-- **N5**: Beginner basics.
-- **N4**: Elementary kanji and vocabulary.
-- **N3**: Intermediate kanji.
-- **N2**: Upper-intermediate to advanced.
-- **N1**: Advanced proficiency.
-
-### Highly Customizable Quizzes
-Tailor each session to your exact study needs:
-- **Difficulty Settings**: Choose between *Easy*, *Medium*, or *Hard*. The application intelligently aggregates the vocabulary available for your selected JLPT level and displays the exact number of words available for each difficulty.
-- **Quiz Length**: Practice in short bursts or take a full test by choosing 10, 20, 50, or 100 questions per session.
-- **Word Categories (Parts of Speech)**: Focus your studies by filtering questions to only include *Verbs*, *Nouns*, or *Adjectives*.
-- **Multiple Quiz Modes**:
-  - **Reading Mode**: Focus purely on your ability to read the Kanji.
-  - **Reading + Meaning Mode**: Test both your reading comprehension and your understanding of the English meaning simultaneously.
-
-### Comprehensive Dictionary & Reference
-More than just a quiz app, this includes built-in reference tools:
-- **Dictionary Page**: Search and browse the entire vocabulary database.
-- **Word Detail & Kanji Detail Pages**: Dive deep into specific words and individual Kanji characters to understand their details, readings (Onyomi/Kunyomi), and meanings.
-
-### Progress Tracking
-- **Stats Dashboard**: Keep track of your learning journey. The app monitors your quiz history, calculating accuracy and identifying areas for improvement over time.
-
-### Minimalist UI/UX
-- **Sepia Theme**: A beautifully designed, eye-friendly sepia and warm-toned interface that reduces eye strain during long study sessions.
-- **Responsive Design**: Built to work flawlessly across devices, adapting seamlessly to desktop and mobile screens.
-- **Smooth Animations**: Subtle micro-interactions and transitions (like soft fade-ins) create a premium, modern feel.
-
----
-
-## Project Structure
-
-```text
-JapaneseQuizApp/
-├── index.html            # Main entry point / Home screen for quiz configuration
-├── README.md             # Project documentation
-├── tools/
-│   └── gen/              # Deterministic data generation and test pipeline
-├── mail-copies/
-│   ├── index.html.txt      # All 31 .txt attachments live directly here
-│   ├── README.md.txt
-│   ├── rebuild-app.ps1.txt
-│   ├── quiz.html.txt
-│   ├── questionData_N1_nouns.js.txt
-│   └── ...
-└── app/
-    ├── dictionary.html   # Vocabulary dictionary and search
-    ├── kanjidetail.html  # Detailed view for individual Kanji characters
-    ├── worddetail.html   # Detailed view for vocabulary words
-    ├── quiz.html         # Quiz interface for Reading mode
-    ├── quiz-meaning.html # Quiz interface for Reading + Meaning mode
-    ├── stats.html        # User statistics and progress tracking
-    ├── dataManager.js    # Handles asynchronous, chunked fetching of data modules
-    ├── data/             # Dynamically loaded data chunks (15 .js banks; split by level and category)
-    └── KanjiBank.js      # Main dataset for individual Kanji details
-```
-
-### Why the mail copies live in `mail-copies/`
-
-**Do not delete the `.txt` files or this folder.** `mail-copies/` is a flat, mail-safe attachment set containing
-32 `<original filename>.txt` copies: `index.html`, `README.md`, every `app/*.html` and `app/*.js`, every
-`app/data/*.js`, `tools/rebuild-app.ps1`, plus `RESTORE-INSTRUCTIONS.md`. Mail providers reject `.js` and often reject `.html` attachments,
-so each copy is kept in this single folder and can be attached in one go. The restore script or manual placement
-table reconstructs the `app/` and `app/data/` layout. See `mail-copies/RESTORE-INSTRUCTIONS.md` for use instructions.
-Verify with `python3 tools/sync_mail_copies.py --check`; regenerate with
-`python3 tools/sync_mail_copies.py --write`.
-
----
-
-## Technologies Used
-
-- **HTML5**: Semantic markup for the application structure.
-- **CSS3**: Vanilla CSS utilizing CSS Variables for the sepia theming, Flexbox for layouts, and custom animations.
-- **JavaScript (Vanilla JS)**: All quiz logic, state management, and DOM manipulation are handled with pure JavaScript. No external frameworks are used, keeping the app lightweight and lightning-fast.
-
----
-
-## How It Works
-
-- **Data Management**: The app uses split, dynamically fetched Javascript chunks (inside `app/data/`) to load thousands of vocabulary words efficiently. `dataManager.js` handles loading only the required chunks via script injection to preserve memory and UI performance while maintaining local file system compatibility.
-- **State passing**: Quiz configurations from `index.html` are passed to the quiz pages (`quiz.html` or `quiz-meaning.html`) via URL parameters (GET request).
-- **Local Storage**: Your quiz statistics and progress are saved using the browser's `localStorage` API, allowing you to persist them between sessions without needing a backend server.
-
-## Recreating the app
-
-From a folder containing the mail-safe mirror, run:
-
-```text
-powershell -ExecutionPolicy Bypass -File .\rebuild-app.ps1
-```
-
-The restore script detects the flat layout and verifies restored files against `MANIFEST.txt`. For manual reconstruction, strip `.txt` and place app files according to `mail-copies/RESTORE-INSTRUCTIONS.md`; do not restore that delivery document into the app tree.
-
+IyBKYXBhbmVzZSBLYW5qaSBRdWl6IEFwcAoKQSBjb21wcmVoZW5zaXZlLCBtaW5pbWFsaXN0LCB3
+ZWItYmFzZWQgSmFwYW5lc2UgS2FuamkgcmVhZGluZyBhbmQgbWVhbmluZyBxdWl6IGFwcGxpY2F0
+aW9uLiBEZXNpZ25lZCB0byBoZWxwIGxlYXJuZXJzIG9mIGFsbCBsZXZlbHMgcHJhY3RpY2UgdGhl
+aXIgS2Fuamkgc2tpbGxzLCByYW5naW5nIGZyb20gY29tcGxldGUgYmVnaW5uZXJzIChKTFBUIE41
+KSB0byBhZHZhbmNlZCBsZWFybmVycyAoSkxQVCBOMSkuCgotLS0KCiMjIEtleSBGZWF0dXJlcwoK
+IyMjIENvbXBsZXRlIEpMUFQgQ292ZXJhZ2UKUHJhY3RpY2UgS2Fuamkgdm9jYWJ1bGFyeSBhY3Jv
+c3MgYWxsIEphcGFuZXNlIExhbmd1YWdlIFByb2ZpY2llbmN5IFRlc3QgKEpMUFQpIGxldmVsczoK
+LSAqKk41Kio6IEJlZ2lubmVyIGJhc2ljcy4KLSAqKk40Kio6IEVsZW1lbnRhcnkga2FuamkgYW5k
+IHZvY2FidWxhcnkuCi0gKipOMyoqOiBJbnRlcm1lZGlhdGUga2FuamkuCi0gKipOMioqOiBVcHBl
+ci1pbnRlcm1lZGlhdGUgdG8gYWR2YW5jZWQuCi0gKipOMSoqOiBBZHZhbmNlZCBwcm9maWNpZW5j
+eS4KCiMjIyBIaWdobHkgQ3VzdG9taXphYmxlIFF1aXp6ZXMKVGFpbG9yIGVhY2ggc2Vzc2lvbiB0
+byB5b3VyIGV4YWN0IHN0dWR5IG5lZWRzOgotICoqRGlmZmljdWx0eSBTZXR0aW5ncyoqOiBDaG9v
+c2UgYmV0d2VlbiAqRWFzeSosICpNZWRpdW0qLCBvciAqSGFyZCouIFRoZSBhcHBsaWNhdGlvbiBp
+bnRlbGxpZ2VudGx5IGFnZ3JlZ2F0ZXMgdGhlIHZvY2FidWxhcnkgYXZhaWxhYmxlIGZvciB5b3Vy
+IHNlbGVjdGVkIEpMUFQgbGV2ZWwgYW5kIGRpc3BsYXlzIHRoZSBleGFjdCBudW1iZXIgb2Ygd29y
+ZHMgYXZhaWxhYmxlIGZvciBlYWNoIGRpZmZpY3VsdHkuCi0gKipRdWl6IExlbmd0aCoqOiBQcmFj
+dGljZSBpbiBzaG9ydCBidXJzdHMgb3IgdGFrZSBhIGZ1bGwgdGVzdCBieSBjaG9vc2luZyAxMCwg
+MjAsIDUwLCBvciAxMDAgcXVlc3Rpb25zIHBlciBzZXNzaW9uLgotICoqV29yZCBDYXRlZ29yaWVz
+IChQYXJ0cyBvZiBTcGVlY2gpKio6IEZvY3VzIHlvdXIgc3R1ZGllcyBieSBmaWx0ZXJpbmcgcXVl
+c3Rpb25zIHRvIG9ubHkgaW5jbHVkZSAqVmVyYnMqLCAqTm91bnMqLCBvciAqQWRqZWN0aXZlcyou
+Ci0gKipNdWx0aXBsZSBRdWl6IE1vZGVzKio6CiAgLSAqKlJlYWRpbmcgTW9kZSoqOiBGb2N1cyBw
+dXJlbHkgb24geW91ciBhYmlsaXR5IHRvIHJlYWQgdGhlIEthbmppLgogIC0gKipSZWFkaW5nICsg
+TWVhbmluZyBNb2RlKio6IFRlc3QgYm90aCB5b3VyIHJlYWRpbmcgY29tcHJlaGVuc2lvbiBhbmQg
+eW91ciB1bmRlcnN0YW5kaW5nIG9mIHRoZSBFbmdsaXNoIG1lYW5pbmcgc2ltdWx0YW5lb3VzbHku
+CgojIyMgQ29tcHJlaGVuc2l2ZSBEaWN0aW9uYXJ5ICYgUmVmZXJlbmNlCk1vcmUgdGhhbiBqdXN0
+IGEgcXVpeiBhcHAsIHRoaXMgaW5jbHVkZXMgYnVpbHQtaW4gcmVmZXJlbmNlIHRvb2xzOgotICoq
+RGljdGlvbmFyeSBQYWdlKio6IFNlYXJjaCBhbmQgYnJvd3NlIHRoZSBlbnRpcmUgdm9jYWJ1bGFy
+eSBkYXRhYmFzZS4KLSAqKldvcmQgRGV0YWlsICYgS2FuamkgRGV0YWlsIFBhZ2VzKio6IERpdmUg
+ZGVlcCBpbnRvIHNwZWNpZmljIHdvcmRzIGFuZCBpbmRpdmlkdWFsIEthbmppIGNoYXJhY3RlcnMg
+dG8gdW5kZXJzdGFuZCB0aGVpciBkZXRhaWxzLCByZWFkaW5ncyAoT255b21pL0t1bnlvbWkpLCBh
+bmQgbWVhbmluZ3MuCgojIyMgUHJvZ3Jlc3MgVHJhY2tpbmcKLSAqKlN0YXRzIERhc2hib2FyZCoq
+OiBLZWVwIHRyYWNrIG9mIHlvdXIgbGVhcm5pbmcgam91cm5leS4gVGhlIGFwcCBtb25pdG9ycyB5
+b3VyIHF1aXogaGlzdG9yeSwgY2FsY3VsYXRpbmcgYWNjdXJhY3kgYW5kIGlkZW50aWZ5aW5nIGFy
+ZWFzIGZvciBpbXByb3ZlbWVudCBvdmVyIHRpbWUuCgojIyMgTWluaW1hbGlzdCBVSS9VWAotICoq
+U2VwaWEgVGhlbWUqKjogQSBiZWF1dGlmdWxseSBkZXNpZ25lZCwgZXllLWZyaWVuZGx5IHNlcGlh
+IGFuZCB3YXJtLXRvbmVkIGludGVyZmFjZSB0aGF0IHJlZHVjZXMgZXllIHN0cmFpbiBkdXJpbmcg
+bG9uZyBzdHVkeSBzZXNzaW9ucy4KLSAqKlJlc3BvbnNpdmUgRGVzaWduKio6IEJ1aWx0IHRvIHdv
+cmsgZmxhd2xlc3NseSBhY3Jvc3MgZGV2aWNlcywgYWRhcHRpbmcgc2VhbWxlc3NseSB0byBkZXNr
+dG9wIGFuZCBtb2JpbGUgc2NyZWVucy4KLSAqKlNtb290aCBBbmltYXRpb25zKio6IFN1YnRsZSBt
+aWNyby1pbnRlcmFjdGlvbnMgYW5kIHRyYW5zaXRpb25zIChsaWtlIHNvZnQgZmFkZS1pbnMpIGNy
+ZWF0ZSBhIHByZW1pdW0sIG1vZGVybiBmZWVsLgoKLS0tCgojIyBQcm9qZWN0IFN0cnVjdHVyZQoK
+YGBgdGV4dApKYXBhbmVzZVF1aXpBcHAvCuKUnOKUgOKUgCBpbmRleC5odG1sICAgICAgICAgICAg
+IyBNYWluIGVudHJ5IHBvaW50IC8gSG9tZSBzY3JlZW4gZm9yIHF1aXogY29uZmlndXJhdGlvbgri
+lJzilIDilIAgUkVBRE1FLm1kICAgICAgICAgICAgICMgUHJvamVjdCBkb2N1bWVudGF0aW9uCuKU
+nOKUgOKUgCB0b29scy8K4pSCICAg4pSU4pSA4pSAIGdlbi8gICAgICAgICAgICAgICMgRGV0ZXJt
+aW5pc3RpYyBkYXRhIGdlbmVyYXRpb24gYW5kIHRlc3QgcGlwZWxpbmUK4pSc4pSA4pSAIG1haWwt
+Y29waWVzLwrilIIgICDilJzilIDilIAgaW5kZXguaHRtbC50eHQgICAgICAjIEFsbCAzMSAudHh0
+IGF0dGFjaG1lbnRzIGxpdmUgZGlyZWN0bHkgaGVyZQrilIIgICDilJzilIDilIAgUkVBRE1FLm1k
+LnR4dArilIIgICDilJzilIDilIAgcmVidWlsZC1hcHAucHMxLnR4dArilIIgICDilJzilIDilIAg
+cXVpei5odG1sLnR4dArilIIgICDilJzilIDilIAgcXVlc3Rpb25EYXRhX04xX25vdW5zLmpzLnR4
+dArilIIgICDilJTilIDilIAgLi4uCuKUlOKUgOKUgCBhcHAvCiAgICDilJzilIDilIAgZGljdGlv
+bmFyeS5odG1sICAgIyBWb2NhYnVsYXJ5IGRpY3Rpb25hcnkgYW5kIHNlYXJjaAogICAg4pSc4pSA
+4pSAIGthbmppZGV0YWlsLmh0bWwgICMgRGV0YWlsZWQgdmlldyBmb3IgaW5kaXZpZHVhbCBLYW5q
+aSBjaGFyYWN0ZXJzCiAgICDilJzilIDilIAgd29yZGRldGFpbC5odG1sICAgIyBEZXRhaWxlZCB2
+aWV3IGZvciB2b2NhYnVsYXJ5IHdvcmRzCiAgICDilJzilIDilIAgcXVpei5odG1sICAgICAgICAg
+IyBRdWl6IGludGVyZmFjZSBmb3IgUmVhZGluZyBtb2RlCiAgICDilJzilIDilIAgcXVpei1tZWFu
+aW5nLmh0bWwgIyBRdWl6IGludGVyZmFjZSBmb3IgUmVhZGluZyArIE1lYW5pbmcgbW9kZQogICAg
+4pSc4pSA4pSAIHN0YXRzLmh0bWwgICAgICAgICMgVXNlciBzdGF0aXN0aWNzIGFuZCBwcm9ncmVz
+cyB0cmFja2luZwogICAg4pSc4pSA4pSAIGRhdGFNYW5hZ2VyLmpzICAgICMgSGFuZGxlcyBhc3lu
+Y2hyb25vdXMsIGNodW5rZWQgZmV0Y2hpbmcgb2YgZGF0YSBtb2R1bGVzCiAgICDilJzilIDilIAg
+ZGF0YS8gICAgICAgICAgICAgIyBEeW5hbWljYWxseSBsb2FkZWQgZGF0YSBjaHVua3MgKDE1IC5q
+cyBiYW5rczsgc3BsaXQgYnkgbGV2ZWwgYW5kIGNhdGVnb3J5KQogICAg4pSU4pSA4pSAIEthbmpp
+QmFuay5qcyAgICAgICMgTWFpbiBkYXRhc2V0IGZvciBpbmRpdmlkdWFsIEthbmppIGRldGFpbHMK
+YGBgCgojIyMgV2h5IHRoZSBtYWlsIGNvcGllcyBsaXZlIGluIGBtYWlsLWNvcGllcy9gCgoqKkRv
+IG5vdCBkZWxldGUgdGhlIGAudHh0YCBmaWxlcyBvciB0aGlzIGZvbGRlci4qKiBgbWFpbC1jb3Bp
+ZXMvYCBpcyBhIGZsYXQgYXR0YWNobWVudCBzZXQgY29udGFpbmluZwozMiBgPG9yaWdpbmFsIGZp
+bGVuYW1lPi50eHRgIGNvcGllczogYGluZGV4Lmh0bWxgLCBgUkVBRE1FLm1kYCwgZXZlcnkgYGFw
+cC8qLmh0bWxgIGFuZCBgYXBwLyouanNgLCBldmVyeQpgYXBwL2RhdGEvKi5qc2AsIGB0b29scy9y
+ZWJ1aWxkLWFwcC5wczFgLCBwbHVzIGBSRVNUT1JFLUlOU1RSVUNUSU9OUy5tZGAuIFRoZSAqKmNv
+bnRlbnRzKiogb2YgZXZlcnkgY29weSBhcmUKYmFzZTY0IHRleHQsIG5vdCByYXcgSFRNTCwgSmF2
+YVNjcmlwdCwgb3IgTWFya2Rvd24uIFRoaXMgaXMgZGVsaWJlcmF0ZTogbWFpbCBwcm92aWRlcnMg
+cmVwbGFjZSBIVE1ML3RleHQgYXR0YWNobWVudApwYXlsb2FkcyB0aGF0IHRoZXkgcmVjb2duaXpl
+IHdpdGggd2FybmluZyBvciByZXBsYWNlbWVudCBkb2N1bWVudHMuIEJhc2U2NCBjb250YWlucyBu
+byBIVE1MIHRhZ3Mgb3Igc2NyaXB0IHNpZ25hdHVyZXMsCmFuZCBzdXJ2aXZlcyBvcmRpbmFyeSBD
+UkxGIG9yIHdoaXRlc3BhY2UgbWFuZ2xpbmcuIFRoZSByZXN0b3JlIHNjcmlwdCBkZWNvZGVzIGVh
+Y2ggY29weSBiZWZvcmUgd3JpdGluZyBleGFjdCBieXRlcy4KVGhlIHNpbmdsZS1maWxlIGB0b29s
+cy9wYWNrYWdlLnB5YCB6aXAtYW5kLWJhc2U2NCByb3V0ZSBpcyByZWNvbW1lbmRlZCBmb3Igc2Vu
+ZGluZy4gT3RoZXJ3aXNlIHRoZSBmbGF0IGNvcGllcyBjYW4KYmUgYXR0YWNoZWQgdG9nZXRoZXI7
+IHRoZSByZXN0b3JlIHNjcmlwdCBvciBtYW51YWwgcGxhY2VtZW50IHRhYmxlIHJlY29uc3RydWN0
+cyB0aGUgYGFwcC9gIGFuZCBgYXBwL2RhdGEvYCBsYXlvdXQuClNlZSBgbWFpbC1jb3BpZXMvUkVT
+VE9SRS1JTlNUUlVDVElPTlMubWRgIGZvciB1c2UgaW5zdHJ1Y3Rpb25zLiBWZXJpZnkgd2l0aApg
+cHl0aG9uMyB0b29scy9zeW5jX21haWxfY29waWVzLnB5IC0tY2hlY2tgOyByZWdlbmVyYXRlIHdp
+dGggYHB5dGhvbjMgdG9vbHMvc3luY19tYWlsX2NvcGllcy5weSAtLXdyaXRlYC4KCi0tLQoKIyMg
+VGVjaG5vbG9naWVzIFVzZWQKCi0gKipIVE1MNSoqOiBTZW1hbnRpYyBtYXJrdXAgZm9yIHRoZSBh
+cHBsaWNhdGlvbiBzdHJ1Y3R1cmUuCi0gKipDU1MzKio6IFZhbmlsbGEgQ1NTIHV0aWxpemluZyBD
+U1MgVmFyaWFibGVzIGZvciB0aGUgc2VwaWEgdGhlbWluZywgRmxleGJveCBmb3IgbGF5b3V0cywg
+YW5kIGN1c3RvbSBhbmltYXRpb25zLgotICoqSmF2YVNjcmlwdCAoVmFuaWxsYSBKUykqKjogQWxs
+IHF1aXogbG9naWMsIHN0YXRlIG1hbmFnZW1lbnQsIGFuZCBET00gbWFuaXB1bGF0aW9uIGFyZSBo
+YW5kbGVkIHdpdGggcHVyZSBKYXZhU2NyaXB0LiBObyBleHRlcm5hbCBmcmFtZXdvcmtzIGFyZSB1
+c2VkLCBrZWVwaW5nIHRoZSBhcHAgbGlnaHR3ZWlnaHQgYW5kIGxpZ2h0bmluZy1mYXN0LgoKLS0t
+CgojIyBIb3cgSXQgV29ya3MKCi0gKipEYXRhIE1hbmFnZW1lbnQqKjogVGhlIGFwcCB1c2VzIHNw
+bGl0LCBkeW5hbWljYWxseSBmZXRjaGVkIEphdmFzY3JpcHQgY2h1bmtzIChpbnNpZGUgYGFwcC9k
+YXRhL2ApIHRvIGxvYWQgdGhvdXNhbmRzIG9mIHZvY2FidWxhcnkgd29yZHMgZWZmaWNpZW50bHku
+IGBkYXRhTWFuYWdlci5qc2AgaGFuZGxlcyBsb2FkaW5nIG9ubHkgdGhlIHJlcXVpcmVkIGNodW5r
+cyB2aWEgc2NyaXB0IGluamVjdGlvbiB0byBwcmVzZXJ2ZSBtZW1vcnkgYW5kIFVJIHBlcmZvcm1h
+bmNlIHdoaWxlIG1haW50YWluaW5nIGxvY2FsIGZpbGUgc3lzdGVtIGNvbXBhdGliaWxpdHkuCi0g
+KipTdGF0ZSBwYXNzaW5nKio6IFF1aXogY29uZmlndXJhdGlvbnMgZnJvbSBgaW5kZXguaHRtbGAg
+YXJlIHBhc3NlZCB0byB0aGUgcXVpeiBwYWdlcyAoYHF1aXouaHRtbGAgb3IgYHF1aXotbWVhbmlu
+Zy5odG1sYCkgdmlhIFVSTCBwYXJhbWV0ZXJzIChHRVQgcmVxdWVzdCkuCi0gKipMb2NhbCBTdG9y
+YWdlKio6IFlvdXIgcXVpeiBzdGF0aXN0aWNzIGFuZCBwcm9ncmVzcyBhcmUgc2F2ZWQgdXNpbmcg
+dGhlIGJyb3dzZXIncyBgbG9jYWxTdG9yYWdlYCBBUEksIGFsbG93aW5nIHlvdSB0byBwZXJzaXN0
+IHRoZW0gYmV0d2VlbiBzZXNzaW9ucyB3aXRob3V0IG5lZWRpbmcgYSBiYWNrZW5kIHNlcnZlci4K
+CiMjIFJlY3JlYXRpbmcgdGhlIGFwcAoKRnJvbSBhIGZvbGRlciBjb250YWluaW5nIHRoZSBtYWls
+LXNhZmUgbWlycm9yLCBydW46CgpgYGB0ZXh0CnBvd2Vyc2hlbGwgLUV4ZWN1dGlvblBvbGljeSBC
+eXBhc3MgLUZpbGUgLlxyZWJ1aWxkLWFwcC5wczEKYGBgCgpUaGUgcmVzdG9yZSBzY3JpcHQgZGV0
+ZWN0cyB0aGUgZmxhdCBsYXlvdXQsIGJhc2U2NC1kZWNvZGVzIGV2ZXJ5IGAudHh0YCBjb3B5IGlu
+dG8gZXhhY3QgYnl0ZXMsIGFuZCB2ZXJpZmllcyByZXN0b3JlZCBmaWxlcyBhZ2FpbnN0IGBNQU5J
+RkVTVC50eHRgLiBGb3IgbWFudWFsIHJlY29uc3RydWN0aW9uLCBiYXNlNjQtZGVjb2RlIGVhY2gg
+Y29weSwgc3RyaXAgYC50eHRgIHRvIHJlY292ZXIgdGhlIG9yaWdpbmFsIGZpbGVuYW1lLCBhbmQg
+cGxhY2UgZmlsZXMgYWNjb3JkaW5nIHRvIGBtYWlsLWNvcGllcy9SRVNUT1JFLUlOU1RSVUNUSU9O
+Uy5tZGA7IGRvIG5vdCByZXN0b3JlIHRoYXQgZGVsaXZlcnkgZG9jdW1lbnQgaW50byB0aGUgYXBw
+IHRyZWUuIFRoZSBzaW5nbGUtZmlsZSBgdG9vbHMvcGFja2FnZS5weWAgcm91dGUgaXMgcmVjb21t
+ZW5kZWQgZm9yIGVtYWlsLgoK

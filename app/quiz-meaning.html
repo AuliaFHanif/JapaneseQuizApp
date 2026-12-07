@@ -11,7 +11,7 @@
         :root {
             --bg-sepia: #f9f6f0;
             --text-sepia: #4a3f35;
-            --text-light: #8c7e71;
+            --text-light: #796c60;
             --border-sepia: #dcd3c6;
             --accent: #b25d38;
             --success: #5b7a5b;
@@ -618,7 +618,10 @@
                     String.fromCharCode(ch.charCodeAt(0) - 0x60));
             }
             function normalizeReading(str) {
-                return toHiragana(str).replace(/\s/g, '');
+                return toHiragana(str)
+                    .replace(/\s/g, '')
+                    .replace(/ー+/g, 'ー')
+                    .replace(/^ー+|ー+$/g, '');
             }
 
             function evaluateAnswer(userAnswer, userMeaning, parts, readings) {

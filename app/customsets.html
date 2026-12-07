@@ -12,8 +12,8 @@
             --surface-sepia: #fdfbf7;
             --surface-hover: #f4efe6;
             --text-sepia: #4a3f35;
-            --text-light: #8c7e71;
-            --text-muted: #b0a498;
+            --text-light: #796c60;
+            --text-muted: #796c60;
             --border-sepia: #dcd3c6;
             --border-light: #ece5da;
             --accent: #b25d38;
@@ -389,6 +389,11 @@
         .studio-tab {
             flex: 1;
             padding: 12px 16px;
+            font-family: inherit;
+            background: transparent;
+            border-top: 0;
+            border-left: 0;
+            border-right: 0;
             text-align: center;
             font-size: 0.88rem;
             font-weight: 500;
@@ -734,8 +739,8 @@
                 <!-- Left Pane: Discovery & Add -->
                 <div class="studio-pane left">
                     <div class="studio-tabs">
-                        <div class="studio-tab active" id="tabSearchBtn" onclick="switchStudioTab('search')">Search & Browse</div>
-                        <div class="studio-tab" id="tabBulkBtn" onclick="switchStudioTab('bulk')">Bulk Add</div>
+                        <button type="button" role="tab" aria-selected="true" aria-controls="searchTabContent" class="studio-tab active" id="tabSearchBtn" onclick="switchStudioTab('search')">Search &amp; Browse</button>
+                        <button type="button" role="tab" aria-selected="false" aria-controls="bulkTabContent" class="studio-tab" id="tabBulkBtn" onclick="switchStudioTab('bulk')">Bulk Add</button>
                     </div>
 
                     <!-- Search View -->
@@ -913,9 +918,9 @@
                     const id = btn.getAttribute('data-delete');
                     const set = customSetManager.getSet(id);
                     if (set && confirm(`Delete "${set.name}"? This cannot be undone.`)) {
-                        customSetManager.deleteSet(id);
+                        const saved = customSetManager.deleteSet(id);
                         renderSetList();
-                        showToast(`Deleted "${set.name}"`);
+                        showToast(saved ? `Deleted "${set.name}"` : 'Could not save deletion: storage is unavailable or full');
                     }
                 });
             });
@@ -943,8 +948,8 @@
                 finished = true;
                 const val = input.value.trim();
                 if (val && val !== set.name) {
-                    customSetManager.renameSet(id, val);
-                    showToast(`Renamed to "${val}"`);
+                    const saved = customSetManager.renameSet(id, val);
+                    showToast(saved ? `Renamed to "${val}"` : 'Could not save rename: storage is unavailable or full');
                 }
                 renderSetList();
             }
@@ -972,6 +977,7 @@
 
         function openStudioForNew() {
             const set = customSetManager.createSet('Untitled Set');
+            if (!set) { showToast('Could not save new set: storage is unavailable or full'); return; }
             pendingNewSetId = set.id;
             openStudio(set.id, true);
         }
@@ -1009,14 +1015,15 @@
             if (activeSetId) {
                 const title = studioTitleInput.value.trim();
                 if (title) {
-                    customSetManager.renameSet(activeSetId, title);
+                    const renameSaved = customSetManager.renameSet(activeSetId, title);
+                    if (!renameSaved) showToast('Could not save rename: storage is unavailable or full');
                 }
                 // Discard a set that was created in this session and never got a word.
                 if (pendingNewSetId === activeSetId) {
                     const created = customSetManager.getSet(activeSetId);
                     if (!created || created.words.length === 0) {
-                        customSetManager.deleteSet(activeSetId);
-                        showToast('Discarded the empty set');
+                        const deleteSaved = customSetManager.deleteSet(activeSetId);
+                        showToast(deleteSaved ? 'Discarded the empty set' : 'Could not save deletion: storage is unavailable or full');
                     }
                     pendingNewSetId = null;
                 }
@@ -1044,7 +1051,10 @@
         studioTitleInput.addEventListener('change', () => {
             if (activeSetId) {
                 const val = studioTitleInput.value.trim();
-                if (val) customSetManager.renameSet(activeSetId, val);
+                if (val) {
+                    const saved = customSetManager.renameSet(activeSetId, val);
+                    if (!saved) showToast('Could not save rename: storage is unavailable or full');
+                }
             }
         });
 
@@ -1065,13 +1075,17 @@
 
             if (tab === 'search') {
                 tabSearchBtn.classList.add('active');
+                tabSearchBtn.setAttribute('aria-selected', 'true');
                 tabBulkBtn.classList.remove('active');
+                tabBulkBtn.setAttribute('aria-selected', 'false');
                 searchContent.style.display = 'flex';
                 bulkContent.style.display = 'none';
                 renderSearchResults();
             } else {
                 tabSearchBtn.classList.remove('active');
+                tabSearchBtn.setAttribute('aria-selected', 'false');
                 tabBulkBtn.classList.add('active');
+                tabBulkBtn.setAttribute('aria-selected', 'true');
                 searchContent.style.display = 'none';
                 bulkContent.style.display = 'flex';
                 document.getElementById('bulkInput').focus();
@@ -1198,12 +1212,14 @@
                     if (!currSet) return;
 
                     if (currSet.words.includes(word)) {
-                        customSetManager.removeWordFromSet(activeSetId, word);
+                        const saved = customSetManager.removeWordFromSet(activeSetId, word);
+                        if (!saved) { showToast('Could not save removal: storage is unavailable or full'); return; }
                         btn.classList.remove('added');
                         btn.textContent = '+ Add';
                         showToast(`Removed "${word}"`);
                     } else {
-                        customSetManager.addWordToSet(activeSetId, word);
+                        const saved = customSetManager.addWordToSet(activeSetId, word);
+                        if (!saved) { showToast('Could not save addition: storage is unavailable or full'); return; }
                         btn.classList.add('added');
                         btn.textContent = '✓ Added';
                         showToast(`Added "${word}"`);
@@ -1258,7 +1274,8 @@
             setTrayList.querySelectorAll('[data-tray-remove]').forEach(btn => {
                 btn.addEventListener('click', () => {
                     const word = btn.getAttribute('data-tray-remove');
-                    customSetManager.removeWordFromSet(activeSetId, word);
+                    const saved = customSetManager.removeWordFromSet(activeSetId, word);
+                    if (!saved) { showToast('Could not save removal: storage is unavailable or full'); return; }
                     updateStudioWordCount();
                     renderSetTray();
                     renderSearchResults();
@@ -1271,7 +1288,8 @@
             const set = customSetManager.getSet(activeSetId);
             if (!set || set.words.length === 0) return;
             if (confirm(`Remove all ${set.words.length} words from this set?`)) {
-                customSetManager.clearSet(activeSetId);
+                const saved = customSetManager.clearSet(activeSetId);
+                if (!saved) { showToast('Could not save clear: storage is unavailable or full'); return; }
                 updateStudioWordCount();
                 renderSetTray();
                 renderSearchResults();
@@ -1319,7 +1337,8 @@
             }
 
             const addedCount = customSetManager.addWordsToSet(activeSetId, matchedWords);
-            document.getElementById('bulkInput').value = '';
+            if (addedCount === 0) { showToast('Could not save additions: storage is unavailable or full'); return; }
+            document.getElementById('bulkInput').value = ''; 
             updateStudioWordCount();
             renderSetTray();
             showToast(`Added ${addedCount} word${addedCount === 1 ? '' : 's'}!`);

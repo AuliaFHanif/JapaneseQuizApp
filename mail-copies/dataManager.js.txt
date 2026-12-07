@@ -1,74 +1,43 @@
-const dataManager = (function() {
-    const CHUNK_NAMES = [
-        "N5_nouns", "N5_verbs", "N5_adjectives",
-        "N4_nouns", "N4_adjectives", "N4_verbs",
-        "N3_nouns", "N3_verbs", "N3_adjectives",
-        "N2_nouns", "N2_verbs", "N2_adjectives",
-        "N1_nouns", "N1_verbs", "N1_adjectives"
-    ];
-
-    const loadedChunks = new Set();
-    const loadingPromises = {};
-
-    function loadScript(src) {
-        return new Promise((resolve, reject) => {
-            const script = document.createElement('script');
-            script.src = src;
-            script.onload = resolve;
-            script.onerror = reject;
-            document.head.appendChild(script);
-        });
-    }
-
-    const basePath = (function() {
-        const scripts = document.getElementsByTagName('script');
-        for (let s of scripts) {
-            if (s.src && s.src.includes('dataManager.js')) {
-                return s.src.substring(0, s.src.lastIndexOf('/') + 1) + 'data/';
-            }
-        }
-        return 'data/';
-    })();
-
-    async function loadChunk(chunkName) {
-        if (loadedChunks.has(chunkName)) {
-            return window[`questionData_${chunkName}`];
-        }
-        
-        if (loadingPromises[chunkName]) {
-            return loadingPromises[chunkName];
-        }
-
-        loadingPromises[chunkName] = loadScript(`${basePath}questionData_${chunkName}.js`)
-            .then(() => {
-                loadedChunks.add(chunkName);
-                const data = window[`questionData_${chunkName}`];
-                return data;
-            });
-
-        return loadingPromises[chunkName];
-    }
-
-    async function loadAllQuestionData() {
-        const promises = CHUNK_NAMES.map(chunk => loadChunk(chunk));
-        const allDataArrays = await Promise.all(promises);
-        window.questionData = allDataArrays.flat();
-        return window.questionData;
-    }
-
-    async function loadQuestionDataByLevel(level) {
-        const targetChunks = CHUNK_NAMES.filter(chunk => chunk.startsWith(level + "_"));
-        const promises = targetChunks.map(chunk => loadChunk(chunk));
-        const allDataArrays = await Promise.all(promises);
-        
-        // Many scripts expect a global `questionData` variable to filter from
-        window.questionData = allDataArrays.flat();
-        return window.questionData;
-    }
-
-    return {
-        loadAllQuestionData,
-        loadQuestionDataByLevel,
-        CHUNK_NAMES
-    };
-})();
+Y29uc3QgZGF0YU1hbmFnZXIgPSAoZnVuY3Rpb24oKSB7CiAgICBjb25zdCBDSFVOS19OQU1FUyA9
+IFsKICAgICAgICAiTjVfbm91bnMiLCAiTjVfdmVyYnMiLCAiTjVfYWRqZWN0aXZlcyIsCiAgICAg
+ICAgIk40X25vdW5zIiwgIk40X2FkamVjdGl2ZXMiLCAiTjRfdmVyYnMiLAogICAgICAgICJOM19u
+b3VucyIsICJOM192ZXJicyIsICJOM19hZGplY3RpdmVzIiwKICAgICAgICAiTjJfbm91bnMiLCAi
+TjJfdmVyYnMiLCAiTjJfYWRqZWN0aXZlcyIsCiAgICAgICAgIk4xX25vdW5zIiwgIk4xX3ZlcmJz
+IiwgIk4xX2FkamVjdGl2ZXMiCiAgICBdOwoKICAgIGNvbnN0IGxvYWRlZENodW5rcyA9IG5ldyBT
+ZXQoKTsKICAgIGNvbnN0IGxvYWRpbmdQcm9taXNlcyA9IHt9OwoKICAgIGZ1bmN0aW9uIGxvYWRT
+Y3JpcHQoc3JjKSB7CiAgICAgICAgcmV0dXJuIG5ldyBQcm9taXNlKChyZXNvbHZlLCByZWplY3Qp
+ID0+IHsKICAgICAgICAgICAgY29uc3Qgc2NyaXB0ID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudCgn
+c2NyaXB0Jyk7CiAgICAgICAgICAgIHNjcmlwdC5zcmMgPSBzcmM7CiAgICAgICAgICAgIHNjcmlw
+dC5vbmxvYWQgPSByZXNvbHZlOwogICAgICAgICAgICBzY3JpcHQub25lcnJvciA9IHJlamVjdDsK
+ICAgICAgICAgICAgZG9jdW1lbnQuaGVhZC5hcHBlbmRDaGlsZChzY3JpcHQpOwogICAgICAgIH0p
+OwogICAgfQoKICAgIGNvbnN0IGJhc2VQYXRoID0gKGZ1bmN0aW9uKCkgewogICAgICAgIGNvbnN0
+IHNjcmlwdHMgPSBkb2N1bWVudC5nZXRFbGVtZW50c0J5VGFnTmFtZSgnc2NyaXB0Jyk7CiAgICAg
+ICAgZm9yIChsZXQgcyBvZiBzY3JpcHRzKSB7CiAgICAgICAgICAgIGlmIChzLnNyYyAmJiBzLnNy
+Yy5pbmNsdWRlcygnZGF0YU1hbmFnZXIuanMnKSkgewogICAgICAgICAgICAgICAgcmV0dXJuIHMu
+c3JjLnN1YnN0cmluZygwLCBzLnNyYy5sYXN0SW5kZXhPZignLycpICsgMSkgKyAnZGF0YS8nOwog
+ICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiAnZGF0YS8nOwogICAgfSkoKTsK
+CiAgICBhc3luYyBmdW5jdGlvbiBsb2FkQ2h1bmsoY2h1bmtOYW1lKSB7CiAgICAgICAgaWYgKGxv
+YWRlZENodW5rcy5oYXMoY2h1bmtOYW1lKSkgewogICAgICAgICAgICByZXR1cm4gd2luZG93W2Bx
+dWVzdGlvbkRhdGFfJHtjaHVua05hbWV9YF07CiAgICAgICAgfQogICAgICAgIAogICAgICAgIGlm
+IChsb2FkaW5nUHJvbWlzZXNbY2h1bmtOYW1lXSkgewogICAgICAgICAgICByZXR1cm4gbG9hZGlu
+Z1Byb21pc2VzW2NodW5rTmFtZV07CiAgICAgICAgfQoKICAgICAgICBsb2FkaW5nUHJvbWlzZXNb
+Y2h1bmtOYW1lXSA9IGxvYWRTY3JpcHQoYCR7YmFzZVBhdGh9cXVlc3Rpb25EYXRhXyR7Y2h1bmtO
+YW1lfS5qc2ApCiAgICAgICAgICAgIC50aGVuKCgpID0+IHsKICAgICAgICAgICAgICAgIGxvYWRl
+ZENodW5rcy5hZGQoY2h1bmtOYW1lKTsKICAgICAgICAgICAgICAgIGNvbnN0IGRhdGEgPSB3aW5k
+b3dbYHF1ZXN0aW9uRGF0YV8ke2NodW5rTmFtZX1gXTsKICAgICAgICAgICAgICAgIHJldHVybiBk
+YXRhOwogICAgICAgICAgICB9KTsKCiAgICAgICAgcmV0dXJuIGxvYWRpbmdQcm9taXNlc1tjaHVu
+a05hbWVdOwogICAgfQoKICAgIGFzeW5jIGZ1bmN0aW9uIGxvYWRBbGxRdWVzdGlvbkRhdGEoKSB7
+CiAgICAgICAgY29uc3QgcHJvbWlzZXMgPSBDSFVOS19OQU1FUy5tYXAoY2h1bmsgPT4gbG9hZENo
+dW5rKGNodW5rKSk7CiAgICAgICAgY29uc3QgYWxsRGF0YUFycmF5cyA9IGF3YWl0IFByb21pc2Uu
+YWxsKHByb21pc2VzKTsKICAgICAgICB3aW5kb3cucXVlc3Rpb25EYXRhID0gYWxsRGF0YUFycmF5
+cy5mbGF0KCk7CiAgICAgICAgcmV0dXJuIHdpbmRvdy5xdWVzdGlvbkRhdGE7CiAgICB9CgogICAg
+YXN5bmMgZnVuY3Rpb24gbG9hZFF1ZXN0aW9uRGF0YUJ5TGV2ZWwobGV2ZWwpIHsKICAgICAgICBj
+b25zdCB0YXJnZXRDaHVua3MgPSBDSFVOS19OQU1FUy5maWx0ZXIoY2h1bmsgPT4gY2h1bmsuc3Rh
+cnRzV2l0aChsZXZlbCArICJfIikpOwogICAgICAgIGNvbnN0IHByb21pc2VzID0gdGFyZ2V0Q2h1
+bmtzLm1hcChjaHVuayA9PiBsb2FkQ2h1bmsoY2h1bmspKTsKICAgICAgICBjb25zdCBhbGxEYXRh
+QXJyYXlzID0gYXdhaXQgUHJvbWlzZS5hbGwocHJvbWlzZXMpOwogICAgICAgIAogICAgICAgIC8v
+IE1hbnkgc2NyaXB0cyBleHBlY3QgYSBnbG9iYWwgYHF1ZXN0aW9uRGF0YWAgdmFyaWFibGUgdG8g
+ZmlsdGVyIGZyb20KICAgICAgICB3aW5kb3cucXVlc3Rpb25EYXRhID0gYWxsRGF0YUFycmF5cy5m
+bGF0KCk7CiAgICAgICAgcmV0dXJuIHdpbmRvdy5xdWVzdGlvbkRhdGE7CiAgICB9CgogICAgcmV0
+dXJuIHsKICAgICAgICBsb2FkQWxsUXVlc3Rpb25EYXRhLAogICAgICAgIGxvYWRRdWVzdGlvbkRh
+dGFCeUxldmVsLAogICAgICAgIENIVU5LX05BTUVTCiAgICB9Owp9KSgpOwo=

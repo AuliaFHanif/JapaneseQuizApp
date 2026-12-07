@@ -1,6 +1,6 @@
 # Reconstruct the Japanese Kanji Quiz App
 
-This folder is a flat, mail-safe attachment set for the app. Every shipped app file is stored with a final `.txt` suffix, and all 32 mail-safe copies sit directly in this folder so they can be attached together. The additional `RESTORE-INSTRUCTIONS.md.txt` copy carries these instructions to the recipient.
+This folder is a flat, mail-proof attachment set for the app. Every shipped app file is stored with a final `.txt` suffix, and all 32 copies sit directly in this folder so they can be attached together. The **content** of each `.txt` file is base64 of the exact source bytes, not raw HTML, JavaScript, or Markdown. This is deliberate because mail providers replace HTML/text attachment payloads that trigger content scanners with warning or replacement text. Base64 contains no HTML tags or script signatures and survives CRLF/whitespace mangling. The additional `RESTORE-INSTRUCTIONS.md.txt` copy carries these instructions to the recipient.
 
 There are no `app/` or `app/data/` subdirectories here. The included restore script performs the placement automatically. The manual placement table below is the fallback when PowerShell restoration is unavailable.
 
@@ -13,7 +13,7 @@ There are no `app/` or `app/data/` subdirectories here. The included restore scr
 powershell -ExecutionPolicy Bypass -File .\rebuild-app.ps1
 ```
 
-If your mail application did not expose the script as a runnable file, reconstruct `rebuild-app.ps1.txt` as `rebuild-app.ps1` first. The script detects this flat layout and restores app content to `restored-app` by default. It ignores `RESTORE-INSTRUCTIONS.md.txt` because that delivery document is not app content, and it verifies the app files against `MANIFEST.txt`.
+If your mail application did not expose the script as a runnable file, reconstruct `rebuild-app.ps1.txt` as `rebuild-app.ps1` first. The script strips whitespace and base64-decodes every copy to exact bytes, detects this flat layout, and restores app content to `restored-app` by default. It ignores `RESTORE-INSTRUCTIONS.md.txt` because that delivery document is not app content, and it verifies the app files against `MANIFEST.txt`. The single-file `tools/package.py` zip-and-base64 route is recommended for sending.
 
 Use `-Source`, `-Destination`, `-Force`, or `-NoVerify` when needed.
 
@@ -22,8 +22,9 @@ Use `-Source`, `-Destination`, `-Force`, or `-NoVerify` when needed.
 If the script cannot run:
 
 1. Download every app `.txt` attachment.
-2. Strip the trailing `.txt` from each app filename.
-3. Place each reconstructed app file in the directory shown below. Do not strip or place `RESTORE-INSTRUCTIONS.md.txt`; it is a delivery document only.
+2. Base64-decode each copy to recover the original exact file bytes.
+3. Strip the trailing `.txt` from each decoded filename.
+4. Place each reconstructed app file in the directory shown below. Do not strip or place `RESTORE-INSTRUCTIONS.md.txt`; it is a delivery document only.
 
 ## Placement table
 

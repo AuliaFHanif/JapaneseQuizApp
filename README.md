@@ -67,13 +67,16 @@ JapaneseQuizApp/
 
 ### Why the mail copies live in `mail-copies/`
 
-**Do not delete the `.txt` files or this folder.** `mail-copies/` is a flat, mail-safe attachment set containing
+**Do not delete the `.txt` files or this folder.** `mail-copies/` is a flat attachment set containing
 32 `<original filename>.txt` copies: `index.html`, `README.md`, every `app/*.html` and `app/*.js`, every
-`app/data/*.js`, `tools/rebuild-app.ps1`, plus `RESTORE-INSTRUCTIONS.md`. Mail providers reject `.js` and often reject `.html` attachments,
-so each copy is kept in this single folder and can be attached in one go. The restore script or manual placement
-table reconstructs the `app/` and `app/data/` layout. See `mail-copies/RESTORE-INSTRUCTIONS.md` for use instructions.
-Verify with `python3 tools/sync_mail_copies.py --check`; regenerate with
-`python3 tools/sync_mail_copies.py --write`.
+`app/data/*.js`, `tools/rebuild-app.ps1`, plus `RESTORE-INSTRUCTIONS.md`. The **contents** of every copy are
+base64 text, not raw HTML, JavaScript, or Markdown. This is deliberate: mail providers replace HTML/text attachment
+payloads that they recognize with warning or replacement documents. Base64 contains no HTML tags or script signatures,
+and survives ordinary CRLF or whitespace mangling. The restore script decodes each copy before writing exact bytes.
+The single-file `tools/package.py` zip-and-base64 route is recommended for sending. Otherwise the flat copies can
+be attached together; the restore script or manual placement table reconstructs the `app/` and `app/data/` layout.
+See `mail-copies/RESTORE-INSTRUCTIONS.md` for use instructions. Verify with
+`python3 tools/sync_mail_copies.py --check`; regenerate with `python3 tools/sync_mail_copies.py --write`.
 
 ---
 
@@ -99,5 +102,5 @@ From a folder containing the mail-safe mirror, run:
 powershell -ExecutionPolicy Bypass -File .\rebuild-app.ps1
 ```
 
-The restore script detects the flat layout and verifies restored files against `MANIFEST.txt`. For manual reconstruction, strip `.txt` and place app files according to `mail-copies/RESTORE-INSTRUCTIONS.md`; do not restore that delivery document into the app tree.
+The restore script detects the flat layout, base64-decodes every `.txt` copy into exact bytes, and verifies restored files against `MANIFEST.txt`. For manual reconstruction, base64-decode each copy, strip `.txt` to recover the original filename, and place files according to `mail-copies/RESTORE-INSTRUCTIONS.md`; do not restore that delivery document into the app tree. The single-file `tools/package.py` route is recommended for email.
 

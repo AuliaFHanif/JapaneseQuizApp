@@ -4,7 +4,8 @@ Restore the Japanese Kanji Quiz app from mail-safe .txt attachments.
 
 .DESCRIPTION
 Restores a runnable app from either a mirrored mail-copies tree or a flat folder
-of .txt email attachments. It can verify restored files against MANIFEST.txt.
+of base64-encoded .txt email attachments. Each copy is strictly decoded to bytes
+before placement and can be verified against MANIFEST.txt.
 
 .PARAMETER Source
 Directory containing the mirrored or flat mail-safe files. Default: the directory
@@ -56,9 +57,34 @@ function Find-DefaultSource {
     return $start
 }
 
-function Resolve-FullPath {
-    param([string]$Path)
-    return [IO.Path]::GetFullPath((Resolve-Path -LiteralPath $Path).Path)
+function Decode-MailCopy {
+    param([string]$CopyPath)
+
+    $script:decodeFailed = $false
+    try {
+        $text = [IO.File]::ReadAllText($CopyPath)
+        $compact = ($text -replace '\s', '')
+        if (-not $compact) {
+            throw "payload is empty"
+        }
+        if ($compact -notmatch '^[A-Za-z0-9+/]*={0,2}$') {
+            throw "payload contains non-base64 characters"
+        }
+        if (($compact.Length % 4) -ne 0) {
+            throw "payload has an invalid base64 length"
+        }
+        $bytes = [Convert]::FromBase64String($compact)
+        if ([Convert]::ToBase64String($bytes) -ne $compact) {
+            throw "payload is not canonical base64"
+        }
+        return $bytes
+    }
+    catch {
+        Write-Host "DECODE FAILED: $CopyPath - $($_.Exception.Message)"
+        $script:decodeFailed = $true
+        $script:anyDecodeFailed = $true
+        return $null
+    }
 }
 
 function Get-FlatPlacement {
@@ -125,6 +151,8 @@ else {
 $mirrored = Test-MirroredLayout -Root $Source
 $restored = 0
 $ignored = 0
+$script:decodeFailed = $false
+$script:anyDecodeFailed = $false
 
 if ($mirrored) {
     Write-Host "Layout detected: mirrored"
@@ -143,7 +171,11 @@ if ($mirrored) {
         if (-not (Test-Path -LiteralPath $targetDir)) {
             New-Item -ItemType Directory -Path $targetDir -Force | Out-Null
         }
-        Copy-Item -LiteralPath $copy.FullName -Destination $target -Force
+        $decoded = Decode-MailCopy -CopyPath $copy.FullName
+        if ($script:decodeFailed -or $null -eq $decoded) {
+            continue
+        }
+        [IO.File]::WriteAllBytes($target, $decoded)
         $restored++
     }
 }
@@ -169,12 +201,16 @@ else {
         if (-not (Test-Path -LiteralPath $targetDir)) {
             New-Item -ItemType Directory -Path $targetDir -Force | Out-Null
         }
-        Copy-Item -LiteralPath $copy.FullName -Destination $target -Force
+        $decoded = Decode-MailCopy -CopyPath $copy.FullName
+        if ($script:decodeFailed -or $null -eq $decoded) {
+            continue
+        }
+        [IO.File]::WriteAllBytes($target, $decoded)
         $restored++
     }
 }
 
-$failed = $false
+$failed = $script:anyDecodeFailed
 if ($NoVerify) {
     Write-Host "VERIFICATION SKIPPED (-NoVerify): MANIFEST.txt was not checked."
 }

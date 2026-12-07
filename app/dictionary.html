@@ -10,7 +10,7 @@
         :root {
             --bg-sepia: #f9f6f0;
             --text-sepia: #4a3f35;
-            --text-light: #8c7e71;
+            --text-light: #796c60;
             --border-sepia: #dcd3c6;
             --accent: #b25d38;
             --font-jp: "Hiragino Mincho ProN", "Hiragino Mincho Pro", "Yu Mincho", "MS PMincho", serif;
@@ -435,8 +435,8 @@
                 picker.querySelectorAll('.set-picker-item:not(.added)').forEach(item => {
                     item.addEventListener('click', (e) => {
                         e.stopPropagation();
-                        customSetManager.addWordToSet(item.getAttribute('data-set-id'), word);
-                        showToast(`Added "${word}" to set`);
+                        const saved = customSetManager.addWordToSet(item.getAttribute('data-set-id'), word);
+                        showToast(saved ? `Added "${word}" to set` : 'Could not save: storage is unavailable or full');
                         render();
                     });
                 });
@@ -447,8 +447,9 @@
                     const name = nameInput.value.trim();
                     if (!name) { nameInput.focus(); return; }
                     const newSet = customSetManager.createSet(name);
-                    customSetManager.addWordToSet(newSet.id, word);
-                    showToast(`Created "${name}" and added "${word}"`);
+                    if (!newSet) { showToast('Could not save: storage is unavailable or full'); render(); return; }
+                    const saved = customSetManager.addWordToSet(newSet.id, word);
+                    showToast(saved ? `Created "${name}" and added "${word}"` : 'Set created, but could not save the word');
                     render();
                 });
                 nameInput.addEventListener('keydown', (e) => {

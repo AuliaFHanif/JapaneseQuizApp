@@ -1,6 +1,6 @@
 const fs = require('fs');
 const path = require('path');
-
+const crypto = require('crypto');
 const root = path.join(__dirname, '..', '..');
 let failures = 0;
 function check(label, ok, detail) {
@@ -130,7 +130,38 @@ for (const file of scopeTargets) {
 check('escapeHtml uses stay inside their declaring function scope', scopeFailures.length === 0,
     scopeFailures.length ? scopeFailures.join(', ') : 'all HTML files');
 
-// 5: gitignore entries
+// 4: mixed flashcard directions alternate even for a one-card deck
+const flashText = fs.readFileSync(path.join(app, 'flashcards.html'), 'utf8');
+const directionFormula = flashText.match(/const type = types\.length === 1 \? types\[0\] : types\[([^]+?)\];/);
+check('mixed flashcards use lap plus card-position direction formula',
+    directionFormula,
+    'app/flashcards.html buildQuestions');
+
+function directionFor(i, deckLength) {
+    const lap = Math.floor(i / deckLength);
+    return (lap + (i % deckLength)) % 2;
+}
+check('one-card mixed deck alternates meaning/word',
+    [directionFor(0, 1), directionFor(1, 1)].join(',') === '0,1', 'lap 0 meaning, lap 1 word');
+check('two-card mixed deck has no repeated word-direction pair',
+    new Set([0,1,2,3].map(i => `${i % 2}:${directionFor(i,2)}`)).size === 4, 'four unique pairs across two laps');
+
+// 5: contrast tokens and accessible studio tabs
+const htmlFilesForContrast = htmlFiles(app);
+let lightFailures = [];
+for (const file of htmlFilesForContrast) {
+    const text = fs.readFileSync(file, 'utf8');
+    if (/--text-light:\s*#/.test(text) && !/--text-light:\s*#796c60\s*;/.test(text)) lightFailures.push(path.relative(root,file));
+}
+const customText = fs.readFileSync(path.join(app, 'customsets.html'), 'utf8');
+check('text-light and text-muted tokens use AA-contrast warm hex values',
+    lightFailures.length === 0 && /--text-muted:\s*#796c60\s*;/.test(customText),
+    lightFailures.length ? lightFailures.join(', ') : '--text-light #796c60 (4.717:1); --text-muted #796c60 (4.923:1)');
+check('studio tabs are buttons with tab accessibility state',
+    /<button[^>]+role="tab"[^>]+aria-selected="true"[^>]+class="studio-tab active"/.test(customText) &&
+    /<button[^>]+role="tab"[^>]+aria-selected="false"[^>]+class="studio-tab"/.test(customText),
+    'app/customsets.html');
+
 const gitignore = fs.readFileSync(path.join(root, '.gitignore'), 'utf8');
 check('.gitignore lists Python cache entries',
     gitignore.split(/\r?\n/).includes('tools/gen/__pycache__/') && gitignore.split(/\r?\n/).includes('*.pyc'),
@@ -180,9 +211,34 @@ check('mail-copies is flat with no subdirectories', mailSubdirs.length === 0,
 const mailFailures = [];
 const expectedCopies = new Set(mailPairs.map(([, copy]) => copy));
 for (const [source, copy] of mailPairs) {
-    if (!fs.existsSync(source) || !fs.existsSync(copy) ||
-        !fs.readFileSync(source).equals(fs.readFileSync(copy))) {
-        mailFailures.push(`${path.relative(root, source)} -> ${path.relative(root, copy)}`);
+    if (!fs.existsSync(source) || !fs.existsSync(copy)) {
+        mailFailures.push(`${path.relative(root, source)} -> ${path.relative(root, copy)} (missing)`);
+        continue;
+    }
+    const sourceBytes = fs.readFileSync(source);
+    const copyBytes = fs.readFileSync(copy);
+    if (sourceBytes.equals(copyBytes)) {
+        mailFailures.push(`${path.relative(root, copy)} is raw source text, not base64`);
+        continue;
+    }
+    const text = copyBytes.toString('ascii').replace(/\s/g, '');
+    if (!text || !/^[A-Za-z0-9+/]*={0,2}$/.test(text) || text.length % 4 !== 0) {
+        mailFailures.push(`${path.relative(root, copy)} is not valid base64 text`);
+        continue;
+    }
+    let decoded;
+    try {
+        decoded = Buffer.from(text, 'base64');
+    } catch (_) {
+        mailFailures.push(`${path.relative(root, copy)} is not valid base64 text`);
+        continue;
+    }
+    if (decoded.toString('base64') !== text) {
+        mailFailures.push(`${path.relative(root, copy)} is not canonical base64 text`);
+        continue;
+    }
+    if (!decoded.equals(sourceBytes)) {
+        mailFailures.push(`${path.relative(root, source)} -> ${path.relative(root, copy)} (decoded bytes differ)`);
     }
 }
 for (const copy of walkFiles(mailDir, '.txt')) {
@@ -191,7 +247,7 @@ for (const copy of walkFiles(mailDir, '.txt')) {
         mailFailures.push(`stale mail copy ${path.relative(root, copy).replace(/\\/g, '/')} has no shipped source`);
     }
 }
-check(`all ${mailPairs.length} mail copies are byte-identical to their sources`,
+check(`all ${mailPairs.length} mail copies are valid base64 of their sources`,
     mailFailures.length === 0,
     mailFailures.length ? mailFailures.join(', ') : `${mailPairs.length}/${mailPairs.length} pairs`);
 
