@@ -375,6 +375,11 @@
             height: 118px;
             margin: -8px 0 8px;
             overflow: hidden;
+            transition: height .28s ease-out;
+        }
+
+        .flashcard-options-slot.inactive {
+            height: 0;
         }
 
         .flashcard-options {
@@ -385,9 +390,9 @@
             background: var(--accent-soft);
             border: 1px solid rgba(178, 93, 56, 0.22);
             border-radius: 10px;
-            transform: translateY(0);
+            transform: translateX(0);
             opacity: 1;
-            transition: transform .28s cubic-bezier(.2,.8,.2,1), opacity .18s ease;
+            transition: transform .28s ease-out, opacity .28s ease-out;
         }
 
         .flashcard-options .form-group {
@@ -413,12 +418,13 @@
         }
 
         .flashcard-options.inactive {
-            transform: translateY(calc(-100% - 2px));
+            transform: translateX(-18px);
             opacity: 0;
             pointer-events: none;
         }
 
         @media (prefers-reduced-motion: reduce) {
+            .flashcard-options-slot,
             .flashcard-options {
                 transition: none;
             }
@@ -645,7 +651,7 @@
                     </div>
                 </div>
 
-                <div class="flashcard-options-slot" id="flashcard-options-slot">
+                <div class="flashcard-options-slot inactive" id="flashcard-options-slot">
                     <div class="flashcard-options inactive" id="flashcard-options" aria-disabled="true" aria-hidden="true">
                         <div class="form-group" id="flashcard-style-group">
                             <label>Flashcard Style</label>
@@ -695,12 +701,14 @@
         const form = document.getElementById('start-form');
         const submitBtn = document.getElementById('submit-btn');
         const flashcardOptions = document.getElementById('flashcard-options');
+        const flashcardOptionsSlot = document.getElementById('flashcard-options-slot');
         const flashcardStyleGroup = document.getElementById('flashcard-style-group');
         const flashcardFrontGroup = document.getElementById('flashcard-front-group');
 
         function updateModeUI() {
             const mode = document.querySelector('input[name="mode"]:checked').value;
             const isFlash = mode === 'flashcards';
+            flashcardOptionsSlot.classList.toggle('inactive', !isFlash);
             flashcardOptions.classList.toggle('inactive', !isFlash);
             flashcardOptions.setAttribute('aria-disabled', isFlash ? 'false' : 'true');
             flashcardOptions.setAttribute('aria-hidden', isFlash ? 'false' : 'true');
