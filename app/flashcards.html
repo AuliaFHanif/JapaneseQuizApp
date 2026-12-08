@@ -26,6 +26,8 @@
             --font-system: -apple-system, BlinkMacSystemFont, "San Francisco", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             --shadow-subtle: 0 4px 16px rgba(74, 63, 53, 0.06);
             --shadow-card: 0 8px 24px rgba(74, 63, 53, 0.08);
+            /* Shared by the MCQ question and answered-word faces so they cannot drift. */
+            --front-word-size: clamp(3.2rem, 12vw, 5.4rem);
         }
 
         * {
@@ -129,7 +131,7 @@
         /* Keep a stable typical footprint, while allowing unusually long answers to grow. */
         .flashcard.mcq-mode {
             min-height: 186px;
-            padding: 12px 28px;
+            padding: 0 28px;
         }
 
         /* Flip 3D Mode */
@@ -196,7 +198,7 @@
 
         .front-word {
             font-family: var(--font-jp);
-            font-size: clamp(3.2rem, 12vw, 5.4rem);
+            font-size: var(--front-word-size);
             line-height: 1.15;
             letter-spacing: 0.04em;
             text-align: center;
@@ -230,36 +232,31 @@
             margin-bottom: 0;
         }
 
-        #cardBody.mcq-answered .verdict.picked {
-            font-size: 0.88rem;
-            margin: 0 0 2px;
-        }
-
         #cardBody.mcq-answered .back-word {
-            font-size: clamp(2rem, 6vw, 2.6rem);
-            line-height: 1.05;
+            font-size: var(--front-word-size);
+            line-height: 1;
         }
 
         #cardBody.mcq-answered .back-reading {
             font-size: 1.1rem;
-            line-height: 1.2;
-            margin-top: 1px;
+            line-height: 1.1;
+            margin-top: 0;
         }
 
         #cardBody.mcq-answered .back-meaning {
             font-size: 0.95rem;
-            line-height: 1.35;
-            margin-top: 2px;
+            line-height: 1.2;
+            margin-top: 0;
         }
 
         #cardBody.mcq-answered .answer-parts {
-            gap: 4px;
-            margin-top: 2px;
+            gap: 2px;
+            margin-top: 0;
         }
 
         #cardBody.mcq-answered .answer-parts .part {
-            padding: 1px 6px;
-            font-size: 0.9rem;
+            padding: 0 6px;
+            font-size: 0.85rem;
         }
 
         #cardBody.mcq-answered .back-meta {
@@ -924,10 +921,6 @@
 
             let verdictHtml = '<div class="verdict ' + (pickedCorrect ? 'right' : 'wrong') + '">' +
                 (pickedCorrect ? '✓ Correct' : '✕ Not quite') + '</div>';
-            if (!pickedCorrect) {
-                verdictHtml += '<div class="verdict wrong picked">You picked: ' +
-                    escapeHtml(q.options[pickedIndex].text) + '</div>';
-            }
             cardBody.classList.remove('mcq-answered');
             void cardBody.offsetWidth;
             cardBody.innerHTML = verdictHtml + detailHtml(q.wordObj, true, true);
