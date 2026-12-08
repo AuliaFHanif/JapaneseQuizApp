@@ -1,7 +1,7 @@
 This is the offline mail delivery set for the Kanji Quiz app.
 Attachments are separate files, not a zip, because mail providers block
 archives and .js files.
-The mail set has 34 attach-ready files totaling 3997781 bytes.
+The mail set has 34 attach-ready files totaling 3998053 bytes.
 The largest file is questionData_N1_nouns.js.txt at 798490 bytes.
 
 Recipient procedure (no internet required):
@@ -36,13 +36,13 @@ attachments. Copy and run this block unchanged:
 ```powershell
 $table = @'
 6428fb2b3097184d80cc56fdda2cf92bafa4c02d4d7eaf86dc6a5cac86157141  KanjiBank.js.txt
-893384853978eb32a2d636536be03dd2e5b4224bc59867f8b3047593bf930ad8  MANIFEST.txt
+3d97d2808c22cc0d477478d8dc6de4bccf8de2251c5b262b69fe506e72d3dc7e  MANIFEST.txt
 a6a8a617cc39d889e3d0fe5672127d81436d7e19b090881cf4de1749107d908d  README.md.txt
 375693518225be2c9b62d15372bd07b7587fa186c7b5f10c7729ac2b3a83654d  RESTORE-INSTRUCTIONS.md.txt
 cf9e46b3b3167bdef86439d616414939e15c8cf40945e48c4874f606ca8efe03  customSetManager.js.txt
 d562c019e01421013b732659b63a769ed5d82beae822b0bb1b1df64c78555067  customsets.html.txt
 f11539c59aae6b303aca3d6d7ef0ab97dc948a52b41551dfcaa407641195c862  dataManager.js.txt
-352f2dc141cc68875f0416477c900901c0890fc21b4aed2c4476519ce0814b4a  dictionary.html.txt
+87f09dac9f55aaa30e732f37ce2662490fa233423f3d368ebbea6d812e0ec5b1  dictionary.html.txt
 b8738a9909a6a8039d06e54376d427ce2352fa92ce0bfa1f8987d9312255316a  flashcards.html.txt
 04715c836b361f060995c1c5902d9708b04c0cc2d3c64a65f4679b8746d58ac9  index.html.txt
 f2f9912b44d94000e4d0b7a305e42939f3dbc7c2d6aad14f70a41d78c6f642de  kanjidetail.html.txt
