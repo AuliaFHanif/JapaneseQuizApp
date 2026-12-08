@@ -214,6 +214,12 @@
         const searchInput = document.getElementById('searchInput');
 
 
+
+
+        function escapeHtml(text) {
+            return String(text).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#039;');
+        }
+
         function renderGrid() {
             wordList.innerHTML = '';
 
@@ -232,16 +238,15 @@
 
             filteredWords.slice(startIdx, endIdx).forEach(item => {
                 const li = document.createElement('li');
-                li.style.position = 'relative';
 
                 const a = document.createElement('a');
                 a.href = `worddetail.html?word=${encodeURIComponent(item.word)}`;
                 a.className = 'word-item';
 
                 a.innerHTML = `
-                    <div class="word-kanji">${item.word}</div>
-                    <div class="word-reading">${item.reading}</div>
-                    <div class="word-meaning">${item.meaning}</div>
+                    <div class="word-kanji">${escapeHtml(item.word)}</div>
+                    <div class="word-reading">${escapeHtml(item.reading)}</div>
+                    <div class="word-meaning">${escapeHtml(item.meaning)}</div>
                 `;
 
                 li.appendChild(a);
