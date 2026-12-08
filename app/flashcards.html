@@ -358,6 +358,19 @@
             background: rgba(178, 93, 56, 0.15);
         }
 
+        .option.dimmed {
+            opacity: 0.45;
+            border-color: var(--border-light);
+            background: rgba(220, 211, 198, 0.18);
+            box-shadow: none;
+        }
+
+        .option.dimmed:hover {
+            border-color: var(--border-light);
+            background: rgba(220, 211, 198, 0.18);
+            transform: none;
+        }
+
         .option.locked {
             cursor: default;
         }
@@ -898,6 +911,7 @@
                 btn.classList.add('locked');
                 if (q.options[idx].correct) btn.classList.add('correct');
                 else if (idx === pickedIndex) btn.classList.add('wrong');
+                else btn.classList.add('dimmed');
             });
 
             if (!isCustomMode) {
