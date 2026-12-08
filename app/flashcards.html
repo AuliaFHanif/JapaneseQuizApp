@@ -140,9 +140,22 @@
             cursor: pointer;
         }
 
+        .flashcard.flip-mode.snap {
+            /* Reset the card without animating, or the next answer can flash through the back face. */
+            transition: none;
+        }
+
         .flashcard.flip-mode.revealed {
             transform: rotateY(180deg);
             cursor: default;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                transition: none !important;
+                animation: none !important;
+                scroll-behavior: auto !important;
+            }
         }
 
         .face {
@@ -753,7 +766,9 @@
             revealed = false;
             answered = false;
             flashcard.classList.add('flip-mode');
+            flashcard.classList.add('snap');
             flashcard.classList.remove('revealed');
+            void flashcard.offsetWidth;
             detail.classList.remove('show');
             optionsEl.innerHTML = '';
             nextRow.classList.remove('show');
@@ -783,6 +798,7 @@
             }
 
             faceBackEl.innerHTML = detailHtml(q, false);
+            requestAnimationFrame(() => flashcard.classList.remove('snap'));
             progressLine.textContent = (currentIndex + 1) + ' / ' + sessionDeck.length +
                 (currentDirection === 'word' ? '  ·  Kanji \u2192 Reading + Meaning' : '  ·  Meaning \u2192 Kanji');
             keyHints.innerHTML = 'Space to flip &middot; 1 Missed &middot; 2 Got it &middot; Space / &larr; skip once revealed';
