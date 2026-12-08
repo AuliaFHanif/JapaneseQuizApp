@@ -1,1259 +1,1259 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kanji Quiz - Flashcards</title>
-    <meta name="description" content="Minimalist flashcard and multiple choice practice for Japanese kanji and vocabulary.">
-
-    <style>
-        :root {
-            --bg-sepia: #f9f6f0;
-            --surface-sepia: #fdfbf7;
-            --surface-card: #ffffff;
-            --text-sepia: #4a3f35;
-            --text-light: #796c60;
-            --border-sepia: #dcd3c6;
-            --border-light: #ece5da;
-            --accent: #b25d38;
-            --accent-soft: rgba(178, 93, 56, 0.08);
-            --success: #5b7a5b;
-            --success-soft: rgba(91, 122, 91, 0.12);
-            --error: #b25d38;
-            --error-soft: rgba(178, 93, 56, 0.12);
-            --font-jp: "Hiragino Mincho ProN", "Hiragino Mincho Pro", "Yu Mincho", "MS PMincho", serif;
-            --font-system: -apple-system, BlinkMacSystemFont, "San Francisco", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            --shadow-subtle: 0 4px 16px rgba(74, 63, 53, 0.06);
-            --shadow-card: 0 8px 24px rgba(74, 63, 53, 0.08);
-            /* Shared by the MCQ question and answered-word faces so they cannot drift. */
-            --front-word-size: clamp(3.2rem, 12vw, 5.4rem);
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            font-family: var(--font-system);
-            -webkit-font-smoothing: antialiased;
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: flex-start;
-            background-color: var(--bg-sepia);
-            color: var(--text-sepia);
-            padding: 32px 20px;
-        }
-
-        .container {
-            width: 100%;
-            max-width: 760px;
-        }
-
-        /* Header */
-        header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 24px;
-            flex-wrap: wrap;
-            gap: 14px;
-        }
-
-        .header-title-group {
-            display: flex;
-            align-items: baseline;
-            gap: 14px;
-        }
-
-        h1 {
-            font-family: var(--font-jp);
-            font-size: 2.2rem;
-            font-weight: 400;
-            letter-spacing: -0.01em;
-            color: var(--text-sepia);
-        }
-
-        .score-board {
-            font-size: 1.05rem;
-            color: var(--text-light);
-            font-weight: 500;
-        }
-
-        /* Mode & Config Controls */
-        .progress-line {
-            text-align: center;
-            font-size: 0.86rem;
-            color: var(--text-light);
-            margin-bottom: 16px;
-            letter-spacing: 0.03em;
-        }
-
-        .custom-set-banner {
-            display: none;
-            text-align: center;
-            font-size: 0.85rem;
-            color: var(--accent);
-            background: var(--accent-soft);
-            border: 1px solid rgba(178, 93, 56, 0.25);
-            border-radius: 8px;
-            padding: 8px 16px;
-            margin: -10px auto 20px;
-            max-width: fit-content;
-        }
-
-        /* --- Flashcard Stage --- */
-        .card-stage {
-            width: 100%;
-        }
-
-        /* Standard Flashcard Container */
-        .flashcard {
-            position: relative;
-            width: 100%;
-            min-height: 220px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            gap: 16px;
-            background: var(--surface-sepia);
-            border: 1px solid var(--border-sepia);
-            border-radius: 16px;
-            padding: 36px 30px;
-            box-shadow: var(--shadow-card);
-            transition: border-color 0.2s;
-        }
-
-        /* Keep a stable typical footprint, while allowing unusually long answers to grow. */
-        .flashcard.mcq-mode {
-            min-height: 186px;
-            padding: 0 28px;
-        }
-
-        /* Flip 3D Mode */
-        .flashcard.flip-mode {
-            perspective: 1400px;
-            background: none;
-            border: none;
-            box-shadow: none;
-            padding: 0;
-            min-height: 380px;
-            display: block;
-            transform-style: preserve-3d;
-            transition: transform 0.5s cubic-bezier(0.4, 0.2, 0.2, 1);
-            cursor: pointer;
-        }
-
-        .flashcard.flip-mode.snap {
-            /* Reset the card without animating, or the next answer can flash through the back face. */
-            transition: none;
-        }
-
-        .flashcard.flip-mode.revealed {
-            transform: rotateY(180deg);
-            cursor: default;
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            *, *::before, *::after {
-                transition: none !important;
-                animation: none !important;
-                scroll-behavior: auto !important;
-            }
-        }
-
-        .face {
-            position: absolute;
-            inset: 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            gap: 16px;
-            background: var(--surface-sepia);
-            border: 1px solid var(--border-sepia);
-            border-radius: 16px;
-            padding: 36px 28px;
-            box-shadow: var(--shadow-card);
-            backface-visibility: hidden;
-            -webkit-backface-visibility: hidden;
-            overflow-y: auto;
-        }
-
-        .face-back {
-            transform: rotateY(180deg);
-            background: #fdfaf4;
-        }
-
-        .q-prompt {
-            font-size: 0.95rem;
-            color: var(--text-light);
-            text-align: center;
-            letter-spacing: 0.02em;
-        }
-
-        .front-word {
-            font-family: var(--font-jp);
-            font-size: var(--front-word-size);
-            line-height: 1.15;
-            letter-spacing: 0.04em;
-            text-align: center;
-            color: var(--text-sepia);
-        }
-
-        .front-meaning {
-            font-size: 1.5rem;
-            line-height: 1.5;
-            text-align: center;
-            max-width: 34ch;
-            color: var(--text-sepia);
-            font-weight: 500;
-        }
-
-        .chip-row {
-            display: flex;
-            gap: 8px;
-            flex-wrap: wrap;
-            justify-content: center;
-        }
-
-        #cardBody.mcq-answered {
-            width: 100%;
-            text-align: center;
-            animation: fadeIn 0.2s ease-out;
-        }
-
-        #cardBody.mcq-answered .verdict {
-            font-size: 1rem;
-            margin-bottom: 0;
-        }
-
-        #cardBody.mcq-answered .back-word {
-            font-size: var(--front-word-size);
-            line-height: 1;
-        }
-
-        #cardBody.mcq-answered .back-reading {
-            font-size: 1.1rem;
-            line-height: 1.1;
-            margin-top: 0;
-        }
-
-        #cardBody.mcq-answered .back-meaning {
-            font-size: 0.95rem;
-            line-height: 1.2;
-            margin-top: 0;
-        }
-
-        #cardBody.mcq-answered .answer-parts {
-            gap: 2px;
-            margin-top: 0;
-        }
-
-        #cardBody.mcq-answered .answer-parts .part {
-            padding: 0 6px;
-            font-size: 0.85rem;
-        }
-
-        #cardBody.mcq-answered .back-meta {
-            display: none;
-        }
-
-        .chip {
-            font-size: 0.74rem;
-            color: var(--text-light);
-            border: 1px solid var(--border-sepia);
-            border-radius: 999px;
-            padding: 3px 10px;
-            letter-spacing: 0.04em;
-            text-transform: uppercase;
-            font-weight: 500;
-        }
-
-        .hint-line {
-            font-size: 0.82rem;
-            color: var(--text-light);
-            opacity: 0.75;
-            text-align: center;
-            margin-top: 4px;
-        }
-
-        /* --- MCQ Options --- */
-        .options {
-            display: grid;
-            gap: 12px;
-            margin-top: 12px;
-            width: 100%;
-        }
-
-        .option {
-            display: flex;
-            align-items: center;
-            gap: 14px;
-            text-align: left;
-            padding: 11px 18px;
-            border: 1px solid var(--border-sepia);
-            border-radius: 10px;
-            background: var(--surface-sepia);
-            font-family: var(--font-system);
-            font-size: 1.05rem;
-            color: var(--text-sepia);
-            cursor: pointer;
-            transition: all 0.15s ease;
-            width: 100%;
-            box-shadow: var(--shadow-subtle);
-        }
-
-        .option:hover:not(.locked) {
-            background: rgba(255, 255, 255, 0.9);
-            border-color: var(--text-sepia);
-            transform: translateY(-1px);
-        }
-
-        .option .key {
-            flex: 0 0 28px;
-            width: 28px;
-            height: 28px;
-            display: grid;
-            place-items: center;
-            border: 1px solid var(--border-sepia);
-            border-radius: 6px;
-            font-size: 0.8rem;
-            font-weight: 600;
-            color: var(--text-light);
-            text-transform: uppercase;
-            background: rgba(0, 0, 0, 0.02);
-        }
-
-        .option.option-jp {
-            font-family: var(--font-jp);
-            font-size: 1.35rem;
-        }
-
-        .option.correct {
-            border-color: var(--success);
-            background: var(--success-soft);
-            color: var(--success);
-        }
-
-        .option.correct .key {
-            border-color: var(--success);
-            color: var(--success);
-            background: rgba(91, 122, 91, 0.15);
-        }
-
-        .option.wrong {
-            border-color: var(--error);
-            background: var(--error-soft);
-            color: var(--error);
-        }
-
-        .option.wrong .key {
-            border-color: var(--error);
-            color: var(--error);
-            background: rgba(178, 93, 56, 0.15);
-        }
-
-        .option.dimmed {
-            opacity: 0.45;
-            border-color: var(--border-light);
-            background: rgba(220, 211, 198, 0.18);
-            box-shadow: none;
-        }
-
-        .option.dimmed:hover {
-            border-color: var(--border-light);
-            background: rgba(220, 211, 198, 0.18);
-            transform: none;
-        }
-
-        .option.locked {
-            cursor: default;
-        }
-
-        /* --- Answer Detail View --- */
-        .detail {
-            display: none;
-            margin-top: 20px;
-            padding-top: 18px;
-            border-top: 1px solid var(--border-sepia);
-            width: 100%;
-            text-align: center;
-        }
-
-        .detail.show {
-            display: block;
-            animation: fadeIn 0.2s ease-out;
-        }
-
-        .back-word {
-            font-family: var(--font-jp);
-            font-size: clamp(2.4rem, 8vw, 3.6rem);
-            line-height: 1.2;
-            color: var(--text-sepia);
-        }
-
-        .back-reading {
-            font-family: var(--font-jp);
-            font-size: 1.45rem;
-            color: var(--accent);
-            margin-top: 4px;
-        }
-
-        .back-meaning {
-            font-size: 1.15rem;
-            line-height: 1.5;
-            margin-top: 10px;
-            max-width: 40ch;
-            margin-left: auto;
-            margin-right: auto;
-            color: var(--text-sepia);
-        }
-
-        .back-meta {
-            font-size: 0.85rem;
-            color: var(--text-light);
-            margin-top: 12px;
-        }
-
-        .answer-parts {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            justify-content: center;
-            margin-top: 12px;
-        }
-
-        .answer-parts .part {
-            border: 1px solid var(--border-sepia);
-            border-radius: 8px;
-            padding: 5px 12px;
-            font-family: var(--font-jp);
-            font-size: 1.05rem;
-            background: rgba(0, 0, 0, 0.02);
-            color: var(--text-sepia);
-        }
-
-        .answer-parts .part span {
-            font-size: 0.82rem;
-            color: var(--text-light);
-            font-family: var(--font-system);
-            margin-left: 4px;
-        }
-
-        .verdict {
-            font-size: 1.1rem;
-            font-weight: 600;
-            margin-bottom: 6px;
-        }
-
-        .verdict.right {
-            color: var(--success);
-        }
-
-        .verdict.wrong {
-            color: var(--error);
-        }
-
-        /* --- Actions / Buttons --- */
-        .grade-row {
-            display: none;
-            gap: 14px;
-            margin-top: 12px;
-        }
-
-        .grade-row.show {
-            display: flex;
-        }
-
-        .grade-row#nextRow.mcq-mode.show {
-            width: 100%;
-        }
-
-
-        .grade-row .btn {
-            flex: 1;
-            padding: 15px;
-            font-size: 1rem;
-        }
-
-        .key-hints {
-            text-align: center;
-            font-size: 0.78rem;
-            color: var(--text-light);
-            opacity: 0.8;
-            margin-top: 16px;
-        }
-
-        .btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 6px;
-            padding: 10px 20px;
-            border: 1px solid var(--border-sepia);
-            border-radius: 8px;
-            color: var(--text-sepia);
-            background: transparent;
-            text-decoration: none;
-            font-family: var(--font-system);
-            font-size: 0.95rem;
-            font-weight: 500;
-            transition: all 0.2s ease;
-            text-align: center;
-            cursor: pointer;
-        }
-
-        .btn:hover {
-            background: rgba(0, 0, 0, 0.03);
-            border-color: var(--text-sepia);
-        }
-
-        .btn.primary {
-            background: var(--text-sepia);
-            color: var(--bg-sepia);
-            border-color: var(--text-sepia);
-        }
-
-        .btn.primary:hover {
-            background: var(--accent);
-            border-color: var(--accent);
-        }
-
-        .btn.success {
-            background: var(--success);
-            color: #ffffff;
-            border-color: var(--success);
-        }
-
-        .btn.success:hover {
-            background: #4d684d;
-            border-color: #4d684d;
-        }
-
-        .btn.danger {
-            color: var(--error);
-            border-color: rgba(178, 93, 56, 0.4);
-            background: rgba(178, 93, 56, 0.05);
-        }
-
-        .btn.danger:hover {
-            background: var(--error);
-            color: #ffffff;
-            border-color: var(--error);
-        }
-
-        .btn.small {
-            padding: 6px 14px;
-            font-size: 0.85rem;
-        }
-
-        /* Summary View */
-        .feedback {
-            margin-top: 24px;
-            text-align: center;
-            display: none;
-        }
-
-        .feedback.show {
-            display: block;
-            animation: fadeIn 0.3s ease-out;
-        }
-
-        .summary-list {
-            max-height: 280px;
-            overflow-y: auto;
-            text-align: left;
-            margin: 24px 0;
-            border-top: 1px solid var(--border-sepia);
-            border-bottom: 1px solid var(--border-sepia);
-            padding: 12px 0;
-        }
-
-        .summary-item {
-            margin-bottom: 8px;
-            padding: 10px 14px;
-            background: var(--surface-sepia);
-            border-radius: 8px;
-            border-left: 4px solid var(--border-sepia);
-        }
-
-        .summary-item.got {
-            border-left-color: var(--success);
-        }
-
-        .summary-item.missed {
-            border-left-color: var(--error);
-        }
-
-        .summary-word {
-            font-family: var(--font-jp);
-            font-size: 1.25rem;
-        }
-
-        .summary-meta {
-            font-size: 0.85rem;
-            color: var(--text-light);
-            margin-top: 2px;
-        }
-
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(6px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-    </style>
-</head>
-
-<body>
-    <div class="container">
-        <header>
-            <div class="header-title-group">
-                <h1 id="page-title">Flashcards</h1>
-            </div>
-            <div style="display: flex; align-items: center; gap: 14px;">
-                <div class="score-board"><span id="known">0</span> / <span id="total-questions">0</span> correct</div>
-                <a href="../index.html" class="btn small" id="navReturnHomeBtn" onclick="return confirm('Leave this session? Cards you have already answered are saved.')">Return Home</a>
-            </div>
-        </header>
-
-        <div id="customSetBanner" class="custom-set-banner">
-            Custom set practice &mdash; results are not recorded to your SRS stats
-        </div>
-
-        <div class="progress-line" id="progressLine"></div>
-
-        <main class="card-stage" id="cardStage">
-            <div class="flashcard" id="flashcard">
-                <div id="cardBody"></div>
-                <div class="detail" id="detail"></div>
-            </div>
-
-            <div class="options" id="options"></div>
-        </main>
-
-        <div class="grade-row" id="gradeRow">
-            <button type="button" class="btn danger" id="missedBtn">✕ Missed (1)</button>
-            <button type="button" class="btn success" id="gotItBtn">✓ Got it (2)</button>
-        </div>
-
-        <div class="grade-row" id="nextRow">
-            <button type="button" class="btn primary" id="nextBtn">Next question &rarr;</button>
-        </div>
-
-        <div class="key-hints" id="keyHints"></div>
-
-        <div id="feedback" class="feedback"></div>
-    </div>
-
-    <script src="storage.js?v=9a54f7d7"></script>
-    <script src="KanjiBank.js?v=fae75533"></script>
-    <script src="srs.js?v=937c8648"></script>
-    <script src="dataManager.js?v=ae75186c"></script>
-    <script src="customSetManager.js?v=c2ab8a1b"></script>
-    <script>
-        // KanjiTracker — and the whole scheduler — comes from srs.js.
-        const tracker = new KanjiTracker();
-
-        function shuffleArray(arr) {
-            const a = arr.slice();
-            for (let i = a.length - 1; i > 0; i--) {
-                const j = Math.floor(Math.random() * (i + 1));
-                [a[i], a[j]] = [a[j], a[i]];
-            }
-            return a;
-        }
-
-        function escapeHtml(str) {
-            const div = document.createElement('div');
-            div.textContent = str == null ? '' : str;
-            return div.innerHTML;
-        }
-
-        function fullReading(q) {
-            return q.parts ? q.parts.map(p => p.reading).join('') : '';
-        }
-
-        function truncate(str, n) {
-            str = String(str || '');
-            return str.length > n ? str.slice(0, n - 1).trimEnd() + '\u2026' : str;
-        }
-
-        const flashcard = document.getElementById('flashcard');
-        // Re-captured by setupMcqDeck() after it rebuilds the card markup: a reference taken
-        // here would point at a detached node and every write to it would silently vanish.
-        let cardBody = document.getElementById('cardBody');
-        let detail = document.getElementById('detail');
-        const optionsEl = document.getElementById('options');
-        const gradeRow = document.getElementById('gradeRow');
-        const nextRow = document.getElementById('nextRow');
-        const progressLine = document.getElementById('progressLine');
-        const knownEl = document.getElementById('known');
-        const totalEl = document.getElementById('total-questions');
-        const feedback = document.getElementById('feedback');
-        const keyHints = document.getElementById('keyHints');
-
-        const OPTION_KEYS = ['a', 'b', 'c', 'd'];
-
-        let style = 'flip';       // flip | mcq -- fixed for the session, chosen in the main menu
-        let ask = 'meaning';      // meaning (word -> meaning) | word (meaning -> word) | mixed
-        let faceFrontEl = null;
-        let faceBackEl = null;
-        let questions = [];
-        let sessionDeck = [];
-        let baseDeck = [];
-        let currentIndex = 0;
-        let revealed = false;
-        let answered = false;
-        let known = 0;
-        let sessionLog = [];
-        let isCustomMode = false;
-        let customSetId = null;
-        let currentDirection = 'word';
-        let finished = false;
-        let meaningPool = [];
-        let wordPool = [];
-
-        function showEmptyState(message, linkHref, linkText) {
-            optionsEl.innerHTML = '';
-            const target = faceFrontEl || cardBody;
-            target.innerHTML = '<div class="front-meaning">' + escapeHtml(message) + '</div>' +
-                '<a class="btn small primary" href="' + linkHref + '">' + escapeHtml(linkText) + '</a>';
-            gradeRow.classList.remove('show');
-            nextRow.classList.remove('show');
-            progressLine.textContent = '';
-            keyHints.textContent = '';
-        }
-
-        /* Distractor selection for Multiple Choice */
-        function pickDistractors(candidates, correctText, preferLevel, preferCategory) {
-            const seen = new Set([correctText]);
-            const tiers = [[], [], [], []];
-            candidates.forEach(item => {
-                if (seen.has(item.text)) return;
-                seen.add(item.text);
-                const sameLevel = item.level === preferLevel;
-                const sameCat = preferCategory ? item.category === preferCategory : false;
-                const tier = (sameLevel && sameCat) ? 0 : (sameLevel ? 1 : (sameCat ? 2 : 3));
-                tiers[tier].push(item.text);
-            });
-            const picks = [];
-            for (const tier of tiers) {
-                if (picks.length >= 3) break;
-                picks.push(...shuffleArray(tier).slice(0, 3 - picks.length));
-            }
-            return picks;
-        }
-
-        function buildQuestions(deck, count, types, mPool, wPool) {
-            const out = [];
-            for (let i = 0; out.length < count && i < count * 3 + 20; i++) {
-                const wordObj = deck[i % deck.length];
-                // Pair the direction with the word explicitly. `i % types.length` alone repeats
-                // a (word, direction) pair whenever deck.length is even: with 10 cards, i=0 and
-                // i=10 were the same word asked the same way.
-                const lap = Math.floor(i / deck.length);
-                const type = types.length === 1 ? types[0] : types[(lap + (i % deck.length)) % types.length];
-
-                let correctText, candidates, isJp;
-                if (type === 'meaning') {
-                    correctText = truncate(wordObj.meaning, 60);
-                    candidates = mPool;
-                    isJp = false;
-                } else {
-                    correctText = wordObj.word;
-                    candidates = wPool;
-                    isJp = true;
-                }
-                if (!correctText) continue;
-
-                const distractors = pickDistractors(candidates, correctText, wordObj.level, wordObj.category);
-                if (distractors.length < 3) continue;
-
-                out.push({
-                    wordObj,
-                    ask: type,
-                    isJp,
-                    options: shuffleArray(
-                        [{ text: correctText, correct: true }].concat(distractors.map(d => ({ text: d, correct: false })))
-                    ),
-                    answered: false,
-                    picked: null
-                });
-            }
-            return out;
-        }
-
-        function renderQuestion() {
-            if (currentIndex >= questions.length) {
-                finishSession();
-                return;
-            }
-            const q = questions[currentIndex];
-            const w = q.wordObj;
-            answered = false;
-            flashcard.classList.remove('revealed', 'flip-mode');
-            detail.classList.remove('show');
-            detail.innerHTML = '';
-            nextRow.classList.remove('show');
-            gradeRow.classList.remove('show');
-            feedback.className = 'feedback';
-            cardBody.style.display = 'block';
-            cardBody.classList.remove('mcq-answered');
-            flashcard.classList.remove('mcq-answered');
-
-            cardBody.innerHTML =
-                '<div class="q-prompt">' + (q.ask === 'meaning' ? 'What does this word mean?' : 'Which word matches this meaning?') + '</div>' +
-                (q.ask === 'meaning'
-                    ? '<div class="front-word">' + escapeHtml(w.word) + '</div>'
-                    : '<div class="front-meaning">' + escapeHtml(w.meaning) + '</div>') +
-                '<div class="chip-row"><span class="chip">' + escapeHtml(w.level) + '</span><span class="chip">' +
-                escapeHtml(w.category) + '</span></div>';
-
-            optionsEl.innerHTML = '';
-            q.options.forEach((opt, idx) => {
-                const btn = document.createElement('button');
-                btn.type = 'button';
-                btn.className = 'option' + (q.isJp ? ' option-jp' : '');
-                btn.innerHTML = '<span class="key">' + OPTION_KEYS[idx] + '</span><span>' + escapeHtml(opt.text) + '</span>';
-                btn.addEventListener('click', () => answerQuestion(idx));
-                optionsEl.appendChild(btn);
-            });
-
-            progressLine.textContent = (currentIndex + 1) + ' / ' + questions.length + '  ·  ' +
-                (q.ask === 'meaning' ? 'Kanji \u2192 Meaning' : 'Meaning \u2192 Kanji');
-            keyHints.innerHTML = 'a b c d answer &middot; &larr; skip';
-        }
-
-        function renderFlipCard() {
-            if (currentIndex >= sessionDeck.length) {
-                finishSession();
-                return;
-            }
-            const q = sessionDeck[currentIndex];
-            revealed = false;
-            answered = false;
-            flashcard.classList.add('flip-mode');
-            flashcard.classList.add('snap');
-            flashcard.classList.remove('revealed');
-            void flashcard.offsetWidth;
-            detail.classList.remove('show');
-            optionsEl.innerHTML = '';
-            nextRow.classList.remove('show');
-            gradeRow.classList.remove('show');
-
-            if (ask === 'word') {
-                currentDirection = 'meaning';
-            } else if (ask === 'mixed') {
-                currentDirection = currentIndex % 2 === 0 ? 'word' : 'meaning';
-            } else {
-                currentDirection = 'word';
-            }
-
-            const levelChip = '<span class="chip">' + escapeHtml(q.level) + '</span>' +
-                '<span class="chip">' + escapeHtml(q.category) + '</span>';
-
-            if (currentDirection === 'word') {
-                faceFrontEl.innerHTML =
-                    '<div class="front-word">' + escapeHtml(q.word) + '</div>' +
-                    '<div class="chip-row">' + levelChip + '</div>' +
-                    '<div class="hint-line">Tap card or press Space to reveal</div>';
-            } else {
-                faceFrontEl.innerHTML =
-                    '<div class="front-meaning">' + escapeHtml(q.meaning) + '</div>' +
-                    '<div class="chip-row">' + levelChip + '</div>' +
-                    '<div class="hint-line">Recall the Japanese word, then tap to check</div>';
-            }
-
-            faceBackEl.innerHTML = detailHtml(q, false);
-            requestAnimationFrame(() => flashcard.classList.remove('snap'));
-            progressLine.textContent = (currentIndex + 1) + ' / ' + sessionDeck.length +
-                (currentDirection === 'word' ? '  ·  Kanji \u2192 Reading + Meaning' : '  ·  Meaning \u2192 Kanji');
-            keyHints.innerHTML = 'Space to flip &middot; 1 Missed &middot; 2 Got it &middot; Space / &larr; skip once revealed';
-        }
-
-        // includeClue=false for the flip back face: the clue is a pre-answer hint and has no
-        // place on the revealed side of a card you are self-grading.
-        function detailHtml(w, includeClue, mcqMode) {
-            const showClue = includeClue !== false;
-            let visibleParts = w.parts || [];
-            if (mcqMode) {
-                const reading = fullReading(w);
-                visibleParts = visibleParts.length >= 2
-                    ? visibleParts
-                    : visibleParts.filter(p => p.kanji !== w.word || p.reading !== reading);
-            }
-            const partsHtml = visibleParts.map(p =>
-                '<span class="part">' + escapeHtml(p.kanji) + ' <span>' + escapeHtml(p.reading) + '</span></span>'
-            ).join('');
-            return '<div class="back-word">' + escapeHtml(w.word) + '</div>' +
-                '<div class="back-reading">' + escapeHtml(fullReading(w)) + '</div>' +
-                '<div class="back-meaning">' + escapeHtml(w.meaning) + '</div>' +
-                (partsHtml ? '<div class="answer-parts">' + partsHtml + '</div>' : '') +
-                '<div class="back-meta">' + (showClue && w.clue ? 'Clue: ' + escapeHtml(w.clue) + ' &middot; ' : '') +
-                escapeHtml(w.level) + ' ' + escapeHtml(w.category) + '</div>';
-        }
-
-        function answerQuestion(pickedIndex) {
-            if (answered || finished) return;
-            const q = questions[currentIndex];
-            if (pickedIndex == null || !q.options[pickedIndex]) return;
-
-            answered = true;
-            q.answered = true;
-            q.picked = pickedIndex;
-            const pickedCorrect = q.options[pickedIndex].correct;
-
-            Array.from(optionsEl.children).forEach((btn, idx) => {
-                btn.classList.add('locked');
-                if (q.options[idx].correct) btn.classList.add('correct');
-                else if (idx === pickedIndex) btn.classList.add('wrong');
-                else btn.classList.add('dimmed');
-            });
-
-            if (!isCustomMode) {
-                // Recognising the right option is weaker evidence than producing the answer, so it
-                // grades as 'weak': half the interval bump, no ease increase.
-                tracker.recordAttempt(q.wordObj.word, q.wordObj.level, q.wordObj.meaning, pickedCorrect, 'weak');
-            }
-            sessionLog.push({
-                word: q.wordObj.word,
-                answer: pickedCorrect ? 'correct' : 'wrong',
-                type: q.ask === 'meaning' ? 'word -> meaning' : 'meaning -> word'
-            });
-
-            if (pickedCorrect) {
-                known++;
-                knownEl.textContent = known;
-            }
-
-            detail.classList.remove('show');
-            detail.innerHTML = '';
-
-            let verdictHtml = '<div class="verdict ' + (pickedCorrect ? 'right' : 'wrong') + '">' +
-                (pickedCorrect ? '✓ Correct' : '✕ Not quite') + '</div>';
-            cardBody.classList.remove('mcq-answered');
-            void cardBody.offsetWidth;
-            cardBody.innerHTML = verdictHtml + detailHtml(q.wordObj, true, true);
-            cardBody.classList.add('mcq-answered');
-
-            nextRow.classList.add('show');
-            keyHints.innerHTML = 'Space / Enter next';
-            document.getElementById('nextBtn').focus({ preventScroll: true });
-            window.scrollTo(0, 0);
-        }
-
-        function reveal() {
-            if (revealed || finished || style !== 'flip') return;
-            revealed = true;
-            flashcard.classList.add('revealed');
-            gradeRow.classList.add('show');
-            keyHints.innerHTML = '1 Missed &middot; 2 Got it &middot; Space / &larr; skip';
-        }
-
-        function grade(isCorrect) {
-            if (!revealed || finished || style !== 'flip') return;
-            const q = sessionDeck[currentIndex];
-
-            if (!isCustomMode) {
-                // A self-graded "Got it" is not proof of recall, so it grades as 'weak' (slower
-                // interval growth, no ease increase). "Missed" is still a full lapse.
-                tracker.recordAttempt(q.word, q.level, q.meaning, isCorrect, 'weak');
-            }
-            sessionLog.push({ word: q.word, answer: isCorrect ? 'got-it' : 'missed', type: 'flip' });
-
-            if (isCorrect) {
-                known++;
-                knownEl.textContent = known;
-            }
-            nextQuestion();
-        }
-
-        function nextQuestion() {
-            gradeRow.classList.remove('show');
-            nextRow.classList.remove('show');
-            currentIndex++;
-            if (style === 'flip') renderFlipCard();
-            else renderQuestion();
-        }
-
-        function skip() {
-            if (finished) return;
-            if (style === 'flip') {
-                const q = sessionDeck[currentIndex];
-                if (q) sessionLog.push({ word: q.word, answer: 'skipped', type: 'flip' });
-            } else {
-                const q = questions[currentIndex];
-                if (q) sessionLog.push({
-                    word: q.wordObj.word,
-                    answer: 'skipped',
-                    type: q.ask === 'meaning' ? 'word -> meaning' : 'meaning -> word'
-                });
-            }
-            nextQuestion();
-        }
-
-        function finishSession() {
-            finished = true;
-            optionsEl.innerHTML = '';
-            cardBody.style.display = 'none';
-            detail.style.display = 'none';
-            flashcard.style.display = 'none';
-            gradeRow.classList.remove('show');
-            nextRow.classList.remove('show');
-            progressLine.textContent = '';
-            keyHints.style.display = 'none';
-            feedback.className = 'feedback show';
-
-            const totalQ = style === 'flip' ? sessionDeck.length : questions.length;
-            const skippedCount = sessionLog.filter(i => i.answer === 'skipped').length;
-
-            let html = '<h2 style="font-family:var(--font-jp);font-size:2rem;font-weight:400;margin-bottom:8px;">Session Complete</h2>';
-            html += '<p style="margin: 12px 0; font-size: 1.15rem;">Remembered: <strong>' + known + ' / ' + totalQ + '</strong>' +
-                (skippedCount ? '<span style="color: var(--text-light); font-size: 0.9rem;"> &middot; ' + skippedCount + ' skipped</span>' : '') +
-                '</p>';
-            if (isCustomMode) {
-                html += '<p style="margin: -4px 0 16px; font-size: 0.85rem; color: var(--text-light);">Custom set practice &mdash; not counted toward SRS stats.</p>';
-            }
-
-            html += '<div class="summary-list">';
-            sessionLog.forEach(item => {
-                const wasCorrect = item.answer === 'correct' || item.answer === 'got-it';
-                const wasSkipped = item.answer === 'skipped';
-                const wordObj = questionData.find(q => q.word === item.word);
-                const reading = wordObj ? fullReading(wordObj) : '';
-                const meaning = wordObj ? wordObj.meaning : '';
-                html += '<div class="summary-item ' + (wasCorrect ? 'got' : (wasSkipped ? '' : 'missed')) + '">' +
-                    '<div class="summary-word">' + escapeHtml(item.word) +
-                    ' <span class="summary-meta">(' + escapeHtml(meaning) + ')</span></div>' +
-                    '<div class="summary-meta">' + (wasCorrect ? '✓' : (wasSkipped ? '&mdash;' : '✕')) + ' ' +
-                    escapeHtml(reading) + '</div>' +
-                    '</div>';
-            });
-            html += '</div>';
-
-            // Session log — only for non-custom runs. Nothing reads it back, so keep it bounded
-            // and never let a quota error take down the summary screen.
-            if (!isCustomMode) {
-                try {
-                    const existingResult = StorageUtils.parse('kanji_session_logs', []);
-                    const existingSessions = Array.isArray(existingResult.value) ? existingResult.value : [];
-                    existingSessions.push({
-                        level: (new URLSearchParams(window.location.search).get('level') || 'N5'),
-                        date: new Date().toISOString(),
-                        questions: sessionLog
-                    });
-                    if (existingSessions.length > 50) {
-                        existingSessions.splice(0, existingSessions.length - 50);
-                    }
-                    localStorage.setItem('kanji_session_logs', JSON.stringify(existingSessions));
-                } catch (err) {
-                    console.warn('Could not save session log', err);
-                }
-            }
-
-            const homeHref = isCustomMode ? 'customsets.html' : '../index.html';
-            const homeText = isCustomMode ? 'Back to Custom Sets' : 'Return Home';
-
-            html += '<div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">' +
-                '<a href="' + homeHref + '" class="btn" style="flex:1; min-width:140px;">' + homeText + '</a>' +
-                '<button type="button" class="btn primary" onclick="location.reload()" style="flex:1; min-width:140px;">Practice Again</button>' +
-                (isCustomMode ? '' : '<a href="stats.html" class="btn" style="flex:1; min-width:140px;">View Stats</a>') +
-                '</div>';
-
-            feedback.innerHTML = html;
-        }
-
-        function setupFlipDeck() {
-            flashcard.classList.add('flip-mode');
-            flashcard.innerHTML = '<div class="face face-front" id="faceFront"></div>' +
-                '<div class="face face-back" id="faceBack"></div>';
-            faceFrontEl = document.getElementById('faceFront');
-            faceBackEl = document.getElementById('faceBack');
-            sessionDeck = baseDeck;
-            totalEl.textContent = sessionDeck.length;
-        }
-
-        function setupMcqDeck() {
-            flashcard.classList.remove('flip-mode');
-            flashcard.classList.add('mcq-mode');
-            nextRow.classList.add('mcq-mode');
-            flashcard.innerHTML = '<div id="cardBody"></div><div class="detail" id="detail"></div>';
-            cardBody = document.getElementById('cardBody');
-            detail = document.getElementById('detail');
-            const types = ask === 'mixed' ? ['meaning', 'word'] : [ask];
-            const cap = baseDeck.length * types.length;
-            const requestedLength = parseInt(new URLSearchParams(window.location.search).get('length')) || 20;
-            const questionCount = Math.max(1, Math.min(requestedLength, cap));
-            questions = buildQuestions(baseDeck, questionCount, types, meaningPool, wordPool);
-            totalEl.textContent = questions.length;
-        }
-
-        flashcard.addEventListener('click', () => {
-            if (style === 'flip') reveal();
-        });
-        document.getElementById('missedBtn').addEventListener('click', () => grade(false));
-        document.getElementById('gotItBtn').addEventListener('click', () => grade(true));
-        document.getElementById('nextBtn').addEventListener('click', nextQuestion);
-
-        document.addEventListener('keydown', (e) => {
-            if (finished) return;
-            const k = e.key.toLowerCase();
-
-            if (style === 'mcq') {
-                const q = questions[currentIndex];
-                const optionCount = q ? q.options.length : 0;
-                let idx = OPTION_KEYS.indexOf(k);
-                if (idx < 0) idx = ['1', '2', '3', '4'].indexOf(k);
-                if (idx >= 0 && idx < optionCount) {
-                    e.preventDefault();
-                    answerQuestion(idx);
-                    return;
-                }
-                if (e.key === ' ' || e.key === 'Enter') {
-                    e.preventDefault();
-                    if (answered) nextQuestion();
-                    return;
-                }
-                if (e.key === 'ArrowLeft' || k === 's') {
-                    if (!answered) { e.preventDefault(); skip(); }
-                    return;
-                }
-            } else {
-                if (e.key === ' ' || e.key === 'Enter') {
-                    e.preventDefault();
-                    // Before: this called nextQuestion() on a revealed card, so the card
-                    // vanished without being graded OR logged -- it still counted toward the
-                    // total but never appeared in the summary. Now it is an explicit skip.
-                    if (!revealed) reveal();
-                    else skip();
-                    return;
-                }
-                if (e.key === 'ArrowLeft' || k === 's') {
-                    e.preventDefault();
-                    skip();
-                    return;
-                }
-                if (k === '1') { grade(false); return; }
-                if (k === '2') { grade(true); return; }
-            }
-
-            if (e.key === 'Escape') {
-                if (confirm('Leave this session? Cards you have already answered are saved.')) {
-                    window.location.href = isCustomMode ? 'customsets.html' : '../index.html';
-                }
-            }
-        });
-
-        /* ---------- boot ---------- */
-        (async function init() {
-            const urlParams = new URLSearchParams(window.location.search);
-            const selectedLevel = urlParams.get('level') || 'N5';
-            customSetId = urlParams.get('customSet');
-            isCustomMode = !!customSetId;
-            // Style and direction come from the main menu and are fixed for the session --
-            // there is no in-page switch, so a deck cannot change format halfway through.
-            style = urlParams.get('style') === 'mcq' ? 'mcq' : 'flip';
-            const frontToAsk = { word: 'meaning', meaning: 'word', mixed: 'mixed' };
-            ask = urlParams.get('ask') || frontToAsk[urlParams.get('front') || 'word'] || 'meaning';
-            if (!['meaning', 'word', 'mixed'].includes(ask)) ask = 'meaning';
-
-            if (isCustomMode) {
-                document.getElementById('navReturnHomeBtn').textContent = 'Custom Sets';
-                document.getElementById('navReturnHomeBtn').href = 'customsets.html';
-            }
-
-            let customSetInfo = null;
-            try {
-                if (isCustomMode) {
-                    await dataManager.loadAllQuestionData();
-                    customSetInfo = customSetManager.getSet(customSetId);
-                } else {
-                    await dataManager.loadQuestionDataByLevel(selectedLevel);
-                }
-            } catch (err) {
-                console.error('Failed to load question data', err);
-                showEmptyState('Could not load the question data.', '../index.html', 'Return Home');
-                return;
-            }
-
-            const requestedLength = parseInt(urlParams.get('length')) || 20;
-
-            if (isCustomMode) {
-                document.getElementById('page-title').textContent =
-                    customSetInfo ? customSetInfo.name : 'Custom Deck';
-                document.getElementById('customSetBanner').style.display = 'block';
-
-                if (!customSetInfo || customSetInfo.words.length === 0) {
-                    totalEl.textContent = '0';
-                    showEmptyState('This custom set has no words yet.', 'customsets.html', 'Manage Custom Sets');
-                    return;
-                }
-                // Honour ?length= in custom mode too: a 100-word set should not silently become
-                // the whole deck when the caller asked for a shorter run.
-                const customLength = parseInt(urlParams.get('length')) || 0;
-                const ordered = shuffleArray(customSetInfo.words
-                    .map(w => questionData.find(q => q.word === w))
-                    .filter(Boolean));
-                baseDeck = customLength > 0 ? ordered.slice(0, customLength) : ordered;
-            } else {
-                const difficulty = urlParams.get('difficulty') || 'any';
-                let selectedCategories = urlParams.getAll('category');
-                if (selectedCategories.length === 0) {
-                    selectedCategories = ['verb', 'noun', 'adjective'];
-                }
-
-                // Difficulty buckets are exclusive now (hard = irregular reading), so a chip
-                // selects exactly its bucket; 'any' (the default) keeps everything.
-                const allowedDifficulties = ['easy', 'medium', 'hard'].includes(difficulty)
-                    ? [difficulty]
-                    : ['easy', 'medium', 'hard'];
-
-                let quizDeck = questionData.filter(k =>
-                    k.level === selectedLevel &&
-                    selectedCategories.includes(k.category) &&
-                    allowedDifficulties.includes(k.difficulty)
-                );
-                // No silent fallback: if these filters match nothing, say so via showEmptyState
-                // instead of quietly widening the deck behind the user's back.
-
-                // Priority scheduling from srs.js: due reviews first (most overdue first), then
-                // unseen words, then not-yet-due ones. New words are deliberately not capped.
-                baseDeck = SRS.buildDeck(tracker.data, quizDeck, Math.min(requestedLength, quizDeck.length));
-            }
-
-            if (baseDeck.length === 0) {
-                showEmptyState('No words match your selection.', '../index.html', 'Return Home');
-                return;
-            }
-
-            // Distractor pool preparation
-            const seenMeanings = new Set();
-            const seenWords = new Set();
-            questionData.forEach(q => {
-                const m = truncate(q.meaning, 60);
-                if (m && !seenMeanings.has(m)) {
-                    seenMeanings.add(m);
-                    meaningPool.push({ text: m, level: q.level, category: q.category });
-                }
-                if (q.word && !seenWords.has(q.word)) {
-                    seenWords.add(q.word);
-                    wordPool.push({ text: q.word, level: q.level, category: q.category });
-                }
-            });
-
-            if (style === 'flip') {
-                setupFlipDeck();
-                renderFlipCard();
-            } else {
-                setupMcqDeck();
-                renderQuestion();
-            }
-        })();
-    </script>
-</body>
-
-</html>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanji Quiz - Flashcards</title>
+    <meta name="description" content="Minimalist flashcard and multiple choice practice for Japanese kanji and vocabulary.">
+
+    <style>
+        :root {
+            --bg-sepia: #f9f6f0;
+            --surface-sepia: #fdfbf7;
+            --surface-card: #ffffff;
+            --text-sepia: #4a3f35;
+            --text-light: #796c60;
+            --border-sepia: #dcd3c6;
+            --border-light: #ece5da;
+            --accent: #b25d38;
+            --accent-soft: rgba(178, 93, 56, 0.08);
+            --success: #5b7a5b;
+            --success-soft: rgba(91, 122, 91, 0.12);
+            --error: #b25d38;
+            --error-soft: rgba(178, 93, 56, 0.12);
+            --font-jp: "Hiragino Mincho ProN", "Hiragino Mincho Pro", "Yu Mincho", "MS PMincho", serif;
+            --font-system: -apple-system, BlinkMacSystemFont, "San Francisco", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            --shadow-subtle: 0 4px 16px rgba(74, 63, 53, 0.06);
+            --shadow-card: 0 8px 24px rgba(74, 63, 53, 0.08);
+            /* Shared by the MCQ question and answered-word faces so they cannot drift. */
+            --front-word-size: clamp(3.2rem, 12vw, 5.4rem);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-system);
+            -webkit-font-smoothing: antialiased;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            background-color: var(--bg-sepia);
+            color: var(--text-sepia);
+            padding: 32px 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 760px;
+        }
+
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 24px;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+
+        .header-title-group {
+            display: flex;
+            align-items: baseline;
+            gap: 14px;
+        }
+
+        h1 {
+            font-family: var(--font-jp);
+            font-size: 2.2rem;
+            font-weight: 400;
+            letter-spacing: -0.01em;
+            color: var(--text-sepia);
+        }
+
+        .score-board {
+            font-size: 1.05rem;
+            color: var(--text-light);
+            font-weight: 500;
+        }
+
+        /* Mode & Config Controls */
+        .progress-line {
+            text-align: center;
+            font-size: 0.86rem;
+            color: var(--text-light);
+            margin-bottom: 16px;
+            letter-spacing: 0.03em;
+        }
+
+        .custom-set-banner {
+            display: none;
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--accent);
+            background: var(--accent-soft);
+            border: 1px solid rgba(178, 93, 56, 0.25);
+            border-radius: 8px;
+            padding: 8px 16px;
+            margin: -10px auto 20px;
+            max-width: fit-content;
+        }
+
+        /* --- Flashcard Stage --- */
+        .card-stage {
+            width: 100%;
+        }
+
+        /* Standard Flashcard Container */
+        .flashcard {
+            position: relative;
+            width: 100%;
+            min-height: 220px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            background: var(--surface-sepia);
+            border: 1px solid var(--border-sepia);
+            border-radius: 16px;
+            padding: 36px 30px;
+            box-shadow: var(--shadow-card);
+            transition: border-color 0.2s;
+        }
+
+        /* Keep a stable typical footprint, while allowing unusually long answers to grow. */
+        .flashcard.mcq-mode {
+            min-height: 186px;
+            padding: 0 28px;
+        }
+
+        /* Flip 3D Mode */
+        .flashcard.flip-mode {
+            perspective: 1400px;
+            background: none;
+            border: none;
+            box-shadow: none;
+            padding: 0;
+            min-height: 380px;
+            display: block;
+            transform-style: preserve-3d;
+            transition: transform 0.5s cubic-bezier(0.4, 0.2, 0.2, 1);
+            cursor: pointer;
+        }
+
+        .flashcard.flip-mode.snap {
+            /* Reset the card without animating, or the next answer can flash through the back face. */
+            transition: none;
+        }
+
+        .flashcard.flip-mode.revealed {
+            transform: rotateY(180deg);
+            cursor: default;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                transition: none !important;
+                animation: none !important;
+                scroll-behavior: auto !important;
+            }
+        }
+
+        .face {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            background: var(--surface-sepia);
+            border: 1px solid var(--border-sepia);
+            border-radius: 16px;
+            padding: 36px 28px;
+            box-shadow: var(--shadow-card);
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+            overflow-y: auto;
+        }
+
+        .face-back {
+            transform: rotateY(180deg);
+            background: #fdfaf4;
+        }
+
+        .q-prompt {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            text-align: center;
+            letter-spacing: 0.02em;
+        }
+
+        .front-word {
+            font-family: var(--font-jp);
+            font-size: var(--front-word-size);
+            line-height: 1.15;
+            letter-spacing: 0.04em;
+            text-align: center;
+            color: var(--text-sepia);
+        }
+
+        .front-meaning {
+            font-size: 1.5rem;
+            line-height: 1.5;
+            text-align: center;
+            max-width: 34ch;
+            color: var(--text-sepia);
+            font-weight: 500;
+        }
+
+        .chip-row {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        #cardBody.mcq-answered {
+            width: 100%;
+            text-align: center;
+            animation: fadeIn 0.2s ease-out;
+        }
+
+        #cardBody.mcq-answered .verdict {
+            font-size: 1rem;
+            margin-bottom: 0;
+        }
+
+        #cardBody.mcq-answered .back-word {
+            font-size: var(--front-word-size);
+            line-height: 1;
+        }
+
+        #cardBody.mcq-answered .back-reading {
+            font-size: 1.1rem;
+            line-height: 1.1;
+            margin-top: 0;
+        }
+
+        #cardBody.mcq-answered .back-meaning {
+            font-size: 0.95rem;
+            line-height: 1.2;
+            margin-top: 0;
+        }
+
+        #cardBody.mcq-answered .answer-parts {
+            gap: 2px;
+            margin-top: 0;
+        }
+
+        #cardBody.mcq-answered .answer-parts .part {
+            padding: 0 6px;
+            font-size: 0.85rem;
+        }
+
+        #cardBody.mcq-answered .back-meta {
+            display: none;
+        }
+
+        .chip {
+            font-size: 0.74rem;
+            color: var(--text-light);
+            border: 1px solid var(--border-sepia);
+            border-radius: 999px;
+            padding: 3px 10px;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            font-weight: 500;
+        }
+
+        .hint-line {
+            font-size: 0.82rem;
+            color: var(--text-light);
+            opacity: 0.75;
+            text-align: center;
+            margin-top: 4px;
+        }
+
+        /* --- MCQ Options --- */
+        .options {
+            display: grid;
+            gap: 12px;
+            margin-top: 12px;
+            width: 100%;
+        }
+
+        .option {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            text-align: left;
+            padding: 11px 18px;
+            border: 1px solid var(--border-sepia);
+            border-radius: 10px;
+            background: var(--surface-sepia);
+            font-family: var(--font-system);
+            font-size: 1.05rem;
+            color: var(--text-sepia);
+            cursor: pointer;
+            transition: all 0.15s ease;
+            width: 100%;
+            box-shadow: var(--shadow-subtle);
+        }
+
+        .option:hover:not(.locked) {
+            background: rgba(255, 255, 255, 0.9);
+            border-color: var(--text-sepia);
+            transform: translateY(-1px);
+        }
+
+        .option .key {
+            flex: 0 0 28px;
+            width: 28px;
+            height: 28px;
+            display: grid;
+            place-items: center;
+            border: 1px solid var(--border-sepia);
+            border-radius: 6px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--text-light);
+            text-transform: uppercase;
+            background: rgba(0, 0, 0, 0.02);
+        }
+
+        .option.option-jp {
+            font-family: var(--font-jp);
+            font-size: 1.35rem;
+        }
+
+        .option.correct {
+            border-color: var(--success);
+            background: var(--success-soft);
+            color: var(--success);
+        }
+
+        .option.correct .key {
+            border-color: var(--success);
+            color: var(--success);
+            background: rgba(91, 122, 91, 0.15);
+        }
+
+        .option.wrong {
+            border-color: var(--error);
+            background: var(--error-soft);
+            color: var(--error);
+        }
+
+        .option.wrong .key {
+            border-color: var(--error);
+            color: var(--error);
+            background: rgba(178, 93, 56, 0.15);
+        }
+
+        .option.dimmed {
+            opacity: 0.45;
+            border-color: var(--border-light);
+            background: rgba(220, 211, 198, 0.18);
+            box-shadow: none;
+        }
+
+        .option.dimmed:hover {
+            border-color: var(--border-light);
+            background: rgba(220, 211, 198, 0.18);
+            transform: none;
+        }
+
+        .option.locked {
+            cursor: default;
+        }
+
+        /* --- Answer Detail View --- */
+        .detail {
+            display: none;
+            margin-top: 20px;
+            padding-top: 18px;
+            border-top: 1px solid var(--border-sepia);
+            width: 100%;
+            text-align: center;
+        }
+
+        .detail.show {
+            display: block;
+            animation: fadeIn 0.2s ease-out;
+        }
+
+        .back-word {
+            font-family: var(--font-jp);
+            font-size: clamp(2.4rem, 8vw, 3.6rem);
+            line-height: 1.2;
+            color: var(--text-sepia);
+        }
+
+        .back-reading {
+            font-family: var(--font-jp);
+            font-size: 1.45rem;
+            color: var(--accent);
+            margin-top: 4px;
+        }
+
+        .back-meaning {
+            font-size: 1.15rem;
+            line-height: 1.5;
+            margin-top: 10px;
+            max-width: 40ch;
+            margin-left: auto;
+            margin-right: auto;
+            color: var(--text-sepia);
+        }
+
+        .back-meta {
+            font-size: 0.85rem;
+            color: var(--text-light);
+            margin-top: 12px;
+        }
+
+        .answer-parts {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            justify-content: center;
+            margin-top: 12px;
+        }
+
+        .answer-parts .part {
+            border: 1px solid var(--border-sepia);
+            border-radius: 8px;
+            padding: 5px 12px;
+            font-family: var(--font-jp);
+            font-size: 1.05rem;
+            background: rgba(0, 0, 0, 0.02);
+            color: var(--text-sepia);
+        }
+
+        .answer-parts .part span {
+            font-size: 0.82rem;
+            color: var(--text-light);
+            font-family: var(--font-system);
+            margin-left: 4px;
+        }
+
+        .verdict {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+
+        .verdict.right {
+            color: var(--success);
+        }
+
+        .verdict.wrong {
+            color: var(--error);
+        }
+
+        /* --- Actions / Buttons --- */
+        .grade-row {
+            display: none;
+            gap: 14px;
+            margin-top: 12px;
+        }
+
+        .grade-row.show {
+            display: flex;
+        }
+
+        .grade-row#nextRow.mcq-mode.show {
+            width: 100%;
+        }
+
+
+        .grade-row .btn {
+            flex: 1;
+            padding: 15px;
+            font-size: 1rem;
+        }
+
+        .key-hints {
+            text-align: center;
+            font-size: 0.78rem;
+            color: var(--text-light);
+            opacity: 0.8;
+            margin-top: 16px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 10px 20px;
+            border: 1px solid var(--border-sepia);
+            border-radius: 8px;
+            color: var(--text-sepia);
+            background: transparent;
+            text-decoration: none;
+            font-family: var(--font-system);
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: all 0.2s ease;
+            text-align: center;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: rgba(0, 0, 0, 0.03);
+            border-color: var(--text-sepia);
+        }
+
+        .btn.primary {
+            background: var(--text-sepia);
+            color: var(--bg-sepia);
+            border-color: var(--text-sepia);
+        }
+
+        .btn.primary:hover {
+            background: var(--accent);
+            border-color: var(--accent);
+        }
+
+        .btn.success {
+            background: var(--success);
+            color: #ffffff;
+            border-color: var(--success);
+        }
+
+        .btn.success:hover {
+            background: #4d684d;
+            border-color: #4d684d;
+        }
+
+        .btn.danger {
+            color: var(--error);
+            border-color: rgba(178, 93, 56, 0.4);
+            background: rgba(178, 93, 56, 0.05);
+        }
+
+        .btn.danger:hover {
+            background: var(--error);
+            color: #ffffff;
+            border-color: var(--error);
+        }
+
+        .btn.small {
+            padding: 6px 14px;
+            font-size: 0.85rem;
+        }
+
+        /* Summary View */
+        .feedback {
+            margin-top: 24px;
+            text-align: center;
+            display: none;
+        }
+
+        .feedback.show {
+            display: block;
+            animation: fadeIn 0.3s ease-out;
+        }
+
+        .summary-list {
+            max-height: 280px;
+            overflow-y: auto;
+            text-align: left;
+            margin: 24px 0;
+            border-top: 1px solid var(--border-sepia);
+            border-bottom: 1px solid var(--border-sepia);
+            padding: 12px 0;
+        }
+
+        .summary-item {
+            margin-bottom: 8px;
+            padding: 10px 14px;
+            background: var(--surface-sepia);
+            border-radius: 8px;
+            border-left: 4px solid var(--border-sepia);
+        }
+
+        .summary-item.got {
+            border-left-color: var(--success);
+        }
+
+        .summary-item.missed {
+            border-left-color: var(--error);
+        }
+
+        .summary-word {
+            font-family: var(--font-jp);
+            font-size: 1.25rem;
+        }
+
+        .summary-meta {
+            font-size: 0.85rem;
+            color: var(--text-light);
+            margin-top: 2px;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="header-title-group">
+                <h1 id="page-title">Flashcards</h1>
+            </div>
+            <div style="display: flex; align-items: center; gap: 14px;">
+                <div class="score-board"><span id="known">0</span> / <span id="total-questions">0</span> correct</div>
+                <a href="../index.html" class="btn small" id="navReturnHomeBtn" onclick="return confirm('Leave this session? Cards you have already answered are saved.')">Return Home</a>
+            </div>
+        </header>
+
+        <div id="customSetBanner" class="custom-set-banner">
+            Custom set practice &mdash; results are not recorded to your SRS stats
+        </div>
+
+        <div class="progress-line" id="progressLine"></div>
+
+        <main class="card-stage" id="cardStage">
+            <div class="flashcard" id="flashcard">
+                <div id="cardBody"></div>
+                <div class="detail" id="detail"></div>
+            </div>
+
+            <div class="options" id="options"></div>
+        </main>
+
+        <div class="grade-row" id="gradeRow">
+            <button type="button" class="btn danger" id="missedBtn">✕ Missed (1)</button>
+            <button type="button" class="btn success" id="gotItBtn">✓ Got it (2)</button>
+        </div>
+
+        <div class="grade-row" id="nextRow">
+            <button type="button" class="btn primary" id="nextBtn">Next question &rarr;</button>
+        </div>
+
+        <div class="key-hints" id="keyHints"></div>
+
+        <div id="feedback" class="feedback"></div>
+    </div>
+
+    <script src="storage.js?v=9a54f7d7"></script>
+    <script src="KanjiBank.js?v=fae75533"></script>
+    <script src="srs.js?v=937c8648"></script>
+    <script src="dataManager.js?v=2dbd1509"></script>
+    <script src="customSetManager.js?v=c2ab8a1b"></script>
+    <script>
+        // KanjiTracker — and the whole scheduler — comes from srs.js.
+        const tracker = new KanjiTracker();
+
+        function shuffleArray(arr) {
+            const a = arr.slice();
+            for (let i = a.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [a[i], a[j]] = [a[j], a[i]];
+            }
+            return a;
+        }
+
+        function escapeHtml(str) {
+            const div = document.createElement('div');
+            div.textContent = str == null ? '' : str;
+            return div.innerHTML;
+        }
+
+        function fullReading(q) {
+            return q.parts ? q.parts.map(p => p.reading).join('') : '';
+        }
+
+        function truncate(str, n) {
+            str = String(str || '');
+            return str.length > n ? str.slice(0, n - 1).trimEnd() + '\u2026' : str;
+        }
+
+        const flashcard = document.getElementById('flashcard');
+        // Re-captured by setupMcqDeck() after it rebuilds the card markup: a reference taken
+        // here would point at a detached node and every write to it would silently vanish.
+        let cardBody = document.getElementById('cardBody');
+        let detail = document.getElementById('detail');
+        const optionsEl = document.getElementById('options');
+        const gradeRow = document.getElementById('gradeRow');
+        const nextRow = document.getElementById('nextRow');
+        const progressLine = document.getElementById('progressLine');
+        const knownEl = document.getElementById('known');
+        const totalEl = document.getElementById('total-questions');
+        const feedback = document.getElementById('feedback');
+        const keyHints = document.getElementById('keyHints');
+
+        const OPTION_KEYS = ['a', 'b', 'c', 'd'];
+
+        let style = 'flip';       // flip | mcq -- fixed for the session, chosen in the main menu
+        let ask = 'meaning';      // meaning (word -> meaning) | word (meaning -> word) | mixed
+        let faceFrontEl = null;
+        let faceBackEl = null;
+        let questions = [];
+        let sessionDeck = [];
+        let baseDeck = [];
+        let currentIndex = 0;
+        let revealed = false;
+        let answered = false;
+        let known = 0;
+        let sessionLog = [];
+        let isCustomMode = false;
+        let customSetId = null;
+        let currentDirection = 'word';
+        let finished = false;
+        let meaningPool = [];
+        let wordPool = [];
+
+        function showEmptyState(message, linkHref, linkText) {
+            optionsEl.innerHTML = '';
+            const target = faceFrontEl || cardBody;
+            target.innerHTML = '<div class="front-meaning">' + escapeHtml(message) + '</div>' +
+                '<a class="btn small primary" href="' + linkHref + '">' + escapeHtml(linkText) + '</a>';
+            gradeRow.classList.remove('show');
+            nextRow.classList.remove('show');
+            progressLine.textContent = '';
+            keyHints.textContent = '';
+        }
+
+        /* Distractor selection for Multiple Choice */
+        function pickDistractors(candidates, correctText, preferLevel, preferCategory) {
+            const seen = new Set([correctText]);
+            const tiers = [[], [], [], []];
+            candidates.forEach(item => {
+                if (seen.has(item.text)) return;
+                seen.add(item.text);
+                const sameLevel = item.level === preferLevel;
+                const sameCat = preferCategory ? item.category === preferCategory : false;
+                const tier = (sameLevel && sameCat) ? 0 : (sameLevel ? 1 : (sameCat ? 2 : 3));
+                tiers[tier].push(item.text);
+            });
+            const picks = [];
+            for (const tier of tiers) {
+                if (picks.length >= 3) break;
+                picks.push(...shuffleArray(tier).slice(0, 3 - picks.length));
+            }
+            return picks;
+        }
+
+        function buildQuestions(deck, count, types, mPool, wPool) {
+            const out = [];
+            for (let i = 0; out.length < count && i < count * 3 + 20; i++) {
+                const wordObj = deck[i % deck.length];
+                // Pair the direction with the word explicitly. `i % types.length` alone repeats
+                // a (word, direction) pair whenever deck.length is even: with 10 cards, i=0 and
+                // i=10 were the same word asked the same way.
+                const lap = Math.floor(i / deck.length);
+                const type = types.length === 1 ? types[0] : types[(lap + (i % deck.length)) % types.length];
+
+                let correctText, candidates, isJp;
+                if (type === 'meaning') {
+                    correctText = truncate(wordObj.meaning, 60);
+                    candidates = mPool;
+                    isJp = false;
+                } else {
+                    correctText = wordObj.word;
+                    candidates = wPool;
+                    isJp = true;
+                }
+                if (!correctText) continue;
+
+                const distractors = pickDistractors(candidates, correctText, wordObj.level, wordObj.category);
+                if (distractors.length < 3) continue;
+
+                out.push({
+                    wordObj,
+                    ask: type,
+                    isJp,
+                    options: shuffleArray(
+                        [{ text: correctText, correct: true }].concat(distractors.map(d => ({ text: d, correct: false })))
+                    ),
+                    answered: false,
+                    picked: null
+                });
+            }
+            return out;
+        }
+
+        function renderQuestion() {
+            if (currentIndex >= questions.length) {
+                finishSession();
+                return;
+            }
+            const q = questions[currentIndex];
+            const w = q.wordObj;
+            answered = false;
+            flashcard.classList.remove('revealed', 'flip-mode');
+            detail.classList.remove('show');
+            detail.innerHTML = '';
+            nextRow.classList.remove('show');
+            gradeRow.classList.remove('show');
+            feedback.className = 'feedback';
+            cardBody.style.display = 'block';
+            cardBody.classList.remove('mcq-answered');
+            flashcard.classList.remove('mcq-answered');
+
+            cardBody.innerHTML =
+                '<div class="q-prompt">' + (q.ask === 'meaning' ? 'What does this word mean?' : 'Which word matches this meaning?') + '</div>' +
+                (q.ask === 'meaning'
+                    ? '<div class="front-word">' + escapeHtml(w.word) + '</div>'
+                    : '<div class="front-meaning">' + escapeHtml(w.meaning) + '</div>') +
+                '<div class="chip-row"><span class="chip">' + escapeHtml(w.level) + '</span><span class="chip">' +
+                escapeHtml(w.category) + '</span></div>';
+
+            optionsEl.innerHTML = '';
+            q.options.forEach((opt, idx) => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'option' + (q.isJp ? ' option-jp' : '');
+                btn.innerHTML = '<span class="key">' + OPTION_KEYS[idx] + '</span><span>' + escapeHtml(opt.text) + '</span>';
+                btn.addEventListener('click', () => answerQuestion(idx));
+                optionsEl.appendChild(btn);
+            });
+
+            progressLine.textContent = (currentIndex + 1) + ' / ' + questions.length + '  ·  ' +
+                (q.ask === 'meaning' ? 'Kanji \u2192 Meaning' : 'Meaning \u2192 Kanji');
+            keyHints.innerHTML = 'a b c d answer &middot; &larr; skip';
+        }
+
+        function renderFlipCard() {
+            if (currentIndex >= sessionDeck.length) {
+                finishSession();
+                return;
+            }
+            const q = sessionDeck[currentIndex];
+            revealed = false;
+            answered = false;
+            flashcard.classList.add('flip-mode');
+            flashcard.classList.add('snap');
+            flashcard.classList.remove('revealed');
+            void flashcard.offsetWidth;
+            detail.classList.remove('show');
+            optionsEl.innerHTML = '';
+            nextRow.classList.remove('show');
+            gradeRow.classList.remove('show');
+
+            if (ask === 'word') {
+                currentDirection = 'meaning';
+            } else if (ask === 'mixed') {
+                currentDirection = currentIndex % 2 === 0 ? 'word' : 'meaning';
+            } else {
+                currentDirection = 'word';
+            }
+
+            const levelChip = '<span class="chip">' + escapeHtml(q.level) + '</span>' +
+                '<span class="chip">' + escapeHtml(q.category) + '</span>';
+
+            if (currentDirection === 'word') {
+                faceFrontEl.innerHTML =
+                    '<div class="front-word">' + escapeHtml(q.word) + '</div>' +
+                    '<div class="chip-row">' + levelChip + '</div>' +
+                    '<div class="hint-line">Tap card or press Space to reveal</div>';
+            } else {
+                faceFrontEl.innerHTML =
+                    '<div class="front-meaning">' + escapeHtml(q.meaning) + '</div>' +
+                    '<div class="chip-row">' + levelChip + '</div>' +
+                    '<div class="hint-line">Recall the Japanese word, then tap to check</div>';
+            }
+
+            faceBackEl.innerHTML = detailHtml(q, false);
+            requestAnimationFrame(() => flashcard.classList.remove('snap'));
+            progressLine.textContent = (currentIndex + 1) + ' / ' + sessionDeck.length +
+                (currentDirection === 'word' ? '  ·  Kanji \u2192 Reading + Meaning' : '  ·  Meaning \u2192 Kanji');
+            keyHints.innerHTML = 'Space to flip &middot; 1 Missed &middot; 2 Got it &middot; Space / &larr; skip once revealed';
+        }
+
+        // includeClue=false for the flip back face: the clue is a pre-answer hint and has no
+        // place on the revealed side of a card you are self-grading.
+        function detailHtml(w, includeClue, mcqMode) {
+            const showClue = includeClue !== false;
+            let visibleParts = w.parts || [];
+            if (mcqMode) {
+                const reading = fullReading(w);
+                visibleParts = visibleParts.length >= 2
+                    ? visibleParts
+                    : visibleParts.filter(p => p.kanji !== w.word || p.reading !== reading);
+            }
+            const partsHtml = visibleParts.map(p =>
+                '<span class="part">' + escapeHtml(p.kanji) + ' <span>' + escapeHtml(p.reading) + '</span></span>'
+            ).join('');
+            return '<div class="back-word">' + escapeHtml(w.word) + '</div>' +
+                '<div class="back-reading">' + escapeHtml(fullReading(w)) + '</div>' +
+                '<div class="back-meaning">' + escapeHtml(w.meaning) + '</div>' +
+                (partsHtml ? '<div class="answer-parts">' + partsHtml + '</div>' : '') +
+                '<div class="back-meta">' + (showClue && w.clue ? 'Clue: ' + escapeHtml(w.clue) + ' &middot; ' : '') +
+                escapeHtml(w.level) + ' ' + escapeHtml(w.category) + '</div>';
+        }
+
+        function answerQuestion(pickedIndex) {
+            if (answered || finished) return;
+            const q = questions[currentIndex];
+            if (pickedIndex == null || !q.options[pickedIndex]) return;
+
+            answered = true;
+            q.answered = true;
+            q.picked = pickedIndex;
+            const pickedCorrect = q.options[pickedIndex].correct;
+
+            Array.from(optionsEl.children).forEach((btn, idx) => {
+                btn.classList.add('locked');
+                if (q.options[idx].correct) btn.classList.add('correct');
+                else if (idx === pickedIndex) btn.classList.add('wrong');
+                else btn.classList.add('dimmed');
+            });
+
+            if (!isCustomMode) {
+                // Recognising the right option is weaker evidence than producing the answer, so it
+                // grades as 'weak': half the interval bump, no ease increase.
+                tracker.recordAttempt(q.wordObj.word, q.wordObj.level, q.wordObj.meaning, pickedCorrect, 'weak');
+            }
+            sessionLog.push({
+                word: q.wordObj.word,
+                answer: pickedCorrect ? 'correct' : 'wrong',
+                type: q.ask === 'meaning' ? 'word -> meaning' : 'meaning -> word'
+            });
+
+            if (pickedCorrect) {
+                known++;
+                knownEl.textContent = known;
+            }
+
+            detail.classList.remove('show');
+            detail.innerHTML = '';
+
+            let verdictHtml = '<div class="verdict ' + (pickedCorrect ? 'right' : 'wrong') + '">' +
+                (pickedCorrect ? '✓ Correct' : '✕ Not quite') + '</div>';
+            cardBody.classList.remove('mcq-answered');
+            void cardBody.offsetWidth;
+            cardBody.innerHTML = verdictHtml + detailHtml(q.wordObj, true, true);
+            cardBody.classList.add('mcq-answered');
+
+            nextRow.classList.add('show');
+            keyHints.innerHTML = 'Space / Enter next';
+            document.getElementById('nextBtn').focus({ preventScroll: true });
+            window.scrollTo(0, 0);
+        }
+
+        function reveal() {
+            if (revealed || finished || style !== 'flip') return;
+            revealed = true;
+            flashcard.classList.add('revealed');
+            gradeRow.classList.add('show');
+            keyHints.innerHTML = '1 Missed &middot; 2 Got it &middot; Space / &larr; skip';
+        }
+
+        function grade(isCorrect) {
+            if (!revealed || finished || style !== 'flip') return;
+            const q = sessionDeck[currentIndex];
+
+            if (!isCustomMode) {
+                // A self-graded "Got it" is not proof of recall, so it grades as 'weak' (slower
+                // interval growth, no ease increase). "Missed" is still a full lapse.
+                tracker.recordAttempt(q.word, q.level, q.meaning, isCorrect, 'weak');
+            }
+            sessionLog.push({ word: q.word, answer: isCorrect ? 'got-it' : 'missed', type: 'flip' });
+
+            if (isCorrect) {
+                known++;
+                knownEl.textContent = known;
+            }
+            nextQuestion();
+        }
+
+        function nextQuestion() {
+            gradeRow.classList.remove('show');
+            nextRow.classList.remove('show');
+            currentIndex++;
+            if (style === 'flip') renderFlipCard();
+            else renderQuestion();
+        }
+
+        function skip() {
+            if (finished) return;
+            if (style === 'flip') {
+                const q = sessionDeck[currentIndex];
+                if (q) sessionLog.push({ word: q.word, answer: 'skipped', type: 'flip' });
+            } else {
+                const q = questions[currentIndex];
+                if (q) sessionLog.push({
+                    word: q.wordObj.word,
+                    answer: 'skipped',
+                    type: q.ask === 'meaning' ? 'word -> meaning' : 'meaning -> word'
+                });
+            }
+            nextQuestion();
+        }
+
+        function finishSession() {
+            finished = true;
+            optionsEl.innerHTML = '';
+            cardBody.style.display = 'none';
+            detail.style.display = 'none';
+            flashcard.style.display = 'none';
+            gradeRow.classList.remove('show');
+            nextRow.classList.remove('show');
+            progressLine.textContent = '';
+            keyHints.style.display = 'none';
+            feedback.className = 'feedback show';
+
+            const totalQ = style === 'flip' ? sessionDeck.length : questions.length;
+            const skippedCount = sessionLog.filter(i => i.answer === 'skipped').length;
+
+            let html = '<h2 style="font-family:var(--font-jp);font-size:2rem;font-weight:400;margin-bottom:8px;">Session Complete</h2>';
+            html += '<p style="margin: 12px 0; font-size: 1.15rem;">Remembered: <strong>' + known + ' / ' + totalQ + '</strong>' +
+                (skippedCount ? '<span style="color: var(--text-light); font-size: 0.9rem;"> &middot; ' + skippedCount + ' skipped</span>' : '') +
+                '</p>';
+            if (isCustomMode) {
+                html += '<p style="margin: -4px 0 16px; font-size: 0.85rem; color: var(--text-light);">Custom set practice &mdash; not counted toward SRS stats.</p>';
+            }
+
+            html += '<div class="summary-list">';
+            sessionLog.forEach(item => {
+                const wasCorrect = item.answer === 'correct' || item.answer === 'got-it';
+                const wasSkipped = item.answer === 'skipped';
+                const wordObj = questionData.find(q => q.word === item.word);
+                const reading = wordObj ? fullReading(wordObj) : '';
+                const meaning = wordObj ? wordObj.meaning : '';
+                html += '<div class="summary-item ' + (wasCorrect ? 'got' : (wasSkipped ? '' : 'missed')) + '">' +
+                    '<div class="summary-word">' + escapeHtml(item.word) +
+                    ' <span class="summary-meta">(' + escapeHtml(meaning) + ')</span></div>' +
+                    '<div class="summary-meta">' + (wasCorrect ? '✓' : (wasSkipped ? '&mdash;' : '✕')) + ' ' +
+                    escapeHtml(reading) + '</div>' +
+                    '</div>';
+            });
+            html += '</div>';
+
+            // Session log — only for non-custom runs. Nothing reads it back, so keep it bounded
+            // and never let a quota error take down the summary screen.
+            if (!isCustomMode) {
+                try {
+                    const existingResult = StorageUtils.parse('kanji_session_logs', []);
+                    const existingSessions = Array.isArray(existingResult.value) ? existingResult.value : [];
+                    existingSessions.push({
+                        level: (new URLSearchParams(window.location.search).get('level') || 'N5'),
+                        date: new Date().toISOString(),
+                        questions: sessionLog
+                    });
+                    if (existingSessions.length > 50) {
+                        existingSessions.splice(0, existingSessions.length - 50);
+                    }
+                    localStorage.setItem('kanji_session_logs', JSON.stringify(existingSessions));
+                } catch (err) {
+                    console.warn('Could not save session log', err);
+                }
+            }
+
+            const homeHref = isCustomMode ? 'customsets.html' : '../index.html';
+            const homeText = isCustomMode ? 'Back to Custom Sets' : 'Return Home';
+
+            html += '<div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">' +
+                '<a href="' + homeHref + '" class="btn" style="flex:1; min-width:140px;">' + homeText + '</a>' +
+                '<button type="button" class="btn primary" onclick="location.reload()" style="flex:1; min-width:140px;">Practice Again</button>' +
+                (isCustomMode ? '' : '<a href="stats.html" class="btn" style="flex:1; min-width:140px;">View Stats</a>') +
+                '</div>';
+
+            feedback.innerHTML = html;
+        }
+
+        function setupFlipDeck() {
+            flashcard.classList.add('flip-mode');
+            flashcard.innerHTML = '<div class="face face-front" id="faceFront"></div>' +
+                '<div class="face face-back" id="faceBack"></div>';
+            faceFrontEl = document.getElementById('faceFront');
+            faceBackEl = document.getElementById('faceBack');
+            sessionDeck = baseDeck;
+            totalEl.textContent = sessionDeck.length;
+        }
+
+        function setupMcqDeck() {
+            flashcard.classList.remove('flip-mode');
+            flashcard.classList.add('mcq-mode');
+            nextRow.classList.add('mcq-mode');
+            flashcard.innerHTML = '<div id="cardBody"></div><div class="detail" id="detail"></div>';
+            cardBody = document.getElementById('cardBody');
+            detail = document.getElementById('detail');
+            const types = ask === 'mixed' ? ['meaning', 'word'] : [ask];
+            const cap = baseDeck.length * types.length;
+            const requestedLength = parseInt(new URLSearchParams(window.location.search).get('length')) || 20;
+            const questionCount = Math.max(1, Math.min(requestedLength, cap));
+            questions = buildQuestions(baseDeck, questionCount, types, meaningPool, wordPool);
+            totalEl.textContent = questions.length;
+        }
+
+        flashcard.addEventListener('click', () => {
+            if (style === 'flip') reveal();
+        });
+        document.getElementById('missedBtn').addEventListener('click', () => grade(false));
+        document.getElementById('gotItBtn').addEventListener('click', () => grade(true));
+        document.getElementById('nextBtn').addEventListener('click', nextQuestion);
+
+        document.addEventListener('keydown', (e) => {
+            if (finished) return;
+            const k = e.key.toLowerCase();
+
+            if (style === 'mcq') {
+                const q = questions[currentIndex];
+                const optionCount = q ? q.options.length : 0;
+                let idx = OPTION_KEYS.indexOf(k);
+                if (idx < 0) idx = ['1', '2', '3', '4'].indexOf(k);
+                if (idx >= 0 && idx < optionCount) {
+                    e.preventDefault();
+                    answerQuestion(idx);
+                    return;
+                }
+                if (e.key === ' ' || e.key === 'Enter') {
+                    e.preventDefault();
+                    if (answered) nextQuestion();
+                    return;
+                }
+                if (e.key === 'ArrowLeft' || k === 's') {
+                    if (!answered) { e.preventDefault(); skip(); }
+                    return;
+                }
+            } else {
+                if (e.key === ' ' || e.key === 'Enter') {
+                    e.preventDefault();
+                    // Before: this called nextQuestion() on a revealed card, so the card
+                    // vanished without being graded OR logged -- it still counted toward the
+                    // total but never appeared in the summary. Now it is an explicit skip.
+                    if (!revealed) reveal();
+                    else skip();
+                    return;
+                }
+                if (e.key === 'ArrowLeft' || k === 's') {
+                    e.preventDefault();
+                    skip();
+                    return;
+                }
+                if (k === '1') { grade(false); return; }
+                if (k === '2') { grade(true); return; }
+            }
+
+            if (e.key === 'Escape') {
+                if (confirm('Leave this session? Cards you have already answered are saved.')) {
+                    window.location.href = isCustomMode ? 'customsets.html' : '../index.html';
+                }
+            }
+        });
+
+        /* ---------- boot ---------- */
+        (async function init() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const selectedLevel = urlParams.get('level') || 'N5';
+            customSetId = urlParams.get('customSet');
+            isCustomMode = !!customSetId;
+            // Style and direction come from the main menu and are fixed for the session --
+            // there is no in-page switch, so a deck cannot change format halfway through.
+            style = urlParams.get('style') === 'mcq' ? 'mcq' : 'flip';
+            const frontToAsk = { word: 'meaning', meaning: 'word', mixed: 'mixed' };
+            ask = urlParams.get('ask') || frontToAsk[urlParams.get('front') || 'word'] || 'meaning';
+            if (!['meaning', 'word', 'mixed'].includes(ask)) ask = 'meaning';
+
+            if (isCustomMode) {
+                document.getElementById('navReturnHomeBtn').textContent = 'Custom Sets';
+                document.getElementById('navReturnHomeBtn').href = 'customsets.html';
+            }
+
+            let customSetInfo = null;
+            try {
+                if (isCustomMode) {
+                    await dataManager.loadAllQuestionData();
+                    customSetInfo = customSetManager.getSet(customSetId);
+                } else {
+                    await dataManager.loadQuestionDataByLevel(selectedLevel);
+                }
+            } catch (err) {
+                console.error('Failed to load question data', err);
+                showEmptyState('Could not load the question data.', '../index.html', 'Return Home');
+                return;
+            }
+
+            const requestedLength = parseInt(urlParams.get('length')) || 20;
+
+            if (isCustomMode) {
+                document.getElementById('page-title').textContent =
+                    customSetInfo ? customSetInfo.name : 'Custom Deck';
+                document.getElementById('customSetBanner').style.display = 'block';
+
+                if (!customSetInfo || customSetInfo.words.length === 0) {
+                    totalEl.textContent = '0';
+                    showEmptyState('This custom set has no words yet.', 'customsets.html', 'Manage Custom Sets');
+                    return;
+                }
+                // Honour ?length= in custom mode too: a 100-word set should not silently become
+                // the whole deck when the caller asked for a shorter run.
+                const customLength = parseInt(urlParams.get('length')) || 0;
+                const ordered = shuffleArray(customSetInfo.words
+                    .map(w => questionData.find(q => q.word === w))
+                    .filter(Boolean));
+                baseDeck = customLength > 0 ? ordered.slice(0, customLength) : ordered;
+            } else {
+                const difficulty = urlParams.get('difficulty') || 'any';
+                let selectedCategories = urlParams.getAll('category');
+                if (selectedCategories.length === 0) {
+                    selectedCategories = ['verb', 'noun', 'adjective'];
+                }
+
+                // Difficulty buckets are exclusive now (hard = irregular reading), so a chip
+                // selects exactly its bucket; 'any' (the default) keeps everything.
+                const allowedDifficulties = ['easy', 'medium', 'hard'].includes(difficulty)
+                    ? [difficulty]
+                    : ['easy', 'medium', 'hard'];
+
+                let quizDeck = questionData.filter(k =>
+                    k.level === selectedLevel &&
+                    selectedCategories.includes(k.category) &&
+                    allowedDifficulties.includes(k.difficulty)
+                );
+                // No silent fallback: if these filters match nothing, say so via showEmptyState
+                // instead of quietly widening the deck behind the user's back.
+
+                // Priority scheduling from srs.js: due reviews first (most overdue first), then
+                // unseen words, then not-yet-due ones. New words are deliberately not capped.
+                baseDeck = SRS.buildDeck(tracker.data, quizDeck, Math.min(requestedLength, quizDeck.length));
+            }
+
+            if (baseDeck.length === 0) {
+                showEmptyState('No words match your selection.', '../index.html', 'Return Home');
+                return;
+            }
+
+            // Distractor pool preparation
+            const seenMeanings = new Set();
+            const seenWords = new Set();
+            questionData.forEach(q => {
+                const m = truncate(q.meaning, 60);
+                if (m && !seenMeanings.has(m)) {
+                    seenMeanings.add(m);
+                    meaningPool.push({ text: m, level: q.level, category: q.category });
+                }
+                if (q.word && !seenWords.has(q.word)) {
+                    seenWords.add(q.word);
+                    wordPool.push({ text: q.word, level: q.level, category: q.category });
+                }
+            });
+
+            if (style === 'flip') {
+                setupFlipDeck();
+                renderFlipCard();
+            } else {
+                setupMcqDeck();
+                renderQuestion();
+            }
+        })();
+    </script>
+</body>
+
+</html>

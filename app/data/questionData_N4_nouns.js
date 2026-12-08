@@ -1412,8 +1412,7 @@ window.questionData_N4_nouns = [
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
-      "じしん",
-      "ない"
+      "じしん"
     ]
   },
   {
@@ -3257,8 +3256,7 @@ window.questionData_N4_nouns = [
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
-      "ゆ",
-      "タン"
+      "ゆ"
     ]
   },
   {

@@ -977,8 +977,7 @@ window.questionData_N3_adjectives = [
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
-      "へいわ",
-      "ピンフ"
+      "へいわ"
     ]
   },
   {
@@ -1964,7 +1963,6 @@ window.questionData_N3_adjectives = [
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "じき",
-      "あたい",
       "じか"
     ]
   },

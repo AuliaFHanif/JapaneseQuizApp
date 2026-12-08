@@ -330,6 +330,79 @@ for (const name of dataNames) {
 check('emitted clues match KANJIDIC2 ON/KUN types for unambiguous entries', clueContradictions.length === 0,
     clueContradictions.length ? clueContradictions.join('; ') : `${clueVerified} entries verified`);
 
+// 7: removals-only reading cleanup: keep named legitimate readings and remove named junk
+const removalKeep = {
+    '古': ['いにしえ'], '天皇': ['てんのう'], '染みる': ['しみる'],
+    '惚ける': ['ぼける', 'ほうける'], '居る': ['おる'], '忙しい': ['せわしい'],
+    '背': ['そびら'], '侍': ['さぶらい'], '永久': ['とわ'], '山': ['むれ'],
+    '別': ['わけ'], '女': ['おみな'],
+    'ジェット機': ['ジェットき'], 'ローマ字': ['ローマじ'], '消しゴム': ['けしゴム']
+};
+const removalForbidden = {
+    '七': ['チー'], '九': ['チュー'], '主体': ['チュチェ'], '河': ['ホー'],
+    '札': ['さね'], '直': ['あたい'], '地震': ['ない'], '二': ['いっち']
+};
+const readingArrayEntries = new Map();
+for (const name of dataNames) {
+    const text = fs.readFileSync(path.join(app, 'data', name), 'utf8');
+    const arrayText = text.match(/\[\s*\{.*\}\s*\]/s);
+    if (!arrayText) continue;
+    let entries;
+    try { entries = JSON.parse(arrayText[0]); } catch (_) { continue; }
+    for (const entry of entries) readingArrayEntries.set(entry.word, entry);
+}
+function characterReadingMatch(reading, character) {
+    const normalized = normalizeReading(reading);
+    for (const kind of ['ON', 'KUN']) {
+        for (const raw of (kanjiReadings.get(character)?.[kind] || [])) {
+            const options = [normalizeReading(raw)];
+            if (kind === 'KUN' && raw.includes('.')) {
+                const [before, after] = raw.split('.', 2);
+                options.push(normalizeReading(before), normalizeReading(after));
+            }
+            for (const option of new Set(options.filter(Boolean))) {
+                if (normalized === option) return true;
+                if (option.length >= 2 && (normalized.startsWith(option) || normalized.endsWith(option))) return true;
+            }
+        }
+    }
+    return false;
+}
+function wordReadingMatch(word, reading) {
+    for (const character of new Set([...word].filter(ch => /^[\u3400-\u4dbf\u4e00-\u9fff]$/.test(ch)))) {
+        if (characterReadingMatch(reading, character)) return true;
+    }
+    return false;
+}
+function katakanaSequences(text) {
+    return text.match(/[\u30A1-\u30FFー]+/g) || [];
+}
+function katakanaOriginatesFromWord(word, reading) {
+    const wordSequences = katakanaSequences(word);
+    return katakanaSequences(reading).some(sequence =>
+        wordSequences.some(wordSequence => wordSequence.includes(sequence)));
+}
+const removalFailures = [];
+for (const [word, entry] of readingArrayEntries) {
+    for (const reading of (entry.readings || [])) {
+        if (/[\u30A1-\u30FFー]/.test(reading)
+                && !wordReadingMatch(word, reading)
+                && !katakanaOriginatesFromWord(word, reading)) {
+            removalFailures.push(`${word} keeps foreign katakana ${reading}`);
+        }
+    }
+}
+for (const [word, readings] of Object.entries(removalKeep)) {
+    const actual = readingArrayEntries.get(word)?.readings || [];
+    for (const reading of readings) if (!actual.includes(reading)) removalFailures.push(`${word} missing ${reading}`);
+}
+for (const [word, readings] of Object.entries(removalForbidden)) {
+    const actual = readingArrayEntries.get(word)?.readings || [];
+    for (const reading of readings) if (actual.includes(reading)) removalFailures.push(`${word} keeps ${reading}`);
+}
+check('removals-only reading guard keeps legitimate variants and removes foreign/cross leaks',
+    removalFailures.length === 0, removalFailures.length ? removalFailures.join('; ') : 'named keep/remove cases verified');
+
 // 7: app/data is JS-only; mail-safe copies belong in mail-copies/
 const dataTxt = fs.readdirSync(path.join(app, 'data')).filter(name => name.endsWith('.txt'));
 check('app/data contains no .txt files', dataTxt.length === 0,

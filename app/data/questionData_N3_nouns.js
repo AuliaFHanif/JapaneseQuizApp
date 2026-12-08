@@ -2528,8 +2528,7 @@ window.questionData_N3_nouns = [
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "もと",
-      "げん",
-      "ユアン"
+      "げん"
     ]
   },
   {
@@ -4871,8 +4870,7 @@ window.questionData_N3_nouns = [
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "し",
-      "よん",
-      "スー"
+      "よん"
     ]
   },
   {
@@ -6422,8 +6420,7 @@ window.questionData_N3_nouns = [
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
-      "かんりょう",
-      "ワンラ"
+      "かんりょう"
     ]
   },
   {
@@ -11804,7 +11801,6 @@ window.questionData_N3_nouns = [
     "difficulty": "hard",
     "clue": "Special or Irregular reading",
     "readings": [
-      "ホー",
       "かわ"
     ]
   },

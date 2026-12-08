@@ -373,8 +373,7 @@ window.questionData_N5_nouns = [
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
-      "しち",
-      "チー"
+      "しち"
     ]
   },
   {
@@ -546,8 +545,7 @@ window.questionData_N5_nouns = [
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
-      "きゅう",
-      "チュー"
+      "きゅう"
     ]
   },
   {
@@ -598,9 +596,7 @@ window.questionData_N5_nouns = [
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
-      "に",
-      "アル",
-      "リャン"
+      "に"
     ]
   },
   {
@@ -703,8 +699,7 @@ window.questionData_N5_nouns = [
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
-      "ご",
-      "ウー"
+      "ご"
     ]
   },
   {
@@ -1140,8 +1135,7 @@ window.questionData_N5_nouns = [
     "clue": "Onyomi (Chinese reading)",
     "readings": [
       "せんせい",
-      "せんじょう",
-      "シーサン"
+      "せんじょう"
     ]
   },
   {
@@ -1209,8 +1203,7 @@ window.questionData_N5_nouns = [
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
-      "はち",
-      "パー"
+      "はち"
     ]
   },
   {
@@ -1295,8 +1288,7 @@ window.questionData_N5_nouns = [
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
-      "ろく",
-      "リュー"
+      "ろく"
     ]
   },
   {
@@ -1501,8 +1493,7 @@ window.questionData_N5_nouns = [
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
-      "きた",
-      "ペー"
+      "きた"
     ]
   },
   {
@@ -1553,8 +1544,7 @@ window.questionData_N5_nouns = [
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
-      "じゅう",
-      "シー"
+      "じゅう"
     ]
   },
   {
@@ -3329,8 +3319,7 @@ window.questionData_N5_nouns = [
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ひがし",
-      "あずま",
-      "トン"
+      "あずま"
     ]
   },
   {
@@ -4544,8 +4533,7 @@ window.questionData_N5_nouns = [
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "にし",
-      "せい",
-      "シャー"
+      "せい"
     ]
   },
   {

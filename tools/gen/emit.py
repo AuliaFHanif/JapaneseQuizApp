@@ -28,6 +28,7 @@ import hashlib
 import json
 import re
 import shutil
+import subprocess
 import sys
 import xml.etree.ElementTree as ET
 from collections import Counter, defaultdict
@@ -87,10 +88,18 @@ def load_jsonl(path: Path) -> list[dict]:
 
 
 def load_legacy() -> dict[str, dict]:
-    """The currently shipped dataset, as a second opinion on readings."""
+    """Load the committed HEAD shipped arrays, never a prior over-aggressive working pass."""
     legacy: dict[str, dict] = {}
     for f in sorted(glob.glob(str(DATA_DIR / "questionData_*.js"))):
-        text = Path(f).read_text(encoding="utf-8")
+        relative = f.replace(chr(92), "/")
+        repo = str(REPO).replace(chr(92), "/")
+        if relative.startswith(repo + "/"):
+            relative = relative[len(repo) + 1:]
+        proc = subprocess.run(["git", "-C", str(REPO), "show", f"HEAD:{relative}"],
+                              capture_output=True, text=True)
+        if proc.returncode:
+            sys.exit(f"missing HEAD baseline: {relative}")
+        text = proc.stdout
         m = re.search(r"\[\s*\{.*\}\s*\]", text, re.S)
         if not m:
             continue
@@ -101,10 +110,12 @@ def load_legacy() -> dict[str, dict]:
         for entry in arr:
             w = entry.get("word")
             if w:
-                # the whole-word reading, reassembled from the parts
                 reading = "".join(p.get("reading", "") for p in entry.get("parts") or [])
                 legacy[w] = {"reading": reading, "level": entry.get("level"),
-                             "category": entry.get("category"), "meaning": entry.get("meaning")}
+                             "category": entry.get("category"), "meaning": entry.get("meaning"),
+                             "parts": entry.get("parts"), "difficulty": entry.get("difficulty"),
+                             "clue": entry.get("clue"),
+                             "readings": list(entry.get("readings") or [reading])}
     return legacy
 
 
@@ -178,6 +189,81 @@ def normalize_reading(value: str) -> str:
     """Kana-normalize and remove Kanjidic2 okurigana/direction markers."""
     value = katakana_to_hiragana(value)
     return value.replace(".", "").lstrip("-").rstrip("-")
+
+
+def is_katakana_reading(value: str) -> bool:
+    """True if the value is written in katakana (allowing prolonged sound marks)."""
+    return bool(re.search(r"[\u30A1-\u30FF]", value))
+
+
+def character_reading_match(reading: str, character: str,
+                           dictionary: dict[str, dict[str, list[str]]]) -> bool:
+    """Tolerant character-level ON/KUN match, including dot and okurigana variants."""
+    normalized = normalize_reading(reading)
+    if not normalized:
+        return False
+    for kind in ("ON", "KUN"):
+        for raw in dictionary.get(character, {}).get(kind, []):
+            options = [normalize_reading(raw)]
+            if kind == "KUN" and "." in raw:
+                before, after = raw.split(".", 1)
+                options.extend((normalize_reading(before), normalize_reading(after)))
+            options.extend((raw.lstrip("-").rstrip("-"),))
+            for option in dict.fromkeys(v for v in options if v):
+                option = normalize_reading(option)
+                if normalized == option:
+                    return True
+                if len(option) >= 2 and (normalized.startswith(option) or normalized.endswith(option)):
+                    return True
+    return False
+
+
+def word_reading_match(word: str, reading: str,
+                       dictionary: dict[str, dict[str, list[str]]]) -> bool:
+    """True only for evidence this reading belongs to some character in this word."""
+    for character in dict.fromkeys(ch for ch in word if KANJI_RE.fullmatch(ch)):
+        if character_reading_match(reading, character, dictionary):
+            return True
+    return False
+
+
+DENYLIST = {
+    ("札", "さね"),
+    ("直", "あたい"),
+    ("地震", "ない"),
+    ("二", "いっち"),
+}
+
+
+def reading_belongs_to_other_character(word: str, reading: str,
+                                       dictionary: dict[str, dict[str, list[str]]]) -> bool:
+    """Retained only as a removed API; cross-character evidence is not proof of a leak."""
+    return False
+
+
+def katakana_sequences(text: str) -> list[str]:
+    """Return maximal katakana sequences, including prolonged sound marks."""
+    return re.findall(r"[\u30A1-\u30FFー]+", text)
+
+
+def katakana_originates_from_word(word: str, reading: str) -> bool:
+    """Keep katakana when a sequence in the reading is spelled identically in the word."""
+    word_sequences = katakana_sequences(word)
+    return any(sequence in word_sequences or any(sequence in ws for ws in word_sequences)
+               for sequence in katakana_sequences(reading))
+
+
+def classify_reading_removal(word: str, reading: str,
+                             dictionary: dict[str, dict[str, list[str]]]) -> str:
+    """Return (a), (b), or '' according to the exhaustive removals-only rule."""
+    own_match = word_reading_match(word, reading, dictionary)
+    if (is_katakana_reading(reading)
+            and not own_match
+            and not katakana_originates_from_word(word, reading)):
+        return "(a) foreign katakana: not an ON/KUN reading of a character in this word"
+    if (word, reading) in DENYLIST:
+        return "(b) explicit denylist: demonstrably another word's reading"
+    return ""
 
 
 def exact_reading_match(core: str, characters: list[str], kind: str,
@@ -301,6 +387,8 @@ def main() -> None:
     review: list[dict] = []
     repaired: list[dict] = []
     alternate_pairs: list[dict] = []
+    reading_removals: list[dict] = []
+
 
     rows: list[dict] = []
     for rec in generated:
@@ -384,8 +472,23 @@ def main() -> None:
         if csv_alt and csv_alt != reading and not KANJI_RE.search(csv_alt) and csv_alt not in alternates:
             if build_parts(word, csv_alt, chunk_deterministic(word)) is not None:
                 alternates.insert(0, csv_alt)      # the JLPT list's own alternate leads
-        alternates = alternates[:2]                # border cases: keep it tight for now
-        row["readings"] = [reading] + alternates
+        # HEAD arrays are the source; emit performs removals only.
+        source_readings = list(legacy.get(word, {}).get("readings") or [reading])
+        kept_readings: list[str] = []
+        for existing in source_readings:
+            existing = str(existing).strip()
+            if not existing:
+                continue
+            rule = classify_reading_removal(word, existing, kanjidic_readings)
+            if rule:
+                reading_removals.append({"word": word, "level": f"N{row['level']}",
+                                         "removed": existing, "rule": rule})
+            elif existing not in kept_readings:
+                kept_readings.append(existing)
+        if reading not in kept_readings and not legacy.get(word):
+            kept_readings.insert(0, reading)
+        row["readings"] = kept_readings
+        alternates = kept_readings[1:]
         if alternates:
             stats["rows_with_alternates"] += 1
             alternate_pairs.append({"word": word, "level": f"N{row['level']}",
@@ -438,14 +541,32 @@ def main() -> None:
          "jlpt_list_reading": r["reading_alt"], "category": r["category"]}
         for w, r in sorted(wordlist.items()) if r.get("reading_alt")
     ]
-    (OUT_DIR / "reading_review.json").write_text(
-        json.dumps(disagreements, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"  reading review: {len(disagreements)} words -> {OUT_DIR / 'reading_review.json'}")
+    suspicious_kept = {
+        "いにしえ", "とわ", "わけ", "ためし", "すめらぎ", "かぶり", "おみな",
+        "むれ", "くだり", "から", "め", "ふひと", "こん", "きんじ", "さぶらい",
+    }
+    suspicious = []
+    for word, entry in sorted(legacy.items(), key=lambda item: (item[1].get("level") or 0, item[0])):
+        present = [r for r in entry.get("readings", []) if r in suspicious_kept]
+        if present:
+            level = entry.get("level")
+            level_text = str(level)
+            if not level_text.upper().startswith("N"):
+                level_text = f"N{level_text}"
+            suspicious.append({"word": word, "level": level_text,
+                               "readings": present,
+                               "why_suspicious": "Archaic, irregular, or character-sharing reading deliberately kept; no (a)/(b) basis for removal."})
+    (OUT_DIR / "readings_review.json").write_text(
+        json.dumps(suspicious, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"  suspicious readings deliberately kept: {len(suspicious)} words -> {OUT_DIR / 'readings_review.json'}")
 
     (OUT_DIR / "alternate_readings.json").write_text(
         json.dumps(alternate_pairs, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"  words accepting an alternate reading: {len(alternate_pairs)} "
           f"-> {OUT_DIR / 'alternate_readings.json'} (review the border cases)")
+    (OUT_DIR / "reading_removals.json").write_text(
+        json.dumps(reading_removals, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"  readings removed by rule: {len(reading_removals)} -> {OUT_DIR / 'reading_removals.json'}")
 
     if not args.write:
         print("\ndry run — pass --write to rewrite app/data/*")
@@ -456,16 +577,27 @@ def main() -> None:
 
     groups: dict[str, list[dict]] = defaultdict(list)
     for r in rows:
-        groups[f"N{r['level']}_{PLURAL[r['category']]}"].append({
-            "word": r["word"],
-            "meaning": r["meaning"],
-            "level": f"N{r['level']}",
-            "category": r["category"],
-            "parts": [{"kanji": p["kanji"], "reading": p["reading"]} for p in r["parts"]],
-            "difficulty": r["difficulty"],
-            "clue": CLUE_LABEL[r["clue"]],
-            "readings": r["readings"],
-        })
+        old = legacy.get(r["word"])
+        if old:
+            emitted = {
+                "word": r["word"],
+                "meaning": old["meaning"],
+                "level": old["level"],
+                "category": old["category"],
+                "parts": old["parts"],
+                "difficulty": old["difficulty"],
+                "clue": old["clue"],
+                "readings": r["readings"],
+            }
+            groups[f"N{int(str(old['level']).lstrip('N'))}_{PLURAL[old['category']]}"].append(emitted)
+        else:
+            groups[f"N{r['level']}_{PLURAL[r['category']]}"].append({
+                "word": r["word"], "meaning": r["meaning"], "level": f"N{r['level']}",
+                "category": r["category"],
+                "parts": [{"kanji": p["kanji"], "reading": p["reading"]} for p in r["parts"]],
+                "difficulty": r["difficulty"], "clue": CLUE_LABEL[r["clue"]],
+                "readings": r["readings"],
+            })
 
     written = []
     for chunk in CHUNK_ORDER:

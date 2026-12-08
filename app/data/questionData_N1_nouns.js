@@ -1123,8 +1123,7 @@ window.questionData_N1_nouns = [
     "difficulty": "easy",
     "clue": "Onyomi (Chinese reading)",
     "readings": [
-      "しゅたい",
-      "チュチェ"
+      "しゅたい"
     ]
   },
   {
@@ -15084,8 +15083,7 @@ window.questionData_N1_nouns = [
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ふだ",
-      "さつ",
-      "さね"
+      "さつ"
     ]
   },
   {
@@ -22302,8 +22300,7 @@ window.questionData_N1_nouns = [
     "difficulty": "easy",
     "clue": "Kunyomi (Japanese reading)",
     "readings": [
-      "なえ",
-      "ミャオ"
+      "なえ"
     ]
   },
   {
