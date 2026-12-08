@@ -43,7 +43,7 @@
             align-items: flex-start;
             background-color: var(--bg-sepia);
             color: var(--text-sepia);
-            padding: 40px 20px;
+            padding: 32px 20px;
         }
 
         .container {
@@ -124,6 +124,12 @@
             padding: 36px 30px;
             box-shadow: var(--shadow-card);
             transition: border-color 0.2s;
+        }
+
+        /* Keep a stable typical footprint, while allowing unusually long answers to grow. */
+        .flashcard.mcq-mode {
+            min-height: 186px;
+            padding: 12px 28px;
         }
 
         /* Flip 3D Mode */
@@ -213,6 +219,53 @@
             justify-content: center;
         }
 
+        #cardBody.mcq-answered {
+            width: 100%;
+            text-align: center;
+            animation: fadeIn 0.2s ease-out;
+        }
+
+        #cardBody.mcq-answered .verdict {
+            font-size: 1rem;
+            margin-bottom: 0;
+        }
+
+        #cardBody.mcq-answered .verdict.picked {
+            font-size: 0.88rem;
+            margin: 0 0 2px;
+        }
+
+        #cardBody.mcq-answered .back-word {
+            font-size: clamp(2rem, 6vw, 2.6rem);
+            line-height: 1.05;
+        }
+
+        #cardBody.mcq-answered .back-reading {
+            font-size: 1.1rem;
+            line-height: 1.2;
+            margin-top: 1px;
+        }
+
+        #cardBody.mcq-answered .back-meaning {
+            font-size: 0.95rem;
+            line-height: 1.35;
+            margin-top: 2px;
+        }
+
+        #cardBody.mcq-answered .answer-parts {
+            gap: 4px;
+            margin-top: 2px;
+        }
+
+        #cardBody.mcq-answered .answer-parts .part {
+            padding: 1px 6px;
+            font-size: 0.9rem;
+        }
+
+        #cardBody.mcq-answered .back-meta {
+            display: none;
+        }
+
         .chip {
             font-size: 0.74rem;
             color: var(--text-light);
@@ -236,7 +289,7 @@
         .options {
             display: grid;
             gap: 12px;
-            margin-top: 24px;
+            margin-top: 12px;
             width: 100%;
         }
 
@@ -245,7 +298,7 @@
             align-items: center;
             gap: 14px;
             text-align: left;
-            padding: 15px 18px;
+            padding: 11px 18px;
             border: 1px solid var(--border-sepia);
             border-radius: 10px;
             background: var(--surface-sepia);
@@ -400,12 +453,17 @@
         .grade-row {
             display: none;
             gap: 14px;
-            margin-top: 24px;
+            margin-top: 12px;
         }
 
         .grade-row.show {
             display: flex;
         }
+
+        .grade-row#nextRow.mcq-mode.show {
+            width: 100%;
+        }
+
 
         .grade-row .btn {
             flex: 1;
@@ -729,10 +787,13 @@
             answered = false;
             flashcard.classList.remove('revealed', 'flip-mode');
             detail.classList.remove('show');
+            detail.innerHTML = '';
             nextRow.classList.remove('show');
             gradeRow.classList.remove('show');
             feedback.className = 'feedback';
             cardBody.style.display = 'block';
+            cardBody.classList.remove('mcq-answered');
+            flashcard.classList.remove('mcq-answered');
 
             cardBody.innerHTML =
                 '<div class="q-prompt">' + (q.ask === 'meaning' ? 'What does this word mean?' : 'Which word matches this meaning?') + '</div>' +
@@ -806,9 +867,16 @@
 
         // includeClue=false for the flip back face: the clue is a pre-answer hint and has no
         // place on the revealed side of a card you are self-grading.
-        function detailHtml(w, includeClue) {
+        function detailHtml(w, includeClue, mcqMode) {
             const showClue = includeClue !== false;
-            const partsHtml = (w.parts || []).map(p =>
+            let visibleParts = w.parts || [];
+            if (mcqMode) {
+                const reading = fullReading(w);
+                visibleParts = visibleParts.length >= 2
+                    ? visibleParts
+                    : visibleParts.filter(p => p.kanji !== w.word || p.reading !== reading);
+            }
+            const partsHtml = visibleParts.map(p =>
                 '<span class="part">' + escapeHtml(p.kanji) + ' <span>' + escapeHtml(p.reading) + '</span></span>'
             ).join('');
             return '<div class="back-word">' + escapeHtml(w.word) + '</div>' +
@@ -851,13 +919,24 @@
                 knownEl.textContent = known;
             }
 
-            detail.innerHTML = '<div class="verdict ' + (pickedCorrect ? 'right' : 'wrong') + '">' +
-                (pickedCorrect ? '✓ Correct' : '✕ Not quite') + '</div>' +
-                '<div style="margin-top:12px;">' + detailHtml(q.wordObj) + '</div>';
-            detail.classList.add('show');
+            detail.classList.remove('show');
+            detail.innerHTML = '';
+
+            let verdictHtml = '<div class="verdict ' + (pickedCorrect ? 'right' : 'wrong') + '">' +
+                (pickedCorrect ? '✓ Correct' : '✕ Not quite') + '</div>';
+            if (!pickedCorrect) {
+                verdictHtml += '<div class="verdict wrong picked">You picked: ' +
+                    escapeHtml(q.options[pickedIndex].text) + '</div>';
+            }
+            cardBody.classList.remove('mcq-answered');
+            void cardBody.offsetWidth;
+            cardBody.innerHTML = verdictHtml + detailHtml(q.wordObj, true, true);
+            cardBody.classList.add('mcq-answered');
+
             nextRow.classList.add('show');
             keyHints.innerHTML = 'Space / Enter next';
-            document.getElementById('nextBtn').focus();
+            document.getElementById('nextBtn').focus({ preventScroll: true });
+            window.scrollTo(0, 0);
         }
 
         function reveal() {
@@ -993,6 +1072,8 @@
 
         function setupMcqDeck() {
             flashcard.classList.remove('flip-mode');
+            flashcard.classList.add('mcq-mode');
+            nextRow.classList.add('mcq-mode');
             flashcard.innerHTML = '<div id="cardBody"></div><div class="detail" id="detail"></div>';
             cardBody = document.getElementById('cardBody');
             detail = document.getElementById('detail');
