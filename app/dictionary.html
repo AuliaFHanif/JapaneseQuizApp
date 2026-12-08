@@ -146,169 +146,6 @@
             font-size: 1.1rem;
         }
 
-        .add-to-set-btn {
-            flex-shrink: 0;
-            width: 34px;
-            height: 34px;
-            border-radius: 50%;
-            border: 1px solid var(--border-sepia);
-            background: var(--bg-sepia);
-            color: var(--text-sepia);
-            font-size: 1.2rem;
-            line-height: 1;
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: all 0.2s ease;
-        }
-
-        .add-to-set-btn:hover {
-            background: var(--text-sepia);
-            color: var(--bg-sepia);
-        }
-
-        .set-picker {
-            position: absolute;
-            top: 100%;
-            right: 12px;
-            margin-top: 8px;
-            background: #fdfbf7;
-            border: 1px solid var(--border-sepia);
-            border-radius: 10px;
-            box-shadow: 0 10px 30px rgba(74, 63, 53, 0.15);
-            padding: 12px 14px;
-            z-index: 100;
-            min-width: 240px;
-            max-width: 280px;
-            display: none;
-            text-align: left;
-            animation: fadeIn 0.15s ease-out;
-        }
-
-        .set-picker.open {
-            display: block;
-        }
-
-        .set-picker-title {
-            font-size: 0.78rem;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: var(--text-light);
-            font-weight: 600;
-            margin-bottom: 8px;
-        }
-
-        .set-picker-list {
-            max-height: 160px;
-            overflow-y: auto;
-            margin-bottom: 8px;
-            display: flex;
-            flex-direction: column;
-            gap: 4px;
-        }
-
-        .set-picker-item {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 6px 8px;
-            border-radius: 6px;
-            cursor: pointer;
-            font-size: 0.88rem;
-            transition: background 0.15s ease;
-        }
-
-        .set-picker-item:hover:not(.added) {
-            background: rgba(0, 0, 0, 0.04);
-        }
-
-        .set-picker-item.added {
-            color: var(--success);
-            cursor: default;
-        }
-
-        .set-picker-item .item-badge {
-            font-size: 0.75rem;
-            font-weight: 600;
-            padding: 2px 6px;
-            border-radius: 4px;
-        }
-
-        .set-picker-item:not(.added) .item-badge {
-            background: rgba(0, 0, 0, 0.05);
-            color: var(--text-sepia);
-        }
-
-        .set-picker-item.added .item-badge {
-            background: rgba(91, 122, 91, 0.12);
-            color: var(--success);
-        }
-
-        .set-picker-new {
-            display: flex;
-            gap: 6px;
-            margin-top: 8px;
-            padding-top: 8px;
-            border-top: 1px solid var(--border-sepia);
-        }
-
-        .set-picker-new input {
-            flex: 1;
-            padding: 7px 10px;
-            font-size: 0.85rem;
-            font-family: var(--font-system);
-            border: 1px solid var(--border-sepia);
-            border-radius: 6px;
-            background: var(--bg-sepia);
-            color: var(--text-sepia);
-            outline: none;
-        }
-
-        .set-picker-new input:focus {
-            border-color: var(--text-sepia);
-        }
-
-        .set-picker-new button {
-            padding: 7px 12px;
-            font-size: 0.82rem;
-            font-family: var(--font-system);
-            font-weight: 500;
-            border: 1px solid var(--text-sepia);
-            border-radius: 6px;
-            background: var(--text-sepia);
-            color: var(--bg-sepia);
-            cursor: pointer;
-            transition: all 0.15s ease;
-            white-space: nowrap;
-        }
-
-        .set-picker-new button:hover {
-            background: var(--accent);
-            border-color: var(--accent);
-        }
-
-        .toast {
-            position: fixed;
-            bottom: 24px;
-            left: 50%;
-            transform: translateX(-50%) translateY(20px);
-            background: var(--text-sepia);
-            color: var(--bg-sepia);
-            padding: 10px 20px;
-            border-radius: 8px;
-            font-size: 0.9rem;
-            opacity: 0;
-            transition: all 0.25s ease;
-            pointer-events: none;
-            z-index: 100;
-        }
-
-        .toast.show {
-            opacity: 1;
-            transform: translateX(-50%) translateY(0);
-        }
-
         .empty-state {
             grid-column: 1 / -1;
             text-align: center;
@@ -363,7 +200,7 @@
 
     <script src="storage.js?v=9a54f7d7"></script>
     <script src="dataManager.js?v=2dbd1509"></script>
-    <script src="customSetManager.js?v=c2ab8a1b"></script>
+
     <script>
         const ITEMS_PER_PAGE = 100;
         let currentPage = 1;
@@ -375,94 +212,7 @@
         const pagination = document.getElementById('pagination');
         const resultsCount = document.getElementById('resultsCount');
         const searchInput = document.getElementById('searchInput');
-        const toastEl = document.getElementById('toast');
-
-        function showToast(msg) {
-            toastEl.textContent = msg;
-            toastEl.classList.add('show');
-            clearTimeout(showToast._t);
-            showToast._t = setTimeout(() => toastEl.classList.remove('show'), 1800);
-        }
-
-        function closeAllPickers(except) {
-            document.querySelectorAll('.set-picker.open').forEach(p => {
-                if (p !== except) p.classList.remove('open');
-            });
-        }
-
-        document.addEventListener('click', (e) => {
-            if (!e.target.closest('.set-picker') && !e.target.closest('.add-to-set-btn')) {
-                closeAllPickers();
-            }
-        });
-
-        function escapeHtml(str) {
-            const div = document.createElement('div');
-            div.textContent = str == null ? '' : str;
-            return div.innerHTML;
-        }
-
-        function buildSetPicker(word) {
-            const picker = document.createElement('div');
-            picker.className = 'set-picker';
-
-            function render() {
-                const sets = customSetManager.getAllSets();
-                let html = `<div class="set-picker-title">Add to custom set</div>`;
-                if (sets.length === 0) {
-                    html += `<div style="font-size:0.85rem;color:var(--text-light);padding:8px 0;">No sets created yet.</div>`;
-                } else {
-                    html += `<div class="set-picker-list">`;
-                    sets.forEach(s => {
-                        const already = s.words.includes(word);
-                        html += `
-                            <div class="set-picker-item ${already ? 'added' : ''}" data-set-id="${s.id}">
-                                <span>${escapeHtml(s.name)}</span>
-                                <span class="item-badge">${already ? '✓ Added' : '+ Add'}</span>
-                            </div>
-                        `;
-                    });
-                    html += `</div>`;
-                }
-                html += `
-                    <div class="set-picker-new">
-                        <input type="text" placeholder="New set name" class="new-set-name" maxlength="50">
-                        <button type="button" class="create-and-add">Create & Add</button>
-                    </div>
-                `;
-                picker.innerHTML = html;
-
-                picker.querySelectorAll('.set-picker-item:not(.added)').forEach(item => {
-                    item.addEventListener('click', (e) => {
-                        e.stopPropagation();
-                        const saved = customSetManager.addWordToSet(item.getAttribute('data-set-id'), word);
-                        showToast(saved ? `Added "${word}" to set` : 'Could not save: storage is unavailable or full');
-                        render();
-                    });
-                });
-
-                const nameInput = picker.querySelector('.new-set-name');
-                picker.querySelector('.create-and-add').addEventListener('click', (e) => {
-                    e.stopPropagation();
-                    const name = nameInput.value.trim();
-                    if (!name) { nameInput.focus(); return; }
-                    const newSet = customSetManager.createSet(name);
-                    if (!newSet) { showToast('Could not save: storage is unavailable or full'); render(); return; }
-                    const saved = customSetManager.addWordToSet(newSet.id, word);
-                    showToast(saved ? `Created "${name}" and added "${word}"` : 'Set created, but could not save the word');
-                    render();
-                });
-                nameInput.addEventListener('keydown', (e) => {
-                    if (e.key === 'Enter') {
-                        e.stopPropagation();
-                        picker.querySelector('.create-and-add').click();
-                    }
-                });
-            }
-
-            render();
-            return picker;
-        }
+
 
         function renderGrid() {
             wordList.innerHTML = '';
@@ -494,25 +244,9 @@
                     <div class="word-meaning">${item.meaning}</div>
                 `;
 
-                const addBtn = document.createElement('button');
-                addBtn.type = 'button';
-                addBtn.className = 'add-to-set-btn';
-                addBtn.title = 'Add to custom set';
-                addBtn.textContent = '+';
-
-                const picker = buildSetPicker(item.word);
-
-                addBtn.addEventListener('click', (e) => {
-                    e.preventDefault();
-                    e.stopPropagation();
-                    const isOpen = picker.classList.contains('open');
-                    closeAllPickers();
-                    picker.classList.toggle('open', !isOpen);
-                });
-
                 li.appendChild(a);
-                li.appendChild(addBtn);
-                li.appendChild(picker);
+
+
                 wordList.appendChild(li);
             });
 
