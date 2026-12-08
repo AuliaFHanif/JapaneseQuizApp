@@ -1,0 +1,84 @@
+This is the offline mail delivery set for the Kanji Quiz app.
+Attachments are separate files, not a zip, because mail providers block
+archives and .js files.
+The mail set has 34 attach-ready files totaling 3965216 bytes.
+The largest file is questionData_N1_nouns.js.txt at 798572 bytes.
+
+Recipient procedure (no internet required):
+1. Save all 33 mail-copies attachments and SEND-THIS.txt into one empty
+Windows folder.
+2. Open Windows PowerShell in that folder. Do not rename the attachments.
+3. Decode rebuild-app.ps1.txt into rebuild-app.ps1. Copy and run this one
+command:
+
+```powershell
+$b64 = (Get-Content -Raw .\rebuild-app.ps1.txt) -replace '\s',''; [IO.File]::WriteAllBytes("$PWD\rebuild-app.ps1", [Convert]::FromBase64String($b64))
+```
+
+4. Run the restorer with this one command:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\rebuild-app.ps1
+```
+
+5. Success looks like verified 31 | mismatch 0 | missing 0. The restorer also
+reports Files restored, its Destination, and creates app/ and app/data/ below
+that destination.
+If it reports mismatch instead of mismatch 0, re-download the named attachment
+listed in the hash table below and return to step 3 or step 4 as appropriate.
+6. Open index.html inside the Destination reported by the restorer. No
+install, server, or internet connection is needed.
+
+Offline integrity check (built-in Windows PowerShell):
+This table has one <sha256>  <filename> line for each of the 33 .txt mail
+attachments. Copy and run this block unchanged:
+
+```powershell
+$table = @'
+6428fb2b3097184d80cc56fdda2cf92bafa4c02d4d7eaf86dc6a5cac86157141  KanjiBank.js.txt
+e098b809a2d6f1384ec1f6ae4a5efbcef49cde600793add503229efa84763d8f  MANIFEST.txt
+a6a8a617cc39d889e3d0fe5672127d81436d7e19b090881cf4de1749107d908d  README.md.txt
+375693518225be2c9b62d15372bd07b7587fa186c7b5f10c7729ac2b3a83654d  RESTORE-INSTRUCTIONS.md.txt
+cf9e46b3b3167bdef86439d616414939e15c8cf40945e48c4874f606ca8efe03  customSetManager.js.txt
+7bced699ceddc22ca22e7679b232c6daabe9d916159935fd6f31badbdf1363be  customsets.html.txt
+4b428d4b70b946f81b1e793bf71090a82d622086d19c5a79a73a8606792700e9  dataManager.js.txt
+29c1d612d6154bbb7afd2642d02d4e22d337ab252a959a149de2a2b963fd50b7  dictionary.html.txt
+983dd69b71c6d6c629d6d44c8aa99d4477046f19b30b5aecfab65fea34ab3348  flashcards.html.txt
+aaaf43e7658ea382cf25b56edc716d4d451c148545a6e2c70389ce25f8db1f6c  index.html.txt
+1d09dfb99bdf3b3ae8dd3165886f86c0f0bd9cea06d4af7e506042921fb8d01d  kanjidetail.html.txt
+79e36ee76a53beb453b098854f5072cce46a41339bbf0413a881ccfc0bc1c569  questionData_N1_adjectives.js.txt
+fc48a0aa5ba32b51f794a2bfe083d8708704fe39fe1334837c1ae6bb592f1a5b  questionData_N1_nouns.js.txt
+dfdbefc5c9cc56c56c87c96ba1f2b4ac58816d4e20adf4d7ac53461962d8edd0  questionData_N1_verbs.js.txt
+4443d87ddec0e2e2abf601b6adeb4d7272bef0ceaacb28c1cf2d30d843417b13  questionData_N2_adjectives.js.txt
+2bef2ff3705500c3afeadc0e5ad9b1f4e081ba7502a58d6394914f5c1563785d  questionData_N2_nouns.js.txt
+b88f50856e6dcbc2393eb82a425886560c9c8fc1f66f807bb6346490f60eaffd  questionData_N2_verbs.js.txt
+ebc5610e2387ee11d009ee7e9ca180b6d7c2a9f465b49dfae3d8036f1b9cbbe4  questionData_N3_adjectives.js.txt
+a363bab3de653c6c611f7c1cdb291509eaa64eaf913f575e34613e4ac410c4dc  questionData_N3_nouns.js.txt
+fc151ba0d64f4cee0ce941790a4885ee4dbd856a6d15b6f2352c726ccc70a4b7  questionData_N3_verbs.js.txt
+e2cb7b070113e4e4727330960f67b1b9d1feb7277f5e428cf55b652b981d19f9  questionData_N4_adjectives.js.txt
+3c81c873ea2d0ab923a8607a14c26401d459611e0b8bc5c489ffd122ff673c64  questionData_N4_nouns.js.txt
+d023deec28bdb935f8844a4468b4bd3b22b98528d33818b8789564d92e8c8f06  questionData_N4_verbs.js.txt
+b8e7561e3a0342d3dd327840c0cf76b872b9a994de6543dd793a0200642ec66e  questionData_N5_adjectives.js.txt
+03e80fd5eba6f6d8ea003be57ca9dc009620e67c144573f9189b03afe8264502  questionData_N5_nouns.js.txt
+323ddc876171363cc0ddd2a280e568457d45fa88245853d27d32d773ef370371  questionData_N5_verbs.js.txt
+f9320151d3038e8df2333b4ff0169df7c6b440ccc86607e8fa990af34d444fbb  quiz-meaning.html.txt
+54e7af3afb087f31b945aa941dc13e0115d24a1b8d06482f95bb23754778c56d  quiz.html.txt
+9132b67842609c9f9240019fcb2c829d8464381382bbdfdf05876b426e4b8f4b  rebuild-app.ps1.txt
+1e85517c60838bede488a381a4276aff368663f0835a6dfdf381e0e21745e900  srs.js.txt
+1858a05ecf46831a92ac84eb6448c58fecca7468004270494d5b462b1278fd40  stats.html.txt
+aad115b9ec86db391f4023f208e4d65816994a2ecd3f94fde7e5d85065af8dfd  storage.js.txt
+8ae0f2822df71e89291613aa64a7c91479067fa528191698748621d4af0ca047  worddetail.html.txt
+'@
+foreach ($line in ($table -split "`r?`n")) {
+  $parts = $line -split '  ', 2
+  $actual = (Get-FileHash -LiteralPath $parts[1] -Algorithm SHA256).Hash.ToLower()
+  if ($actual -ne $parts[0].ToLower()) { throw "MISMATCH: $($parts[1])" }
+}
+Write-Host 'All mail attachments passed SHA-256 verification.'
+```
+
+A successful check prints All mail attachments passed SHA-256 verification.
+A mismatch throws MISMATCH: filename; re-download that attachment and keep the
+filename unchanged.
+Manual fallback: the restorer is rebuild-app.ps1.txt, and all attachment names
+are preserved in the table above.

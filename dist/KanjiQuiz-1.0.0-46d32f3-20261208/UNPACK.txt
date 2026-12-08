@@ -1,0 +1,18 @@
+Kanji Quiz delivery artifact
+
+This is the complete static app in a single mail-safe base64 text attachment.
+
+Windows PowerShell decode and expand (one line):
+$b64=Get-Content -Raw '.\KanjiQuiz-1.0.0-46d32f3-20261208.zip.b64.txt'; [IO.File]::WriteAllBytes('.\KanjiQuiz-1.0.0-46d32f3-20261208.zip',[Convert]::FromBase64String(($b64 -replace '\s',''))); Expand-Archive -LiteralPath '.\KanjiQuiz-1.0.0-46d32f3-20261208.zip' -DestinationPath '.\KanjiQuiz-1.0.0-46d32f3-20261208' -Force
+
+Python 3 fallback (run both lines):
+python3 -c "import base64,pathlib; b=pathlib.Path('KanjiQuiz-1.0.0-46d32f3-20261208.zip.b64.txt'); pathlib.Path('KanjiQuiz-1.0.0-46d32f3-20261208.zip').write_bytes(base64.b64decode(b.read_text()))"
+python3 -m zipfile -e KanjiQuiz-1.0.0-46d32f3-20261208.zip KanjiQuiz-1.0.0-46d32f3-20261208
+
+Verify SHA256SUMS.txt from the same directory as the files.
+PowerShell:
+Get-Content .\SHA256SUMS.txt | ForEach-Object { $line=$_ -split '  ',2; if($line.Count-eq2){$h=(Get-FileHash -LiteralPath $line[1] -Algorithm SHA256).Hash.ToLower(); if($h-ne$line[0]){throw "SHA256 mismatch: $($line[1])"}}}; Write-Host "SHA256 verification passed"
+Unix-like shell:
+sha256sum -c SHA256SUMS.txt
+
+The app runs by opening index.html directly in a browser. No install or backend is required.
