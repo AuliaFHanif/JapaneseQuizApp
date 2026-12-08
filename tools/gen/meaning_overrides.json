@@ -2,5 +2,6 @@
   "_comment": "Hand-reviewed MEANING overrides, applied last in build_wordlist.py after the dictionary and JLPT sources. Use when both sources offered a meaning but the dictionary picked the wrong sense: 日 can be read にち, and the JMdict entry for that reading is the weekday ABBREVIATION ('Sunday', glossed 'see: 日曜'), so the word 'day' shipped meaning 'Sunday'. The general fallback bug behind 水='Wednesday' / 月='Monday' is fixed structurally in pick_entry(strict=True); this file is only for residue that a human has to adjudicate. tools/gen/out/meaning_review.json holds ~477 machine-flagged candidates and most are legitimate paraphrase (うたた寝 doze/nap vs dozing/napping): that list is a review queue, not a fix list. Kana-only words are excluded from the app by emit.py, so overrides for them (ボール, レース, ハンガー) would never surface -- they are deliberately not listed.",
   "日": "day",
   "主体": "subject; main body; the main thing",
-  "対面": "meeting face to face; seeing each other face to face"
+  "対面": "meeting face to face; seeing each other face to face",
+  "天": "sky"
 }

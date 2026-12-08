@@ -28,7 +28,7 @@ window.questionData_N4_adjectives = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "ていねい"
     ]
@@ -198,7 +198,7 @@ window.questionData_N4_adjectives = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "へん"
     ]
@@ -421,7 +421,7 @@ window.questionData_N4_adjectives = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "ふつう"
     ]
@@ -489,7 +489,7 @@ window.questionData_N4_adjectives = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "ざんねん"
     ]
@@ -540,7 +540,7 @@ window.questionData_N4_adjectives = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "むり"
     ]
@@ -608,7 +608,7 @@ window.questionData_N4_adjectives = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
+    "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "さかん"
     ]
@@ -677,7 +677,7 @@ window.questionData_N4_adjectives = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "かんたん"
     ]
@@ -830,7 +830,7 @@ window.questionData_N4_adjectives = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "じゃま"
     ]

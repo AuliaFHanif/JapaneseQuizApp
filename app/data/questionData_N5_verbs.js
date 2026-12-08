@@ -831,7 +831,7 @@ window.questionData_N5_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "しぬ"
     ]

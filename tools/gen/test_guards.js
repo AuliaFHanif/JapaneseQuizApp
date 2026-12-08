@@ -224,6 +224,112 @@ check('DATA_VERSION matches the aggregate app/data hash',
     dataVersionMatch && dataVersionMatch[1] === currentDataVersion,
     dataVersionMatch ? `found ${dataVersionMatch[1]}, expected ${currentDataVersion}` : `missing DATA_VERSION, expected ${currentDataVersion}`);
 
+// 7: deterministic clue guard — derive reading type from emitted parts and KANJIDIC2
+const kanjiDicPath = path.join(process.env.LOCALAPPDATA || path.join(process.env.USERPROFILE || 'C:/Users', 'AppData/Local'), 'hermes/cache/scratch/kanjidic/kanjidic2.xml');
+const resolvedKanjiDic = fs.existsSync(kanjiDicPath) ? kanjiDicPath : 'C:/Users/fhani/AppData/Local/hermes/cache/scratch/kanjidic/kanjidic2.xml';
+const kanjiXml = fs.readFileSync(resolvedKanjiDic, 'utf8');
+const kanjiReadings = new Map();
+for (const block of kanjiXml.matchAll(/<character>([\s\S]*?)<\/character>/g)) {
+    const body = block[1];
+    const literal = body.match(/<literal>([^<]+)<\/literal>/);
+    if (!literal) continue;
+    const on = [], kun = [];
+    for (const reading of body.matchAll(/<reading\s+r_type="([^"]+)">([^<]+)<\/reading>/g)) {
+        const kind = reading[1], value = reading[2].trim();
+        if (kind === 'ja_on') {
+            const hira = [...value].map(ch => ch >= '\u30A1' && ch <= '\u30F6' ? String.fromCharCode(ch.charCodeAt(0) - 0x60) : ch).join('');
+            if (!on.includes(hira)) on.push(hira);
+        } else if (kind === 'ja_kun' && !kun.includes(value)) kun.push(value);
+    }
+    kanjiReadings.set(literal[1], { ON: on, KUN: kun });
+}
+function kanjiCore(chunk, piece) {
+    let core = piece;
+    const lead = chunk.match(/^[\u3040-\u309f\u30a0-\u30ff]+/);
+    if (lead && core.startsWith(lead[0])) core = core.slice(lead[0].length);
+    const tail = chunk.match(/[\u3040-\u309f\u30a0-\u30ff]+$/);
+    if (tail && core.endsWith(tail[0])) core = core.slice(0, core.length - tail[0].length);
+    return core;
+}
+function normalizeReading(value) {
+    return [...value].map(ch => ch >= '\u30A1' && ch <= '\u30F6' ? String.fromCharCode(ch.charCodeAt(0) - 0x60) : ch)
+        .join('').replace(/\./g, '').replace(/^[-]+|[-]+$/g, '');
+}
+function exactReadingMatch(core, characters, kind) {
+    const candidateSets = [];
+    for (const character of characters) {
+        const rawOptions = kanjiReadings.get(character)?.[kind] || [];
+        let options = [...new Set(rawOptions.map(normalizeReading).filter(Boolean))];
+        if (kind === 'KUN') {
+            options = options.filter(option => !(option.length === 1 && rawOptions.some(raw =>
+                normalizeReading(raw).length > option.length && normalizeReading(raw).endsWith(option))));
+        }
+        if (!options.length) return false;
+        candidateSets.push(options);
+    }
+    let candidates = [''];
+    for (const options of candidateSets) candidates = candidates.flatMap(prefix => options.map(option => prefix + option));
+    return candidates.includes(core);
+}
+function prefixSuffixReadingMatch(core, characters, kind) {
+    if (!core) return false;
+    for (const character of characters) {
+        const options = [];
+        for (const raw of (kanjiReadings.get(character)?.[kind] || [])) {
+            options.push(normalizeReading(raw));
+            if (kind === 'KUN' && raw.includes('.')) {
+                const [before, after] = raw.split('.', 2);
+                options.push(normalizeReading(before), normalizeReading(after));
+            }
+            options.push(raw.replace(/^[-]+|[-]+$/g, ''));
+        }
+        const unique = [...new Set(options.filter(Boolean))];
+        if (!unique.some(option => core.startsWith(option) || core.endsWith(option))) return false;
+    }
+    return true;
+}
+function classifyEmitted(parts) {
+    const types = [], reasons = [];
+    for (const part of parts) {
+        const chunk = part.kanji || '';
+        const piece = part.reading || '';
+        const characters = [...chunk].filter(ch => /^[\u3400-\u4dbf\u4e00-\u9fff]$/.test(ch));
+        if (!characters.length) continue;
+        const core = normalizeReading(kanjiCore(chunk, piece));
+        const exact = ['ON', 'KUN'].filter(kind => exactReadingMatch(core, characters, kind));
+        if (exact.length === 1) types.push(exact[0]);
+        else if (exact.length === 2) reasons.push('mixed_exact_match');
+        else {
+            const fallback = ['ON', 'KUN'].filter(kind => prefixSuffixReadingMatch(core, characters, kind));
+            if (fallback.length === 1) types.push(fallback[0]);
+            else reasons.push(fallback.length === 0 ? 'no_match' : 'mixed_match');
+        }
+    }
+    if (!types.length) return null;
+    if (reasons.length || new Set(types).size !== 1) return null;
+    return types[0];
+}
+let clueVerified = 0;
+const clueContradictions = [];
+for (const name of dataNames) {
+    const text = fs.readFileSync(path.join(app, 'data', name), 'utf8');
+    const arrayText = text.match(/\[\s*\{.*\}\s*\]/s);
+    if (!arrayText) continue;
+    let entries;
+    try { entries = JSON.parse(arrayText[0]); } catch (_) { continue; }
+    for (const entry of entries) {
+        if (entry.clue === 'Special or Irregular reading') continue;
+        const expected = classifyEmitted(entry.parts || []);
+        if (!expected) continue;
+        clueVerified++;
+        const clueLabel = entry.clue || '';
+        const actual = clueLabel.startsWith('Onyomi') ? 'ON' : clueLabel.startsWith('Kunyomi') ? 'KUN' : null;
+        if (actual && actual !== expected) clueContradictions.push(`${entry.word}: ${entry.level}, ${actual} clue vs ${expected} reading`);
+    }
+}
+check('emitted clues match KANJIDIC2 ON/KUN types for unambiguous entries', clueContradictions.length === 0,
+    clueContradictions.length ? clueContradictions.join('; ') : `${clueVerified} entries verified`);
+
 // 7: app/data is JS-only; mail-safe copies belong in mail-copies/
 const dataTxt = fs.readdirSync(path.join(app, 'data')).filter(name => name.endsWith('.txt'));
 check('app/data contains no .txt files', dataTxt.length === 0,

@@ -120,7 +120,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "おじぎ"
     ]
@@ -141,7 +141,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "ジェットき"
     ]
@@ -828,7 +828,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "よき"
     ]
@@ -1241,7 +1241,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "たにん"
     ]
@@ -1586,7 +1586,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "じゅう"
     ]
@@ -1911,7 +1911,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
+    "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "とも"
     ]
@@ -2269,7 +2269,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "とうさん"
     ]
@@ -3467,7 +3467,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "かげん"
     ]
@@ -3671,7 +3671,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
+    "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "いきおい"
     ]
@@ -4542,7 +4542,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "こきゅう"
     ]
@@ -4732,7 +4732,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "しょうばい"
     ]
@@ -4749,7 +4749,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
+    "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "とい"
     ]
@@ -5094,7 +5094,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "とち"
     ]
@@ -5598,7 +5598,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
+    "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "よあけ"
     ]
@@ -5734,7 +5734,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "だいぶぶん"
     ]
@@ -6249,7 +6249,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "がく"
     ]
@@ -7156,7 +7156,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
+    "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "いま"
     ]
@@ -7173,7 +7173,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
+    "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "やね"
     ]
@@ -7190,7 +7190,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
+    "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "いわ"
     ]
@@ -7207,7 +7207,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
+    "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "きし"
     ]
@@ -7224,7 +7224,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
+    "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "あらし"
     ]
@@ -7259,7 +7259,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
+    "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "す"
     ]
@@ -7345,7 +7345,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
+    "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "いち",
       "し"
@@ -7363,7 +7363,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
+    "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "ぬの",
       "ふ"
@@ -7398,7 +7398,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
+    "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "おび",
       "たい"
@@ -7554,7 +7554,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
+    "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "としつき"
     ]
@@ -7967,7 +7967,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "やく",
       "えき"
@@ -8419,7 +8419,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "あく",
       "わる"
@@ -8661,7 +8661,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "かんじ"
     ]
@@ -9002,7 +9002,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
+    "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "てつだい"
     ]
@@ -9070,7 +9070,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
+    "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "てま"
     ]
@@ -9444,7 +9444,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "あくしゅ"
     ]
@@ -10029,7 +10029,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
+    "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "はた"
     ]
@@ -10220,7 +10220,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "ふだん"
     ]
@@ -10441,7 +10441,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
+    "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "のぞみ"
     ]
@@ -10509,7 +10509,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "みらい"
     ]
@@ -10545,7 +10545,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "ほんにん"
     ]
@@ -10719,7 +10719,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "さく",
       "き",
@@ -10791,7 +10791,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "かく"
     ]
@@ -10808,7 +10808,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "こん",
       "ね"
@@ -10826,7 +10826,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "かく",
       "きゃく"
@@ -10844,7 +10844,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "あん"
     ]
@@ -10912,7 +10912,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "ぼう"
     ]
@@ -10947,7 +10947,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "わん"
     ]
@@ -11067,7 +11067,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "ようす"
     ]
@@ -11084,7 +11084,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "もよう"
     ]
@@ -11424,7 +11424,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "し"
     ]
@@ -11717,7 +11717,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
+    "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "きまり"
     ]
@@ -11785,7 +11785,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
+    "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "おき"
     ]
@@ -11837,7 +11837,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
+    "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "いずみ"
     ]
@@ -12062,7 +12062,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "かつやく"
     ]
@@ -12351,7 +12351,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "えんぎ"
     ]
@@ -12473,7 +12473,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "む",
       "ぶ"
@@ -13259,7 +13259,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "りかい"
     ]
@@ -13754,7 +13754,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "がん"
     ]
@@ -14061,7 +14061,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "そうとう"
     ]
@@ -14556,7 +14556,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
+    "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "いわい"
     ]
@@ -14916,7 +14916,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
+    "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "たちば"
     ]
@@ -15089,7 +15089,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "きんにく"
     ]
@@ -15296,7 +15296,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "なっとく"
     ]
@@ -15347,7 +15347,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "す",
       "もと",
@@ -16107,7 +16107,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "まく"
     ]
@@ -16363,7 +16363,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
+    "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "しばい"
     ]
@@ -16431,7 +16431,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "く"
     ]
@@ -16482,7 +16482,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "ちゃ"
     ]
@@ -17419,7 +17419,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "くん"
     ]
@@ -18254,7 +18254,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
+    "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "かい",
       "ばい"
@@ -18510,7 +18510,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "しち",
       "しつ",
@@ -19572,7 +19572,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
+    "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "す"
     ]
@@ -19640,7 +19640,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "hard",
-    "clue": "Mixed reading (Jūbako / Yutō)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "じゅうたい"
     ]
@@ -19674,7 +19674,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
+    "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "の"
     ]
@@ -19862,7 +19862,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "てつ"
     ]
@@ -20309,7 +20309,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "medium",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "ふんいき"
     ]
@@ -20654,7 +20654,7 @@ window.questionData_N3_nouns = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Kunyomi (Japanese reading)",
+    "clue": "Onyomi (Chinese reading)",
     "readings": [
       "がく",
       "ひたい"

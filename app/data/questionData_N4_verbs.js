@@ -856,7 +856,7 @@ window.questionData_N4_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
+    "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "てつだう"
     ]
@@ -1558,7 +1558,7 @@ window.questionData_N4_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
+    "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "しらせる"
     ]
@@ -1575,7 +1575,7 @@ window.questionData_N4_verbs = [
       }
     ],
     "difficulty": "easy",
-    "clue": "Onyomi (Chinese reading)",
+    "clue": "Kunyomi (Japanese reading)",
     "readings": [
       "いのる"
     ]

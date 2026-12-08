@@ -29,6 +29,7 @@ import json
 import re
 import shutil
 import sys
+import xml.etree.ElementTree as ET
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -122,6 +123,156 @@ def load_dict_readings() -> dict[str, set[str]]:
     return out
 
 
+KANJI_READING_PATH = Path(r"C:/Users/fhani/AppData/Local/hermes/cache/scratch/kanjidic/kanjidic2.xml")
+
+
+def katakana_to_hiragana(text: str) -> str:
+    return "".join(chr(ord(ch) - 0x60) if "\u30A1" <= ch <= "\u30F6" else ch
+                   for ch in text)
+
+
+def load_kanjidic_readings() -> dict[str, dict[str, list[str]]]:
+    """Load normalized ON/KUN readings for character-level clue classification."""
+    if not KANJI_READING_PATH.is_file():
+        sys.exit(f"missing KANJIDIC2 file: {KANJI_READING_PATH}")
+    root = ET.parse(KANJI_READING_PATH).getroot()
+    out: dict[str, dict[str, list[str]]] = {}
+    for block in root.findall("character"):
+        character = (block.findtext("literal") or "").strip()
+        if not character:
+            continue
+        on, kun = [], []
+        for reading in block.findall("reading_meaning/rmgroup/reading"):
+            value = (reading.text or "").strip()
+            if not value:
+                continue
+            if reading.get("r_type") == "ja_on":
+                value = katakana_to_hiragana(value)
+                if value not in on:
+                    on.append(value)
+            elif reading.get("r_type") == "ja_kun":
+                value = value.strip()
+                if value and value not in kun:
+                    kun.append(value)
+        out[character] = {"ON": on, "KUN": kun}
+    return out
+
+
+def core_displayed_reading(chunk: str, piece: str) -> str:
+    """Remove leading/trailing kana that are structural text in the chunk."""
+    core = piece
+    lead = re.match(r"^[\u3040-\u309f\u30a0-\u30ff]+", chunk)
+    if lead:
+        kana = lead.group(0)
+        if core.startswith(kana):
+            core = core[len(kana):]
+    tail = re.search(r"[\u3040-\u309f\u30a0-\u30ff]+$", chunk)
+    if tail:
+        kana = tail.group(0)
+        if core.endswith(kana):
+            core = core[:-len(kana)]
+    return core
+
+
+def normalize_reading(value: str) -> str:
+    """Kana-normalize and remove Kanjidic2 okurigana/direction markers."""
+    value = katakana_to_hiragana(value)
+    return value.replace(".", "").lstrip("-").rstrip("-")
+
+
+def exact_reading_match(core: str, characters: list[str], kind: str,
+                        dictionary: dict[str, dict[str, list[str]]]) -> bool:
+    """True only when character readings concatenate to the whole core exactly."""
+    candidate_sets: list[list[str]] = []
+    for character in characters:
+        options = []
+        raw_options = dictionary.get(character, {}).get(kind, [])
+        for raw in raw_options:
+            option = normalize_reading(raw)
+            if option:
+                options.append(option)
+        if kind == "KUN":
+            # A bare one-mora KUN alias that is merely the suffix of a longer
+            # dot-bearing KUN reading is structural evidence, not a whole exact read.
+            options = [option for option in options
+                       if not (len(option) == 1 and any(len(other) > len(option) and
+                               normalize_reading(other).endswith(option)
+                               for other in raw_options))]
+        if not options:
+            return False
+        candidate_sets.append(list(dict.fromkeys(options)))
+
+    candidates = [""]
+    for options in candidate_sets:
+        candidates = [prefix + option for prefix in candidates for option in options]
+    return core in set(candidates)
+
+
+def prefix_suffix_reading_match(core: str, characters: list[str], kind: str,
+                                dictionary: dict[str, dict[str, list[str]]]) -> bool:
+    """Fallback only: require a Kanjidic2 reading to be a prefix or suffix of core."""
+    if not core:
+        return False
+    for character in characters:
+        options: list[str] = []
+        for raw in dictionary.get(character, {}).get(kind, []):
+            # Keep okurigana prefixes/suffixes useful for matching, but do not turn
+            # an exact ON match into a KUN match merely from a dot-bearing variant.
+            options.append(normalize_reading(raw))
+            if kind == "KUN" and "." in raw:
+                before, after = raw.split(".", 1)
+                options.extend((normalize_reading(before), normalize_reading(after)))
+            options.extend((raw.lstrip("-").rstrip("-"),))
+        options = list(dict.fromkeys(v for v in options if v))
+        if not any(core.startswith(option) or core.endswith(option) for option in options):
+            return False
+    return True
+
+
+def classify_entry_parts(parts: list[dict], dictionary: dict[str, dict[str, list[str]]]) -> tuple[str | None, str]:
+    """Classify only kanji-bearing parts; unresolved parts are never guessed."""
+    types: list[str] = []
+    reasons: list[str] = []
+    for part in parts:
+        chunk = part.get("kanji") or ""
+        piece = part.get("reading") or ""
+        characters = [ch for ch in chunk if KANJI_RE.fullmatch(ch)]
+        if not characters:
+            continue
+        core = normalize_reading(core_displayed_reading(chunk, piece))
+
+        # Exact reading always wins.  A part is ambiguous exactly only when both
+        # sides match exactly (or neither side does and neither has prefix/suffix evidence).
+        exact = [kind for kind in ("ON", "KUN")
+                 if exact_reading_match(core, characters, kind, dictionary)]
+        if len(exact) == 1:
+            types.append(exact[0])
+        elif len(exact) == 2:
+            reasons.append("mixed_exact_match")
+        else:
+            fallback = [kind for kind in ("ON", "KUN")
+                        if prefix_suffix_reading_match(core, characters, kind, dictionary)]
+            if len(fallback) == 1:
+                types.append(fallback[0])
+            elif len(fallback) == 0:
+                reasons.append("no_match")
+            else:
+                reasons.append("mixed_match")
+
+    if not types:
+        if reasons:
+            return None, "no_match" if "no_match" in reasons else "mixed"
+        return None, "no_kanji"
+    unique = set(types)
+    if len(unique) == 1 and not reasons:
+        return next(iter(unique)), ""
+    if len(unique) > 1:
+        return None, "mixed"
+    if reasons:
+        return None, "mixed" if "mixed_match" in reasons else "no_match"
+    return None, "no_match"
+
+
 def backup_legacy() -> Path:
     dest = OUT_DIR / "legacy_backup"
     dest.mkdir(parents=True, exist_ok=True)
@@ -141,7 +292,12 @@ def main() -> None:
     wordlist = {r["word"]: r for r in load_jsonl(OUT_DIR / "wordlist.jsonl")}
     legacy = load_legacy()
     dict_readings = load_dict_readings()
+    # The clue is repaired in emit.py, after parts/readings are final.  This is the
+    # source-of-truth boundary: re-running emit always discards model clue output and
+    # derives it again from KANJIDIC2 rather than allowing generate.py to reintroduce it.
+    kanjidic_readings = load_kanjidic_readings()
     stats = Counter()
+    clue_unresolved: list[dict] = []
     review: list[dict] = []
     repaired: list[dict] = []
     alternate_pairs: list[dict] = []
@@ -186,6 +342,23 @@ def main() -> None:
                 stats["parts_collapsed"] += 1
                 review.append({"word": word, "kind": "parts_unreconcilable", "level": rec["level"]})
 
+        # Deterministic clue repair belongs after parts/readings are final (not in the model
+        # generator).  Ambiguous mixed/no-match entries retain their existing clue and are
+        # recorded instead of being guessed.
+        # The shipped model label is authoritative for genuinely irregular readings.
+        # Never infer or overwrite it with ON/KUN evidence.
+        rec_clue = rec.get("clue") or ""
+        if rec_clue in ("IRREG", "Special or Irregular reading"):
+            clue = "IRREG"
+            unresolved_reason = ""
+        else:
+            clue, unresolved_reason = classify_entry_parts(parts, kanjidic_readings)
+        if clue is None:
+            clue = rec_clue
+            clue_unresolved.append({"word": word, "level": rec["level"],
+                                    "reason": unresolved_reason,
+                                    "kept_clue": rec_clue})
+
         meaning = (src.get("meaning") or rec["meaning"])
         category = (src.get("category") or rec["category"])
         row = {
@@ -195,7 +368,7 @@ def main() -> None:
             "level": rec["level"],
             "category": category,
             "parts": parts,
-            "clue": rec["clue"],
+            "clue": clue,
             "difficulty": difficulty_for(word, parts, rec["clue"]),
             "split_source": rec.get("split_source"),
         }
@@ -250,10 +423,15 @@ def main() -> None:
     print(f"  vocabulary vs shipped: {len(new_words - legacy_words)} new, "
           f"{len(legacy_words - new_words)} dropped, {len(new_words & legacy_words)} kept")
 
+    (OUT_DIR / "clue_unresolved.json").write_text(
+        json.dumps(clue_unresolved, ensure_ascii=False, indent=1), encoding="utf-8")
+    unresolved_by_level: dict[str, Counter] = defaultdict(Counter)
+    for item in clue_unresolved:
+        unresolved_by_level[f"N{item['level']}"][item["reason"]] += 1
+    print("  unresolved clues:", {level: dict(counts) for level, counts in sorted(unresolved_by_level.items())})
+    print(f"  unresolved clue entries: {len(clue_unresolved)} -> {OUT_DIR / 'clue_unresolved.json'}")
     (OUT_DIR / "repair_review.json").write_text(json.dumps(review, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"  review list: {len(review)} rows -> {OUT_DIR / 'repair_review.json'}")
-
-    # Human-sized queue: every word where the dictionary and the JLPT list disagree,
     # with the reading we actually shipped. Small enough to eyeball, unlike an LLM flag list.
     disagreements = [
         {"word": w, "level": f"N{r['level']}", "shipped_reading": r["reading"],
