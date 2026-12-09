@@ -55,6 +55,7 @@ JapaneseQuizApp/
 │   └── ...
 └── app/
     ├── dictionary.html   # Vocabulary dictionary and search
+    ├── kanjilist.html    # Searchable, paginated index of individual Kanji
     ├── kanjidetail.html  # Detailed view for individual Kanji characters
     ├── worddetail.html   # Detailed view for vocabulary words
     ├── quiz.html         # Quiz interface for Reading mode

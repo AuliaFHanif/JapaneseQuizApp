@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanji Dictionary</title>
+
+    <style>
+        :root {
+            --bg-sepia: #f9f6f0;
+            --text-sepia: #4a3f35;
+            --text-light: #796c60;
+            --border-sepia: #dcd3c6;
+            --accent: #b25d38;
+            --font-jp: "Hiragino Mincho ProN", "Hiragino Mincho Pro", "Yu Mincho", "MS PMincho", serif;
+            --font-system: -apple-system, BlinkMacSystemFont, "San Francisco", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-system);
+            -webkit-font-smoothing: antialiased;
+            background-color: var(--bg-sepia);
+            color: var(--text-sepia);
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-family: var(--font-jp);
+            font-size: 2.5rem;
+            font-weight: 400;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            font-size: 0.95rem;
+            font-family: var(--font-system);
+            font-weight: 500;
+            color: var(--text-sepia);
+            background: transparent;
+            border: 1px solid var(--border-sepia);
+            border-radius: 6px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .btn:hover {
+            background: rgba(0, 0, 0, 0.03);
+            border-color: var(--text-sepia);
+        }
+
+        .header-actions {
+            display: flex;
+            gap: 10px;
+        }
+
+        .search-section {
+            margin-bottom: 30px;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 15px 20px;
+            font-size: 1.1rem;
+            border: 1px solid var(--border-sepia);
+            border-radius: 8px;
+            background: transparent;
+            color: var(--text-sepia);
+            outline: none;
+            font-family: var(--font-system);
+            transition: border-color 0.2s;
+        }
+
+        .search-input:focus {
+            border-color: var(--text-sepia);
+        }
+
+        .results-count {
+            margin-top: 10px;
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        .word-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+
+        .word-item {
+            display: flex;
+            align-items: flex-start;
+            padding: 15px;
+            background: rgba(0, 0, 0, 0.02);
+            border-radius: 8px;
+            border: 1px solid var(--border-sepia);
+            text-decoration: none;
+            color: var(--text-sepia);
+            transition: all 0.2s ease;
+            position: relative;
+        }
+
+        .word-item:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            border-color: var(--text-sepia);
+            background: rgba(0, 0, 0, 0.04);
+        }
+
+        .word-kanji {
+            font-family: var(--font-jp);
+            font-size: 1.8rem;
+            flex: 0 0 140px;
+            min-width: 140px;
+            font-weight: 500;
+        }
+
+        .word-reading {
+            flex: 0 0 330px;
+            width: 330px;
+            min-width: 330px;
+            color: var(--text-light);
+            font-size: 0.95rem;
+            padding-right: 12px;
+            white-space: normal;
+            overflow-wrap: anywhere;
+        }
+
+        .reading-row {
+            display: flex;
+            align-items: baseline;
+            line-height: 1.35;
+        }
+
+        .reading-row > span:last-child {
+            flex: 1;
+            min-width: 0;
+            white-space: normal;
+        }
+
+        .reading-row + .reading-row {
+            margin-top: 2px;
+        }
+
+        .reading-label {
+            display: inline-block;
+            width: 30px;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-light);
+            font-weight: 600;
+        }
+
+        .word-meaning {
+            flex: 1;
+            min-width: 0;
+            font-size: 1.1rem;
+            white-space: normal;
+            overflow: visible;
+            text-overflow: clip;
+        }
+
+        .empty-state {
+            grid-column: 1 / -1;
+            text-align: center;
+            padding: 30px;
+            color: var(--text-light);
+            font-style: italic;
+            background: rgba(0, 0, 0, 0.02);
+            border-radius: 8px;
+        }
+
+        .pagination {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+
+        .pagination button {
+            padding: 6px 12px;
+            font-size: 0.9rem;
+        }
+
+        .pagination span {
+            font-size: 0.95rem;
+            color: var(--text-light);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Kanji</h1>
+            <div class="header-actions">
+                <a href="dictionary.html" class="btn">Words</a>
+                <a href="customsets.html" class="btn">Custom Sets</a>
+                <a href="../index.html" class="btn">Return Home</a>
+            </div>
+        </header>
+
+        <div class="search-section">
+            <input type="text" id="searchInput" class="search-input"
+                placeholder="Search by kanji, on-yomi, kun-yomi, or meaning..." autofocus>
+            <div class="results-count" id="resultsCount">Loading...</div>
+        </div>
+
+        <ul class="word-list" id="wordList"></ul>
+        <div class="pagination" id="pagination"></div>
+    </div>
+
+    <script src="KanjiBank.js?v=fae75533"></script>
+
+    <script>
+        const ITEMS_PER_PAGE = 100;
+        let currentPage = 1;
+        let filteredKanji = [];
+        let allKanji = [];
+
+        const wordList = document.getElementById('wordList');
+        const pagination = document.getElementById('pagination');
+        const resultsCount = document.getElementById('resultsCount');
+        const searchInput = document.getElementById('searchInput');
+
+        function escapeHtml(text) {
+            return String(text).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#039;');
+        }
+
+        function splitFirstReading(reading) {
+            if (!reading) return '';
+            return String(reading).split(',')[0].trim();
+        }
+
+        function gojuonReadings(text) {
+            const kanaMap = {
+                'ア':'あ','イ':'い','ウ':'う','エ':'え','オ':'お','カ':'か','キ':'き','ク':'く','ケ':'け','コ':'こ','サ':'さ','シ':'し','ス':'す','セ':'せ','ソ':'そ','タ':'た','チ':'ち','ツ':'つ','テ':'て','ト':'と','ナ':'な','ニ':'に','ヌ':'ぬ','ネ':'ね','ノ':'の','ハ':'は','ヒ':'ひ','フ':'ふ','ヘ':'へ','ホ':'ほ','マ':'ま','ミ':'み','ム':'む','メ':'め','モ':'も','ヤ':'や','ユ':'ゆ','ヨ':'よ','ラ':'ら','リ':'り','ル':'る','レ':'れ','ロ':'ろ','ワ':'わ','ヲ':'を','ン':'ん'
+            };
+            return [...String(text).normalize('NFKC')].map(ch => kanaMap[ch] || ch).join('')
+                .replace(/[・、,.\-\s]/g, '');
+        }
+
+        function makeSortKey(reading) {
+            const cleaned = gojuonReadings(reading);
+            return cleaned.replace(/[.]|[-]/g, '');
+        }
+
+        function gojuonRank(text) {
+            const row = { 'あ':0,'か':5,'が':5,'さ':10,'ざ':10,'た':15,'だ':15,'な':20,'は':25,'ば':25,'ぱ':25,'ま':30,'や':35,'ら':40,'わ':45,'ん':50,
+                          'い':1,'き':6,'ぎ':6,'し':11,'じ':11,'ち':16,'ぢ':16,'に':21,'ひ':26,'び':26,'ぴ':26,'み':31,'り':41,
+                          'う':2,'く':7,'ぐ':7,'す':12,'ず':12,'つ':17,'づ':17,'ぬ':22,'ふ':27,'ぶ':27,'ぷ':27,'む':32,'る':42,
+                          'え':3,'け':8,'げ':8,'せ':13,'ぜ':13,'て':18,'で':18,'ね':23,'へ':28,'べ':28,'ぴ':28,'め':33,'れ':43,
+                          'お':4,'こ':9,'ご':9,'そ':14,'ぞ':14,'と':19,'ど':19,'の':24,'ほ':29,'ぼ':29,'ぽ':29,'も':34,'よ':36,'ろ':44,'を':46 };
+            return [...text].map(ch => String(row[ch] ?? 100).padStart(3, '0')).join('|');
+        }
+
+        function renderReadings(item) {
+            const rows = [];
+            if (item.kunyomi) {
+                rows.push(`<div class="reading-row"><span class="reading-label">Kun</span><span>${escapeHtml(item.kunyomi)}</span></div>`);
+            }
+            if (item.onyomi) {
+                rows.push(`<div class="reading-row"><span class="reading-label">On</span><span>${escapeHtml(item.onyomi)}</span></div>`);
+            }
+            return rows.join('');
+        }
+
+        function renderGrid() {
+            wordList.innerHTML = '';
+
+            if (filteredKanji.length === 0) {
+                pagination.style.display = 'none';
+                wordList.innerHTML = '<li class="empty-state">No kanji found matching your search.</li>';
+                return;
+            }
+
+            const totalPages = Math.ceil(filteredKanji.length / ITEMS_PER_PAGE);
+            if (currentPage > totalPages) currentPage = totalPages;
+            if (currentPage < 1) currentPage = 1;
+
+            const startIdx = (currentPage - 1) * ITEMS_PER_PAGE;
+            const endIdx = startIdx + ITEMS_PER_PAGE;
+
+            filteredKanji.slice(startIdx, endIdx).forEach(item => {
+                const li = document.createElement('li');
+                const a = document.createElement('a');
+                a.href = `kanjidetail.html?kanji=${encodeURIComponent(item.kanji)}`;
+                a.className = 'word-item';
+
+                a.innerHTML = `
+                    <div class="word-kanji">${escapeHtml(item.kanji)}</div>
+                    <div class="word-reading">${renderReadings(item)}</div>
+                    <div class="word-meaning">${escapeHtml(item.meaning)}</div>
+                `;
+
+                li.appendChild(a);
+                wordList.appendChild(li);
+            });
+
+            if (totalPages > 1) {
+                pagination.style.display = 'flex';
+                pagination.innerHTML = `
+                    <button id="prevBtn" class="btn" ${currentPage === 1 ? 'disabled style="opacity:0.5;cursor-not-allowed;"' : ''}>Prev</button>
+                    <span>Page ${currentPage} of ${totalPages}</span>
+                    <button id="nextBtn" class="btn" ${currentPage === totalPages ? 'disabled style="opacity:0.5;cursor-not-allowed;"' : ''}>Next</button>
+                `;
+
+                if (currentPage > 1) {
+                    document.getElementById('prevBtn').onclick = () => {
+                        currentPage--;
+                        renderGrid();
+                    };
+                }
+                if (currentPage < totalPages) {
+                    document.getElementById('nextBtn').onclick = () => {
+                        currentPage++;
+                        renderGrid();
+                    };
+                }
+            } else {
+                pagination.style.display = 'none';
+            }
+        }
+
+        function handleSearch() {
+            const term = searchInput.value.toLowerCase().trim();
+            if (!term) {
+                filteredKanji = allKanji;
+            } else {
+                filteredKanji = allKanji.filter(item => item.searchStr.includes(term));
+            }
+
+            resultsCount.textContent = `Showing ${filteredKanji.length} kanji`;
+            currentPage = 1;
+            renderGrid();
+        }
+
+        (function init() {
+            allKanji = Object.entries(kanjiDictionary).map(([kanji, data]) => {
+                const onyomi = (data.onyomi || '').trim();
+                const kunyomi = (data.kunyomi || '').trim();
+                const meaning = data.meaning || '';
+                const primaryReading = splitFirstReading(onyomi) || splitFirstReading(kunyomi);
+                const sortKey = makeSortKey(primaryReading);
+                return {
+                    kanji,
+                    onyomi,
+                    kunyomi,
+                    meaning,
+                    sortKey,
+                    searchStr: `${kanji} ${onyomi} ${kunyomi} ${meaning}`.toLowerCase()
+                };
+            });
+
+            allKanji.sort((a, b) => {
+                const rankA = gojuonRank(a.sortKey);
+                const rankB = gojuonRank(b.sortKey);
+                if (rankA !== rankB) return rankA.localeCompare(rankB);
+                const keyA = a.sortKey;
+                const keyB = b.sortKey;
+                if (keyA !== keyB) return keyA.localeCompare(keyB);
+                return a.kanji.codePointAt(0) - b.kanji.codePointAt(0);
+            });
+
+            searchInput.addEventListener('input', handleSearch);
+            handleSearch();
+        })();
+    </script>
+</body>
+
+</html>
