@@ -370,7 +370,7 @@
 
     <script src="storage.js?v=9a54f7d7"></script>
     <script src="KanjiBank.js?v=fae75533"></script>
-    <script src="srs.js?v=937c8648"></script>
+    <script src="srs.js?v=f06e44d5"></script>
     <script src="dataManager.js?v=5f2eccbc"></script>
     <script src="customSetManager.js?v=c2ab8a1b"></script>
     <script>
@@ -563,6 +563,8 @@
 
             let currentQuestionIndex = 0;
             let currentWordData = null;
+            let clueState = 0;
+            let highestHelpLevel = 0;
             let score = 0;
             let isAnimating = false;
             let sessionLog = [];
@@ -600,11 +602,12 @@
             if (clueBtn) {
                 clueBtn.addEventListener('click', () => {
                     if (!currentWordData) return;
-                    const showing = clueDisplay.style.display === 'block';
-                    if (!showing) {
+                    clueState = clueState === 0 ? 1 : 0;
+                    if (clueState === 1) {
                         clueDisplay.textContent = currentWordData.clue || "Unknown Reading";
                         clueDisplay.style.display = 'block';
                         clueBtn.textContent = 'Hide Clue';
+                        highestHelpLevel = 1;
                     } else {
                         clueDisplay.style.display = 'none';
                         clueDisplay.textContent = '';
@@ -662,6 +665,8 @@
                     clueBtn.textContent = 'Show Clue';
                     clueDisplay.style.display = 'none';
                     clueDisplay.textContent = '';
+                    clueState = 0;
+                    highestHelpLevel = 0;
                 }
 
                 input.disabled = false;
@@ -869,7 +874,8 @@
                 // Record attempt for the full word — skipped entirely in custom-set mode,
                 // since custom set practice does not count toward SRS stats.
                 if (!isCustomMode) {
-                    tracker.recordAttempt(currentWordData.word, currentWordData.level, currentWordData.meaning, evalObj.isFullyCorrect);
+                    const evidenceSource = highestHelpLevel === 1 ? 'hinted' : 'typed';
+                    tracker.recordAttempt(currentWordData.word, currentWordData.level, currentWordData.meaning, evalObj.isFullyCorrect, evidenceSource);
                 }
 
                 evalObj.results.forEach(res => {

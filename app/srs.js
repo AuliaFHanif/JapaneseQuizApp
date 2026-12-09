@@ -116,8 +116,9 @@
      * weak-only intervals crawl (1, 2, 3, 4, 5) because the halving would compound with the
      * smaller interval it feeds; growing by 1 + (ease-1)/2 keeps it geometric.
      *
-     * Resulting ladders, from new:  typed 1, 3, 8, 21 (remembered at the 4th correct)
-     *                                weak  1, 2, 4, 7, 12, 21 (remembered at the 6th)
+     * Resulting ladders, from new:  typed 1, 3, 8, 21, 57, 157
+     *                                hinted 1, 3, 8, 20, 50, 125
+     *                                weak 1, 2, 4, 7, 12, 21
      */
     function nextIntervalDays(rec, correct, source) {
         if (!correct) return 1;                    // a miss is a miss, whatever produced it
@@ -130,13 +131,16 @@
         }
         if (reps === 1) return 1;
         if (reps === 2) return 3;
+        if (source === 'hinted') {
+            return Math.max(1, Math.round((rec.intervalDays || 1) * DEFAULT_EASE));
+        }
         return Math.max(1, Math.round((rec.intervalDays || 1) * ease));
     }
 
     /** Grade one answer. Returns the mutated record (also stored in `data`). */
     function grade(data, word, level, meaning, correct, at, source) {
         const t = (at == null) ? nowMs() : at;
-        const origin = source === 'weak' ? 'weak' : 'typed';
+        const origin = source === 'weak' || source === 'hinted' ? source : 'typed';
         const rec = normalize(data[word]) || newRecord(level, meaning);
 
         if (level) rec.level = level;
@@ -146,7 +150,7 @@
         if (correct) {
             rec.reps = (rec.reps || 0) + 1;
             rec.correctCount = (rec.correctCount || 0) + 1;
-            if (origin !== 'weak') {
+            if (origin === 'typed') {
                 rec.easeFactor = Math.min(MAX_EASE, (rec.easeFactor || DEFAULT_EASE) + 0.05);
             }
         } else {
@@ -210,9 +214,9 @@
         }
 
         /**
-         * @param {string} [source] 'typed' (default, production recall) or 'weak' (self-graded
-         *   flip "got it", or a recognition pick) — weak answers earn half the interval and
-         *   never raise ease.
+         * @param {string} [source] 'typed' (default, production recall), 'hinted' (reading clue),
+         *   or 'weak' (meaning revealed, self-graded flip, or recognition pick). Hinted answers
+         *   grow at the full ladder but never raise ease; weak answers grow at half rate.
          */
         recordAttempt(word, level, meaning, isCorrect, source) {
             const rec = grade(this.data, word, level, meaning, isCorrect, undefined, source);

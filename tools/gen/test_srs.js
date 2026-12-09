@@ -82,22 +82,35 @@ tracker.recordAttempt('水', 'N5', 'water', true);
 check('recordAttempt persists a full record', Object.keys(S.load()['水']).sort(),
     ['correctCount', 'dueAt', 'easeFactor', 'intervalDays', 'lapses', 'lastAttempt', 'level', 'meaning', 'reps', 'wrongCount']);
 
-// --- evidence strength: typed production vs weak (self-graded / recognition)
-const typedData = {}, weakData = {};
+// --- evidence strength: typed production, hinted, vs weak (meaning / recognition)
+const typedData = {}, hintedData = {}, weakData = {};
 let tt = Date.UTC(2026, 0, 1);
-const typedLadder = [], weakLadder = [];
+const typedLadder = [], hintedLadder = [], weakLadder = [];
 for (let i = 0; i < 6; i++) {
     S.grade(typedData, 'w', 'N5', 'x', true, tt);
+    S.grade(hintedData, 'w', 'N5', 'x', true, tt, 'hinted');
     S.grade(weakData, 'w', 'N5', 'x', true, tt, 'weak');
     typedLadder.push(typedData['w'].intervalDays);
+    hintedLadder.push(hintedData['w'].intervalDays);
     weakLadder.push(weakData['w'].intervalDays);
     tt += 60 * DAY;
 }
-console.log('        typed ladder: ' + typedLadder.join(', ') + '   weak ladder: ' + weakLadder.join(', '));
+console.log('        typed ladder:  ' + typedLadder.join(', '));
+console.log('        hinted ladder: ' + hintedLadder.join(', '));
+console.log('        weak ladder:   ' + weakLadder.join(', '));
 check('typed ladder', typedLadder, [1, 3, 8, 21, 57, 157]);
+check('hinted ladder', hintedLadder, [1, 3, 8, 20, 50, 125]);
 check('weak ladder climbs slower but still geometrically', weakLadder, [1, 2, 4, 7, 12, 21]);
 check('weak answers never raise ease', weakData['w'].easeFactor, 2.5);
+check('hinted answers never raise ease', hintedData['w'].easeFactor, 2.5);
 check('typed answers do raise ease', typedData['w'].easeFactor > 2.5, true);
+
+// --- persisted hinted answer
+const hintedStore = new window.KanjiTracker();
+hintedStore.recordAttempt('木', 'N5', 'tree', true, 'hinted');
+check('persisted hinted record',
+    (() => { const r = S.load()['木']; return [r.intervalDays, r.easeFactor, r.reps]; })(),
+    [1, 2.5, 1]);
 
 // remembered timing: typed gets there on the 4th correct, weak on the 6th
 const typed4 = {}, weak4 = {}, weak6 = {};
