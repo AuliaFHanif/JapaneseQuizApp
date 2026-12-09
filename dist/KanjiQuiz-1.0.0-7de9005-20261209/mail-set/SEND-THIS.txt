@@ -1,7 +1,7 @@
 This is the offline mail delivery set for the Kanji Quiz app.
 Attachments are separate files, not a zip, because mail providers block
 archives and .js files.
-The mail set has 35 attach-ready files totaling 4111710 bytes.
+The mail set has 35 attach-ready files totaling 4113811 bytes.
 The largest file is questionData_N1_nouns.js.txt at 798490 bytes.
 
 Recipient procedure (no internet required):
@@ -36,17 +36,17 @@ attachments. Copy and run this block unchanged:
 ```powershell
 $table = @'
 6428fb2b3097184d80cc56fdda2cf92bafa4c02d4d7eaf86dc6a5cac86157141  KanjiBank.js.txt
-35b49b85b5d738b6cba74f9ea73429e9b4b04557d634ed0166663d9fafcd3dea  MANIFEST.txt
+ad1c02c7b50b803a27fbd451d6afc7ff84c641aa0e2d0d939df8b4d2d65578cf  MANIFEST.txt
 2cf9a8637f8169ca68df5fabac51ec503cde13b2aad87b2bdbf381d6279bb7e3  README.md.txt
 375693518225be2c9b62d15372bd07b7587fa186c7b5f10c7729ac2b3a83654d  RESTORE-INSTRUCTIONS.md.txt
 cf9e46b3b3167bdef86439d616414939e15c8cf40945e48c4874f606ca8efe03  customSetManager.js.txt
 b362a7c35a8c4eee057e9526161c9981b4202b6537e38f76f6053a15b2750f48  customsets.html.txt
 a5d3090d8051e3807903eb68366692249d7a4f3ad40f2c2bb4efb38a8b58265a  dataManager.js.txt
 47c123431ad02acef14c2d10fd77fb2f343107ad280c63af452981057eff28c8  dictionary.html.txt
-562beeaf213ba45d996a2c973291698251fcc21ff12efa08942555a1171c4db4  flashcards.html.txt
+a78c3a5f6863880c12e8279a2e0d59dc0b5b4ba708ca58bb6d52b43a8e51efe6  flashcards.html.txt
 c5185ec9c6d4c630e93f0f3f8491518d6eeeb1dc91b9c3eee7bdb06f2b1cde23  index.html.txt
 4ac96f4889140a3e6756306977792979de84b025847ee4fd401a377ecbdfc09b  kanjiStats.js.txt
-d2e285b0f84070cda7e35c6bbe86645a6f55031ecf60cdf8d47711b046ffa49a  kanjidetail.html.txt
+c21579c12efc56181f4a2fd64f4ee54101c7d88fcac8e067a556dbfdbda41845  kanjidetail.html.txt
 0846e234056c438cd670116219d5eb48ecd6633a6a5416d668aff0aea02effaa  kanjilist.html.txt
 79e36ee76a53beb453b098854f5072cce46a41339bbf0413a881ccfc0bc1c569  questionData_N1_adjectives.js.txt
 2107ecaa4333039913ee885e75098823c2bce859bcd08c519297a71949736142  questionData_N1_nouns.js.txt
@@ -63,13 +63,13 @@ d023deec28bdb935f8844a4468b4bd3b22b98528d33818b8789564d92e8c8f06  questionData_N
 b8e7561e3a0342d3dd327840c0cf76b872b9a994de6543dd793a0200642ec66e  questionData_N5_adjectives.js.txt
 fefe369ddee7af72c614be5d42f2715623decf6699cf9d8a82f2bc87993790b3  questionData_N5_nouns.js.txt
 323ddc876171363cc0ddd2a280e568457d45fa88245853d27d32d773ef370371  questionData_N5_verbs.js.txt
-1e1aee27e3edd193f953466bb7709f515b50fb5186006d329a967e88504b42db  quiz-meaning.html.txt
-b7e1d1f5a008c03d924f4a193106e9eff6183d32f66c1db300ffddb5e13428b1  quiz.html.txt
+ffb8d2a63fba314a28ba2db676efd2a5bddd4e0986ebb9ca2d8cfdfae382c2de  quiz-meaning.html.txt
+7fe587eea41ffc4728ccc78d2b304d7727df58ffb4c282ad71a0cf2a98740693  quiz.html.txt
 9132b67842609c9f9240019fcb2c829d8464381382bbdfdf05876b426e4b8f4b  rebuild-app.ps1.txt
-1e85517c60838bede488a381a4276aff368663f0835a6dfdf381e0e21745e900  srs.js.txt
-8ec95358eff5d7be919c489377ef1b85d97d3357b879f4f7cbe87d19e0ad51a1  stats.html.txt
+f1afe5e7355555058b5bbccf8a45d08a82ba9342e7fcb2e24961499af5f8c9d4  srs.js.txt
+67f7a9bc0071667f0be10033eb58a233cc63613848ec402da30b8ccea895f0f6  stats.html.txt
 aad115b9ec86db391f4023f208e4d65816994a2ecd3f94fde7e5d85065af8dfd  storage.js.txt
-95120a893bc55a715f8b2255009c9fea28dbbd7b0a4957fc3decac885796ebb0  worddetail.html.txt
+fa4ad7c98d1d4a4e3152e12fca328ea9e8f64c66ffa0755f2694f78f071e4e2f  worddetail.html.txt
 '@
 foreach ($line in ($table -split "`r?`n")) {
   $parts = $line -split '  ', 2
