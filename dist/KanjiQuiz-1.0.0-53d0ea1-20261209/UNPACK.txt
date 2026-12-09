@@ -3,11 +3,11 @@ Kanji Quiz delivery artifact
 This is the complete static app in a single mail-safe base64 text attachment.
 
 Windows PowerShell decode and expand (one line):
-$b64=Get-Content -Raw '.\KanjiQuiz-1.0.0-6d6fb49-20261209.zip.b64.txt'; [IO.File]::WriteAllBytes('.\KanjiQuiz-1.0.0-6d6fb49-20261209.zip',[Convert]::FromBase64String(($b64 -replace '\s',''))); Expand-Archive -LiteralPath '.\KanjiQuiz-1.0.0-6d6fb49-20261209.zip' -DestinationPath '.\KanjiQuiz-1.0.0-6d6fb49-20261209' -Force
+$b64=Get-Content -Raw '.\KanjiQuiz-1.0.0-53d0ea1-20261209.zip.b64.txt'; [IO.File]::WriteAllBytes('.\KanjiQuiz-1.0.0-53d0ea1-20261209.zip',[Convert]::FromBase64String(($b64 -replace '\s',''))); Expand-Archive -LiteralPath '.\KanjiQuiz-1.0.0-53d0ea1-20261209.zip' -DestinationPath '.\KanjiQuiz-1.0.0-53d0ea1-20261209' -Force
 
 Python 3 fallback (run both lines):
-python3 -c "import base64,pathlib; b=pathlib.Path('KanjiQuiz-1.0.0-6d6fb49-20261209.zip.b64.txt'); pathlib.Path('KanjiQuiz-1.0.0-6d6fb49-20261209.zip').write_bytes(base64.b64decode(b.read_text()))"
-python3 -m zipfile -e KanjiQuiz-1.0.0-6d6fb49-20261209.zip KanjiQuiz-1.0.0-6d6fb49-20261209
+python3 -c "import base64,pathlib; b=pathlib.Path('KanjiQuiz-1.0.0-53d0ea1-20261209.zip.b64.txt'); pathlib.Path('KanjiQuiz-1.0.0-53d0ea1-20261209.zip').write_bytes(base64.b64decode(b.read_text()))"
+python3 -m zipfile -e KanjiQuiz-1.0.0-53d0ea1-20261209.zip KanjiQuiz-1.0.0-53d0ea1-20261209
 
 Verify SHA256SUMS.txt from the same directory as the files.
 PowerShell:
