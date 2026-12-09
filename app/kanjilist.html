@@ -128,6 +128,16 @@
             background: rgba(0, 0, 0, 0.04);
         }
 
+        .row-detail-link {
+            display: flex;
+            flex: 1 1 auto;
+            align-items: flex-start;
+            min-width: 0;
+            color: var(--text-sepia);
+            text-decoration: none;
+            cursor: pointer;
+        }
+
         .word-kanji {
             font-family: var(--font-jp);
             font-size: 1.8rem;
@@ -182,6 +192,34 @@
             text-overflow: clip;
         }
 
+        .kanji-stats {
+            flex: 0 0 130px;
+            width: 130px;
+            min-width: 130px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 5px;
+            text-align: right;
+        }
+
+        .word-count {
+            color: var(--text-sepia);
+            font-size: 0.9rem;
+            text-decoration: underline;
+            cursor: pointer;
+        }
+
+        .word-count:hover {
+            color: var(--accent);
+            text-decoration-thickness: 2px;
+        }
+
+        .no-words {
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
         .empty-state {
             grid-column: 1 / -1;
             text-align: center;
@@ -234,6 +272,7 @@
     </div>
 
     <script src="KanjiBank.js?v=fae75533"></script>
+    <script src="data/kanjiStats.js?v=333d99d3"></script>
 
     <script>
         const ITEMS_PER_PAGE = 100;
@@ -288,6 +327,14 @@
             return rows.join('');
         }
 
+        function renderStats(kanji) {
+            const stats = kanjiStats[kanji];
+            if (!stats || stats.words === 0) return '<div class="no-words">no words</div>';
+            const level = /^N[54321]$/.test(stats.level) ? stats.level : '';
+            const badge = level ? `<span class="level-badge" style="font-size: 0.9rem; color: var(--bg-sepia); background: var(--text-light); padding: 4px 12px; border-radius: 12px; font-weight: 600; letter-spacing: 0.05em;">${level}</span>` : '';
+            return `${badge}<a class="word-count" href="dictionary.html?q=${encodeURIComponent(kanji)}">${stats.words} ${stats.words === 1 ? 'word' : 'words'}</a>`;
+        }
+
         function renderGrid() {
             wordList.innerHTML = '';
 
@@ -306,17 +353,15 @@
 
             filteredKanji.slice(startIdx, endIdx).forEach(item => {
                 const li = document.createElement('li');
-                const a = document.createElement('a');
-                a.href = `kanjidetail.html?kanji=${encodeURIComponent(item.kanji)}`;
-                a.className = 'word-item';
-
-                a.innerHTML = `
-                    <div class="word-kanji">${escapeHtml(item.kanji)}</div>
-                    <div class="word-reading">${renderReadings(item)}</div>
-                    <div class="word-meaning">${escapeHtml(item.meaning)}</div>
+                li.className = 'word-item';
+                li.innerHTML = `
+                    <a class="row-detail-link" href="kanjidetail.html?kanji=${encodeURIComponent(item.kanji)}">
+                        <div class="word-kanji">${escapeHtml(item.kanji)}</div>
+                        <div class="word-reading">${renderReadings(item)}</div>
+                        <div class="word-meaning">${escapeHtml(item.meaning)}</div>
+                    </a>
+                    <div class="kanji-stats">${renderStats(item.kanji)}</div>
                 `;
-
-                li.appendChild(a);
                 wordList.appendChild(li);
             });
 

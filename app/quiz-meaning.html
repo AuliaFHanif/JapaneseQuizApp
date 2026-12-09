@@ -245,6 +245,57 @@
             margin-top: 14px;
         }
 
+        .answer-actions {
+            display: flex;
+            align-items: stretch;
+            gap: 12px;
+            width: 100%;
+            margin-top: 14px;
+            flex-wrap: wrap;
+        }
+
+        .answer-actions #submit-btn {
+            flex: 3 1 0;
+            width: auto;
+            height: 51px;
+            margin-top: 0;
+            padding: 0 24px;
+            white-space: nowrap;
+        }
+
+        .answer-actions .clue-action {
+            position: relative;
+            flex: 2 1 0;
+            min-width: 0;
+        }
+
+        .answer-actions #clue-btn {
+            display: block;
+            width: 100%;
+            height: 51px;
+            padding: 0 18px;
+            font-size: 0.95rem;
+            line-height: 51px;
+            white-space: nowrap;
+        }
+
+        .answer-actions #clue-display {
+            position: absolute;
+            top: calc(100% + 8px);
+            left: 0;
+            width: 100%;
+            text-align: center;
+            font-size: 1rem;
+            color: var(--accent);
+            pointer-events: none;
+        }
+
+        @media (max-width: 480px) {
+            .answer-actions { flex-direction: column; }
+            .answer-actions #submit-btn,
+            .answer-actions .clue-action { flex: none; width: 100%; }
+        }
+
         .feedback-actions {
             display: flex;
             align-items: center;
@@ -304,12 +355,14 @@
                     <input type="text" id="meaning-input" placeholder="Meaning (english)" autocomplete="off"
                         style="margin-top: 10px;">
                     <div id="hiragana-display" class="hiragana-display"></div>
-                    <button type="submit" id="submit-btn" class="btn btn-primary btn-block">Check</button>
+                    <div class="answer-actions">
+                        <button type="submit" id="submit-btn" class="btn btn-primary btn-block">Check</button>
+                        <div class="clue-action">
+                            <button type="button" id="clue-btn" class="btn btn-sm">Show Clue</button>
+                            <div id="clue-display" style="display: none;"></div>
+                        </div>
+                    </div>
                 </form>
-                <div id="clue-container" style="text-align: center; margin-top: 12px; min-height: 30px;">
-                    <button type="button" id="clue-btn" class="btn btn-sm">Show Clue</button>
-                    <div id="clue-display" style="display: none; font-size: 1rem; color: var(--accent); padding-top: 8px;"></div>
-                </div>
                 <div id="feedback" class="feedback"></div>
             </div>
         </main>
@@ -318,7 +371,7 @@
     <script src="storage.js?v=9a54f7d7"></script>
     <script src="KanjiBank.js?v=fae75533"></script>
     <script src="srs.js?v=937c8648"></script>
-    <script src="dataManager.js?v=2dbd1509"></script>
+    <script src="dataManager.js?v=5f2eccbc"></script>
     <script src="customSetManager.js?v=c2ab8a1b"></script>
     <script>
         const romajiToHiraganaMap = {
@@ -547,10 +600,16 @@
             if (clueBtn) {
                 clueBtn.addEventListener('click', () => {
                     if (!currentWordData) return;
-                    const readingType = currentWordData.clue || "Unknown Reading";
-                    clueDisplay.textContent = readingType;
-                    clueBtn.style.display = 'none';
-                    clueDisplay.style.display = 'block';
+                    const showing = clueDisplay.style.display === 'block';
+                    if (!showing) {
+                        clueDisplay.textContent = currentWordData.clue || "Unknown Reading";
+                        clueDisplay.style.display = 'block';
+                        clueBtn.textContent = 'Hide Clue';
+                    } else {
+                        clueDisplay.style.display = 'none';
+                        clueDisplay.textContent = '';
+                        clueBtn.textContent = 'Show Clue';
+                    }
                     input.focus();
                 });
             }
@@ -599,7 +658,8 @@
                 if (hiraganaDisplay) hiraganaDisplay.textContent = '';
                 
                 if (clueBtn && clueDisplay) {
-                    clueBtn.style.display = 'inline-block';
+                    clueBtn.style.display = 'block';
+                    clueBtn.textContent = 'Show Clue';
                     clueDisplay.style.display = 'none';
                     clueDisplay.textContent = '';
                 }
