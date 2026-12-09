@@ -12,6 +12,9 @@ tools/gen/out/
 tools/gen/__pycache__/
 *.pyc
 
+# Third-party KANJIDIC2 reference XML (recreate with the command in tools/gen/data/README.md)
+tools/gen/data/kanjidic2.xml
+
 # dist/ is TRACKED on purpose: the delivery artifacts are published with the repo.
 # Older builds accumulate history at roughly the zip's own size (~2.5 MB each), so
 # delete superseded dist/<version>/ folders rather than letting them pile up.

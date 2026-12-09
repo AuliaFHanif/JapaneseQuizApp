@@ -116,7 +116,9 @@ def wrap_ascii(text: str, width: int = 78) -> str:
     return "\n".join(output)
 
 
-def write_send_instructions(path: Path, attachments: list[Path], file_count: int) -> None:
+def write_send_instructions(path: Path, attachments: list[Path], file_count: int | None = None) -> None:
+    if file_count is None:
+        file_count = len(attachments)
     table_lines = [f"{sha256(item)}  {item.name}" for item in sorted(attachments, key=lambda item: item.name)]
     total_attachment_size = sum(item.stat().st_size for item in attachments)
     send_size = 0
@@ -152,7 +154,7 @@ def write_send_instructions(path: Path, attachments: list[Path], file_count: int
             ]),
             ("PROSE", [
                 "Recipient procedure (no internet required):",
-                "1. Save all 33 mail-copies attachments and SEND-THIS.txt into one empty Windows folder.",
+                f"1. Save all {file_count} mail-copies attachments and SEND-THIS.txt into one empty Windows folder.",
                 "2. Open Windows PowerShell in that folder. Do not rename the attachments.",
                 "3. Decode rebuild-app.ps1.txt into rebuild-app.ps1. Copy and run this one command:",
             ]),
@@ -168,7 +170,7 @@ def write_send_instructions(path: Path, attachments: list[Path], file_count: int
             ]),
             ("PROSE", [
                 "Offline integrity check (built-in Windows PowerShell):",
-                "This table has one <sha256>  <filename> line for each of the 33 .txt mail attachments. Copy and run this block unchanged:",
+                f"This table has one <sha256>  <filename> line for each of the {file_count} .txt mail attachments. Copy and run this block unchanged:",
             ]),
             ("CODE", integrity_lines),
             ("PROSE", [
@@ -227,12 +229,13 @@ def write_unpack(path: Path, zip_name: str, staging_name: str) -> None:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Create a mail-safe Kanji Quiz release package")
+    discovered_mail_count = len(sorted((REPO / "mail-copies").glob("*.txt"), key=lambda item: item.name))
     parser.add_argument("--version", dest="package_version", default=PACKAGE_VERSION,
                         help="package version (for example 1.0.0)")
     parser.add_argument("--out", dest="out_dir", default=None,
                         help="release output directory (default: <repo>/dist)")
     parser.add_argument("--mail-set", action="store_true",
-                        help="stage dist/<version>/mail-set with 33 base64 .txt attachments plus SEND-THIS.txt")
+                        help=f"stage dist/<version>/mail-set with {discovered_mail_count} base64 .txt attachments plus SEND-THIS.txt")
     parser.add_argument("--allow-dirty", action="store_true",
                         help="build even when shipped files have local changes")
     args = parser.parse_args()
@@ -317,14 +320,24 @@ def main() -> int:
 
             mail_copies = sorted((REPO / "mail-copies").glob("*.txt"),
                                  key=lambda item: item.name)
-            if len(mail_copies) != 33:
-                raise RuntimeError(f"expected 33 mail-copies/*.txt attachments, found {len(mail_copies)}")
+            if not mail_copies:
+                raise RuntimeError("no mail-copies/*.txt attachments found")
+            discovered_names = {copy.name for copy in mail_copies}
             for copy in mail_copies:
                 shutil.copyfile(copy, mail_set_dir / copy.name)
 
             send_path = mail_set_dir / "SEND-THIS.txt"
             staged_copies = [mail_set_dir / copy.name for copy in mail_copies]
-            write_send_instructions(send_path, staged_copies, file_count=34)
+            write_send_instructions(send_path, staged_copies)
+
+            staged_txt_names = {item.name for item in mail_set_dir.glob("*.txt")}
+            expected_txt_names = discovered_names | {"SEND-THIS.txt"}
+            if staged_txt_names != expected_txt_names:
+                missing = sorted(expected_txt_names - staged_txt_names)
+                extra = sorted(staged_txt_names - expected_txt_names)
+                raise RuntimeError(
+                    f"staged mail-set mismatch: missing={missing or 'none'}, extra={extra or 'none'}"
+                )
 
             mail_files = sorted((item for item in mail_set_dir.iterdir() if item.is_file()),
                                 key=lambda item: item.name)

@@ -26,6 +26,7 @@ import argparse
 import glob
 import hashlib
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -134,7 +135,24 @@ def load_dict_readings() -> dict[str, set[str]]:
     return out
 
 
-KANJI_READING_PATH = Path(r"C:/Users/fhani/AppData/Local/hermes/cache/scratch/kanjidic/kanjidic2.xml")
+def resolve_kanjidic2_path() -> Path:
+    candidates: list[Path] = []
+    env_path = os.environ.get("KANJIDIC2_PATH")
+    if env_path:
+        candidates.append(Path(env_path).expanduser())
+    candidates.append(REPO / "tools" / "gen" / "data" / "kanjidic2.xml")
+    candidates.append(Path(r"C:/Users/fhani/AppData/Local/hermes/cache/scratch/kanjidic/kanjidic2.xml"))
+    for candidate in candidates:
+        if candidate.is_file():
+            return candidate
+    expected = REPO / "tools" / "gen" / "data" / "kanjidic2.xml"
+    sys.exit(
+        f"KANJIDIC2 file not found. Expected {expected}; recreate with: "
+        "gzip -dc C:/Users/fhani/Documents/Code/WordSearch/data/raw/kanjidic2.xml.gz > tools/gen/data/kanjidic2.xml"
+    )
+
+
+KANJI_READING_PATH = resolve_kanjidic2_path()
 
 
 def katakana_to_hiragana(text: str) -> str:

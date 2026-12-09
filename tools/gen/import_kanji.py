@@ -9,6 +9,7 @@ and read by this tool with --kanjidic.
 from __future__ import annotations
 
 import argparse
+import os
 import re
 import sys
 import xml.etree.ElementTree as ET
@@ -106,10 +107,20 @@ def main() -> int:
         print(f"bank count before/after: {bank_count_before}/{bank_count_before}")
         return 1 if missing else 0
 
-    if not args.kanjidic:
-        print("--kanjidic is required with --write", file=sys.stderr)
-        return 2
-    kanjidic = Path(args.kanjidic)
+    if args.kanjidic:
+        kanjidic = Path(args.kanjidic).expanduser()
+    else:
+        candidates = []
+        env_path = os.environ.get("KANJIDIC2_PATH")
+        if env_path:
+            candidates.append(Path(env_path).expanduser())
+        candidates.append(REPO / "tools" / "gen" / "data" / "kanjidic2.xml")
+        candidates.append(Path(r"C:/Users/fhani/AppData/Local/hermes/cache/scratch/kanjidic/kanjidic2.xml"))
+        kanjidic = next((candidate for candidate in candidates if candidate.is_file()), None)
+        if kanjidic is None:
+            expected = REPO / "tools" / "gen" / "data" / "kanjidic2.xml"
+            print(f"KANJIDIC2 file not found. Expected {expected}; recreate with: gzip -dc C:/Users/fhani/Documents/Code/WordSearch/data/raw/kanjidic2.xml.gz > tools/gen/data/kanjidic2.xml", file=sys.stderr)
+            return 2
     if not kanjidic.is_file():
         print(f"KANJIDIC2 file not found: {kanjidic}", file=sys.stderr)
         return 2

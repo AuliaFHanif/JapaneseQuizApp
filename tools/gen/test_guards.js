@@ -3,8 +3,10 @@ const path = require('path');
 const crypto = require('crypto');
 const root = path.join(__dirname, '..', '..');
 let failures = 0;
+let passes = 0;
 function check(label, ok, detail) {
     if (!ok) failures++;
+    else passes++;
     console.log(`${ok ? 'PASS' : 'FAIL'}  ${label}${detail ? ' - ' + detail : ''}`);
 }
 
@@ -225,9 +227,21 @@ check('DATA_VERSION matches the aggregate app/data hash',
     dataVersionMatch ? `found ${dataVersionMatch[1]}, expected ${currentDataVersion}` : `missing DATA_VERSION, expected ${currentDataVersion}`);
 
 // 7: deterministic clue guard — derive reading type from emitted parts and KANJIDIC2
-const kanjiDicPath = path.join(process.env.LOCALAPPDATA || path.join(process.env.USERPROFILE || 'C:/Users', 'AppData/Local'), 'hermes/cache/scratch/kanjidic/kanjidic2.xml');
-const resolvedKanjiDic = fs.existsSync(kanjiDicPath) ? kanjiDicPath : 'C:/Users/fhani/AppData/Local/hermes/cache/scratch/kanjidic/kanjidic2.xml';
-const kanjiXml = fs.readFileSync(resolvedKanjiDic, 'utf8');
+const kanjiDicCandidates = [];
+if (process.env.KANJIDIC2_PATH) kanjiDicCandidates.push(path.resolve(process.env.KANJIDIC2_PATH));
+kanjiDicCandidates.push(path.join(root, 'tools', 'gen', 'data', 'kanjidic2.xml'));
+kanjiDicCandidates.push(path.join(process.env.LOCALAPPDATA || path.join(process.env.USERPROFILE || 'C:/Users', 'AppData/Local'), 'hermes/cache/scratch/kanjidic/kanjidic2.xml'));
+kanjiDicCandidates.push('C:/Users/fhani/AppData/Local/hermes/cache/scratch/kanjidic/kanjidic2.xml');
+const resolvedKanjiDic = kanjiDicCandidates.find(candidate => fs.existsSync(candidate) && fs.statSync(candidate).isFile());
+let kanjiXml = '';
+if (!resolvedKanjiDic) {
+    const expected = path.join(root, 'tools', 'gen', 'data', 'kanjidic2.xml');
+    check('KANJIDIC2 reference file resolves', false,
+        `missing ${expected}; recreate with: gzip -dc C:/Users/fhani/Documents/Code/WordSearch/data/raw/kanjidic2.xml.gz > tools/gen/data/kanjidic2.xml`);
+} else {
+    kanjiXml = fs.readFileSync(resolvedKanjiDic, 'utf8');
+    check('KANJIDIC2 reference file resolves', true, resolvedKanjiDic);
+}
 const kanjiReadings = new Map();
 for (const block of kanjiXml.matchAll(/<character>([\s\S]*?)<\/character>/g)) {
     const body = block[1];
@@ -440,7 +454,9 @@ for (const [base, sources] of basenamePaths) {
 check('flat mail copy basenames are unique', collisions.length === 0,
     collisions.length ? collisions.join('; ') : 'no basename collisions');
 const mailPairs = shippedSources.map(source => [source, path.join(mailDir, path.basename(source) + '.txt')]);
-check('mail copy pair count is 32', mailPairs.length === 32, `${mailPairs.length} pairs`);
+const actualMailCopies = walkFiles(mailDir, '.txt').filter(copy => path.basename(copy) !== 'MANIFEST.txt');
+check('mail copy pair count matches mail-copies .txt files', mailPairs.length === actualMailCopies.length,
+    `${mailPairs.length} pairs, ${actualMailCopies.length} mail-copies/*.txt files`);
 const mailSubdirs = fs.readdirSync(mailDir, { withFileTypes: true }).filter(entry => entry.isDirectory()).map(entry => entry.name);
 check('mail-copies is flat with no subdirectories', mailSubdirs.length === 0,
     mailSubdirs.length ? mailSubdirs.join(', ') : 'flat folder');
@@ -545,4 +561,5 @@ if (distMailSets.length === 0) {
 check('dist mail-set matches the shipped app', distFailures.length === 0,
     distFailures.length ? distFailures.join('; ') : `${shippedAppFiles.length} files, dist/${distMailSets[0].name}/mail-set`);
 
+console.log(`SUMMARY  PASS=${passes}  FAIL=${failures}`);
 if (failures) process.exit(1);
